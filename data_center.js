@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-11-29 06:35:29",
+  "updated_at": "2026-11-29 06:36:28",
   "action_summary": {
     "total": 23,
     "ok": 14,
@@ -276,7 +276,7 @@ window.DATA_CENTER = {
             "latest": "充换电血压_data.js",
             "mtime": "2026-11-28 16:56:51",
             "max_age_hours": 13,
-            "age_hours": 13.6,
+            "age_hours": 13.7,
             "ok": false,
             "note": "每日 07:30/15:00 两次",
             "fail_hits": [],
@@ -289,7 +289,7 @@ window.DATA_CENTER = {
             "latest": "knife_rider_data.js",
             "mtime": "2026-11-28 16:57:03",
             "max_age_hours": 13,
-            "age_hours": 13.6,
+            "age_hours": 13.7,
             "ok": false,
             "note": "每日 07:30/15:00 两次(随总控第2.5步)",
             "fail_hits": [],
@@ -1521,7 +1521,7 @@ window.DATA_CENTER = {
             "latest": "insurance_data.js",
             "mtime": "2026-11-26 07:14:49",
             "max_age_hours": 72,
-            "age_hours": 71.3,
+            "age_hours": 71.4,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1639,7 +1639,7 @@ window.DATA_CENTER = {
         "data_files": [
           "全国站点地图\\data.js"
         ],
-        "data_mtime": "2026-11-28 07:14:56",
+        "data_mtime": "2026-11-29 06:36:28",
         "all_synced": true,
         "synced_count": 1,
         "missing_count": 0,
@@ -1648,7 +1648,7 @@ window.DATA_CENTER = {
           {
             "type": "美团站点快照",
             "latest": "meituan_stations_snapshot.json",
-            "mtime": "2026-11-28 07:14:54",
+            "mtime": "2026-11-29 06:36:26",
             "synced": true
           }
         ],
@@ -1657,7 +1657,7 @@ window.DATA_CENTER = {
             "label": "美团站点快照更新",
             "path": "全国站点地图\\update_stations.log",
             "latest": "update_stations.log",
-            "mtime": "2026-11-29 06:35:24",
+            "mtime": "2026-11-29 06:36:28",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
