@@ -1,29 +1,29 @@
 const EMBEDDED_DATA = {
-  "lastUpdated": "2026-11-28 17:30:09",
+  "lastUpdated": "2026-11-29 11:30:19",
   "sourceUrl": "https://fxgl365.com/110/w/desktop/process/list?activeTab=CURRENT",
   "module": "事件处理",
   "kpi": {
-    "total": 1307,
-    "pending": 7,
-    "processing": 491,
-    "done": 809,
-    "todayNew": 6,
+    "total": 1313,
+    "pending": 9,
+    "processing": 492,
+    "done": 812,
+    "todayNew": 3,
     "cityCount": 31,
     "regionCount": 4,
-    "stationCount": 148
+    "stationCount": 150
   },
   "statusDist": [
     {
       "name": "处理完成",
-      "value": 809
+      "value": 812
     },
     {
       "name": "处理中",
-      "value": 491
+      "value": 492
     },
     {
       "name": "待处理",
-      "value": 7
+      "value": 9
     }
   ],
   "cityStats": [
@@ -78,26 +78,34 @@ const EMBEDDED_DATA = {
     {
       "name": "青岛市",
       "full": "青岛市",
-      "count": 23,
-      "pending": 0,
+      "count": 24,
+      "pending": 1,
       "processing": 2,
       "done": 21
     },
     {
       "name": "洛阳市",
       "full": "洛阳市",
-      "count": 21,
+      "count": 22,
       "pending": 0,
-      "processing": 18,
+      "processing": 19,
       "done": 3
     },
     {
       "name": "锦州市",
       "full": "锦州市",
-      "count": 20,
-      "pending": 0,
+      "count": 21,
+      "pending": 1,
       "processing": 9,
       "done": 11
+    },
+    {
+      "name": "唐山市",
+      "full": "唐山市",
+      "count": 20,
+      "pending": 1,
+      "processing": 4,
+      "done": 15
     },
     {
       "name": "天津市",
@@ -108,12 +116,12 @@ const EMBEDDED_DATA = {
       "done": 15
     },
     {
-      "name": "唐山市",
-      "full": "唐山市",
-      "count": 18,
-      "pending": 1,
-      "processing": 4,
-      "done": 13
+      "name": "南京市",
+      "full": "南京市",
+      "count": 17,
+      "pending": 0,
+      "processing": 14,
+      "done": 3
     },
     {
       "name": "合肥市",
@@ -122,14 +130,6 @@ const EMBEDDED_DATA = {
       "pending": 0,
       "processing": 7,
       "done": 10
-    },
-    {
-      "name": "南京市",
-      "full": "南京市",
-      "count": 16,
-      "pending": 0,
-      "processing": 14,
-      "done": 2
     },
     {
       "name": "阜新市",
@@ -279,11 +279,11 @@ const EMBEDDED_DATA = {
   "typeDist": [
     {
       "name": "交通事故",
-      "value": 1013
+      "value": 1015
     },
     {
       "name": "意外事件",
-      "value": 148
+      "value": 149
     },
     {
       "name": "言语冲突事件",
@@ -294,12 +294,12 @@ const EMBEDDED_DATA = {
       "value": 29
     },
     {
-      "name": "暴力冲突事件",
-      "value": 27
+      "name": "其他安全事件",
+      "value": 28
     },
     {
-      "name": "其他安全事件",
-      "value": 25
+      "name": "暴力冲突事件",
+      "value": 27
     },
     {
       "name": "涉性冲突事件",
@@ -321,15 +321,15 @@ const EMBEDDED_DATA = {
   "regionDist": [
     {
       "name": "华北大区--加盟",
-      "value": 1139
+      "value": 1141
     },
     {
       "name": "中南大区--加盟",
-      "value": 95
+      "value": 96
     },
     {
       "name": "华东大区--加盟",
-      "value": 41
+      "value": 42
     },
     {
       "name": "华南大区",
@@ -337,10 +337,6 @@ const EMBEDDED_DATA = {
     }
   ],
   "trend": [
-    {
-      "date": "2026-10-29",
-      "count": 2
-    },
     {
       "date": "2026-10-30",
       "count": 1
@@ -455,10 +451,86 @@ const EMBEDDED_DATA = {
     },
     {
       "date": "2026-11-28",
-      "count": 6
+      "count": 9
+    },
+    {
+      "date": "2026-11-29",
+      "count": 3
     }
   ],
   "latest": [
+    {
+      "eventNo": "2026112981598",
+      "city": "南京市",
+      "type": "意外事件",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-11-29 10:45:43",
+      "source": "风险线索升级",
+      "region": "华东大区--加盟",
+      "station": "兴必达【南京】上元大街站"
+    },
+    {
+      "eventNo": "2026112981527",
+      "city": "锦州市",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "reportTime": "2026-11-29 10:15:15",
+      "source": "PACIFIC_UPGRAGE",
+      "region": "未抓取",
+      "station": "兴必达【锦州】凌西站"
+    },
+    {
+      "eventNo": "2026112981427",
+      "city": "青岛市",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "reportTime": "2026-11-29 09:40:03",
+      "source": "PACIFIC_UPGRAGE",
+      "region": "中南大区--加盟",
+      "station": "兴必达【青岛】四方站"
+    },
+    {
+      "eventNo": "2026112880789",
+      "city": "唐山市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理完成",
+      "statusRaw": 5,
+      "reportTime": "2026-11-28 21:30:33",
+      "source": "风险线索升级",
+      "region": "华北大区--加盟",
+      "station": "兴必达【唐山】八方站"
+    },
+    {
+      "eventNo": "2026112880768",
+      "city": "唐山市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理完成",
+      "statusRaw": 5,
+      "reportTime": "2026-11-28 21:22:38",
+      "source": "风险线索升级",
+      "region": "华北大区--加盟",
+      "station": "兴必达【唐山】八方站"
+    },
+    {
+      "eventNo": "2026112880703",
+      "city": "洛阳市",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-11-28 20:53:30",
+      "source": "PACIFIC_UPGRAGE",
+      "region": "未抓取",
+      "station": "兴必达【洛阳】火车南站"
+    },
     {
       "eventNo": "2026112879974",
       "city": "张家口市",
@@ -626,78 +698,6 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "region": "中南大区--加盟",
       "station": "兴必达【阜阳】吾悦站"
-    },
-    {
-      "eventNo": "2026112675247",
-      "city": "锦州市",
-      "type": "侵财冲突事件",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 21:42:20",
-      "source": "PACIFIC_UPGRAGE",
-      "region": "华北大区--加盟",
-      "station": "兴必达【锦州】锦绣前程站"
-    },
-    {
-      "eventNo": "2026112674923",
-      "city": "南京市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 19:29:08",
-      "source": "风险线索升级",
-      "region": "华东大区--加盟",
-      "station": "兴必达【南京】上元大街站"
-    },
-    {
-      "eventNo": "2026112674703",
-      "city": "郑州市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 17:43:59",
-      "source": "PACIFIC_UPGRAGE",
-      "region": "未抓取",
-      "station": "兴必达【郑州】龙子湖站"
-    },
-    {
-      "eventNo": "2026112674582",
-      "city": "张家口市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 17:29:33",
-      "source": "风险线索升级",
-      "region": "华北大区--加盟",
-      "station": "兴必达【张家口】金悦站"
-    },
-    {
-      "eventNo": "2026112674632",
-      "city": "秦皇岛市",
-      "type": "交通事故",
-      "level": "黄色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 17:22:53",
-      "source": "PACIFIC_UPGRAGE",
-      "region": "未抓取",
-      "station": "兴必达【秦皇岛】乐购站"
-    },
-    {
-      "eventNo": "2026112674526",
-      "city": "青岛市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-11-26 16:52:45",
-      "source": "PACIFIC_UPGRAGE",
-      "region": "未抓取",
-      "station": "兴必达【青岛】曼哈顿站"
     }
   ],
   "records": [
@@ -1003,137 +1003,6 @@ const EMBEDDED_DATA = {
       }
     },
     {
-      "id": "2026112365089",
-      "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
-      "business": "履约业务-专送",
-      "source": "PACIFIC_UPGRAGE",
-      "type": "其他安全事件",
-      "level": "蓝色",
-      "status": "待处理",
-      "statusRaw": 2,
-      "occurTime": "2026-11-22 20:02:00",
-      "reportTime": "2026-11-23 16:24:47",
-      "updateTime": "2026-11-24 16:46:53",
-      "province": "河北省",
-      "city": "唐山市",
-      "district": "路北区",
-      "address": "河北省唐山市路北区勒泰小区",
-      "summary": "工单号码：2578812254\n事件经过：物业反馈，骑手送餐带了一个人，损坏了电梯里贴的公告，这个公告是非常重要的，是关于打药的   是给业主看的\n我方受伤人数：/\n其他方受伤人数：/\n三者/用户年龄：未涉及敏感人群                                                                                                                                         \n骑手信息：唐英铭  188****5752兴必达【唐山】信息大厦站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：处理\n进线人信息 ：176****0121",
-      "reporter": "王建磊",
-      "handler": "黄可鑫，李文龙，牛艳朝",
-      "region": "华北大区--加盟",
-      "area": "加盟津冀区域",
-      "station": "兴必达【唐山】信息大厦站",
-      "stationId": "",
-      "orgPath": "",
-      "franchisee": "",
-      "riderName": "唐英铭",
-      "riderPhone": "188****5752",
-      "riderStation": "兴必达【唐山】信息大厦站",
-      "detail": {
-        "eventNo": "2026112365089",
-        "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
-        "source": "PACIFIC_UPGRAGE",
-        "type": "其他安全事件",
-        "level": "蓝色",
-        "statusRaw": 2,
-        "status": "待处理",
-        "occurTime": "2026-11-22 20:02:00",
-        "reportTime": "2026-11-23 16:24:47",
-        "updateTime": "2026-11-24 16:46:53",
-        "endTime": "",
-        "province": "河北省",
-        "city": "唐山市",
-        "district": "路北区",
-        "address": "河北省唐山市路北区勒泰小区",
-        "course": "工单号码：2578812254\n事件经过：物业反馈，骑手送餐带了一个人，损坏了电梯里贴的公告，这个公告是非常重要的，是关于打药的   是给业主看的\n我方受伤人数：/\n其他方受伤人数：/\n三者/用户年龄：未涉及敏感人群                                                                                                                                         \n骑手信息：唐英铭  188****5752兴必达【唐山】信息大厦站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：处理\n进线人信息 ：176****0121",
-        "region": "华北大区--加盟",
-        "area": "加盟津冀区域",
-        "station": "兴必达【唐山】信息大厦站",
-        "stationId": "",
-        "stationType": "",
-        "orgPath": "",
-        "franchisee": "",
-        "cityMerchant": "",
-        "riders": [
-          {
-            "riderId": 79555986,
-            "entryDate": "2026-11-08",
-            "riderPhone": {
-              "data": null,
-              "token": "iV9Cw@jo*Qp5752",
-              "dataMask": "188****5752",
-              "unknown": null
-            },
-            "jobStatusDesc": "在职",
-            "orgTypeDesc": "即时配加盟",
-            "riderIdentity": {
-              "data": null,
-              "token": "id_XXXXXzeuEfLp19361",
-              "dataMask": "13022**********712",
-              "unknown": null
-            },
-            "stationName": "兴必达【唐山】信息大厦站",
-            "riderName": "唐英铭",
-            "age": "0",
-            "genderDesc": "男",
-            "stationId": "1997"
-          }
-        ],
-        "tenantCustomInfo": {
-          "25": 2,
-          "0078fe3c": 2,
-          "31297c9b": 2,
-          "1e970e68": 2,
-          "4263fd60": 2
-        },
-        "eventTypeInfo": {
-          "5e889f75": 4
-        },
-        "attachments": [
-          {
-            "name": "mmexport1795420849642.mp4",
-            "url": null,
-            "uuid": "17ea0cc682a4983aa222c0de72fdb5be/mmexport1795420849642.mp4"
-          },
-          {
-            "name": "mmexport1795420846280.mp4",
-            "url": null,
-            "uuid": "f2727ff31145341ca853491531075351/mmexport1795420846280.mp4"
-          }
-        ],
-        "extendInfo": {},
-        "processId": "108268075249",
-        "taskKey": "jspzsks_wait_response",
-        "checkInfoStatus": "WAITING",
-        "checkInfoResult": "",
-        "createAccountId": "wangjianlei03",
-        "updateAccountId": "wangjianlei03",
-        "audit": {
-          "taskKeyTimeDtoList": [
-            {
-              "taskKey": "faqi",
-              "startTime": 1795422287000,
-              "latestTime": 1795422287000,
-              "startTimeLong": 1795422287000,
-              "latestTimeLong": 1795422287000
-            },
-            {
-              "taskKey": "jspzsks_wait_response",
-              "startTime": 1795422287000,
-              "latestTime": 1795422287000,
-              "startTimeLong": 1795422287000,
-              "latestTimeLong": 1795422287000
-            }
-          ],
-          "processType": "PEISONG_ONLINE",
-          "delayTime": 1795465487000,
-          "delayTimeLong": 1795465487000
-        },
-        "related": null
-      }
-    },
-    {
       "id": "2026112778098",
       "title": "交通事故致财损-交通事故致财损",
       "business": "履约业务-专送",
@@ -1396,6 +1265,251 @@ const EMBEDDED_DATA = {
           "processType": "PEISONG_ONLINE",
           "delayTime": 1795893623000,
           "delayTimeLong": 1795893623000
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026112981427",
+      "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "occurTime": "2026-11-28 14:09:00",
+      "reportTime": "2026-11-29 09:40:03",
+      "updateTime": "2026-11-29 09:40:03",
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "市北区",
+      "address": "山东路191号一号楼一单元，",
+      "summary": "工单ID：2583038839\n事发经过：用户表示骑手在自己门口小便，骑手送自己楼上的订单，要求进行赔付，未明确说明赔付金额，用户非常担心骑手上门报复，再三强调一定要保证自己人身安全，否则会起诉平台，不想和骑手有任何交涉，安抚协助排查处理。\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：王傲龙175****1616，兴必达【青岛】四方站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：",
+      "reporter": "李涛",
+      "handler": "卢生有，牛艳朝",
+      "region": "中南大区--加盟",
+      "area": "加盟山东区域",
+      "station": "兴必达【青岛】四方站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "王傲龙",
+      "riderPhone": "175****1616",
+      "riderStation": "兴必达【青岛】四方站",
+      "detail": {
+        "eventNo": "2026112981427",
+        "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "其他安全事件",
+        "level": "蓝色",
+        "statusRaw": 2,
+        "status": "待处理",
+        "occurTime": "2026-11-28 14:09:00",
+        "reportTime": "2026-11-29 09:40:03",
+        "updateTime": "2026-11-29 09:40:03",
+        "endTime": "",
+        "province": "山东省",
+        "city": "青岛市",
+        "district": "市北区",
+        "address": "山东路191号一号楼一单元，",
+        "course": "工单ID：2583038839\n事发经过：用户表示骑手在自己门口小便，骑手送自己楼上的订单，要求进行赔付，未明确说明赔付金额，用户非常担心骑手上门报复，再三强调一定要保证自己人身安全，否则会起诉平台，不想和骑手有任何交涉，安抚协助排查处理。\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：王傲龙175****1616，兴必达【青岛】四方站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：",
+        "region": "中南大区--加盟",
+        "area": "加盟山东区域",
+        "station": "兴必达【青岛】四方站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "riderId": 79592195,
+            "entryDate": "2026-11-10",
+            "riderPhone": {
+              "data": null,
+              "token": "SD7vI16whTy1616",
+              "dataMask": "175****1616",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXX3QSOYd473453",
+              "dataMask": "41052**********319",
+              "unknown": null
+            },
+            "stationName": "兴必达【青岛】四方站",
+            "riderName": "王傲龙",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2062299"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "0078fe3c": 2,
+          "31297c9b": 1,
+          "1e970e68": 2,
+          "4263fd60": 2
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4
+        },
+        "attachments": [
+          {
+            "name": "ScreenRecording112920260923211.mp4",
+            "url": null,
+            "uuid": "64311523a14ce9291aa34406ce638b40/ScreenRecording112920260923211.mp4"
+          }
+        ],
+        "extendInfo": {},
+        "processId": "108537662484",
+        "taskKey": "jspzsks_wait_response",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "litao16",
+        "updateAccountId": "litao16",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795916403000,
+              "latestTime": 1795916403000,
+              "latestTimeLong": 1795916403000,
+              "startTimeLong": 1795916403000
+            },
+            {
+              "taskKey": "jspzsks_wait_response",
+              "startTime": 1795916403000,
+              "latestTime": 1795916403000,
+              "latestTimeLong": 1795916403000,
+              "startTimeLong": 1795916403000
+            }
+          ],
+          "processType": "PEISONG_ONLINE",
+          "delayTime": 1795959603000,
+          "delayTimeLong": 1795959603000
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026112981527",
+      "title": "人身安全-扬言伤害他人",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "occurTime": "2026-11-28 15:00:28",
+      "reportTime": "2026-11-29 10:15:15",
+      "updateTime": "2026-11-29 10:15:15",
+      "province": "辽宁省",
+      "city": "锦州市",
+      "district": "太和区",
+      "address": "商大里",
+      "summary": "工单号：2584207483\n\n事件经过：1795849228498108550，1795848934401108154，骑手认为顾客恶意差评，站长告知骑手无法满足申诉，骑手告知马上去顾客家，杀死顾客\n\n我方受伤人数、伤情、财损金额：/\n\n其他方受伤人数、伤情、财损金额：/\n\n三者/用户年龄：/\n\n骑手信息：万永福152****5421\n\n涉及关键等级判断：蓝\n\n是否涉及订单问题需要处理：1\n\n需要协助处理的订单数量：1\n\n进线人诉求：要求申诉",
+      "reporter": "任丽雯",
+      "handler": "裴磊，牛艳朝",
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "兴必达【锦州】凌西站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "万永福",
+      "riderPhone": "152****5421",
+      "riderStation": "兴必达【锦州】凌西站",
+      "detail": {
+        "eventNo": "2026112981527",
+        "title": "人身安全-扬言伤害他人",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "其他安全事件",
+        "level": "蓝色",
+        "statusRaw": 2,
+        "status": "待处理",
+        "occurTime": "2026-11-28 15:00:28",
+        "reportTime": "2026-11-29 10:15:15",
+        "updateTime": "2026-11-29 10:15:15",
+        "endTime": "",
+        "province": "辽宁省",
+        "city": "锦州市",
+        "district": "太和区",
+        "address": "商大里",
+        "course": "工单号：2584207483\n\n事件经过：1795849228498108550，1795848934401108154，骑手认为顾客恶意差评，站长告知骑手无法满足申诉，骑手告知马上去顾客家，杀死顾客\n\n我方受伤人数、伤情、财损金额：/\n\n其他方受伤人数、伤情、财损金额：/\n\n三者/用户年龄：/\n\n骑手信息：万永福152****5421\n\n涉及关键等级判断：蓝\n\n是否涉及订单问题需要处理：1\n\n需要协助处理的订单数量：1\n\n进线人诉求：要求申诉",
+        "region": "",
+        "area": "",
+        "station": "兴必达【锦州】凌西站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "riderId": 67845983,
+            "entryDate": "2025-11-24",
+            "riderPhone": {
+              "data": null,
+              "token": "jnF8qPW48!M5421",
+              "dataMask": "152****5421",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXryY5WIx82124",
+              "dataMask": "21011**********01X",
+              "unknown": null
+            },
+            "stationName": "兴必达【锦州】凌西站",
+            "riderName": "万永福",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2013256"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "0078fe3c": 2,
+          "1e970e68": 2,
+          "4263fd60": 2
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108538060524",
+        "taskKey": "jspzsks_wait_response",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "renliwen02",
+        "updateAccountId": "renliwen02",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795918515000,
+              "latestTime": 1795918515000,
+              "startTimeLong": 1795918515000,
+              "latestTimeLong": 1795918515000
+            },
+            {
+              "taskKey": "jspzsks_wait_response",
+              "startTime": 1795918515000,
+              "latestTime": 1795918515000,
+              "startTimeLong": 1795918515000,
+              "latestTimeLong": 1795918515000
+            }
+          ],
+          "processType": "PEISONG_ONLINE",
+          "delayTimeLong": 1795961715000,
+          "delayTime": 1795961715000
         },
         "related": null
       }
@@ -9221,8 +9335,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -88259,6 +88373,137 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026112365089",
+      "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "occurTime": "2026-11-22 20:02:00",
+      "reportTime": "2026-11-23 16:24:47",
+      "updateTime": "2026-11-24 16:46:53",
+      "province": "河北省",
+      "city": "唐山市",
+      "district": "路北区",
+      "address": "河北省唐山市路北区勒泰小区",
+      "summary": "工单号码：2578812254\n事件经过：物业反馈，骑手送餐带了一个人，损坏了电梯里贴的公告，这个公告是非常重要的，是关于打药的   是给业主看的\n我方受伤人数：/\n其他方受伤人数：/\n三者/用户年龄：未涉及敏感人群                                                                                                                                         \n骑手信息：唐英铭  188****5752兴必达【唐山】信息大厦站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：处理\n进线人信息 ：176****0121",
+      "reporter": "王建磊",
+      "handler": "王建磊",
+      "region": "华北大区--加盟",
+      "area": "加盟津冀区域",
+      "station": "兴必达【唐山】信息大厦站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "唐英铭",
+      "riderPhone": "188****5752",
+      "riderStation": "兴必达【唐山】信息大厦站",
+      "detail": {
+        "eventNo": "2026112365089",
+        "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "其他安全事件",
+        "level": "蓝色",
+        "statusRaw": 2,
+        "status": "待处理",
+        "occurTime": "2026-11-22 20:02:00",
+        "reportTime": "2026-11-23 16:24:47",
+        "updateTime": "2026-11-24 16:46:53",
+        "endTime": "",
+        "province": "河北省",
+        "city": "唐山市",
+        "district": "路北区",
+        "address": "河北省唐山市路北区勒泰小区",
+        "course": "工单号码：2578812254\n事件经过：物业反馈，骑手送餐带了一个人，损坏了电梯里贴的公告，这个公告是非常重要的，是关于打药的   是给业主看的\n我方受伤人数：/\n其他方受伤人数：/\n三者/用户年龄：未涉及敏感人群                                                                                                                                         \n骑手信息：唐英铭  188****5752兴必达【唐山】信息大厦站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：处理\n进线人信息 ：176****0121",
+        "region": "华北大区--加盟",
+        "area": "加盟津冀区域",
+        "station": "兴必达【唐山】信息大厦站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "riderId": 79555986,
+            "entryDate": "2026-11-08",
+            "riderPhone": {
+              "data": null,
+              "token": "iV9Cw@jo*Qp5752",
+              "dataMask": "188****5752",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXzeuEfLp19361",
+              "dataMask": "13022**********712",
+              "unknown": null
+            },
+            "stationName": "兴必达【唐山】信息大厦站",
+            "riderName": "唐英铭",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "1997"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "0078fe3c": 2,
+          "31297c9b": 2,
+          "1e970e68": 2,
+          "4263fd60": 2
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4
+        },
+        "attachments": [
+          {
+            "name": "mmexport1795420849642.mp4",
+            "url": null,
+            "uuid": "17ea0cc682a4983aa222c0de72fdb5be/mmexport1795420849642.mp4"
+          },
+          {
+            "name": "mmexport1795420846280.mp4",
+            "url": null,
+            "uuid": "f2727ff31145341ca853491531075351/mmexport1795420846280.mp4"
+          }
+        ],
+        "extendInfo": {},
+        "processId": "108268075249",
+        "taskKey": "jspzsks_wait_response",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "wangjianlei03",
+        "updateAccountId": "wangjianlei03",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795422287000,
+              "latestTime": 1795422287000,
+              "startTimeLong": 1795422287000,
+              "latestTimeLong": 1795422287000
+            },
+            {
+              "taskKey": "jspzsks_wait_response",
+              "startTime": 1795422287000,
+              "latestTime": 1795422287000,
+              "startTimeLong": 1795422287000,
+              "latestTimeLong": 1795422287000
+            }
+          ],
+          "processType": "PEISONG_ONLINE",
+          "delayTime": 1795465487000,
+          "delayTimeLong": 1795465487000
+        },
+        "related": null
+      }
+    },
+    {
       "id": "2026110923088",
       "title": "",
       "business": "履约业务-专送",
@@ -89375,6 +89620,139 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026112880703",
+      "title": "人身安全-自杀/自残",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "其他安全事件",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-11-27 19:07:54",
+      "reportTime": "2026-11-28 20:53:30",
+      "updateTime": "2026-11-28 20:54:29",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "涧西区",
+      "address": "未提供",
+      "summary": "骑手姓名：王健\n骑手电话：177****7107\n骑手ID：76265701\n组织信息：兴必达【洛阳】火车南站\n背景：骑手不认可送达超时，骑手表示就在天桥上表示要跳下去",
+      "reporter": "翟伟民",
+      "handler": "李彬",
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "兴必达【洛阳】火车南站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "王健",
+      "riderPhone": "177****7107",
+      "riderStation": "兴必达【洛阳】火车南站",
+      "detail": {
+        "eventNo": "2026112880703",
+        "title": "人身安全-自杀/自残",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "其他安全事件",
+        "level": "蓝色",
+        "statusRaw": 3,
+        "status": "处理中",
+        "occurTime": "2026-11-27 19:07:54",
+        "reportTime": "2026-11-28 20:53:30",
+        "updateTime": "2026-11-28 20:54:29",
+        "endTime": "",
+        "province": "河南省",
+        "city": "洛阳市",
+        "district": "涧西区",
+        "address": "未提供",
+        "course": "骑手姓名：王健\n骑手电话：177****7107\n骑手ID：76265701\n组织信息：兴必达【洛阳】火车南站\n背景：骑手不认可送达超时，骑手表示就在天桥上表示要跳下去",
+        "region": "",
+        "area": "",
+        "station": "兴必达【洛阳】火车南站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "riderId": 76265701,
+            "entryDate": "2026-07-25",
+            "riderPhone": {
+              "data": null,
+              "token": "iYWV.JCT.Bw7107",
+              "dataMask": "177****7107",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXrs1z6J527611",
+              "dataMask": "41282**********617",
+              "unknown": null
+            },
+            "stationName": "兴必达【洛阳】火车南站",
+            "riderName": "王健",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2054901"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "0078fe3c": 2,
+          "1e970e68": 2,
+          "4263fd60": 2
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4,
+          "9": [
+            3
+          ],
+          "60": [
+            3
+          ],
+          "fb3a05c8": 12
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108534714095",
+        "taskKey": "jspzsks_wait_end_response",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "zhaiweimin",
+        "updateAccountId": "bm_libin552@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795870410000,
+              "latestTime": 1795870410000,
+              "startTimeLong": 1795870410000,
+              "latestTimeLong": 1795870410000
+            },
+            {
+              "taskKey": "jspzsks_wait_end_response",
+              "startTime": 1795870469000,
+              "latestTime": 1795870469000,
+              "startTimeLong": 1795870469000,
+              "latestTimeLong": 1795870469000
+            },
+            {
+              "taskKey": "jspzsks_wait_response",
+              "startTime": 1795870410000,
+              "latestTime": 1795870469000,
+              "startTimeLong": 1795870410000,
+              "latestTimeLong": 1795870469000
+            }
+          ],
+          "processType": "PEISONG_ONLINE",
+          "delayTime": 1795956869000,
+          "delayTimeLong": 1795956869000
+        },
+        "related": null
+      }
+    },
+    {
       "id": "2026110819031",
       "title": "",
       "business": "履约业务-专送",
@@ -89538,193 +89916,6 @@ const EMBEDDED_DATA = {
           "processType": "PEISONG_ONLINE",
           "delayTimeLong": 1796350324000,
           "delayTime": 1796350324000
-        },
-        "related": null
-      }
-    },
-    {
-      "id": "2026110615173",
-      "title": "交通事故致人伤-交通事故致人伤",
-      "business": "履约业务-专送",
-      "source": "PACIFIC_UPGRAGE",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "occurTime": "2026-11-06 13:53:00",
-      "reportTime": "2026-11-06 18:10:52",
-      "updateTime": "2026-11-28 10:14:44",
-      "province": "江苏省",
-      "city": "南京市",
-      "district": "江宁区",
-      "address": " 江苏省南京市江宁区小龙湾路竹山中学路段",
-      "summary": "2026-11-06 13:53骑手在江苏省南京市江宁区小龙湾路竹山中学路段送餐过程中，与行人发生碰撞，导致三者人伤和物损，骑手全责，已报保险。",
-      "reporter": "丁雨萱",
-      "handler": "王静",
-      "region": "华东大区--加盟",
-      "area": "加盟苏北区域",
-      "station": "兴必达【南京】江宁万达站",
-      "stationId": "",
-      "orgPath": "",
-      "franchisee": "",
-      "riderName": "周子豪",
-      "riderPhone": "195****7998",
-      "riderStation": "兴必达【南京】江宁万达站",
-      "detail": {
-        "eventNo": "2026110615173",
-        "title": "交通事故致人伤-交通事故致人伤",
-        "source": "PACIFIC_UPGRAGE",
-        "type": "交通事故",
-        "level": "蓝色",
-        "statusRaw": 3,
-        "status": "处理中",
-        "occurTime": "2026-11-06 13:53:00",
-        "reportTime": "2026-11-06 18:10:52",
-        "updateTime": "2026-11-28 10:14:44",
-        "endTime": "2026-11-27 12:08:39",
-        "province": "江苏省",
-        "city": "南京市",
-        "district": "江宁区",
-        "address": " 江苏省南京市江宁区小龙湾路竹山中学路段",
-        "course": "2026-11-06 13:53骑手在江苏省南京市江宁区小龙湾路竹山中学路段送餐过程中，与行人发生碰撞，导致三者人伤和物损，骑手全责，已报保险。",
-        "region": "华东大区--加盟",
-        "area": "加盟苏北区域",
-        "station": "兴必达【南京】江宁万达站",
-        "stationId": "",
-        "stationType": "",
-        "orgPath": "",
-        "franchisee": "",
-        "cityMerchant": "",
-        "riders": [
-          {
-            "entryDate": "2026-10-17",
-            "riderPhone": {
-              "data": null,
-              "token": "2Fyv!Lf12xL7998",
-              "dataMask": "195****7998",
-              "unknown": null
-            },
-            "jobStatusDesc": "在职",
-            "orgTypeDesc": "加盟",
-            "userEmergencyContactName": "姬彩杰",
-            "orgEmergencyPhone": {
-              "data": null,
-              "token": "iRGAkRg4UNY3736",
-              "dataMask": "158****3736",
-              "unknown": null
-            },
-            "riderName": "周子豪",
-            "userEmergencyContactMobile": {
-              "data": null,
-              "token": "2Fyv!Lf12xL7998",
-              "dataMask": "195****7998",
-              "unknown": null
-            },
-            "genderDesc": "男",
-            "riderId": 78988219,
-            "riderIdentity": {
-              "data": null,
-              "token": "id_XXXXXuMsdzkB25838",
-              "dataMask": "32011**********116",
-              "unknown": null
-            },
-            "stationName": "兴必达【南京】江宁万达站",
-            "age": "21",
-            "stationId": "2016506"
-          }
-        ],
-        "tenantCustomInfo": {
-          "4e4425e3": 2,
-          "25": 2,
-          "27f340b6": 0,
-          "6bc2fb6f": 1,
-          "31297c9b": 1,
-          "6f72eaaf": 2,
-          "4263fd60": 2,
-          "da478aa9": 3,
-          "74d46e3f": 1,
-          "0078fe3c": 2,
-          "e60e2199": 2,
-          "9d13ef5b": 2,
-          "1e970e68": 2,
-          "fb22f683": "不涉及",
-          "2967240b": "ACHDKAD37126W001KBUZ",
-          "62429165": 2
-        },
-        "eventTypeInfo": {
-          "33": [
-            4
-          ],
-          "11": 1,
-          "9b6e6c2a": "",
-          "14": 2,
-          "15": 2,
-          "7a16f69a": 1,
-          "81a8da9f": 1,
-          "19": 1,
-          "be5cd84a": 1,
-          "328d1fe5": 1,
-          "874aad49": 2,
-          "2e9772a9": 2,
-          "5452e09e": 1,
-          "ff537655": 1,
-          "0224cd2b": [
-            3
-          ],
-          "9": [
-            1,
-            3
-          ],
-          "93": 2,
-          "20": "[{\"name\":\"12488024da153cc73548315620725c7e.jpg\",\"uuid\":\"riskmanager110/12488024da153cc73548315620725c7e_9thoc4.jpg\"}]",
-          "10": 2,
-          "32": [
-            3
-          ],
-          "719caaaf": 4
-        },
-        "attachments": [],
-        "extendInfo": {},
-        "processId": "108526154024",
-        "taskKey": "jspzsks_wait_follow",
-        "checkInfoStatus": "NOT_PASS",
-        "checkInfoResult": "我方受伤人数（与事件经过不一致）。",
-        "createAccountId": "dingyuxuan05",
-        "updateAccountId": "system",
-        "audit": {
-          "taskKeyTimeDtoList": [
-            {
-              "taskKey": "faqi",
-              "startTime": 1793959852000,
-              "latestTime": 1793959852000,
-              "startTimeLong": 1793959852000,
-              "latestTimeLong": 1793959852000
-            },
-            {
-              "taskKey": "jspzsks_wait_end_response",
-              "startTime": 1793959925000,
-              "latestTime": 1793959967000,
-              "startTimeLong": 1793959925000,
-              "latestTimeLong": 1793959967000
-            },
-            {
-              "taskKey": "jspzsks_wait_response",
-              "startTime": 1793959852000,
-              "latestTime": 1793959925000,
-              "startTimeLong": 1793959852000,
-              "latestTimeLong": 1793959925000
-            },
-            {
-              "taskKey": "jspzsks_wait_follow",
-              "startTime": 1793959967000,
-              "latestTime": 1795832084000,
-              "startTimeLong": 1793959967000,
-              "latestTimeLong": 1795832084000
-            }
-          ],
-          "processType": "PEISONG_ONLINE",
-          "delayTime": 1796436884000,
-          "delayTimeLong": 1796436884000
         },
         "related": null
       }
@@ -91738,34 +91929,34 @@ const EMBEDDED_DATA = {
               "taskKey": "faqi",
               "startTime": 1794723767000,
               "latestTime": 1794723767000,
-              "latestTimeLong": 1794723767000,
-              "startTimeLong": 1794723767000
+              "startTimeLong": 1794723767000,
+              "latestTimeLong": 1794723767000
             },
             {
               "taskKey": "jspzsks_wait_end_response",
               "startTime": 1794737877000,
               "latestTime": 1794737884000,
-              "latestTimeLong": 1794737884000,
-              "startTimeLong": 1794737877000
+              "startTimeLong": 1794737877000,
+              "latestTimeLong": 1794737884000
             },
             {
               "taskKey": "jspzsks_wait_response",
               "startTime": 1794723767000,
               "latestTime": 1794737877000,
-              "latestTimeLong": 1794737877000,
-              "startTimeLong": 1794723767000
+              "startTimeLong": 1794723767000,
+              "latestTimeLong": 1794737877000
             },
             {
               "taskKey": "jspzsks_wait_follow",
               "startTime": 1794737884000,
               "latestTime": 1794737884000,
-              "latestTimeLong": 1794737884000,
-              "startTimeLong": 1794737884000
+              "startTimeLong": 1794737884000,
+              "latestTimeLong": 1794737884000
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1796883647000,
-          "delayTimeLong": 1796883647000
+          "delayTimeLong": 1796883647000,
+          "delayTime": 1796883647000
         },
         "related": null
       }
@@ -92251,6 +92442,453 @@ const EMBEDDED_DATA = {
           "processType": "PEISONG_ONLINE",
           "delayTimeLong": 1797152592000,
           "delayTime": 1797152592000
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026112981598",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "意外事件",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-11-28 15:09:00",
+      "reportTime": "2026-11-29 10:45:43",
+      "updateTime": "2026-11-29 10:45:59",
+      "province": "江苏省",
+      "city": "南京市",
+      "district": "江宁区",
+      "address": "江苏省南京市江宁区秣陵街道胜太路55号",
+      "summary": "2026-11-28 15:09骑手在江苏省南京市江宁区秣陵街道胜太路55号取餐途中与三者机动车发生碰撞，导致骑手人伤，三者物损，已报保险，责任未定。",
+      "reporter": "王静",
+      "handler": "王静",
+      "region": "华东大区--加盟",
+      "area": "加盟苏北区域",
+      "station": "兴必达【南京】上元大街站",
+      "stationId": 2016500,
+      "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟苏北区域-加盟南京分区-南京配送1组-兴必达【南京】上元大街站",
+      "franchisee": "兴必达（江苏）网络科技有限公司【南京】",
+      "riderName": "李博凯",
+      "riderPhone": "139****3291",
+      "riderStation": "兴必达【南京】上元大街站",
+      "detail": {
+        "eventNo": "2026112981598",
+        "title": "",
+        "source": "风险线索升级",
+        "type": "意外事件",
+        "level": "蓝色",
+        "statusRaw": 3,
+        "status": "处理中",
+        "occurTime": "2026-11-28 15:09:00",
+        "reportTime": "2026-11-29 10:45:43",
+        "updateTime": "2026-11-29 10:45:59",
+        "endTime": "",
+        "province": "江苏省",
+        "city": "南京市",
+        "district": "江宁区",
+        "address": "江苏省南京市江宁区秣陵街道胜太路55号",
+        "course": "2026-11-28 15:09骑手在江苏省南京市江宁区秣陵街道胜太路55号取餐途中与三者机动车发生碰撞，导致骑手人伤，三者物损，已报保险，责任未定。",
+        "region": "华东大区--加盟",
+        "area": "加盟苏北区域",
+        "station": "兴必达【南京】上元大街站",
+        "stationId": 2016500,
+        "stationType": "即时配加盟",
+        "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟苏北区域-加盟南京分区-南京配送1组-兴必达【南京】上元大街站",
+        "franchisee": "兴必达（江苏）网络科技有限公司【南京】",
+        "cityMerchant": "兴必达（江苏）网络科技有限公司",
+        "riders": [
+          {
+            "riderId": 79206647,
+            "entryDate": "2026-10-26",
+            "riderPhone": {
+              "data": null,
+              "token": "jIL2gqh9mEe3291",
+              "dataMask": "139****3291",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXGwiHU6V38029",
+              "dataMask": "51172**********030",
+              "unknown": null
+            },
+            "stationName": "兴必达【南京】上元大街站",
+            "riderName": "李博凯",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2016500"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "e60e2199": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "9d13ef5b": 2,
+          "6f72eaaf": 2,
+          "e6e645c9": 2,
+          "d1078f9f": 2,
+          "da478aa9": 3,
+          "2967240b": "ACHD04H37126W001AF2C",
+          "21": 1,
+          "74d46e3f": 1
+        },
+        "eventTypeInfo": {
+          "14": 2,
+          "15": 1,
+          "95cd529a": 5,
+          "81a8da9f": 1,
+          "be5cd84a": 1,
+          "0224cd2b": [
+            3
+          ],
+          "60": [
+            1,
+            3
+          ],
+          "328d1fe5": 2,
+          "31": "2026-11-28 15:09骑手在江苏省南京市江宁区秣陵街道胜太路55号取餐途中与三者机动车发生碰撞，导致骑手人伤，三者物损，已报保险，责任未定。"
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108538495798",
+        "taskKey": "general",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "bm_wangjing765@BMningboxingdazhisongwangluokejiyouxian",
+        "updateAccountId": "bm_wangjing765@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795920343000,
+              "latestTime": 1795920343000,
+              "startTimeLong": 1795920343000,
+              "latestTimeLong": 1795920343000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1795920343000,
+              "latestTime": 1795920359000,
+              "startTimeLong": 1795920343000,
+              "latestTimeLong": 1795920359000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTimeLong": null,
+          "delayTime": null
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026112880789",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理完成",
+      "statusRaw": 5,
+      "occurTime": "2026-11-26 17:40:00",
+      "reportTime": "2026-11-28 21:30:33",
+      "updateTime": "2026-11-28 21:34:36",
+      "province": "河北省",
+      "city": "唐山市",
+      "district": "路北区",
+      "address": "河北省唐山市路北区建设路煤医道口东",
+      "summary": "2026年11月26日17点40分，兴必达【唐山】八方站骑手车镇宇在送餐时途径河北省唐山市路北区建设路煤医道口东与三者骑电动车发生交通事故，事故造成三者受伤，警方判定骑手全责。",
+      "reporter": "李文龙",
+      "handler": "李文龙",
+      "region": "华北大区--加盟",
+      "area": "加盟津冀区域",
+      "station": "兴必达【唐山】八方站",
+      "stationId": 2089179,
+      "orgPath": "配送总部-加盟总部-华北大区--加盟-加盟津冀区域-加盟蒙冀分区-唐山配送组-兴必达【唐山】八方站",
+      "franchisee": "兴必达（江苏）网络科技有限公司【唐山】",
+      "riderName": "车镇宇",
+      "riderPhone": "139****9925",
+      "riderStation": "兴必达【唐山】八方站",
+      "detail": {
+        "eventNo": "2026112880789",
+        "title": "",
+        "source": "风险线索升级",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 5,
+        "status": "处理完成",
+        "occurTime": "2026-11-26 17:40:00",
+        "reportTime": "2026-11-28 21:30:33",
+        "updateTime": "2026-11-28 21:34:36",
+        "endTime": "2026-11-28 21:30:57",
+        "province": "河北省",
+        "city": "唐山市",
+        "district": "路北区",
+        "address": "河北省唐山市路北区建设路煤医道口东",
+        "course": "2026年11月26日17点40分，兴必达【唐山】八方站骑手车镇宇在送餐时途径河北省唐山市路北区建设路煤医道口东与三者骑电动车发生交通事故，事故造成三者受伤，警方判定骑手全责。",
+        "region": "华北大区--加盟",
+        "area": "加盟津冀区域",
+        "station": "兴必达【唐山】八方站",
+        "stationId": 2089179,
+        "stationType": "即时配加盟",
+        "orgPath": "配送总部-加盟总部-华北大区--加盟-加盟津冀区域-加盟蒙冀分区-唐山配送组-兴必达【唐山】八方站",
+        "franchisee": "兴必达（江苏）网络科技有限公司【唐山】",
+        "cityMerchant": "兴必达（江苏）网络科技有限公司【唐山】",
+        "riders": [
+          {
+            "riderId": 79903064,
+            "entryDate": "2026-11-24",
+            "riderPhone": {
+              "data": null,
+              "token": "2Pr2zZKY~849925",
+              "dataMask": "139****9925",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXnFVpod162465",
+              "dataMask": "13028**********036",
+              "unknown": null
+            },
+            "stationName": "兴必达【唐山】八方站",
+            "riderName": "车镇宇",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2089179"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "6f72eaaf": 2,
+          "e6e645c9": 2,
+          "da478aa9": 4,
+          "74d46e3f": 1,
+          "e60e2199": 2,
+          "huyunmeng09": 0,
+          "9d13ef5b": 2,
+          "d1078f9f": 2,
+          "huyunmeng10": 0,
+          "2967240b": "10426119000828061517",
+          "21": 1
+        },
+        "eventTypeInfo": {
+          "33": [
+            8
+          ],
+          "11": 2,
+          "14": 1,
+          "15": 2,
+          "7a16f69a": 1,
+          "19": 1,
+          "be5cd84a": 1,
+          "328d1fe5": 1,
+          "874aad49": 2,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "ff537655": 6,
+          "0224cd2b": [
+            3
+          ],
+          "9": [
+            1
+          ],
+          "93": 1,
+          "94": "唐山市公安局交通管理支队路北交通管理大队",
+          "20": "[{\"name\":\"0186d5c4a5052f3e23a1f135e2d8f59d.jpg\",\"uuid\":\"riskmanager110/0186d5c4a5052f3e23a1f135e2d8f59d_56k23a.jpg\"}]",
+          "10": 5,
+          "32": [
+            3
+          ],
+          "719caaaf": 5
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108534983580",
+        "taskKey": "general",
+        "checkInfoStatus": "PASS",
+        "checkInfoResult": "",
+        "createAccountId": "bm_liwenlong113@BMningboxingdazhisongwangluokejiyouxian",
+        "updateAccountId": "bm_liwenlong113@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795872633000,
+              "latestTime": 1795872633000,
+              "startTimeLong": 1795872633000,
+              "latestTimeLong": 1795872633000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1795872633000,
+              "latestTime": 1795872657000,
+              "startTimeLong": 1795872633000,
+              "latestTimeLong": 1795872657000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTimeLong": null,
+          "delayTime": null
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026112880768",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理完成",
+      "statusRaw": 5,
+      "occurTime": "2026-11-26 19:45:00",
+      "reportTime": "2026-11-28 21:22:38",
+      "updateTime": "2026-11-28 21:26:36",
+      "province": "河北省",
+      "city": "唐山市",
+      "district": "路北区",
+      "address": "河北省唐山市路北区大里街道西山道26号",
+      "summary": "2026年11月26日19点45分，兴必达【唐山】八方站骑手在送餐时，途径河北省唐山市路北区大里街道西山道26号与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定，骑手次责。",
+      "reporter": "李文龙",
+      "handler": "李文龙",
+      "region": "华北大区--加盟",
+      "area": "加盟津冀区域",
+      "station": "兴必达【唐山】八方站",
+      "stationId": 2089179,
+      "orgPath": "配送总部-加盟总部-华北大区--加盟-加盟津冀区域-加盟蒙冀分区-唐山配送组-兴必达【唐山】八方站",
+      "franchisee": "兴必达（江苏）网络科技有限公司【唐山】",
+      "riderName": "马子骏",
+      "riderPhone": "151****0090",
+      "riderStation": "兴必达【唐山】八方站",
+      "detail": {
+        "eventNo": "2026112880768",
+        "title": "",
+        "source": "风险线索升级",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 5,
+        "status": "处理完成",
+        "occurTime": "2026-11-26 19:45:00",
+        "reportTime": "2026-11-28 21:22:38",
+        "updateTime": "2026-11-28 21:26:36",
+        "endTime": "2026-11-28 21:23:01",
+        "province": "河北省",
+        "city": "唐山市",
+        "district": "路北区",
+        "address": "河北省唐山市路北区大里街道西山道26号",
+        "course": "2026年11月26日19点45分，兴必达【唐山】八方站骑手在送餐时，途径河北省唐山市路北区大里街道西山道26号与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定，骑手次责。",
+        "region": "华北大区--加盟",
+        "area": "加盟津冀区域",
+        "station": "兴必达【唐山】八方站",
+        "stationId": 2089179,
+        "stationType": "即时配加盟",
+        "orgPath": "配送总部-加盟总部-华北大区--加盟-加盟津冀区域-加盟蒙冀分区-唐山配送组-兴必达【唐山】八方站",
+        "franchisee": "兴必达（江苏）网络科技有限公司【唐山】",
+        "cityMerchant": "兴必达（江苏）网络科技有限公司【唐山】",
+        "riders": [
+          {
+            "riderId": 79870699,
+            "entryDate": "2026-11-23",
+            "riderPhone": {
+              "data": null,
+              "token": "2ZZA.8hgLpv0090",
+              "dataMask": "151****0090",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXpEwEloY68332",
+              "dataMask": "13020**********914",
+              "unknown": null
+            },
+            "stationName": "兴必达【唐山】八方站",
+            "riderName": "马子骏",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2089179"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "6f72eaaf": 2,
+          "e6e645c9": 2,
+          "da478aa9": 4,
+          "74d46e3f": 1,
+          "e60e2199": 2,
+          "huyunmeng09": 0,
+          "9d13ef5b": 2,
+          "d1078f9f": 2,
+          "huyunmeng10": 0,
+          "2967240b": "10426119400826860917",
+          "21": 1
+        },
+        "eventTypeInfo": {
+          "33": [
+            8
+          ],
+          "11": 3,
+          "7a16f69a": 1,
+          "81a8da9f": 1,
+          "19": 4,
+          "874aad49": 2,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "ff537655": 2,
+          "9": [
+            3
+          ],
+          "93": 1,
+          "94": "唐山市公安局交通管理支队路北交通管理大队",
+          "20": "[{\"name\":\"f6a626fd0bd3ff37d1108b3ceb16255c.jpg\",\"uuid\":\"riskmanager110/f6a626fd0bd3ff37d1108b3ceb16255c_jid7c2.jpg\"}]",
+          "10": 5,
+          "32": [
+            2,
+            3
+          ],
+          "719caaaf": 5
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108534977132",
+        "taskKey": "general",
+        "checkInfoStatus": "PASS",
+        "checkInfoResult": "",
+        "createAccountId": "bm_liwenlong113@BMningboxingdazhisongwangluokejiyouxian",
+        "updateAccountId": "bm_liwenlong113@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1795872158000,
+              "latestTime": 1795872158000,
+              "startTimeLong": 1795872158000,
+              "latestTimeLong": 1795872158000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1795872158000,
+              "latestTime": 1795872181000,
+              "startTimeLong": 1795872158000,
+              "latestTimeLong": 1795872181000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -93261,7 +93899,7 @@ const EMBEDDED_DATA = {
       "address": "未知",
       "summary": "三者反馈与该骑手发生事故，双方都是摩托车，双方五五责，三者的交强险已经对接骑手，骑手没有交强险，现在保险平台拒赔，三者这里没有人员对接赔偿。\n\n马岳133****9319\n兴必达【唐山】十九各庄站",
       "reporter": "郭瑞",
-      "handler": "李文龙",
+      "handler": "郭瑞",
       "region": "未抓取",
       "area": "未抓取",
       "station": "兴必达【唐山】十九各庄站",
@@ -94794,7 +95432,7 @@ const EMBEDDED_DATA = {
       "statusRaw": 3,
       "occurTime": "2026-10-16 11:17:00",
       "reportTime": "2026-11-26 16:36:31",
-      "updateTime": "2026-11-26 18:03:44",
+      "updateTime": "2026-11-28 21:05:07",
       "province": "山东省",
       "city": "临沂市",
       "district": "兰山区",
@@ -131833,6 +132471,193 @@ const EMBEDDED_DATA = {
           "processType": "PEISONG_ONLINE",
           "delayTimeLong": null,
           "delayTime": null
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026110615173",
+      "title": "交通事故致人伤-交通事故致人伤",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理完成",
+      "statusRaw": 5,
+      "occurTime": "2026-11-06 13:53:00",
+      "reportTime": "2026-11-06 18:10:52",
+      "updateTime": "2026-11-29 10:56:37",
+      "province": "江苏省",
+      "city": "南京市",
+      "district": "江宁区",
+      "address": " 江苏省南京市江宁区小龙湾路竹山中学路段",
+      "summary": "2026-11-06 13:53骑手在江苏省南京市江宁区小龙湾路竹山中学路段送餐过程中，与行人发生碰撞，导致三者人伤和物损，骑手人伤，骑手全责，已报保险。",
+      "reporter": "丁雨萱",
+      "handler": "王静",
+      "region": "华东大区--加盟",
+      "area": "加盟苏北区域",
+      "station": "兴必达【南京】江宁万达站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "周子豪",
+      "riderPhone": "195****7998",
+      "riderStation": "兴必达【南京】江宁万达站",
+      "detail": {
+        "eventNo": "2026110615173",
+        "title": "交通事故致人伤-交通事故致人伤",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 3,
+        "status": "处理中",
+        "occurTime": "2026-11-06 13:53:00",
+        "reportTime": "2026-11-06 18:10:52",
+        "updateTime": "2026-11-28 10:14:44",
+        "endTime": "2026-11-27 12:08:39",
+        "province": "江苏省",
+        "city": "南京市",
+        "district": "江宁区",
+        "address": " 江苏省南京市江宁区小龙湾路竹山中学路段",
+        "course": "2026-11-06 13:53骑手在江苏省南京市江宁区小龙湾路竹山中学路段送餐过程中，与行人发生碰撞，导致三者人伤和物损，骑手全责，已报保险。",
+        "region": "华东大区--加盟",
+        "area": "加盟苏北区域",
+        "station": "兴必达【南京】江宁万达站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "entryDate": "2026-10-17",
+            "riderPhone": {
+              "data": null,
+              "token": "2Fyv!Lf12xL7998",
+              "dataMask": "195****7998",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "加盟",
+            "userEmergencyContactName": "姬彩杰",
+            "orgEmergencyPhone": {
+              "data": null,
+              "token": "iRGAkRg4UNY3736",
+              "dataMask": "158****3736",
+              "unknown": null
+            },
+            "riderName": "周子豪",
+            "userEmergencyContactMobile": {
+              "data": null,
+              "token": "2Fyv!Lf12xL7998",
+              "dataMask": "195****7998",
+              "unknown": null
+            },
+            "genderDesc": "男",
+            "riderId": 78988219,
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXuMsdzkB25838",
+              "dataMask": "32011**********116",
+              "unknown": null
+            },
+            "stationName": "兴必达【南京】江宁万达站",
+            "age": "21",
+            "stationId": "2016506"
+          }
+        ],
+        "tenantCustomInfo": {
+          "4e4425e3": 2,
+          "25": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "31297c9b": 1,
+          "6f72eaaf": 2,
+          "4263fd60": 2,
+          "da478aa9": 3,
+          "74d46e3f": 1,
+          "0078fe3c": 2,
+          "e60e2199": 2,
+          "9d13ef5b": 2,
+          "1e970e68": 2,
+          "fb22f683": "不涉及",
+          "2967240b": "ACHDKAD37126W001KBUZ",
+          "62429165": 2
+        },
+        "eventTypeInfo": {
+          "33": [
+            4
+          ],
+          "11": 1,
+          "9b6e6c2a": "",
+          "14": 2,
+          "15": 2,
+          "7a16f69a": 1,
+          "81a8da9f": 1,
+          "19": 1,
+          "be5cd84a": 1,
+          "328d1fe5": 1,
+          "874aad49": 2,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "ff537655": 1,
+          "0224cd2b": [
+            3
+          ],
+          "9": [
+            1,
+            3
+          ],
+          "93": 2,
+          "20": "[{\"name\":\"12488024da153cc73548315620725c7e.jpg\",\"uuid\":\"riskmanager110/12488024da153cc73548315620725c7e_9thoc4.jpg\"}]",
+          "10": 2,
+          "32": [
+            3
+          ],
+          "719caaaf": 4
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108526154024",
+        "taskKey": "jspzsks_wait_follow",
+        "checkInfoStatus": "NOT_PASS",
+        "checkInfoResult": "我方受伤人数（与事件经过不一致）。",
+        "createAccountId": "dingyuxuan05",
+        "updateAccountId": "system",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1793959852000,
+              "latestTime": 1793959852000,
+              "startTimeLong": 1793959852000,
+              "latestTimeLong": 1793959852000
+            },
+            {
+              "taskKey": "jspzsks_wait_end_response",
+              "startTime": 1793959925000,
+              "latestTime": 1793959967000,
+              "startTimeLong": 1793959925000,
+              "latestTimeLong": 1793959967000
+            },
+            {
+              "taskKey": "jspzsks_wait_response",
+              "startTime": 1793959852000,
+              "latestTime": 1793959925000,
+              "startTimeLong": 1793959852000,
+              "latestTimeLong": 1793959925000
+            },
+            {
+              "taskKey": "jspzsks_wait_follow",
+              "startTime": 1793959967000,
+              "latestTime": 1795832084000,
+              "startTimeLong": 1793959967000,
+              "latestTimeLong": 1795832084000
+            }
+          ],
+          "processType": "PEISONG_ONLINE",
+          "delayTime": 1796436884000,
+          "delayTimeLong": 1796436884000
         },
         "related": null
       }
@@ -206289,6 +207114,7 @@ const EMBEDDED_DATA = {
       "兴必达【洛阳】洛拖站",
       "兴必达【洛阳】洛浦站",
       "兴必达【洛阳】滨河站",
+      "兴必达【洛阳】火车南站",
       "兴必达【洛阳】百货楼站",
       "兴必达【滁州】醉翁亭站",
       "兴必达【秦皇岛】东方明珠城站",
@@ -206335,6 +207161,7 @@ const EMBEDDED_DATA = {
       "兴必达【铜陵】汇金广场站",
       "兴必达【铜陵】财富广场站",
       "兴必达【锦州】凌河站",
+      "兴必达【锦州】凌西站",
       "兴必达【锦州】千盛站",
       "兴必达【锦州】曼哈顿站",
       "兴必达【锦州】玲珑站",
@@ -206513,7 +207340,7 @@ const EMBEDDED_DATA = {
       "31": "履约业务-专送",
       "32": "履约业务-众包"
     },
-    "userCount": 237,
+    "userCount": 239,
     "statusNote": "status=4 推断为「处理中（跟进/待关单）」，原始整数保留于 statusRaw",
     "detailNote": "详情字段来自 getEventDetail.tenantBasicInfo（大区/区域/站点/组织路径）"
   }
