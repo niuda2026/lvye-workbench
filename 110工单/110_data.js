@@ -1,13 +1,13 @@
 const EMBEDDED_DATA = {
-  "lastUpdated": "2026-11-30 07:09:32",
+  "lastUpdated": "2026-11-30 11:30:33",
   "sourceUrl": "https://fxgl365.com/110/w/desktop/process/list?activeTab=CURRENT",
   "module": "事件处理",
   "kpi": {
-    "total": 1340,
-    "pending": 9,
-    "processing": 497,
-    "done": 834,
-    "todayNew": 0,
+    "total": 1341,
+    "pending": 10,
+    "processing": 502,
+    "done": 829,
+    "todayNew": 1,
     "cityCount": 30,
     "regionCount": 4,
     "stationCount": 152
@@ -15,15 +15,15 @@ const EMBEDDED_DATA = {
   "statusDist": [
     {
       "name": "处理完成",
-      "value": 834
+      "value": 829
     },
     {
       "name": "处理中",
-      "value": 497
+      "value": 502
     },
     {
       "name": "待处理",
-      "value": 9
+      "value": 10
     }
   ],
   "cityStats": [
@@ -64,16 +64,16 @@ const EMBEDDED_DATA = {
       "full": "上海市",
       "count": 34,
       "pending": 1,
-      "processing": 15,
-      "done": 18
+      "processing": 19,
+      "done": 14
     },
     {
       "name": "青岛市",
       "full": "青岛市",
       "count": 30,
       "pending": 0,
-      "processing": 1,
-      "done": 29
+      "processing": 2,
+      "done": 28
     },
     {
       "name": "张家口市",
@@ -86,8 +86,8 @@ const EMBEDDED_DATA = {
     {
       "name": "洛阳市",
       "full": "洛阳市",
-      "count": 22,
-      "pending": 0,
+      "count": 23,
+      "pending": 1,
       "processing": 19,
       "done": 3
     },
@@ -299,7 +299,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "信息安全",
-      "value": 5
+      "value": 6
     },
     {
       "name": "安全监管事件",
@@ -313,7 +313,7 @@ const EMBEDDED_DATA = {
   "regionDist": [
     {
       "name": "华北大区--加盟",
-      "value": 1156
+      "value": 1157
     },
     {
       "name": "中南大区--加盟",
@@ -329,10 +329,6 @@ const EMBEDDED_DATA = {
     }
   ],
   "trend": [
-    {
-      "date": "2026-10-30",
-      "count": 1
-    },
     {
       "date": "2026-11-01",
       "count": 1
@@ -448,9 +444,25 @@ const EMBEDDED_DATA = {
     {
       "date": "2026-11-29",
       "count": 30
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1
     }
   ],
   "latest": [
+    {
+      "eventNo": "2026113084790",
+      "city": "洛阳市",
+      "type": "信息安全",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "reportTime": "2026-11-30 11:27:15",
+      "source": "PACIFIC_UPGRAGE",
+      "region": "华北大区--加盟",
+      "station": "兴必达【洛阳】关林站"
+    },
     {
       "eventNo": "2026112983882",
       "city": "秦皇岛市",
@@ -672,24 +684,12 @@ const EMBEDDED_DATA = {
       "city": "青岛市",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "reportTime": "2026-11-29 16:04:13",
       "source": "风险线索升级",
       "region": "中南大区--加盟",
       "station": "兴必达【青岛】中央CBD站"
-    },
-    {
-      "eventNo": "2026112982541",
-      "city": "青岛市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
-      "reportTime": "2026-11-29 16:00:40",
-      "source": "风险线索升级",
-      "region": "中南大区--加盟",
-      "station": "兴必达【青岛】四方站"
     }
   ],
   "records": [
@@ -9328,34 +9328,34 @@ const EMBEDDED_DATA = {
               "taskKey": "faqi",
               "startTime": 1780414526000,
               "latestTime": 1780414526000,
-              "startTimeLong": 1780414526000,
-              "latestTimeLong": 1780414526000
+              "latestTimeLong": 1780414526000,
+              "startTimeLong": 1780414526000
             },
             {
               "taskKey": "zs_wait_follow",
               "startTime": 1780414561000,
               "latestTime": 1780414632000,
-              "startTimeLong": 1780414561000,
-              "latestTimeLong": 1780414632000
+              "latestTimeLong": 1780414632000,
+              "startTimeLong": 1780414561000
             },
             {
               "taskKey": "zs_wait_end_response",
               "startTime": 1780414534000,
               "latestTime": 1780414561000,
-              "startTimeLong": 1780414534000,
-              "latestTimeLong": 1780414561000
+              "latestTimeLong": 1780414561000,
+              "startTimeLong": 1780414534000
             },
             {
               "taskKey": "zs_wait_response",
               "startTime": 1780414526000,
               "latestTime": 1780414534000,
-              "startTimeLong": 1780414526000,
-              "latestTimeLong": 1780414534000
+              "latestTimeLong": 1780414534000,
+              "startTimeLong": 1780414526000
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -92473,6 +92473,137 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026113084790",
+      "title": "隐私泄露/侵犯-隐私泄露/侵犯",
+      "business": "履约业务-专送",
+      "source": "PACIFIC_UPGRAGE",
+      "type": "信息安全",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "occurTime": "2026-11-28 18:47:28",
+      "reportTime": "2026-11-30 11:27:15",
+      "updateTime": "2026-11-30 11:27:16",
+      "province": "河南省",
+      "city": "洛阳市",
+      "district": "洛龙区",
+      "address": "韵晴公寓 (506)",
+      "summary": "用户反馈骑手送错了，没有收到，站长私下联系自己私了，担心隐私泄露",
+      "reporter": "张绍鹏",
+      "handler": "张绍鹏",
+      "region": "华北大区--加盟",
+      "area": "加盟河南区域",
+      "station": "兴必达【洛阳】关林站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "牛志磊",
+      "riderPhone": "155****7620",
+      "riderStation": "兴必达【洛阳】关林站",
+      "detail": {
+        "eventNo": "2026113084790",
+        "title": "隐私泄露/侵犯-隐私泄露/侵犯",
+        "source": "PACIFIC_UPGRAGE",
+        "type": "信息安全",
+        "level": "蓝色",
+        "statusRaw": 2,
+        "status": "待处理",
+        "occurTime": "2026-11-28 18:47:28",
+        "reportTime": "2026-11-30 11:27:15",
+        "updateTime": "2026-11-30 11:27:16",
+        "endTime": "",
+        "province": "河南省",
+        "city": "洛阳市",
+        "district": "洛龙区",
+        "address": "韵晴公寓 (506)",
+        "course": "用户反馈骑手送错了，没有收到，站长私下联系自己私了，担心隐私泄露",
+        "region": "华北大区--加盟",
+        "area": "加盟河南区域",
+        "station": "兴必达【洛阳】关林站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "riderId": 79682789,
+            "entryDate": "2026-11-14",
+            "riderPhone": {
+              "data": null,
+              "token": "jn&besV2@X!7620",
+              "dataMask": "155****7620",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXrZdJGf753768",
+              "dataMask": "41031**********537",
+              "unknown": null
+            },
+            "stationName": "兴必达【洛阳】关林站",
+            "riderName": "牛志磊",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2026066"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 3,
+          "0078fe3c": 3,
+          "31297c9b": 2,
+          "1e970e68": 2,
+          "4263fd60": 3
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4
+        },
+        "attachments": [
+          {
+            "name": "4aa7b7c72792941ef78a0a4c6b683c4c362359.jpg",
+            "url": null,
+            "uuid": "0e128eb57745b07424b04b139ff427a6/4aa7b7c72792941ef78a0a4c6b683c4c362359.jpg"
+          },
+          {
+            "name": "bfd85a02ab1d02a0989794feb41ba3931132455.jpg",
+            "url": null,
+            "uuid": "2907eece63ef7d3a874dc647a8f01ab9/bfd85a02ab1d02a0989794feb41ba3931132455.jpg"
+          }
+        ],
+        "extendInfo": {},
+        "processId": "108554331748",
+        "taskKey": "jspzsks_handler",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "zhangshaopeng06",
+        "updateAccountId": "zhangshaopeng06",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1796009235000,
+              "latestTime": 1796009235000,
+              "latestTimeLong": 1796009235000,
+              "startTimeLong": 1796009235000
+            },
+            {
+              "taskKey": "jspzsks_handler",
+              "startTime": 1796009235000,
+              "latestTime": 1796009235000,
+              "latestTimeLong": 1796009235000,
+              "startTimeLong": 1796009235000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTime": null,
+          "delayTimeLong": null
+        },
+        "related": null
+      }
+    },
+    {
       "id": "2026112983882",
       "title": "",
       "business": "履约业务-专送",
@@ -94929,11 +95060,11 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-27 18:41:00",
       "reportTime": "2026-11-29 16:04:13",
-      "updateTime": "2026-11-29 16:04:34",
+      "updateTime": "2026-11-30 10:40:24",
       "province": "山东省",
       "city": "青岛市",
       "district": "市北区",
@@ -95087,7 +95218,7 @@ const EMBEDDED_DATA = {
       "statusRaw": 5,
       "occurTime": "2026-11-25 14:09:00",
       "reportTime": "2026-11-29 16:00:40",
-      "updateTime": "2026-11-29 16:01:27",
+      "updateTime": "2026-11-30 10:39:55",
       "province": "山东省",
       "city": "青岛市",
       "district": "市北区",
@@ -95382,7 +95513,7 @@ const EMBEDDED_DATA = {
       "statusRaw": 5,
       "occurTime": "2026-11-27 05:00:00",
       "reportTime": "2026-11-29 15:53:43",
-      "updateTime": "2026-11-29 15:54:29",
+      "updateTime": "2026-11-30 10:39:43",
       "province": "山东省",
       "city": "青岛市",
       "district": "市北区",
@@ -99282,11 +99413,11 @@ const EMBEDDED_DATA = {
       "source": "PACIFIC_UPGRAGE",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-26 15:17:00",
       "reportTime": "2026-11-26 16:52:45",
-      "updateTime": "2026-11-29 16:25:06",
+      "updateTime": "2026-11-30 10:40:44",
       "province": "山东省",
       "city": "青岛市",
       "district": "市南区",
@@ -107278,11 +107409,11 @@ const EMBEDDED_DATA = {
       "source": "AUTO_REPORT",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-22 18:50:00",
       "reportTime": "2026-11-22 22:33:59",
-      "updateTime": "2026-11-29 21:39:10",
+      "updateTime": "2026-11-30 11:15:48",
       "province": "上海市",
       "city": "上海市",
       "district": "浦东新区",
@@ -107914,11 +108045,11 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-18 11:26:00",
       "reportTime": "2026-11-22 22:26:36",
-      "updateTime": "2026-11-29 21:37:51",
+      "updateTime": "2026-11-30 11:01:39",
       "province": "上海市",
       "city": "上海市",
       "district": "金山区",
@@ -110162,16 +110293,16 @@ const EMBEDDED_DATA = {
       "source": "PACIFIC_UPGRAGE",
       "type": "涉性冲突事件",
       "level": "黄色",
-      "status": "处理中",
-      "statusRaw": 3,
+      "status": "处理完成",
+      "statusRaw": 5,
       "occurTime": "2026-11-22 08:25:00",
       "reportTime": "2026-11-22 09:01:26",
-      "updateTime": "2026-11-22 09:18:58",
+      "updateTime": "2026-11-30 11:19:45",
       "province": "山东省",
       "city": "青岛市",
       "district": "市北区",
       "address": "山东省青岛市市北区宁夏路街道宁夏路80号C栋219",
-      "summary": "工单号：2576935620\n事发时间：2026-11-22 08:25:58\n事发地址：山东省青岛市市北区宁夏路街道宁夏路80号C栋219\n事件经过：骑手（男士）来电表示自己接了此运单后用户（男士）对自己存言语性骚扰，目前运单自己已取消，来电向平台反馈\n是否报警：否\n骑手详细信息：骑手ID：76575058\n骑手信息：阚悦友199****3899\n常驻城市：青岛\n配送类型：加盟\n站点名称：兴必达【青岛】中央CBD站\n骑手配送公司：大连益签信息科技有限公司\n有无媒体介入：无\n是否涉及敏感情况：否\n是否有视频音频照片等证据材料：否\n涉及关键等级判断：性骚扰\n1.我方受伤人数：不涉及，伤情：不涉及，财损金额：不涉及\n2.其他方受伤人数：不涉及，伤情：不涉及，财损金额：不涉及\n来电人诉求：1：反馈用户问题\n2：担心取消罚单产生违规",
+      "summary": "2026-11-22 08:25，骑手在山东省青岛市市北区宁夏路街道宁夏路80号C栋219给用户正常配送餐品，用户在对话框对骑手进行言语骚扰，骑手进线平台处理，目前已对用户进行账号停用处理",
       "reporter": "高冰",
       "handler": "李婧",
       "region": "中南大区--加盟",
@@ -112999,11 +113130,11 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "type": "意外事件",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-19 14:11:00",
       "reportTime": "2026-11-19 18:41:56",
-      "updateTime": "2026-11-29 21:36:06",
+      "updateTime": "2026-11-30 11:15:16",
       "province": "上海市",
       "city": "上海市",
       "district": "松江区",
@@ -130843,11 +130974,11 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-11-07 22:23:00",
       "reportTime": "2026-11-10 17:45:31",
-      "updateTime": "2026-11-29 21:36:45",
+      "updateTime": "2026-11-30 11:15:07",
       "province": "上海市",
       "city": "上海市",
       "district": "闵行区",
@@ -211381,7 +211512,7 @@ const EMBEDDED_DATA = {
       "31": "履约业务-专送",
       "32": "履约业务-众包"
     },
-    "userCount": 239,
+    "userCount": 240,
     "statusNote": "status=4 推断为「处理中（跟进/待关单）」，原始整数保留于 statusRaw",
     "detailNote": "详情字段来自 getEventDetail.tenantBasicInfo（大区/区域/站点/组织路径）"
   }
