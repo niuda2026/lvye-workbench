@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-01 06:33:36",
+  "updated_at": "2026-12-01 06:35:02",
   "action_summary": {
     "total": 23,
     "ok": 16,
@@ -111,7 +111,7 @@ window.DATA_CENTER = {
             "latest": "update_log.txt",
             "mtime": "2026-12-01 06:31:41",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -221,9 +221,9 @@ window.DATA_CENTER = {
         ],
         "data_mtime": "2026-11-30 15:12:24",
         "all_synced": false,
-        "synced_count": 3,
+        "synced_count": 2,
         "missing_count": 0,
-        "unsynced_count": 4,
+        "unsynced_count": 5,
         "sources": [
           {
             "type": "报备和日常早会驳回清单",
@@ -239,9 +239,9 @@ window.DATA_CENTER = {
           },
           {
             "type": "巡检平台站点检核",
-            "latest": "站点_巡检平台_子项检核明细_【巡检平台站点检核】_子项检核明细查询_1795905286579.xlsx",
-            "mtime": "2026-11-29 06:34:50",
-            "synced": true
+            "latest": "站点_巡检平台_子项检核明细_【巡检平台站点检核】_子项检核明细查询_1796078070393.xlsx",
+            "mtime": "2026-12-01 06:34:34",
+            "synced": false
           },
           {
             "type": "考培-学习明细记录",
@@ -1680,7 +1680,7 @@ window.DATA_CENTER = {
             "latest": "_crawl_service.log",
             "mtime": "2026-11-30 09:31:49",
             "max_age_hours": 26,
-            "age_hours": 21.0,
+            "age_hours": 21.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1771,7 +1771,7 @@ window.DATA_CENTER = {
             "latest": "latest.json",
             "mtime": "2026-11-30 09:01:33",
             "max_age_hours": 26,
-            "age_hours": 21.5,
+            "age_hours": 21.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1797,7 +1797,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-01 06:31:38",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1886,7 +1886,7 @@ window.DATA_CENTER = {
             "latest": "110_data.js",
             "mtime": "2026-11-30 20:55:19",
             "max_age_hours": 30,
-            "age_hours": 9.6,
+            "age_hours": 9.7,
             "ok": true,
             "note": "盘中守护 11:30/17:30 两次（看板外壳html长期不变，改盯数据文件）",
             "fail_hits": [],
@@ -1928,7 +1928,7 @@ window.DATA_CENTER = {
         "data_files": [
           "全国站点地图\\data.js"
         ],
-        "data_mtime": "2026-11-30 09:38:35",
+        "data_mtime": "2026-12-01 06:35:02",
         "all_synced": true,
         "synced_count": 1,
         "missing_count": 0,
@@ -1937,7 +1937,7 @@ window.DATA_CENTER = {
           {
             "type": "美团站点快照",
             "latest": "meituan_stations_snapshot.json",
-            "mtime": "2026-11-30 09:38:33",
+            "mtime": "2026-12-01 06:35:00",
             "synced": true
           }
         ],
@@ -1946,9 +1946,9 @@ window.DATA_CENTER = {
             "label": "美团站点快照更新",
             "path": "全国站点地图\\update_stations.log",
             "latest": "update_stations.log",
-            "mtime": "2026-11-30 09:38:35",
+            "mtime": "2026-12-01 06:35:02",
             "max_age_hours": 26,
-            "age_hours": 20.9,
+            "age_hours": 0.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1984,7 +1984,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-01 06:31:41",
+        "data_mtime": "2026-12-01 06:34:04",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -1995,7 +1995,7 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-01 06:31:41",
+            "mtime": "2026-12-01 06:34:04",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
@@ -2244,7 +2244,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-01 06:31:38",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2257,7 +2257,7 @@ window.DATA_CENTER = {
             "latest": "latest.json",
             "mtime": "2026-11-30 09:01:33",
             "max_age_hours": 26,
-            "age_hours": 21.5,
+            "age_hours": 21.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
