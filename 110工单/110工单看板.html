@@ -129,9 +129,39 @@
 
   .note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5}
   .empty{padding:30px;text-align:center;color:var(--muted)}
+  /* ===== 2026-11-30 新增：时效监控 / 处理人 / 导出 / 联动 ===== */
+  .sla{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+  .sla .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);border-left:4px solid var(--line)}
+  .sla .card .lb{font-size:12px;color:var(--muted);margin-bottom:4px}
+  .sla .card .vv{font-size:22px;font-weight:700;line-height:1.15}
+  .sla .card .sm{font-size:11px;color:var(--muted);margin-top:3px}
+  .sla .c-over{border-left-color:var(--red)} .sla .c-over .vv{color:var(--red)}
+  .sla .c-urg{border-left-color:#f97316} .sla .c-urg .vv{color:#f97316}
+  .sla .c-soon{border-left-color:var(--amber)} .sla .c-soon .vv{color:var(--amber)}
+  .sla .c-norm{border-left-color:var(--green)} .sla .c-norm .vv{color:var(--green)}
+  .sla .c-mix{border-left-color:#6366f1} .sla .c-mix .vv{color:#6366f1}
+  .badge.b-over{background:#fee2e2;color:#b91c1c}
+  .badge.b-urg{background:#ffedd5;color:#c2410c}
+  .badge.b-soon{background:#fef9c3;color:#a16207}
+  .badge.b-norm{background:#d1fae5;color:#047857}
+  .badge.b-done2{background:#f1f5f9;color:#64748b}
+  .badge.b-nodue{background:#f1f5f9;color:#64748b}
+  .remain.over{color:var(--red);font-weight:600}
+  .remain.urg{color:#f97316;font-weight:600}
+  .remain.soon{color:#a16207;font-weight:600}
+  .stale{background:#fef3c7;border:1px solid #fbbf24;color:#92400e;padding:6px 12px;border-radius:8px;font-size:12px;margin-bottom:12px;display:none}
+  .stale.show{display:block}
+  .range-tabs{display:inline-flex;gap:4px;background:#f1f5f9;border-radius:8px;padding:3px;margin-bottom:14px}
+  .range-tabs .rt{padding:5px 14px;font-size:12.5px;color:var(--muted);cursor:pointer;border-radius:6px;transition:.15s}
+  .range-tabs .rt.active{background:#fff;color:var(--primary);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+  .tbl-wrap{overflow:auto;max-height:380px}
+  .hr-cell{white-space:nowrap;color:var(--muted);font-size:12px}
+  .row-over{background:#fff7f7}
 
-  @media(max-width:1100px){.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.kv-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}.filter-bar{flex-direction:column;align-items:stretch}.kv-grid{grid-template-columns:1fr}}
+
+  @media(max-width:1100px){.sla{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.kv-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:760px){.sla{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.filter-bar{flex-direction:column;align-items:stretch}.kv-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -148,6 +178,8 @@
     </div>
   </header>
 
+  <div class="stale" id="staleBar"></div>
+
   <div class="top-tabs">
     <div class="tab active" data-tab="chart">图表分析</div>
     <div class="tab" data-tab="detail">工单明细</div>
@@ -155,7 +187,31 @@
 
   <!-- 图表分析 Tab -->
   <div class="tab-panel active" id="panel-chart">
+    <div class="range-tabs" id="rangeTabs">
+      <div class="rt active" data-range="all">全部</div>
+      <div class="rt" data-range="month">本月</div>
+      <div class="rt" data-range="year">本年</div>
+      <div class="rt" data-range="30d">近30天</div>
+      <div class="rt" data-range="7d">近7天</div>
+    </div>
     <section class="kpis" id="kpis"></section>
+
+    <!-- 时效监控（2026-11-30 新增）：超时 / 紧急 / 临近 一眼可见 -->
+    <section class="sla" id="slaCards"></section>
+
+    <section class="panel" style="margin-bottom:16px">
+      <h3><span class="dot"></span>待办优先级（未完成单，按剩余时间升序）<span class="sub" id="todoSub"></span></h3>
+      <div class="tbl-wrap">
+        <table class="data-table" id="todoTable">
+          <thead><tr>
+            <th>编号</th><th>城市</th><th>站点</th><th>类型</th><th>等级</th>
+            <th>状态</th><th>上报时间</th><th>截止时间</th><th>剩余/超时</th><th>处理人</th>
+          </tr></thead>
+          <tbody id="todoBody"></tbody>
+        </table>
+      </div>
+      <div class="note">截止时间取系统列表的「端处理截止时间」(delayTime)；系统未给出时按等级时限兜底并在明细里标注来源。</div>
+    </section>
     <section class="grid">
       <div class="panel">
         <h3><span class="dot"></span>城市工单分布 TOP10<span class="sub">按工单总量</span></h3>
@@ -194,12 +250,28 @@
     </section>
     <section class="grid">
       <div class="panel">
-        <h3><span class="dot"></span>最新工单<span class="sub">最近 20 条</span></h3>
+        <h3><span class="dot"></span>最新工单<span class="sub">最近 20 条（点击查看详情）</span></h3>
         <ul class="latest" id="latestList"></ul>
       </div>
       <div class="panel">
         <h3><span class="dot"></span>大区工单分布<span class="sub" id="regionSub"></span></h3>
         <div class="chart-box sm"><canvas id="regionChart"></canvas></div>
+      </div>
+    </section>
+    <section class="grid3">
+      <div class="panel">
+        <h3><span class="dot"></span>处理人负载（按超时数排序）<span class="sub" id="handlerSub"></span></h3>
+        <div class="tbl-wrap">
+          <table class="data-table" id="handlerTable">
+            <thead><tr><th>处理人</th><th class="num">在办</th><th class="num">待处理</th>
+              <th class="num">处理中</th><th class="num">已超时</th><th class="num">临近</th><th class="num">完成</th></tr></thead>
+            <tbody id="handlerBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel">
+        <h3><span class="dot"></span>时效状态分布<span class="sub">未完成单</span></h3>
+        <div class="chart-box sm"><canvas id="slaChart"></canvas></div>
       </div>
     </section>
   </div>
@@ -211,12 +283,16 @@
       <label>区域</label><select id="fltArea"><option value="">全部区域</option></select>
       <label>城市</label><select id="fltCity"><option value="">全部城市</option></select>
       <label>站点</label><select id="fltStation"><option value="">全部站点</option></select>
+      <label>来源</label><select id="fltSource"><option value="">全部来源</option></select>
+      <label>处理人</label><select id="fltHandler"><option value="">全部处理人</option></select>
+      <label>时效</label><select id="fltSla"><option value="">全部时效</option><option>已超时</option><option>紧急</option><option>临近</option><option>正常</option><option>已完成</option></select>
       <label>状态</label><select id="fltStatus"><option value="">全部状态</option><option>待处理</option><option>处理中</option><option>处理完成</option><option>其他</option></select>
       <label>等级</label><select id="fltLevel"><option value="">全部等级</option><option>红色</option><option>橙色</option><option>黄色</option><option>蓝色</option></select>
       <input type="date" id="fltDateFrom" title="上报时间从">
       <input type="date" id="fltDateTo" title="上报时间到">
       <input class="grow" id="fltSearch" placeholder="搜索 编号 / 城市 / 站点 / 类型 / 处理人 / 事件经过">
       <button onclick="resetFilters()">重置</button>
+      <button class="secondary" onclick="exportDetailCsv()">导出当前结果 CSV</button>
     </div>
     <div class="panel" style="padding:0;overflow:hidden">
       <div style="overflow:auto;max-height:calc(100vh - 290px)">
@@ -228,9 +304,12 @@
             <th data-k="city">城市</th>
             <th data-k="station">站点</th>
             <th data-k="type">类型</th>
+            <th data-k="source">来源</th>
             <th data-k="level">等级</th>
             <th data-k="status">状态</th>
             <th data-k="reportTime">上报时间</th>
+            <th data-k="remainSec">剩余/超时</th>
+            <th data-k="handleHours">处理时长</th>
             <th data-k="handler">处理人</th>
           </tr></thead>
           <tbody id="detailBody"></tbody>
@@ -261,8 +340,72 @@ let detailSort = {k:'reportTime', dir:-1};
 let detailPage = 1;
 const DETAIL_PAGE_SIZE = 50;
 let filteredRecords = [];
+let chartRange = 'all';        // 图表口径：all / month / year / 30d / 7d
+let slaChartInst = null;
 
 function fmt(n){ return (n||0).toLocaleString('zh-CN'); }
+
+function escAttr(v){ return String(v==null?'':v).replace(/&/g,'&amp;').replace(/\"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+/* ===== 2026-11-30 新增：账号 -> 中文名（仅显示用，不写入数据） ===== */
+const ACCOUNT_NAMES = {
+  'bm_niuyanchao04': '牛艳朝', 'bm_lvweihuan01': '吕维欢', 'bm_huangkexin06': '黄可欣',
+  'bm_xujieru03': '许洁茹', 'bm_wanghe178': '王和', 'fanlibo': '樊立波',
+  'bm_zhaofeixiang': '赵飞翔'
+};
+function hName(a){
+  if (!a) return '-';
+  if (a === 'system') return '系统';
+  const key = String(a).split('@')[0];
+  return ACCOUNT_NAMES[key] || key;
+}
+function pad2(n){ return n < 10 ? '0' + n : '' + n; }
+function dayStr(d){ return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+
+/* 秒 -> 「已超时 X天Y小时」/「剩余 X小时Y分」 */
+function fmtRemain(sec, isDone){
+  if (isDone || sec === null || sec === undefined) return '<span class="remain">—</span>';
+  const over = sec < 0;
+  let t = Math.abs(sec);
+  const d = Math.floor(t / 86400); t -= d * 86400;
+  const h = Math.floor(t / 3600);  t -= h * 3600;
+  const m = Math.floor(t / 60);
+  let txt;
+  if (d > 0) txt = d + ' 天 ' + h + ' 小时';
+  else if (h > 0) txt = h + ' 小时 ' + m + ' 分';
+  else txt = m + ' 分钟';
+  const cls = over ? 'over' : (sec <= 7200 ? 'urg' : sec <= 28800 ? 'soon' : '');
+  return '<span class="remain ' + cls + '">' + (over ? '已超时 ' : '剩余 ') + txt + '</span>';
+}
+function slaBadge(st, sec){
+  if (st === '已超时') return '<span class="badge b-over">已超时</span>';
+  if (st === '紧急')   return '<span class="badge b-urg">≤2小时</span>';
+  if (st === '临近')   return '<span class="badge b-soon">≤8小时</span>';
+  if (st === '正常')   return '<span class="badge b-norm">正常</span>';
+  if (st === '已完成') return '<span class="badge b-done2">已完成</span>';
+  if (st === '无时限') return '<span class="badge b-nodue">无时限</span>';
+  return '<span class="badge b-nodue">' + (st || '其他') + '</span>';
+}
+function fmtHours(h){
+  if (h === null || h === undefined) return '<span class="hr-cell">—</span>';
+  if (h < 1) return '<span class="hr-cell">' + Math.round(h * 60) + ' 分钟</span>';
+  if (h < 48) return '<span class="hr-cell">' + h.toFixed(1) + ' 小时</span>';
+  return '<span class="hr-cell">' + (h / 24).toFixed(1) + ' 天</span>';
+}
+/* 口径过滤：图表用 */
+function inRange(rec, range){
+  const d = (rec.reportTime || '').slice(0, 10);
+  if (!d) return false;
+  const now = new Date();
+  if (range === 'all') return true;
+  if (range === 'month') return d.slice(0, 7) === dayStr(now).slice(0, 7);
+  if (range === 'year') return d.slice(0, 4) === dayStr(now).slice(0, 4);
+  const back = range === '30d' ? 30 : 7;
+  const t0 = new Date(now.getTime() - back * 86400000);
+  return d >= dayStr(t0) && d <= dayStr(now);
+}
+function rangeLabel(r){
+  return { all: '全部', month: '本月', year: '本年', '30d': '近30天', '7d': '近7天' }[r] || '全部';
+}
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function statusBadge(s){
   if(s==='待处理') return '<span class="badge b-pend">待处理</span>';
@@ -298,25 +441,100 @@ function renderHeader(){
 
 function renderKPI(){
   const k = rawData.kpi || {};
+  // 口径修正：总量直接取明细条数，和明细页一致；同时区分当月/本年/历史存量，避免长期积压把当期指标带偏
+  const total = (rawData.records || []).length || k.total || 0;
   const cards = [
-    {c:'k-total', label:'工单总量', val:fmt(k.total)},
+    {c:'k-total', label:'工单总量', val:fmt(total), tip:k.history ? '含历史存量 ' + fmt(k.history) + ' 条' : ''},
     {c:'k-pend', label:'待处理', val:fmt(k.pending)},
     {c:'k-proc', label:'处理中', val:fmt(k.processing)},
     {c:'k-done', label:'处理完成', val:fmt(k.done)},
-    {c:'k-new', label:'今日新增', val:fmt(k.todayNew)},
+    {c:'k-new', label:'今日新增', val:fmt(k.todayNew), tip:'本月新增 ' + fmt(k.monthNew)},
     {c:'k-city', label:'覆盖城市', val:fmt(k.cityCount)},
     {c:'k-region', label:'覆盖大区', val:fmt(k.regionCount||0)},
+    {c:'k-station', label:'覆盖站点', val:fmt(k.stationCount||0)},
   ];
   document.getElementById('kpis').innerHTML = cards.map(c=>
     `<div class="kpi ${c.c}"><div class="bar"></div><div class="label">${c.label}</div>
-     <div class="val mono">${c.val}</div></div>`).join('');
+     <div class="val mono">${c.val}</div>${c.tip?'<div style="font-size:11px;color:var(--muted);margin-top:3px">'+c.tip+'</div>':''}</div>`).join('');
+}
+
+/* ===== 时效预警区 ===== */
+function renderSla(){
+  const k = rawData.kpi || {};
+  const total = (rawData.records || []).length || 1;
+  const histPct = ((k.history||0) * 100 / total).toFixed(1);
+  const cards = [
+    {c:'c-over', lb:'未完成单', vv:fmt(k.unfinished), sm:'占总量 ' + ((k.unfinished||0)*100/total).toFixed(1) + '%'},
+    {c:'c-over', lb:'已超时', vv:fmt(k.overdue), sm:'本月 ' + fmt(k.overdueMonth) + ' · 历史 ' + fmt(k.overdueHistory)},
+    {c:'c-urg',  lb:'2 小时内到期', vv:fmt(k.urgent), sm:'需当天处理'},
+    {c:'c-soon', lb:'8 小时内到期', vv:fmt(k.soon), sm:'今天内需跟进'},
+    {c:'c-mix',  lb:'历史存量单', vv:fmt(k.history), sm:'占全部 ' + histPct + '%，未计入本月超时率'},
+  ];
+  document.getElementById('slaCards').innerHTML = cards.map(c=>
+    `<div class="card ${c.c}"><div class="lb">${c.lb}</div><div class="vv mono">${c.vv}</div>
+     <div class="sm">${c.sm}</div></div>`).join('');
+}
+
+/* ===== 待办优先级表：未完成单按剩余时间升序 ===== */
+function renderTodo(){
+  const list = rawData.todoList || [];
+  document.getElementById('todoSub').textContent = '共 ' + fmt(rawData.kpi && rawData.kpi.unfinished || 0) + ' 条未完成，展示最紧急 ' + list.length + ' 条';
+  document.getElementById('todoBody').innerHTML = list.map(function(r){
+    return `<tr class="${r.slaState==='已超时'?'row-over':''}" onclick="openDetail('${esc(r.eventNo)}')">
+      <td class="mono">${esc(r.eventNo)}</td>
+      <td>${esc(r.city)}</td>
+      <td style="max-width:180px;overflow:hidden;text-overflow:ellipsis">${esc(r.station)}</td>
+      <td>${esc(r.type)}</td>
+      <td>${levelBadge(r.level)}</td>
+      <td>${statusBadge(r.status)}</td>
+      <td class="mono">${r.reportTime||''}</td>
+      <td class="mono">${r.dueTime || '—'}</td>
+      <td>${fmtRemain(r.remainSec)}</td>
+      <td>${esc(hName((r.handler||'').split('，')[0]))}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="10" class="empty">暂无未完成工单</td></tr>';
+}
+
+/* ===== 处理人负载表 ===== */
+function renderHandler(){
+  const hs = (rawData.handlerStats || []).slice(0, 15);
+  document.getElementById('handlerSub').textContent = '共 ' + fmt((rawData.handlerStats||[]).length) + ' 人';
+  document.getElementById('handlerBody').innerHTML = hs.map(function(h){
+    const doing = h.pending + h.processing;
+    return `<tr>
+      <td>${esc(hName(h.name))}</td>
+      <td class="num mono">${fmt(doing)}</td>
+      <td class="num mono" style="color:var(--red)">${fmt(h.pending)}</td>
+      <td class="num mono" style="color:var(--amber)">${fmt(h.processing)}</td>
+      <td class="num mono" style="color:var(--red);font-weight:${h.overdue?600:400}">${fmt(h.overdue)}</td>
+      <td class="num mono">${fmt(h.soon)}</td>
+      <td class="num mono" style="color:var(--green)">${fmt(h.done)}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="7" class="empty">暂无数据</td></tr>';
 }
 
 function destroyCharts(){ for(const k in charts){ if(charts[k]){ charts[k].destroy(); } } charts={}; }
 
+function rangeRecords(){
+  const all = rawData.records || [];
+  return chartRange === 'all' ? all : all.filter(function(r){ return inRange(r, chartRange); });
+}
+function aggBy(recs, key){
+  const m = {};
+  recs.forEach(function(r){
+    const k = r[key] || '未知';
+    m[k] = (m[k] || 0) + 1;
+  });
+  return Object.keys(m).map(function(k){ return {name: k, value: m[k]}; })
+    .sort(function(a, b){ return b.value - a.value; });
+}
+
 function renderCharts(){
   destroyCharts();
-  const cities = (rawData.cityStats||[]).slice(0,10).reverse();
+  const recs = rangeRecords();
+  // 城市 TOP10 改为按当前口径现算
+  const cAgg = aggBy(recs, 'city');
+  const cities = cAgg.slice(0,10).reverse().map(function(x){ return {name:x.name, count:x.value}; });
   charts.city = new Chart(document.getElementById('cityChart'),{
     type:'bar',
     data:{ labels:cities.map(c=>c.name),
@@ -326,7 +544,7 @@ function renderCharts(){
       plugins:{legend:{display:false}},
       scales:{x:{ticks:{precision:0},grid:{color:'#f1f5f9'}},y:{grid:{display:false}}}}
   });
-  const sd = rawData.statusDist||[];
+  const sd = aggBy(recs, 'status');
   const colorMap={'待处理':'#ef4444','处理中':'#f59e0b','处理完成':'#10b981'};
   charts.status = new Chart(document.getElementById('statusChart'),{
     type:'doughnut',
@@ -336,7 +554,14 @@ function renderCharts(){
     options:{responsive:true,maintainAspectRatio:false,cutout:'62%',
       plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:14}}}}
   });
-  const tr = rawData.trend||[];
+  // 趋势：近 30 天按上报日期现算（标题口径与实际一致）
+  const tmap = {};
+  recs.forEach(function(r){
+    const d = (r.reportTime || '').slice(0, 10);
+    if (d.length === 10) tmap[d] = (tmap[d] || 0) + 1;
+  });
+  const trAll = Object.keys(tmap).sort().map(function(k){ return {date:k, count:tmap[k]}; });
+  const tr = chartRange === 'all' ? trAll.slice(-30) : trAll;
   charts.trend = new Chart(document.getElementById('trendChart'),{
     type:'line',
     data:{labels:tr.map(t=>t.date.slice(5)),
@@ -347,7 +572,26 @@ function renderCharts(){
       plugins:{legend:{display:false}},
       scales:{x:{ticks:{maxTicksLimit:12},grid:{display:false}},y:{ticks:{precision:0},grid:{color:'#f1f5f9'}}}}
   });
-  const td = (rawData.typeDist||[]).slice(0,10).reverse();
+  // 时效状态分布（未完成单）
+  const sdAll = rawData.slaDist || [];
+  const order = ['已超时','紧急','临近','正常','已完成','无时限'];
+  const colorSla = {'已超时':'#ef4444','紧急':'#f97316','临近':'#f59e0b','正常':'#10b981','已完成':'#94a3b8','无时限':'#cbd5e1'};
+  const sdSorted = order.map(function(n){
+    const f = sdAll.filter(function(x){ return x.name === n; })[0];
+    return f ? f : null;
+  }).filter(Boolean);
+  if (document.getElementById('slaChart')){
+    slaChartInst = new Chart(document.getElementById('slaChart'),{
+      type:'doughnut',
+      data:{labels:sdSorted.map(function(x){ return x.name + ' ' + x.value; }),
+        datasets:[{data:sdSorted.map(function(x){ return x.value; }),
+          backgroundColor:sdSorted.map(function(x){ return colorSla[x.name]||'#cbd5e1'; }),
+          borderWidth:2,borderColor:'#fff'}]},
+      options:{responsive:true,maintainAspectRatio:false,cutout:'58%',
+        plugins:{legend:{position:'bottom',labels:{boxWidth:12,padding:12}}}}
+    });
+  }
+  const td = aggBy(recs, 'type').slice(0,10).reverse().map(function(x){ return {name:x.name, value:x.value}; });
   charts.type = new Chart(document.getElementById('typeChart'),{
     type:'bar',
     data:{labels:td.map(t=>t.name),
@@ -357,7 +601,8 @@ function renderCharts(){
       plugins:{legend:{display:false}},
       scales:{x:{ticks:{precision:0},grid:{color:'#f1f5f9'}},y:{grid:{display:false}}}}
   });
-  const rd = (rawData.regionDist||[]).slice(0,10).reverse();
+  const rd = aggBy(recs, 'region').filter(function(x){ return x.name !== '未抓取'; })
+    .slice(0,10).reverse().map(function(x){ return {name:x.name, value:x.value}; });
   charts.region = new Chart(document.getElementById('regionChart'),{
     type:'bar',
     data:{labels:rd.map(r=>r.name),
@@ -384,7 +629,7 @@ function renderCity(){
       <td class="num mono" style="color:var(--red)">${fmt(r.pending)}</td>
       <td class="num mono" style="color:var(--amber)">${fmt(r.processing)}</td>
       <td class="num mono" style="color:var(--green)">${fmt(r.done)}</td>
-      <td><span class="pctbar"><span style="width:${(r.count/max*100).toFixed(1)}%"></span></span> ${pct}%</td>
+      <td><span class="pctbar" title="长度按最大值缩放，数字为占总量的比例"><span style="width:${(r.count/max*100).toFixed(1)}%"></span></span> ${pct}%</td>
     </tr>`;
   }).join('') || '<tr><td colspan="7" class="empty">暂无数据</td></tr>';
 }
@@ -392,7 +637,7 @@ function renderCity(){
 function renderLatest(){
   const ls = rawData.latest||[];
   document.getElementById('latestList').innerHTML = ls.map(o=>
-    `<li><div class="ln"><span class="city">${esc(o.city)}</span><span class="t mono">${o.reportTime||''}</span></div>
+    `<li style="cursor:pointer" onclick="openDetail('${esc(o.eventNo)}')"><div class="ln"><span class="city">${esc(o.city)}</span><span class="t mono">${o.reportTime||''}</span></div>
      <div class="meta"><span>${esc(o.type||'')}</span>${levelBadge(o.level)} ${statusBadge(o.status)}
      <span>编号 ${esc(o.eventNo||'')}</span></div></li>`).join('')
     || '<li class="empty">暂无数据</li>';
@@ -412,7 +657,42 @@ function initDetailFilters(){
   fill('fltArea', opts.areas);
   fill('fltCity', opts.cities);
   fill('fltStation', opts.stations);
+  fill('fltSource', opts.sources);
+  // 处理人下拉显示中文名，value 保留账号
+  const hsel = document.getElementById('fltHandler');
+  hsel.innerHTML = '<option value="">全部处理人</option>'
+    + (opts.handlers || []).map(function(a){ return '<option value="' + escAttr(a) + '">' + esc(hName(a)) + '</option>'; }).join('');
+  cascadeOptions();
 }
+
+/* 级联：大区 -> 区域 -> 城市 -> 站点，避免选到无数据的组合 */
+function cascadeOptions(){
+  const recs = rawData.records || [];
+  const rv = document.getElementById('fltRegion').value;
+  const av = document.getElementById('fltArea').value;
+  const cv = document.getElementById('fltCity').value;
+  function uniq(list){ const m = {}; list.forEach(function(x){ if (x && x !== '未抓取' && x !== '未知') m[x] = 1; }); return Object.keys(m).sort(); }
+  const byRegion = recs.filter(function(r){ return !rv || r.region === rv; });
+  const areas = uniq(byRegion.map(function(r){ return r.area; }));
+  const areaSel = document.getElementById('fltArea');
+  areaSel.innerHTML = '<option value="">全部区域</option>' + areas.map(function(v){ return '<option value="' + escAttr(v) + '">' + esc(v) + '</option>'; }).join('');
+  if (av && areas.indexOf(av) >= 0) areaSel.value = av;
+
+  const byArea = byRegion.filter(function(r){ return !av || r.area === av; });
+  const cities = uniq(byArea.map(function(r){ return r.city; }));
+  const citySel = document.getElementById('fltCity');
+  citySel.innerHTML = '<option value="">全部城市</option>' + cities.map(function(v){ return '<option value="' + escAttr(v) + '">' + esc(v) + '</option>'; }).join('');
+  if (cv && cities.indexOf(cv) >= 0) citySel.value = cv;
+
+  const curCv = citySel.value;
+  const byCity = byArea.filter(function(r){ return !curCv || r.city === curCv; });
+  const stations = uniq(byCity.map(function(r){ return r.station; }));
+  const stSel = document.getElementById('fltStation');
+  const stv = stSel.value;
+  stSel.innerHTML = '<option value="">全部站点</option>' + stations.map(function(v){ return '<option value="' + escAttr(v) + '">' + esc(v) + '</option>'; }).join('');
+  if (stv && stations.indexOf(stv) >= 0) stSel.value = stv;
+}
+window.cascadeOptions = cascadeOptions;
 
 function getFilteredRecords(){
   const fr = document.getElementById('fltRegion').value;
@@ -421,6 +701,9 @@ function getFilteredRecords(){
   const fs = document.getElementById('fltStation').value;
   const fst = document.getElementById('fltStatus').value;
   const fl = document.getElementById('fltLevel').value;
+  const fsrc = document.getElementById('fltSource').value;
+  const fh = document.getElementById('fltHandler').value;
+  const fsla = document.getElementById('fltSla').value;
   const df = document.getElementById('fltDateFrom').value;
   const dt = document.getElementById('fltDateTo').value;
   const kw = (document.getElementById('fltSearch').value||'').trim().toLowerCase();
@@ -430,6 +713,9 @@ function getFilteredRecords(){
     if(fc && o.city!==fc) return false;
     if(fs && o.station!==fs) return false;
     if(fst && o.status!==fst) return false;
+    if(fsrc && o.source!==fsrc) return false;
+    if(fh && (o.handlers||[]).indexOf(fh) < 0) return false;
+    if(fsla && o.slaState!==fsla) return false;
     if(fl && o.level!==fl) return false;
     if(df && (o.reportTime||'')<df+' 00:00:00') return false;
     if(dt && (o.reportTime||'')>dt+' 23:59:59') return false;
@@ -454,18 +740,21 @@ function renderDetailTable(){
   const start = (detailPage-1)*DETAIL_PAGE_SIZE;
   const pageRows = filteredRecords.slice(start, start+DETAIL_PAGE_SIZE);
   document.getElementById('detailBody').innerHTML = pageRows.map(o=>
-    `<tr onclick="openDetail('${esc(o.id)}')">
+    `<tr class="${o.slaState==='已超时'?'row-over':''}" onclick="openDetail('${esc(o.id)}')">
       <td class="mono">${esc(o.id)}</td>
       <td>${esc(o.region)}</td>
       <td>${esc(o.area)}</td>
       <td>${esc(o.city)}</td>
       <td>${esc(o.station)}</td>
       <td>${esc(o.type)}</td>
+      <td>${esc(o.source||'-')}</td>
       <td>${levelBadge(o.level)}</td>
-      <td>${statusBadge(o.status)}</td>
+      <td>${statusBadge(o.status)}${o.status!=='处理完成' ? ' ' + slaBadge(o.slaState) : ''}</td>
       <td class="mono">${o.reportTime||''}</td>
-      <td>${esc(o.handler||'-')}</td>
-    </tr>`).join('') || '<tr><td colspan="10" class="empty">无匹配记录</td></tr>';
+      <td>${fmtRemain(o.remainSec, o.status === '处理完成')}</td>
+      <td>${fmtHours(o.handleHours)}</td>
+      <td>${esc((o.handlers||[]).map(hName).join('，') || '-')}</td>
+    </tr>`).join('') || '<tr><td colspan="13" class="empty">无匹配记录</td></tr>';
   renderPager(total, maxPage);
 }
 
@@ -479,16 +768,21 @@ function renderPager(total, maxPage){
 window.goPage = function(n){ detailPage = n; renderDetailTable(); };
 
 function resetFilters(){
-  ['fltRegion','fltArea','fltCity','fltStation','fltStatus','fltLevel','fltSearch','fltDateFrom','fltDateTo'].forEach(id=>{
+  ['fltRegion','fltArea','fltCity','fltStation','fltSource','fltHandler','fltSla','fltStatus','fltLevel','fltSearch','fltDateFrom','fltDateTo'].forEach(id=>{
     document.getElementById(id).value = '';
   });
+  cascadeOptions();
   detailPage = 1; detailSort = {k:'reportTime', dir:-1};
   renderDetailTable();
 }
 window.resetFilters = resetFilters;
 
 function bindDetailFilters(){
-  ['fltRegion','fltArea','fltCity','fltStation','fltStatus','fltLevel','fltDateFrom','fltDateTo','fltSearch'].forEach(id=>{
+  // 大区/区域/城市变化时先刷新下级选项，再筛选
+  ['fltRegion','fltArea','fltCity'].forEach(function(id){
+    document.getElementById(id).addEventListener('change', function(){ cascadeOptions(); detailPage = 1; renderDetailTable(); });
+  });
+  ['fltRegion','fltArea','fltCity','fltStation','fltSource','fltHandler','fltSla','fltStatus','fltLevel','fltDateFrom','fltDateTo','fltSearch'].forEach(id=>{
     const el = document.getElementById(id);
     el.addEventListener('input', ()=>{ detailPage=1; renderDetailTable(); });
     el.addEventListener('change', ()=>{ detailPage=1; renderDetailTable(); });
@@ -503,6 +797,43 @@ function bindDetailFilters(){
   });
 }
 
+/* ---------- 导出当前筛选结果 CSV ---------- */
+function csvCell(v){
+  const t = (v === null || v === undefined) ? '' : String(v);
+  return '"' + t.replace(/"/g, '""') + '"';
+}
+function exportDetailCsv(){
+  if (!filteredRecords.length){
+    alert('当前筛选结果为空，无需导出');
+    return;
+  }
+  const cols = [
+    ['编号','id'],['大区','region'],['区域','area'],['城市','city'],['站点','station'],
+    ['类型','type'],['来源','source'],['等级','level'],['状态','status'],
+    ['上报时间','reportTime'],['截止时间','dueTime'],['截止时间来源','dueSrc'],
+    ['剩余秒(负=超时)','remainSec'],['时效状态','slaState'],['处理时长(小时)','handleHours'],
+    ['处理人','handler'],['上报人','reporter'],['事件经过','summary']
+  ];
+  const lines = [cols.map(function(c){ return csvCell(c[0]); }).join(',')];
+  filteredRecords.forEach(function(r){
+    lines.push(cols.map(function(c){
+      let v = r[c[1]];
+      if (c[1] === 'handler') v = (r.handlers || []).map(hName).join('、');
+      if (c[1] === 'remainSec' && v !== null && v !== undefined) v = Math.round(v);
+      return csvCell(v);
+    }).join(','));
+  });
+  // 加 BOM，Excel 打开不乱码
+  const blob = new Blob(['\ufeff' + lines.join('\r\n')], {type: 'text/csv;charset=utf-8;'});
+  const a = document.createElement('a');
+  const ts = dayStr(new Date()).replace(/-/g, '') + '_' + pad2(new Date().getHours()) + pad2(new Date().getMinutes());
+  a.href = URL.createObjectURL(blob);
+  a.download = '110工单明细_' + ts + '_' + filteredRecords.length + '条.csv';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+window.exportDetailCsv = exportDetailCsv;
+
 /* ---------- Modal ---------- */
 function openDetail(eventNo){
   const rec = (rawData.records||[]).find(r=>r.id===eventNo);
@@ -514,6 +845,21 @@ function openDetail(eventNo){
   const kv = (label, val, cls='')=>`<div class="kv"><span class="k">${esc(label)}</span><span class="v ${cls}">${esc(val)}</span></div>`;
 
   let html = '';
+  // 时效信息（新增）
+  if (rec.status !== '处理完成' || rec.dueTime){
+    html += `<div class="detail-section"><h4>时效信息</h4><div class="kv-grid">
+      ${kv('截止时间', rec.dueTime || '系统未返回')}
+      ${kv('截止时间来源', rec.dueSrc || '-')}
+      ${kv('剩余时间', rec.remainSec === null || rec.remainSec === undefined ? '-' :
+          (rec.remainSec < 0 ? '已超时 ' + Math.floor(Math.abs(rec.remainSec)/86400) + ' 天 ' +
+           Math.floor(Math.abs(rec.remainSec)%86400/3600) + ' 小时'
+           : '剩余 ' + Math.floor(rec.remainSec/3600) + ' 小时 ' + Math.floor(rec.remainSec%3600/60) + ' 分'))}
+      ${kv('时效状态', rec.slaState || '-')}
+      ${kv('等级时限', rec.slaTargetH ? rec.slaTargetH + ' 小时' : '-')}
+      ${kv('处理时长', (rec.handleHours === null || rec.handleHours === undefined) ? '-' :
+          (rec.handleHours < 48 ? rec.handleHours.toFixed(1) + ' 小时' : (rec.handleHours/24).toFixed(1) + ' 天'))}
+    </div></div>`;
+  }
   // 基本信息
   html += `<div class="detail-section"><h4>基本信息</h4><div class="kv-grid">
     ${kv('事件编号', d.eventNo||rec.id, 'mono')}
@@ -626,8 +972,37 @@ function tickClock(){
 }
 
 function renderAll(){
-  renderHeader(); renderKPI(); renderCharts(); renderCity(); renderLatest();
+  renderHeader(); renderKPI(); renderSla(); renderTodo(); renderHandler();
+  renderCharts(); renderCity(); renderLatest();
   initDetailFilters(); renderDetailTable();
+}
+
+/* 数据新鲜度：超过 30 分钟未更新就显式告警，避免“绿点实时”但数据停了 */
+function checkFreshness(){
+  const bar = document.getElementById('staleBar');
+  if (!bar || !rawData || !rawData.lastUpdated) return;
+  const up = new Date(rawData.lastUpdated.replace(/-/g, '/')).getTime();
+  const mins = Math.floor((Date.now() - up) / 60000);
+  if (mins >= 30){
+    bar.className = 'stale show';
+    bar.textContent = '⚠ 数据已 ' + (mins >= 60 ? Math.floor(mins / 60) + ' 小时 ' + (mins % 60) + ' 分钟'
+      : mins + ' 分钟') + ' 未更新（最后更新 ' + rawData.lastUpdated + '）。请运行「一键刷新110工单数据.bat」，当前页面数字可能不是最新。';
+  } else {
+    bar.className = 'stale';
+    bar.textContent = '';
+  }
+}
+
+function bindRangeTabs(){
+  document.querySelectorAll('#rangeTabs .rt').forEach(function(el){
+    el.onclick = function(){
+      document.querySelectorAll('#rangeTabs .rt').forEach(function(x){ x.classList.remove('active'); });
+      el.classList.add('active');
+      chartRange = el.dataset.range;
+      renderCharts();
+      renderCity();
+    };
+  });
 }
 
 (async function init(){
@@ -638,9 +1013,12 @@ function renderAll(){
   rawData = EMBEDDED_DATA;
   bindTabs();
   bindUI();
+  bindRangeTabs();
   bindDetailFilters();
   renderAll();
+  checkFreshness();
   tickClock(); setInterval(tickClock,1000);
+  setInterval(checkFreshness, 60000);
   setInterval(async ()=>{
     try{
       const r = await fetch('110_data.js?t='+Date.now(),{cache:'no-store'});
