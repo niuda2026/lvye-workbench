@@ -936,10 +936,19 @@ ensureCss();
 loadLeaflet();
 
 /* ---------- 分享弹层 ---------- */
+/* 注意：workbuddy 分享链接必须带 sharecode，纯 appId 子域名直链已失效（403 链接不完整）。
+   优先用当前所在公网地址（含 sharecode），去掉 ?t= 版本参数；本地打开时回退到默认地址。 */
 var SHARE_URL_DEFAULT = 'https://564677ac90094cbdbd91eaa92a886c5c.app.workbuddy.link/%E5%85%A8%E5%9B%BD%E7%AB%99%E7%82%B9%E5%9C%B0%E5%9B%BE/%E5%85%A8%E5%9B%BD%E7%AB%99%E7%82%B9%E5%9C%B0%E5%9B%BE.html';
+function isPublicUrl(h){
+  return /^https?:\/\//i.test(h) && /workbuddy\.(host|link)/i.test(h) && h.indexOf('127.0.0.1') < 0 && h.indexOf('localhost') < 0;
+}
 function shareUrl(){
   var h = location.href || '';
-  if (h.indexOf('http') === 0 && h.indexOf('workbuddy.link') >= 0) return h;
+  if (isPublicUrl(h)){
+    // 去掉 iframe 的版本参数 ?t= / &t=，保持链接干净（静态沙箱路径本身不带 query）
+    var clean = h.replace(/([?&])t=[^&#]*&?/g, function(m, p1){ return p1 === '&' ? '' : ''; }).replace(/[?&]$/, '');
+    if (isPublicUrl(clean)) return clean;
+  }
   return SHARE_URL_DEFAULT;
 }
 var qrLoaded = false;
@@ -959,6 +968,10 @@ function openShare(){
   document.getElementById('shareLink').textContent = url;
   var box = document.getElementById('qrBox');
   box.innerHTML = '二维码生成中…';
+  // 本地地址扫码无意义，给出明确提示
+  if (!isPublicUrl(url)){
+    document.querySelector('#shareCard .sub').innerHTML = '⚠️ 当前在本地打开，二维码仅对公网链接有效。<br>请从公网分享链接打开本页面后再分享。';
+  }
   loadQrLib(function(){
     if (!shareOpen) return;
     if (typeof QRCode !== 'function'){ box.innerHTML = '<span style="font-size:11px;color:#90a4ae">二维码加载失败<br>可直接复制下方链接</span>'; return; }
