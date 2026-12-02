@@ -1078,25 +1078,25 @@ table.dt td.cb-audit-col{min-width:96px}
   <div class="pagination" id="pagination-rider"></div>
 </div>
 
-<script src="D:/兴达数据库/交通安全行为看板/data.js"></script>
-<script src="D:/兴达数据库/履约项目/data.js"></script>
+<script src="../交通安全行为看板/data.js"></script>
+<script src="data.js"></script>
 <script src="training_projects_config.js"></script>
-<script src="D:/兴达数据库/履约项目/充换电血压_data.js"></script>
+<script src="充换电血压_data.js"></script>
 <!-- 血压审核/异常跟进 6 列（2026-10-25）：独立数据文件，重建 充换电血压_data.js 不会覆盖 -->
-<script src="D:/兴达数据库/履约项目/血压审核_extra.js"></script>
-<script src="D:/兴达数据库/履约项目/knife_rider_data.js"></script>
-<script src="D:/兴达数据库/履约项目/box_rider_data.js?v=202612020716"></script>
+<script src="血压审核_extra.js"></script>
+<script src="knife_rider_data.js"></script>
+<script src="box_rider_data.js?v=202612020716"></script>
 <!-- 健康证骑手级源（骑手维度执行 tab 发证/到期/剩余天数） -->
-<script src="D:/兴达数据库/在职骑手详情/health_cert_data.js"></script>
-<script src="D:/兴达数据库/在职骑手详情/hc_profile_data.js"></script>
-<script src="D:/兴达数据库/履约项目/inspection_data.js"></script>
+<script src="../在职骑手详情/health_cert_data.js"></script>
+<script src="../在职骑手详情/hc_profile_data.js"></script>
+<script src="inspection_data.js"></script>
 <!-- 巡检平台 · 日维度实时数据（烽火巡检平台抓取聚合，inspection/build_inspection_v2.py 生成） -->
-<script src="D:/兴达数据库/履约项目/inspection_daily_data.js"></script>
-<script src="D:/兴达数据库/履约项目/penalty_weekly.js?v=202612020634"></script>
-<script src="D:/兴达数据库/履约项目/penalty_monthly.js"></script>
-<script src="D:/兴达数据库/履约项目/morning_review_data.js"></script>
-<script src="D:/兴达数据库/履约项目/morning_rej_m.js"></script>
-<script src="D:/兴达数据库/履约项目/morning_penalty_m.js"></script>
+<script src="inspection_daily_data.js"></script>
+<script src="penalty_weekly.js?v=202612020634"></script>
+<script src="penalty_monthly.js"></script>
+<script src="morning_review_data.js"></script>
+<script src="morning_rej_m.js"></script>
+<script src="morning_penalty_m.js"></script>
 <!-- 截图库 -->
 <script src="../_libs/echarts-5.5.0.min.js"></script>
 <script src="../_libs/html2canvas-1.4.1.min.js"></script>
@@ -5849,6 +5849,21 @@ function getTrainingProjects() {
 function saveTrainingProjects(cfg) {
   localStorage.setItem('trainingProjects', JSON.stringify(cfg));
   localStorage.setItem('trainingProjectsMonth', trainingMonthKey());
+  // 🔴 2026-12-02 自动同步：保存后静默下载配置文件到浏览器下载目录，
+  // 由 training_config_watch.py 守护自动替换本地+公网文件并推送，无需手动导出替换。
+  // 用 cfg（用户刚保存的清单），不调 getTrainingProjects()，避免把已删项目又写回去。
+  try {
+    var js = '// 考培项目配置（看板「保存并刷新」自动生成，禁止手改；由守护自动同步本地+公网）\n'
+      + '// 生成时间：' + new Date().toLocaleString('zh-CN') + '\n'
+      + 'window.TRAINING_PROJECTS_CONFIG = ' + JSON.stringify(cfg, null, 1) + ';\n';
+    var blob = new Blob([js], {type: 'text/javascript'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'training_projects_config.js';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1200);
+  } catch (e) { console.warn('配置自动下载失败（不影响本页生效）:', e); }
 }
 // 导出当前项目配置为 training_projects_config.js（供群推送 headless 环境加载，
 // 使推送截图的项目列与本页 localStorage 配置一致）。下载后放到履约项目目录即可。
@@ -6145,7 +6160,7 @@ function saveTrainingConfigFromModal() {
     trInit();
     trRenderRider(1);
   }
-  var msg = '已保存 ' + cfg.length + ' 个考试项目，看板已刷新。';
+  var msg = '已保存 ' + cfg.length + ' 个考试项目，看板已刷新。\n\n配置文件已自动同步（无需手动导出替换）：本地 D:\\兴达数据库\\履约项目\\training_projects_config.js 与公网会在约 10 秒内自动更新。';
   if (dups.length) msg += '\n\n已自动去掉重复的项目ID：' + dups.join('、');
   if (noSrc.length) {
     msg += '\n\n注意：以下项目在当前「考培-学习明细记录」里还没有数据，列会先显示 0%，'
@@ -7518,7 +7533,7 @@ function closeCheckRulesModal() {
         <button class="btn btn-secondary" onclick="resetTrainingConfig()">恢复默认</button>
         <button class="btn btn-secondary" onclick="exportTrainingConfig()" title="把当前项目配置导出为 training_projects_config.js，放到履约项目目录后，群推送截图即与此处配置一致">⬇ 导出配置文件</button>
       </div>
-      <div class="tc-note">提示：左侧填项目ID，右侧填显示名称。保存后立即生效（本月内一直保留，新增的项目即使考培明细里暂时没有数据也会保留，列先显示 0%）；如需恢复本月默认项目，点击"恢复默认"。改完配置后请点「导出配置文件」，把下载的 training_projects_config.js 放到履约项目目录（D:\兴达数据库\履约项目\），群推送截图的项目列才会与本页一致。</div>
+      <div class="tc-note">提示：左侧填项目ID，右侧填显示名称。保存后立即生效（本月内一直保留，新增的项目即使考培明细里暂时没有数据也会保留，列先显示 0%）；如需恢复本月默认项目，点击"恢复默认"。2026-12-02 起已全自动：保存后配置文件会自动下载并同步到本地目录与公网，群推送截图约 10 秒后自动与本页一致，无需手动导出替换（下方「导出配置文件」按钮保留作手动应急）。</div>
       <div class="tc-actions">
         <button class="btn-cancel" onclick="closeTrainingConfigModal()">取消</button>
         <button class="btn-save" onclick="saveTrainingConfigFromModal()">保存并刷新</button>
