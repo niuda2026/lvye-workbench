@@ -1078,25 +1078,25 @@ table.dt td.cb-audit-col{min-width:96px}
   <div class="pagination" id="pagination-rider"></div>
 </div>
 
-<script src="../交通安全行为看板/data.js"></script>
-<script src="data.js"></script>
+<script src="D:/兴达数据库/交通安全行为看板/data.js"></script>
+<script src="D:/兴达数据库/履约项目/data.js"></script>
 <script src="training_projects_config.js"></script>
-<script src="充换电血压_data.js"></script>
+<script src="D:/兴达数据库/履约项目/充换电血压_data.js"></script>
 <!-- 血压审核/异常跟进 6 列（2026-10-25）：独立数据文件，重建 充换电血压_data.js 不会覆盖 -->
-<script src="血压审核_extra.js"></script>
-<script src="knife_rider_data.js"></script>
-<script src="box_rider_data.js?v=202612020716"></script>
+<script src="D:/兴达数据库/履约项目/血压审核_extra.js"></script>
+<script src="D:/兴达数据库/履约项目/knife_rider_data.js"></script>
+<script src="D:/兴达数据库/履约项目/box_rider_data.js?v=202612020716"></script>
 <!-- 健康证骑手级源（骑手维度执行 tab 发证/到期/剩余天数） -->
-<script src="../在职骑手详情/health_cert_data.js"></script>
-<script src="../在职骑手详情/hc_profile_data.js"></script>
-<script src="inspection_data.js"></script>
+<script src="D:/兴达数据库/在职骑手详情/health_cert_data.js"></script>
+<script src="D:/兴达数据库/在职骑手详情/hc_profile_data.js"></script>
+<script src="D:/兴达数据库/履约项目/inspection_data.js"></script>
 <!-- 巡检平台 · 日维度实时数据（烽火巡检平台抓取聚合，inspection/build_inspection_v2.py 生成） -->
-<script src="inspection_daily_data.js"></script>
-<script src="penalty_weekly.js?v=202612020634"></script>
-<script src="penalty_monthly.js"></script>
-<script src="morning_review_data.js"></script>
-<script src="morning_rej_m.js"></script>
-<script src="morning_penalty_m.js"></script>
+<script src="D:/兴达数据库/履约项目/inspection_daily_data.js"></script>
+<script src="D:/兴达数据库/履约项目/penalty_weekly.js?v=202612020634"></script>
+<script src="D:/兴达数据库/履约项目/penalty_monthly.js"></script>
+<script src="D:/兴达数据库/履约项目/morning_review_data.js"></script>
+<script src="D:/兴达数据库/履约项目/morning_rej_m.js"></script>
+<script src="D:/兴达数据库/履约项目/morning_penalty_m.js"></script>
 <!-- 截图库 -->
 <script src="../_libs/echarts-5.5.0.min.js"></script>
 <script src="../_libs/html2canvas-1.4.1.min.js"></script>
@@ -5834,12 +5834,16 @@ function getTrainingProjects() {
     seen[id] = true;
     out.push(byId[id] || {id:id, name:p.name || id});
   });
-  // 源里已有但配置未列的项目补到末尾（清单只决定列序，不决定是否展示）
-  source.forEach(function(p) {
-    if (seen[p.id]) return;
-    seen[p.id] = true;
-    out.push(p);
-  });
+  // 🔴 2026-12-02 修复：本月手动配置（fromLocal）= 用户说了算，删除的项目绝不从源数据补回。
+  // 旧逻辑「清单只决定列序，不决定是否展示」会把已删项目重新追加，导致「删除→保存→刷新」后项目还在，
+  // 用户以为没同步。只有非手动配置（首次访问/恢复默认/跨月）才用源数据补全清单。
+  if (!fromLocal) {
+    source.forEach(function(p) {
+      if (seen[p.id]) return;
+      seen[p.id] = true;
+      out.push(p);
+    });
+  }
   return out;
 }
 function saveTrainingProjects(cfg) {
