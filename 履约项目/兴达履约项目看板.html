@@ -184,6 +184,19 @@ table.dt thead{background:transparent}
 .modal-body li b,.modal-body li .hl{color:#c62828}
 .modal-body .highlight{color:#c62828;font-weight:700}
 
+/* 12月骑手APP考核通知弹窗 */
+#examNoticeModal .modal-content{max-width:980px}
+.notice-meta{color:#6b7c8f;font-size:12px;margin-bottom:10px}
+.notice-body{font-size:13px;line-height:1.6;color:#243746}
+.notice-body p{margin:6px 0}
+.notice-body h4{margin:14px 0 6px;font-size:14px;color:#0B4F8A}
+.notice-body .notice-table{width:100%;border-collapse:collapse;margin:10px 0;font-size:12px}
+.notice-body .notice-table th,.notice-body .notice-table td{border:1px solid #c9d8e6;padding:6px 7px;vertical-align:top;text-align:left}
+.notice-body .notice-table th{background:#eaf2f9;color:#0B4F8A;white-space:nowrap}
+.notice-body .notice-box{background:#f4f9fd;border-left:3px solid #0B4F8A;padding:8px 10px;border-radius:4px;margin:10px 0}
+.notice-body a{color:#0B4F8A;word-break:break-all}
+.notice-body .notice-code{font-weight:700;color:#c62828}
+
 /* 审核规则按钮 */
 .btn-rules{padding:4px 14px;border-radius:4px;border:1.5px solid #0B4F8A;background:transparent;color:#0B4F8A;font-size:12px;font-weight:500;cursor:pointer;white-space:nowrap;transition:all .2s;margin-left:auto}
 .btn-rules:hover{background:#EAF2F9}
@@ -999,7 +1012,7 @@ table.dt td.cb-audit-col{min-width:96px}
       <button class="lv-btn active" id="lv-btn-site" onclick="toggleViewBtn('site')">站点行</button>
       <span class="sub-tab-sep"></span>
       <button class="lv-btn-reset" id="lv-btn-reset" onclick="resetViewBtns()">全部显示</button>
-      <button class="btn-rules" onclick="openRulesModal()">早会审核规则</button>
+      <button class="btn-rules" onclick="openExamNoticeModal()">12月考核通知</button>
     </div>
     <div class="filter-bar" id="filter-bar-training">
       <label>大区</label><div class="ms-wrap" id="ms-region-training"><div class="ms-btn" onclick="toggleMs('region-training')"><span class="ms-label">全部</span><span class="ms-arrow">▼</span></div><div class="ms-drop"></div></div>
@@ -6950,6 +6963,12 @@ function openRulesModal() {
 function closeRulesModal() {
   document.getElementById('rulesModal').classList.remove('show');
 }
+function openExamNoticeModal() {
+  document.getElementById('examNoticeModal').classList.add('show');
+}
+function closeExamNoticeModal() {
+  document.getElementById('examNoticeModal').classList.remove('show');
+}
 function openChargeBPRulesModal() {
   document.getElementById('chargeBPRulesModal').classList.add('show');
 }
@@ -7025,6 +7044,74 @@ function closeCheckRulesModal() {
 ③ 签到驳回 = <span class="highlight">100元/站/天</span>
 </li>
 </ol>
+</div>
+</div>
+</div>
+
+<!-- ─── 12月骑手APP考核通知弹窗 ─── -->
+<div class="modal-overlay" id="examNoticeModal" onclick="if(event.target===this)closeExamNoticeModal()">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title">【通知】专送骑手月度重点课程及培训课件更新-12月</span>
+<button class="modal-close" onclick="closeExamNoticeModal()">&times;</button>
+</div>
+<div class="modal-body notice-body">
+<div class="notice-meta">发布时间：2026-12-01 10:17:22</div>
+<div class="notice-box">
+<p>合作伙伴好：</p>
+<p>您好！</p>
+<p>1. 根据最新业务规则，现将新骑手线下培训《专送新骑手培训》、《虚假点送达抓题培训课件》、《加盟骑手配送异常场景处理》、《骑手学习手册》、《骑手规则贴纸》等最新培训课件进行同步，各合作商可在新骑手线下培训中参考使用，具体规则以城市发布的规则为准。</p>
+<p>2. 以下为加盟骑手12月重点课程ID信息，各合作商相关岗位可使用数据看板进行追踪和查看。除以下信息外，培训中心会根据业务重点场景、高频违规等，上线不同风格主题课程，让骑手课程内容实用性和易懂性更强。合作商可结合实际情况，关注骑手各项学习的完成情况，以便帮助骑手养成更好的配送习惯，掌握配送服务知识。</p>
+</div>
+<h4>12月重点课程考核信息</h4>
+<table class="notice-table">
+<thead>
+<tr><th>课程名称</th><th>学习入口</th><th>考核人群</th><th>考核时间</th><th>考核目标</th><th>备注</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>新骑手入门测试</td>
+<td>培训中心-新骑手入门-应知应会-新骑手入门测试</td>
+<td>11月26日-12月25日入职骑手</td>
+<td>11月26日-12月31日</td>
+<td>应参通过率95%</td>
+<td>站长服务能力评价</td>
+</tr>
+<tr>
+<td>送达超时相关规则</td>
+<td>培训中心-普通考试-规则申诉-服务规则-送达超时相关规则</td>
+<td>在职骑手（1223（含）前入职骑手）</td>
+<td>12月1日-12月31日</td>
+<td>应参通过率90%</td>
+<td>合作商培训管理指标</td>
+</tr>
+<tr>
+<td>骑手十二月重点关注事项-2026</td>
+<td>培训中心-服务加分-骑手十二月重点关注事项-2026</td>
+<td>在职骑手（1225（含）前入职骑手）</td>
+<td>12月1日-12月31日</td>
+<td>应参通过率95%</td>
+<td>骑手服务分加分</td>
+</tr>
+<tr>
+<td>2026年12月重点规则测评</td>
+<td>培训中心-规则申诉-其他规则-2026年12月重点规则测评</td>
+<td>在职骑手</td>
+<td>12月21日-31日</td>
+<td>重点关注</td>
+<td>/</td>
+</tr>
+</tbody>
+</table>
+<h4>温馨提示</h4>
+<p>▶ 骑手学习进度查询：【数据看板】烽火台-业务管理-培训数据-考培-学习明细记录</p>
+<p>新骑手入门测试应参通过率：通过人数/站点考核时间范围内入职骑手数</p>
+<p>其他培训考核目标：完成人数/应参加人数</p>
+<p>▶ 学习进度跟进：建议每周五对站点重点项目完成情况进行查询和追踪</p>
+<p>注：骑手培训数据均为保密信息，只允许用于骑手培训追踪使用，不能用于其他用途。如有相关问题可联系合作商学习发展中心-李梦（DX8554592）。</p>
+<p>分享链接：<a href="https://wenshu.sankuai.com/file/share/download/704F3012AFCB8188881B03015A1A55FEEC494A0" target="_blank" rel="noopener">https://wenshu.sankuai.com/file/share/download/704F3012AFCB8188881B03015A1A55FEEC494A0</a></p>
+<p>提取密码：<span class="notice-code">9bukrp</span></p>
+<p>需注意：提取密码直接复制即可，建议不要手动输入，多次输错会导致链接被封。</p>
 </div>
 </div>
 </div>
