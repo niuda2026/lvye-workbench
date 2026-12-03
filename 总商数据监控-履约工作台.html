@@ -655,13 +655,7 @@ var navGroups = [
     title: '拾光拍记', short: '随手拍',
     icon: '<path d="M4 7h4l1.5-2h5L16 7h4c1.1 0 2 .9 2 2v9c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9c0-1.1.9-2 2-2z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="13" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/>',
     items: [
-      { key: 'shiguang_overview', label: '运营总览', file: '拾光拍记/运营总览.html' },
-      { key: 'shiguang_clues', label: '线索分析', file: '拾光拍记/线索分析.html' },
-      { key: 'shiguang_roster', label: '注册名单', file: '拾光拍记/注册名单.html' },
-      { key: 'shiguang_reports', label: '线索管理', file: 'http://127.0.0.1:8877/pc-admin.html?tab=reports' },
-      { key: 'shiguang_stations', label: '站点管理', file: 'http://127.0.0.1:8877/pc-admin.html?tab=stations' },
-      { key: 'shiguang_promo', label: '推广统计', file: 'http://127.0.0.1:8877/pc-admin.html?tab=promo' },
-      { key: 'shiguang_msgs', label: '内信中心', file: 'http://127.0.0.1:8877/pc-admin.html?tab=msgs' }
+      { key: 'shiguang_admin', label: '拾光拍记工作台', file: 'https://rider-snap-admin.app.workbuddy.host/?sharecode=ZNP5WGBCBN&embed=1' }
     ]
   }
 ];
@@ -671,14 +665,7 @@ function allowedItems(group){
   var u = CURRENT_USER;
   var items = group.items;
   if (!u || u.admin || !u.boards || !u.boards.length) return items;
-  // 拾光拍记：老的 shiguang_admin 权限自动继承新拆分的 4 个子项，无需改子账号配置
-  var boards = u.boards.slice();
-  if (boards.indexOf('shiguang_admin') >= 0) {
-    ['shiguang_reports','shiguang_stations','shiguang_promo','shiguang_msgs'].forEach(function(k){
-      if (boards.indexOf(k) < 0) boards.push(k);
-    });
-  }
-  return items.filter(function(it){ return !it.file || boards.indexOf(it.key) >= 0; });
+  return items.filter(function(it){ return !it.file || u.boards.indexOf(it.key) >= 0; });
 }
 function withArea(file){
   var u = CURRENT_USER;

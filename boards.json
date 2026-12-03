@@ -896,39 +896,9 @@
       "short": "随手拍",
       "items": [
         {
-          "key": "shiguang_overview",
-          "label": "运营总览",
-          "file": "拾光拍记/运营总览.html"
-        },
-        {
-          "key": "shiguang_clues",
-          "label": "线索分析",
-          "file": "拾光拍记/线索分析.html"
-        },
-        {
-          "key": "shiguang_roster",
-          "label": "注册名单",
-          "file": "拾光拍记/注册名单.html"
-        },
-        {
-          "key": "shiguang_reports",
-          "label": "线索管理",
-          "file": "http://127.0.0.1:8877/pc-admin.html?tab=reports"
-        },
-        {
-          "key": "shiguang_stations",
-          "label": "站点管理",
-          "file": "http://127.0.0.1:8877/pc-admin.html?tab=stations"
-        },
-        {
-          "key": "shiguang_promo",
-          "label": "推广统计",
-          "file": "http://127.0.0.1:8877/pc-admin.html?tab=promo"
-        },
-        {
-          "key": "shiguang_msgs",
-          "label": "内信中心",
-          "file": "http://127.0.0.1:8877/pc-admin.html?tab=msgs"
+          "key": "shiguang_admin",
+          "label": "拾光拍记工作台",
+          "file": "https://rider-snap-admin.app.workbuddy.host/?sharecode=ZNP5WGBCBN&embed=1"
         }
       ]
     }
