@@ -890,6 +890,27 @@
           "file": "http://127.0.0.1:8421/index.html"
         }
       ]
+    },
+    {
+      "title": "拾光拍记",
+      "short": "随手拍",
+      "items": [
+        {
+          "key": "shiguang_overview",
+          "label": "运营总览",
+          "file": "拾光拍记/运营总览.html"
+        },
+        {
+          "key": "shiguang_clues",
+          "label": "线索分析",
+          "file": "拾光拍记/线索分析.html"
+        },
+        {
+          "key": "shiguang_roster",
+          "label": "注册名单",
+          "file": "拾光拍记/注册名单.html"
+        }
+      ]
     }
   ]
 }
