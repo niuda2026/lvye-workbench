@@ -17,7 +17,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区"
@@ -37,7 +38,8 @@
         "project",
         "clothing_main",
         "clothing_rate",
-        "rider_detail"
+        "rider_detail",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区",
@@ -62,7 +64,8 @@
         "project",
         "clothing_main",
         "clothing_rate",
-        "rider_detail"
+        "rider_detail",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区",
@@ -88,7 +91,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华东大区"
@@ -110,7 +114,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华东大区"
@@ -132,7 +137,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区"
@@ -153,7 +159,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区"
@@ -173,7 +180,8 @@
         "project",
         "clothing_main",
         "clothing_rate",
-        "rider_detail"
+        "rider_detail",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区",
@@ -198,7 +206,8 @@
         "project",
         "clothing_main",
         "clothing_rate",
-        "rider_detail"
+        "rider_detail",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区",
@@ -223,7 +232,8 @@
         "project",
         "clothing_main",
         "clothing_rate",
-        "rider_detail"
+        "rider_detail",
+        "shiguang_admin"
       ],
       "areas": [
         "中南大区",
@@ -239,7 +249,8 @@
       "mobile": "0302",
       "code": "",
       "role": "运营部总监",
-      "area": "兴达总部/履约核心业务部/履约管理组"
+      "area": "兴达总部/履约核心业务部/履约管理组",
+      "boards": []
     },
     {
       "name": "王静",
@@ -256,7 +267,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华东大区"
@@ -277,7 +289,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
@@ -299,7 +312,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北二区"
@@ -321,7 +335,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
@@ -343,7 +358,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
@@ -365,7 +381,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北二区"
@@ -387,7 +404,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北三区"
@@ -401,7 +419,8 @@
       "role": "安全专员",
       "area": "兴达总部/华北三区/中西区域/太原/运城",
       "admin": true,
-      "report_date": "2026-11-16"
+      "report_date": "2026-11-16",
+      "boards": []
     },
     {
       "name": "李文龙",
@@ -418,7 +437,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
@@ -440,7 +460,8 @@
         "clothing_main",
         "clothing_rate",
         "rider_detail",
-        "rider_control"
+        "rider_control",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
@@ -464,7 +485,8 @@
         "ins_meituan",
         "gongdan",
         "station_map",
-        "monthly_summary"
+        "monthly_summary",
+        "shiguang_admin"
       ],
       "areas": [
         "华北一区"
