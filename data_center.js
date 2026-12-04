@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-05 06:55:18",
+  "updated_at": "2026-12-05 06:56:16",
   "action_summary": {
     "total": 23,
     "ok": 17,
@@ -1938,7 +1938,7 @@ window.DATA_CENTER = {
         "data_files": [
           "全国站点地图\\data.js"
         ],
-        "data_mtime": "2026-12-05 06:37:17",
+        "data_mtime": "2026-12-05 06:56:16",
         "all_synced": true,
         "synced_count": 1,
         "missing_count": 0,
@@ -1947,7 +1947,7 @@ window.DATA_CENTER = {
           {
             "type": "美团站点快照",
             "latest": "meituan_stations_snapshot.json",
-            "mtime": "2026-12-05 06:37:15",
+            "mtime": "2026-12-05 06:56:14",
             "synced": true
           }
         ],
@@ -1956,7 +1956,7 @@ window.DATA_CENTER = {
             "label": "美团站点快照更新",
             "path": "全国站点地图\\update_stations.log",
             "latest": "update_stations.log",
-            "mtime": "2026-12-05 06:55:14",
+            "mtime": "2026-12-05 06:56:16",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
@@ -2293,7 +2293,7 @@ window.DATA_CENTER = {
             "latest": "compliance.json",
             "mtime": "2026-09-28 05:46:42",
             "max_age_hours": 216,
-            "age_hours": 1633.1,
+            "age_hours": 1633.2,
             "ok": false,
             "note": "每周一例会前手工更新",
             "fail_hits": [],
@@ -2306,7 +2306,7 @@ window.DATA_CENTER = {
             "latest": "accident.json",
             "mtime": "2026-09-28 05:46:42",
             "max_age_hours": 216,
-            "age_hours": 1633.1,
+            "age_hours": 1633.2,
             "ok": false,
             "note": "每周一例会前手工更新",
             "fail_hits": [],
@@ -2319,7 +2319,7 @@ window.DATA_CENTER = {
             "latest": "insurance_rate_analysis.html",
             "mtime": "2026-09-06 11:04:24",
             "max_age_hours": 216,
-            "age_hours": 2155.8,
+            "age_hours": 2155.9,
             "ok": false,
             "note": "每周一例会前手工更新",
             "fail_hits": [],
