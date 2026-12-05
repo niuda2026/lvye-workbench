@@ -941,7 +941,7 @@ table.dt td.cb-audit-col{min-width:96px}
     <span class="cb-lg rg">0 · 无遗漏</span>
     <span class="cb-lg ry">占比 &lt; 5%</span>
     <span class="cb-lg rr">占比 ≥ 5%</span>
-    <span style="color:#90a4ae">（占比 = 未上传/未通过 ÷ 该组分母，如 在职骑手、已出结果）</span>
+    <span style="color:#90a4ae">（占比 = 未上传/未通过 ÷ 该组分母，如 在职骑手、已出结果；血压通过率 = 通过数 ÷ 已出结果，审核通过/系统审核通过计通过）</span>
     <span style="color:#90a4ae" id="cbAuditNote">｜「测压视频审核 / 血压异常跟进」6 列为平台审核口径，不随上方「上传日期」筛选变化；暂无数据的站点显示 '-'</span>
   </div>
   <div class="table-wrap table-wrap-station">
@@ -5029,7 +5029,14 @@ function renderChargeBPTab() {
     {key:'bp_num',           label:'已上传',   isPct:false, isSumRatio:false},
     {key:'bp_den',           label:'在职骑手', isPct:false, isSumRatio:false},
     {key:'bp_not',           label:'未上传',   isPct:false, isSumRatio:false, isBad:true},
-    /* ── 2026-10-25 新增 6 列（紧随「未上传」之后）────────────────────
+    /* ── 2026-12-05 新增 3 列（血压覆盖率组内，紧随「未上传」之后）
+       口径：血压上报「审核通过 / 系统审核通过」= 通过；「审核不通过 / 系统审核不通过」= 不通过；
+       已提交 / 待审核为未出结果，不计入分母。通过率 = 通过数 ÷ (通过数 + 不通过数)。
+       按骑手去重，取上传日期窗口内最新一条血压记录。 */
+    {key:'bp_pass_num',      label:'通过数',   isPct:false, isSumRatio:false},
+    {key:'bp_pass_rate',     label:'通过率',   isPct:true, isSumRatio:true},
+    {key:'bp_pass_not',      label:'不通过数', isPct:false, isSumRatio:false, isBad:true},
+    /* ── 2026-10-25 新增 6 列（紧随血压覆盖率 7 列之后）────────────────
        数据源：血压审核_extra.js（window.CB_BP_AUDIT），与烽火台自动抓取链路解耦，
        重建 充换电血压_data.js 不会覆盖。未提供数据的站点保持 null → 显示 '-'。
        列宽由 CSS 控制（见 .cb-audit-col），不要在这里塞 <br>，让文字自然折成 2 行。 */
@@ -5054,7 +5061,7 @@ function renderChargeBPTab() {
   ];
   // 两级中文表头：每组=率+分子+分母+未上传，与「早会审核」等看板风格一致
   var headerGroups = [
-    {label:'血压覆盖率',            colspan:4, bgColor:'#c4b5fd', textColor:'#4c1d95'},
+    {label:'血压覆盖率',            colspan:7, bgColor:'#c4b5fd', textColor:'#4c1d95'},
     {label:'测压视频审核',          colspan:3, bgColor:'#fdba74', textColor:'#7c2d12', colClass:'cb-audit-col'},
     {label:'血压异常跟进',          colspan:3, bgColor:'#fecaca', textColor:'#991b1b', colClass:'cb-audit-col'},
     {label:'载具审核通过率', colspan:4, bgColor:'#e5e7eb', textColor:'#374151'},
@@ -5492,14 +5499,19 @@ function cbRebuildIndex(){
 function cbApplyBoard(){
   if(typeof CHARGEBP_DATA !== 'object' || !cbRoster.length) return;
   var agg = {};
-  function slot(s){ if(!agg[s]) agg[s] = {bpN:0,bpD:0,upN:0,upD:0,ckN:0,ckD:0}; return agg[s]; }
+  function slot(s){ if(!agg[s]) agg[s] = {bpN:0,bpD:0,bpPassN:0,bpPassD:0,bpFailN:0,upN:0,upD:0,ckN:0,ckD:0}; return agg[s]; }
   for (var i=0;i<cbRoster.length;i++){ var a = slot(cbNormSite(cbRoster[i][3])); a.bpD++; a.upD++; }
   var rid2site = {};
   for (var i=0;i<cbRoster.length;i++) rid2site[cbRoster[i][4]] = cbNormSite(cbRoster[i][3]);
   Object.keys(cbRidx).forEach(function(rid){
     var o = cbRidx[rid], st = rid2site[rid]; if(!st) return;
     var a = slot(st);
-    if(o.B) a.bpN++;
+    if(o.B){
+      a.bpN++;
+      var bs = o.B[3];
+      if(bs === '审核通过' || bs === '系统审核通过'){ a.bpPassN++; a.bpPassD++; }
+      else if(bs === '审核不通过' || bs === '系统审核不通过'){ a.bpFailN++; a.bpPassD++; }
+    }
     if(o.C || o.S) a.upN++;
     ['C','S'].forEach(function(k){
       var x = o[k]; if(!x) return;
@@ -5518,10 +5530,14 @@ function cbApplyBoard(){
   Object.keys(CHARGEBP_DATA).forEach(function(k){
     var row = CHARGEBP_DATA[k];
     var a = (firstKey[cbNormSite(k)] === k) ? agg[cbNormSite(k)] : null;
-    var bpN=0,bpD=0,upN=0,upD=0,ckN=0,ckD=0;
-    if(a){ bpN=a.bpN; bpD=a.bpD; upN=a.upN; upD=a.upD; ckN=a.ckN; ckD=a.ckD; }
+    var bpN=0,bpD=0,bpPassN=0,bpPassD=0,bpFailN=0,upN=0,upD=0,ckN=0,ckD=0;
+    if(a){ bpN=a.bpN; bpD=a.bpD; bpPassN=a.bpPassN; bpPassD=a.bpPassD; bpFailN=a.bpFailN; upN=a.upN; upD=a.upD; ckN=a.ckN; ckD=a.ckD; }
     row.bp_num=bpN; row.bp_den=bpD; row.bp_rate=rate(bpN,bpD); row.bp_not=bpD-bpN;
     row.bp_rate_num=bpN; row.bp_rate_den=bpD;      // 渲染器 isSumRatio 取 key+'_num'/key+'_den'
+    row.bp_pass_num=bpPassN; row.bp_pass_den=bpPassD;
+    row.bp_pass_rate=rate(bpPassN,bpPassD);
+    row.bp_pass_rate_num=bpPassN; row.bp_pass_rate_den=bpPassD;
+    row.bp_pass_not=bpFailN;   // isBad 配色分母由 badDenKey() 取 bp_pass_den
     row.charge_up_num=upN; row.charge_up_den=upD; row.charge_up_rate=rate(upN,upD); row.charge_up_not=upD-upN;
     row.charge_up_rate_num=upN; row.charge_up_rate_den=upD;
     row.charge_check_num=ckN; row.charge_check_den=ckD; row.charge_check_rate=rate(ckN,ckD);
