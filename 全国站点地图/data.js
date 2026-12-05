@@ -1,7 +1,7 @@
 // ============================================================
 // 全国站点地图 - 点位数据
 // 数据来源：美团配送后台「标准站点信息」接口抓取（站点合作状态=合作）
-// 抓取时间：2026-12-05 | 站点总数：158（含骑手宿舍 101）
+// 抓取时间：2026-12-06 | 站点总数：158（含骑手宿舍 101）
 //
 // 字段说明：
 //   name     : 点位名称（美团标准站点名称）
@@ -13,7 +13,7 @@
 //   lng/lat  : 经纬度（GCJ-02 坐标，美团后台原值）
 //   扩展字段  : stationId/franchisee/region/district/roomSize/rentProperty/rentStart/rentEnd/doorTypeName/mainOrg
 // ============================================================
-window.SITE_DATA_UPDATED = "2026-12-05 07:17";
+window.SITE_DATA_UPDATED = "2026-12-06 06:37";
 window.SITE_DATA = [
   { name: "兴必达【信阳】平桥站", xian: "平桥区", city: "信阳", province: "河南省", address: "平安大道平安小区和谐家园1号楼门面", category: "meituan", level: "A", lng: 114.115608, lat: 32.108082, stationId: "2098564", franchisee: "兴必达（江苏）网络科技有限公司【信阳】", region: "加盟河南区域", district: "华北大区--加盟", roomSize: 82, rentProperty: "门面房（包含小区内）", rentStart: "2026-10-31", rentEnd: "2028-10-31", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【天津】金光站", xian: "西青区", city: "天津", province: "天津市", address: "天津市西青区国兴佳园15号楼103", category: "meituan", level: "A", lng: 117.120227, lat: 39.044343, stationId: "2096775", franchisee: "【专区】兴必达（江苏）网络科技有限公司【天津】", region: "加盟津冀区域", district: "华北大区--加盟", roomSize: 92, rentProperty: "居民小区内（非门面房）", rentStart: "2026-09-01", rentEnd: "2029-08-31", doorTypeName: "无门头", mainOrg: "" },
