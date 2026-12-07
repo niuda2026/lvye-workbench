@@ -705,7 +705,7 @@ var expandedSubs = {};   // "gi|si" -> bool 三级分类展开状态
 // ===== Build Navigation =====
 function loadBoardConfig(){
   buildNav();
-  fetch(BOARDS_API).then(function(r){ return r.json(); }).then(function(cfg){
+  fetch(BOARDS_API + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(cfg){
     if (cfg && cfg.groups && cfg.groups.length){
       navGroups = cfg.groups.map(function(g){
         // 服务端清单可能不含 icon，用本地兜底映射

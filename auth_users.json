@@ -482,10 +482,14 @@
         "accident_ledger",
         "project",
         "ledger",
-        "ins_meituan",
+        "clothing_main",
+        "clothing_rate",
+        "rider_detail",
+        "ins_subsidy",
         "gongdan",
         "station_map",
         "monthly_summary",
+        "safety_weekly",
         "shiguang_admin"
       ],
       "areas": [
