@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-09 06:08:00",
+  "updated_at": "2026-12-09 06:09:27",
   "action_summary": {
     "total": 22,
     "ok": 20,
@@ -19,9 +19,9 @@ window.DATA_CENTER = {
         ],
         "data_mtime": "2026-12-09 06:03:53",
         "all_synced": false,
-        "synced_count": 10,
+        "synced_count": 9,
         "missing_count": 3,
-        "unsynced_count": 0,
+        "unsynced_count": 1,
         "sources": [
           {
             "type": "站点-戴盔",
@@ -91,9 +91,9 @@ window.DATA_CENTER = {
           },
           {
             "type": "加盟商指标达成",
-            "latest": "_加盟商指标达成情况_2026-12-01-2026-12-07(天)_1796680748070.xlsx",
-            "mtime": "2026-12-08 05:59:12",
-            "synced": true
+            "latest": "_加盟商指标达成情况_2026-12-06-2026-12-08(天)_1796767752940.xlsx",
+            "mtime": "2026-12-09 06:09:23",
+            "synced": false
           },
           {
             "type": "未剔除恶劣天气(单量)",
@@ -1645,7 +1645,7 @@ window.DATA_CENTER = {
             "latest": "update_log.txt",
             "mtime": "2026-12-09 06:05:11",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1821,7 +1821,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-09 06:05:14",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2008,7 +2008,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-09 06:03:55",
+        "data_mtime": "2026-12-09 06:08:25",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2019,9 +2019,9 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-09 06:03:55",
+            "mtime": "2026-12-09 06:08:25",
             "max_age_hours": 26,
-            "age_hours": 0.1,
+            "age_hours": 0.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2087,7 +2087,7 @@ window.DATA_CENTER = {
             "latest": "monthly_summary.js",
             "mtime": "2026-12-09 06:05:14",
             "max_age_hours": 72,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "月度归档，可适当放宽",
             "fail_hits": [],
@@ -2210,7 +2210,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-09 06:05:14",
             "max_age_hours": 26,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
