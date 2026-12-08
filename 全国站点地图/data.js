@@ -1,7 +1,7 @@
 // ============================================================
 // 全国站点地图 - 点位数据
 // 数据来源：美团配送后台「标准站点信息」接口抓取（站点合作状态=合作）
-// 抓取时间：2026-12-08 | 站点总数：158（含骑手宿舍 101）
+// 抓取时间：2026-12-09 | 站点总数：158（含骑手宿舍 101）
 //
 // 字段说明：
 //   name     : 点位名称（美团标准站点名称）
@@ -13,7 +13,7 @@
 //   lng/lat  : 经纬度（GCJ-02 坐标，美团后台原值）
 //   扩展字段  : stationId/franchisee/region/district/roomSize/rentProperty/rentStart/rentEnd/doorTypeName/mainOrg
 // ============================================================
-window.SITE_DATA_UPDATED = "2026-12-08 07:14";
+window.SITE_DATA_UPDATED = "2026-12-09 06:08";
 window.SITE_DATA = [
   { name: "兴必达【信阳】平桥站", xian: "平桥区", city: "信阳", province: "河南省", address: "平安大道平安小区和谐家园1号楼门面", category: "meituan", level: "A", lng: 114.115608, lat: 32.108082, stationId: "2098564", franchisee: "兴必达（江苏）网络科技有限公司【信阳】", region: "加盟河南区域", district: "华北大区--加盟", roomSize: 82, rentProperty: "门面房（包含小区内）", rentStart: "2026-10-31", rentEnd: "2028-10-31", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【天津】金光站", xian: "西青区", city: "天津", province: "天津市", address: "天津市西青区国兴佳园15号楼103", category: "meituan", level: "A", lng: 117.120227, lat: 39.044343, stationId: "2096775", franchisee: "【专区】兴必达（江苏）网络科技有限公司【天津】", region: "加盟津冀区域", district: "华北大区--加盟", roomSize: 92, rentProperty: "居民小区内（非门面房）", rentStart: "2026-09-01", rentEnd: "2029-08-31", doorTypeName: "无门头", mainOrg: "" },
@@ -184,7 +184,7 @@ window.SITE_DATA = [
   { name: "兴必达【合肥】时代天街站宿舍1", xian: "蜀山区", city: "合肥", province: "安徽省", address: "安徽省合肥市繁华世家雅景苑3栋104室", category: "dorm", level: "A", lng: 117.224308, lat: 31.776486, stationName: "兴必达【合肥】时代天街站", stationId: "2091262", roomNum: 3, roomSize: "155", rentStart: "2026-07-10", rentEnd: "2027-07-09" },
   { name: "兴必达【郑州】大卫城站宿舍1", xian: "金水区", city: "郑州", province: "河南省", address: "河南省郑州市金水区金水路兴达通苑1号楼2单元21层01（192）", category: "dorm", level: "A", lng: 113.66453, lat: 34.763982, stationName: "兴必达【郑州】大卫城站", stationId: "2090786", roomNum: 5, roomSize: "181.48", rentStart: "2026-07-01", rentEnd: "2027-06-30" },
   { name: "兴必达【郑州】德化站宿舍1", xian: "管城回族区", city: "郑州", province: "河南省", address: "华庭公寓1单元11-15", category: "dorm", level: "A", lng: 113.674624, lat: 34.751443, stationName: "兴必达【郑州】德化站", stationId: "2090792", roomNum: 3, roomSize: "80", rentStart: "2026-09-26", rentEnd: "2027-10-26" },
-  { name: "兴必达【郑州】龙子湖站宿舍1", xian: "金水区", city: "郑州", province: "河南省", address: "薛刚社区13号楼1单元4楼西户", category: "dorm", level: "A", lng: 113.794854, lat: 34.816797, stationName: "兴必达【郑州】龙子湖站", stationId: "2090787", roomNum: 3, roomSize: "85", rentStart: "2026-05-01", rentEnd: "2027-04-30" },
+  { name: "兴必达【郑州】龙子湖站宿舍1", xian: "金水区", city: "郑州", province: "河南省", address: "薛刚社区1号楼2单元2楼东户", category: "dorm", level: "A", lng: 113.794854, lat: 34.816797, stationName: "兴必达【郑州】龙子湖站", stationId: "2090787", roomNum: 3, roomSize: "85", rentStart: "2026-10-01", rentEnd: "2027-09-30" },
   { name: "兴必达【天津】洪湖里站宿舍1", xian: "红桥区", city: "天津", province: "天津市", address: "天津市红桥区栖霞里2号楼6-205-209", category: "dorm", level: "A", lng: 117.175327, lat: 39.17701, stationName: "兴必达【天津】洪湖里站", stationId: "2090351", roomNum: 3, roomSize: "94.61", rentStart: "2026-07-15", rentEnd: "2027-07-14" },
   { name: "兴必达【洛阳】盛唐站宿舍1", xian: "洛龙区", city: "洛阳", province: "河南省", address: "3号楼102", category: "dorm", level: "A", lng: 112.458884, lat: 34.621067, stationName: "兴必达【洛阳】盛唐站", stationId: "2090191", roomNum: 4, roomSize: "142.98", rentStart: "2026-06-01", rentEnd: "2027-05-31" },
   { name: "兴必达【洛阳】太康路站宿舍1", xian: "洛龙区", city: "洛阳", province: "河南省", address: "3号楼102", category: "dorm", level: "A", lng: 112.458884, lat: 34.621067, stationName: "兴必达【洛阳】太康路站", stationId: "2090192", roomNum: 4, roomSize: "142.98", rentStart: "2026-06-01", rentEnd: "2027-05-31" },
