@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-10 06:36:17",
+  "updated_at": "2026-12-10 06:36:25",
   "action_summary": {
     "total": 22,
     "ok": 19,
@@ -218,16 +218,16 @@ window.DATA_CENTER = {
           "履约项目\\充换电血压_data.js"
         ],
         "data_mtime": "2026-12-09 15:09:56",
-        "all_synced": true,
-        "synced_count": 7,
+        "all_synced": false,
+        "synced_count": 6,
         "missing_count": 0,
-        "unsynced_count": 0,
+        "unsynced_count": 1,
         "sources": [
           {
             "type": "报备和日常早会驳回清单",
-            "latest": "_报备和日常早会驳回清单_2026-12-07-2026-12-08(早会时间)_1796767632219.xlsx",
-            "mtime": "2026-12-09 06:07:13",
-            "synced": true
+            "latest": "_报备和日常早会驳回清单_2026-12-07-2026-12-09(早会时间)_1796855779492.xlsx",
+            "mtime": "2026-12-10 06:36:22",
+            "synced": false
           },
           {
             "type": "巡检工单列表",
