@@ -910,6 +910,14 @@ function selectItem(gi, ii){
   var group = navGroups[gi];
   var item = group.items[ii];
 
+  // 跨站外链（拾光拍记公网工作台等）不能塞 iframe：其静态资源依赖第一方 Cookie，
+  // 第三方上下文会被拦成 403 禁止图标。统一新标签整页打开。
+  if (/^https?:/i.test(item.file || '')) {
+    try { window.open(item.file, '_blank', 'noopener,noreferrer'); }
+    catch (e) { location.href = item.file; }
+    return;
+  }
+
   document.getElementById('welcome').classList.remove('show');
   document.getElementById('mainFrame').style.display = 'block';
 
