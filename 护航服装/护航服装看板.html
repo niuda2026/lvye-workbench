@@ -218,10 +218,10 @@ th.op-col{background:#0B4F8A!important;color:#fff!important}
     <div class="ms-wrap" id="ms-date"><div class="ms-btn" onclick="toggleMs('ms-date')"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="ms-date-drop"></div></div>
     <label>搜索</label>
     <input type="text" id="rider-search" placeholder="骑手/站点/城市..." style="padding:5px 8px;border:1px solid #8FB8DA;border-radius:4px;font-size:12px;min-width:140px;outline:none;" oninput="onRiderSearch()" />
-    <label style="color:#ffb74d;font-weight:600;">昨日覆盖率&lt;</label>
-    <input type="number" id="filter-dayrate" min="0" max="100" step="1" placeholder="%" style="width:60px;padding:4px 6px;border:1px solid #e65100;border-radius:4px;font-size:12px;background:#fff8f0;color:#e65100;font-weight:600;outline:none;" oninput="applyRateFilter()" title="筛选07-17视觉覆盖率（美团工装率）小于此值的骑手" />
-    <label style="color:#ffb74d;font-weight:600;">月覆盖率&lt;</label>
-    <input type="number" id="filter-monrate" min="0" max="100" step="1" placeholder="%" style="width:60px;padding:4px 6px;border:1px solid #e65100;border-radius:4px;font-size:12px;background:#fff8f0;color:#e65100;font-weight:600;outline:none;" oninput="applyRateFilter()" title="筛选订单视觉覆盖率（月）小于此值的骑手" />
+    <label style="color:#ffb74d;font-weight:600;">昨日工服率&lt;</label>
+    <input type="number" id="filter-dayrate" min="0" max="100" step="1" placeholder="%" style="width:60px;padding:4px 6px;border:1px solid #e65100;border-radius:4px;font-size:12px;background:#fff8f0;color:#e65100;font-weight:600;outline:none;" oninput="applyRateFilter()" title="筛选昨日美团工服率小于此值的骑手" />
+    <label style="color:#ffb74d;font-weight:600;">月工服率&lt;</label>
+    <input type="number" id="filter-monrate" min="0" max="100" step="1" placeholder="%" style="width:60px;padding:4px 6px;border:1px solid #e65100;border-radius:4px;font-size:12px;background:#fff8f0;color:#e65100;font-weight:600;outline:none;" oninput="applyRateFilter()" title="筛选月累计美团工服率小于此值的骑手" />
     <button class="btn btn-secondary" onclick="clearRiderFilter()">清除</button>
     <button class="btn btn-export" onclick="exportRiderTable()">⬇ 导出Excel</button>
     <button class="btn btn-screenshot" onclick="screenshotPanel('rider')">📷 截图</button>
@@ -520,7 +520,7 @@ function renderRider(){
   // ── 按骑手ID去重聚合 ──
   // 最新日期字段（当日数据）：vn/vv/vr/to 取最新日期那条
   // 累计字段：sumVN=所有天vn之和，sumVV=所有天vv之和
-  // 订单视觉覆盖率（月）= sumVN / sumVV
+  // 月累计工服率 = sumVN / sumVV
   var riderMap={};
   filteredRiders.forEach(function(r){
     var org=siteMap[r.site]||{region:'',subr:''};
@@ -565,7 +565,7 @@ function renderRider(){
     riderList=riderList.filter(function(r){return r.d===latestDate;});
   }
 
-  // 月累计订单视觉覆盖率 < 阈值过滤（聚合后才有 sumVN/sumVV）
+  // 月累计工服率 < 阈值过滤（聚合后才有 sumVN/sumVV）
   if(rateFilter.monrate!==""){
     var thrM=parseFloat(rateFilter.monrate);
     if(!isNaN(thrM)){
@@ -576,7 +576,7 @@ function renderRider(){
     }
   }
 
-  // 昨日视觉覆盖率 < 阈值过滤（聚合后 vn/vv 是最新日期那条）
+  // 昨日工服率 < 阈值过滤（聚合后 vn/vv 是最新日期那条）
   if(rateFilter.dayrate!==""){
     var thrD=parseFloat(rateFilter.dayrate);
     if(!isNaN(thrD)){
@@ -612,9 +612,34 @@ function renderRider(){
   var cnt=document.getElementById('rider-count');
   if(cnt)cnt.textContent='共 '+total+' 名骑手 | 月累计工装检核率: '+(totalRate!==null?totalRate.toFixed(2)+'%':'-')+(latestDate?' | 数据截至: '+latestDate:'');
 
+  // ── 近7天日期（从"昨日"的前一天开始往前数7天）──
+  function shiftMD(md, delta){
+    var m=parseInt(md.slice(0,2),10), d=parseInt(md.slice(3,5),10);
+    if(isNaN(m)||isNaN(d))return '';
+    var dt=new Date(Date.UTC(2000,m-1,d));
+    dt.setUTCDate(dt.getUTCDate()+delta);
+    return ('0'+(dt.getUTCMonth()+1)).slice(-2)+'-'+('0'+dt.getUTCDate()).slice(-2);
+  }
+  var datePool=DATES.filter(function(d){return d&&d.length===5;}).slice().sort();
+  var globalLatest=datePool[datePool.length-1]||latestDate;
+  var recent7Dates=[];
+  for(var ri=1;ri<=7;ri++){
+    var rd=shiftMD(globalLatest,-ri);
+    if(rd)recent7Dates.push(rd);
+  }
+  // 按「骑手+站点+日期」索引每日视觉覆盖率，避免日期筛选影响历史列
+  var dayRateMap={};
+  RIDERS.forEach(function(r){
+    if(!r.d)return;
+    var dk=(r.rid||r.rider)+'||'+r.site+'||'+r.d;
+    dayRateMap[dk]=(r.vv>0)?(r.vn/r.vv*100):null;
+  });
+
   // ── 表头 ──
   var latestLabel=latestDate||'当日';
   var prevLabel  =prevDate  ||'前日';
+  var DAY_HEAD_BG='#1565C0';    // 当日4列：亮蓝，和前面基础列(深蓝#0B4F8A)区分
+  var RECENT_HEAD_BG='#00796B'; // 近7天列：墨绿，和当日列区分
   var thead=document.getElementById('rider-thead');
   if(thead)thead.innerHTML='<tr>'+
     '<th style="position:sticky;left:0;z-index:3;min-width:90px;">大区</th>'+
@@ -623,13 +648,16 @@ function renderRider(){
     '<th style="min-width:130px;">站点名称</th>'+
     '<th style="min-width:90px;">骑手</th>'+
     '<th style="min-width:80px;">骑手名称</th>'+
-    '<th style="min-width:80px;">'+latestLabel+'<br>配送完成运单量</th>'+
-    '<th style="min-width:70px;">'+latestLabel+'<br>美团工装数</th>'+
-    '<th style="min-width:70px;">'+latestLabel+'<br>服装有效数</th>'+
-    '<th style="min-width:70px;">'+latestLabel+'<br>视觉覆盖率<br>（美团工装率）</th>'+
     '<th style="min-width:70px;">累计<br>工服数</th>'+
     '<th style="min-width:70px;">累计<br>服装有效数</th>'+
     '<th style="min-width:70px;">订单视觉<br>覆盖率（月）</th>'+
+    '<th style="min-width:80px;background:'+DAY_HEAD_BG+';">'+latestLabel+'<br>配送完成运单量</th>'+
+    '<th style="min-width:70px;background:'+DAY_HEAD_BG+';">'+latestLabel+'<br>美团工装数</th>'+
+    '<th style="min-width:70px;background:'+DAY_HEAD_BG+';">'+latestLabel+'<br>服装有效数</th>'+
+    '<th style="min-width:70px;background:'+DAY_HEAD_BG+';">'+latestLabel+'<br>美团工服率</th>'+
+    recent7Dates.map(function(d){
+      return '<th style="min-width:70px;background:'+RECENT_HEAD_BG+';" title="'+d+' 美团工服率">'+d+'<br>美团工服率</th>';
+    }).join('')+
     '</tr>';
 
   // ── 表体 ──
@@ -643,24 +671,27 @@ function renderRider(){
   var html=pageRows.map(function(r){
     var visRate=r.sumVV>0?(r.sumVN/r.sumVV*100):null;
     return '<tr>'+
-      '<td style="position:sticky;left:0;background:inherit;z-index:1;">'+r.region+'</td>'+
-      '<td style="position:sticky;left:90px;background:inherit;z-index:1;">'+r.subr+'</td>'+
+      '<td style="position:sticky;left:0;background:#fff;z-index:1;">'+r.region+'</td>'+
+      '<td style="position:sticky;left:90px;background:#fff;z-index:1;">'+r.subr+'</td>'+
       '<td>'+(r.city||'-')+'</td>'+
       '<td>'+r.site+'</td>'+
       '<td style="text-align:center;">'+(r.rid||'-')+'</td>'+
       '<td>'+r.rider+'</td>'+
+      '<td style="text-align:center;">'+fn(r.sumVN)+'</td>'+
+      '<td style="text-align:center;">'+fn(r.sumVV)+'</td>'+
+      '<td style="text-align:center;">'+frate(visRate)+'</td>'+
       '<td style="text-align:center;">'+fn(r.to)+'</td>'+
       '<td style="text-align:center;">'+fn(r.vn)+'</td>'+
       '<td style="text-align:center;">'+fn(r.vv)+'</td>'+
       '<td style="text-align:center;">'+frate(r.vv>0?(r.vn/r.vv*100):null)+'</td>'+
-      '<td style="text-align:center;">'+fn(r.sumVN)+'</td>'+
-      '<td style="text-align:center;">'+fn(r.sumVV)+'</td>'+
-      '<td style="text-align:center;">'+frate(visRate)+'</td>'+
+      recent7Dates.map(function(d){
+        return '<td style="text-align:center;">'+frate(dayRateMap[(r.rid||r.rider)+'||'+r.site+'||'+d])+'</td>';
+      }).join('')+
       '</tr>';
   }).join('');
 
   var tbody=document.getElementById('rider-tbody');
-  if(tbody)tbody.innerHTML=html||'<tr><td colspan="13" style="text-align:center;color:#4F6E87;padding:20px;">暂无数据</td></tr>';
+  if(tbody)tbody.innerHTML=html||'<tr><td colspan="'+(13+recent7Dates.length)+'" style="text-align:center;color:#4F6E87;padding:20px;">暂无数据</td></tr>';
 
   renderPagination(totalPages, total);
 }
