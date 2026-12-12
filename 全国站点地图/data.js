@@ -1,7 +1,7 @@
 // ============================================================
 // 全国站点地图 - 点位数据
 // 数据来源：美团配送后台「标准站点信息」接口抓取（站点合作状态=合作）
-// 抓取时间：2026-12-12 | 站点总数：158（含骑手宿舍 101）
+// 抓取时间：2026-12-13 | 站点总数：158（含骑手宿舍 101）
 //
 // 字段说明：
 //   name     : 点位名称（美团标准站点名称）
@@ -13,7 +13,7 @@
 //   lng/lat  : 经纬度（GCJ-02 坐标，美团后台原值）
 //   扩展字段  : stationId/franchisee/region/district/roomSize/rentProperty/rentStart/rentEnd/doorTypeName/mainOrg
 // ============================================================
-window.SITE_DATA_UPDATED = "2026-12-12 07:17";
+window.SITE_DATA_UPDATED = "2026-12-13 06:37";
 window.SITE_DATA = [
   { name: "兴必达【信阳】平桥站", xian: "平桥区", city: "信阳", province: "河南省", address: "平安大道平安小区和谐家园1号楼门面", category: "meituan", level: "A", lng: 114.115608, lat: 32.108082, stationId: "2098564", franchisee: "兴必达（江苏）网络科技有限公司【信阳】", region: "加盟河南区域", district: "华北大区--加盟", roomSize: 82, rentProperty: "门面房（包含小区内）", rentStart: "2026-10-31", rentEnd: "2028-10-31", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【天津】金光站", xian: "西青区", city: "天津", province: "天津市", address: "天津市西青区国兴佳园15号楼103", category: "meituan", level: "A", lng: 117.120227, lat: 39.044343, stationId: "2096775", franchisee: "【专区】兴必达（江苏）网络科技有限公司【天津】", region: "加盟津冀区域", district: "华北大区--加盟", roomSize: 92, rentProperty: "居民小区内（非门面房）", rentStart: "2026-09-01", rentEnd: "2029-08-31", doorTypeName: "无门头", mainOrg: "" },
@@ -80,7 +80,7 @@ window.SITE_DATA = [
   { name: "兴必达【铜陵】汇金广场站", xian: "铜官区", city: "铜陵", province: "安徽省", address: "铜陵市金山中路1717号网点", category: "meituan", level: "A", lng: 117.802961, lat: 30.921431, stationId: "2080286", franchisee: "兴必达（江苏）网络科技有限公司【铜陵】", region: "加盟安徽区域", district: "中南大区--加盟", roomSize: 95, rentProperty: "门面房（包含小区内）", rentStart: "2025-06-01", rentEnd: "2027-05-30", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【蚌埠】明珠站", xian: "淮上区", city: "蚌埠", province: "安徽省", address: "蚌埠市淮上区万达D区13号楼114商铺", category: "meituan", level: "B", lng: 117.401727, lat: 32.970146, stationId: "2080283", franchisee: "兴必达（江苏）网络科技有限公司【蚌埠】", region: "加盟安徽区域", district: "中南大区--加盟", roomSize: 104, rentProperty: "门面房（包含小区内）", rentStart: "2025-08-20", rentEnd: "2027-08-20", doorTypeName: "标准门头", mainOrg: "兴必达【蚌埠】淮上大道站" },
   { name: "兴必达【秦皇岛】北部站", xian: "海港区", city: "秦皇岛", province: "河北省", address: "迎宾北路129号", category: "meituan", level: "A", lng: 119.592454, lat: 39.974974, stationId: "2075523", franchisee: "兴必达（江苏）网络科技有限公司【秦皇岛】", region: "加盟津冀区域", district: "华北大区--加盟", roomSize: 85, rentProperty: "门面房（包含小区内）", rentStart: "2025-06-28", rentEnd: "2028-06-27", doorTypeName: "标准门头", mainOrg: "" },
-  { name: "兴必达【阜阳】千百意站", xian: "颍泉区", city: "阜阳", province: "安徽省", address: "安徽省阜阳市颍泉区胜利北路西侧环球外滩国际新城黄金水岸c6#楼102室", category: "meituan", level: "A", lng: 115.818783, lat: 32.910328, stationId: "2074314", franchisee: "兴必达（江苏）网络科技有限公司【阜阳】", region: "加盟安徽区域", district: "中南大区--加盟", roomSize: 90.83, rentProperty: "门面房（包含小区内）", rentStart: "2026-01-01", rentEnd: "2026-12-31", doorTypeName: "标准门头", mainOrg: "" },
+  { name: "兴必达【阜阳】千百意站", xian: "颍泉区", city: "阜阳", province: "安徽省", address: "安徽省阜阳市颍泉区胜利北路西侧环球外滩国际新城黄金水岸c6#楼102室", category: "meituan", level: "A", lng: 115.818783, lat: 32.910328, stationId: "2074314", franchisee: "兴必达（江苏）网络科技有限公司【阜阳】", region: "加盟安徽区域", district: "中南大区--加盟", roomSize: 90.83, rentProperty: "门面房（包含小区内）", rentStart: "2027-01-01", rentEnd: "2027-12-31", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【商丘】平台站", xian: "梁园区", city: "商丘", province: "河南省", address: "尚锦华城5号楼1单元112门面", category: "meituan", level: "A", lng: 115.715763, lat: 34.398832, stationId: "2074281", franchisee: "兴必达（江苏）网络科技有限公司【商丘】", region: "加盟河南区域", district: "华北大区--加盟", roomSize: 94.08, rentProperty: "门面房（包含小区内）", rentStart: "2026-06-05", rentEnd: "2028-06-04", doorTypeName: "标准门头", mainOrg: "" },
   { name: "兴必达【秦皇岛】北戴河二站", xian: "北戴河区", city: "秦皇岛", province: "河北省", address: "北岭一区93栋2单元101室", category: "meituan", level: "B", lng: 119.488445, lat: 39.834275, stationId: "2073269", franchisee: "兴必达（江苏）网络科技有限公司【秦皇岛】", region: "加盟津冀区域", district: "华北大区--加盟", roomSize: 86, rentProperty: "居民小区内（非门面房）", rentStart: "2026-04-20", rentEnd: "2027-04-20", doorTypeName: "标准门头", mainOrg: "兴必达【秦皇岛】北戴河站" },
   { name: "兴必达【西安】田园都市站", xian: "雁塔区", city: "西安", province: "陕西省", address: "西安市雁塔区付村花园37排7单元", category: "meituan", level: "A", lng: 108.862976, lat: 34.181142, stationId: "2073691", franchisee: "兴必达（江苏）网络科技有限公司【西安】", region: "加盟中西区域", district: "华北大区--加盟", roomSize: 80, rentProperty: "居民小区内（非门面房）", rentStart: "2026-08-01", rentEnd: "2027-07-31", doorTypeName: "标准门头", mainOrg: "" },
