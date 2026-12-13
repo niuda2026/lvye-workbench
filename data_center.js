@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-14 06:38:04",
+  "updated_at": "2026-12-14 06:39:13",
   "action_summary": {
     "total": 22,
     "ok": 20,
@@ -276,7 +276,7 @@ window.DATA_CENTER = {
             "latest": "充换电血压_data.js",
             "mtime": "2026-12-13 15:11:28",
             "max_age_hours": 13,
-            "age_hours": 15.4,
+            "age_hours": 15.5,
             "ok": false,
             "note": "每日 07:30/15:00 两次",
             "fail_hits": [],
@@ -302,7 +302,7 @@ window.DATA_CENTER = {
             "latest": "vehicle_audit_rider.json",
             "mtime": "2026-12-13 07:23:53",
             "max_age_hours": 30,
-            "age_hours": 23.2,
+            "age_hours": 23.3,
             "ok": true,
             "note": "早间自动化重建(暂停BI抓取，改从M盘_审核明细_*.xlsx)",
             "fail_hits": [],
@@ -1867,7 +1867,7 @@ window.DATA_CENTER = {
             "latest": "insurance_data.js",
             "mtime": "2026-12-12 07:18:10",
             "max_age_hours": 72,
-            "age_hours": 47.3,
+            "age_hours": 47.4,
             "ok": true,
             "note": "",
             "fail_hits": [],
