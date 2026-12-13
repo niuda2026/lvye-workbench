@@ -167,6 +167,11 @@ table.dt td.spark-td .spark-img{display:block;margin:0 auto}
 .t3-d3{color:#c62828;font-weight:700}
 .t3-d2{color:#e65100;font-weight:700}
 .t3-d1{color:#f9a825}
+.t3-st-3{color:#b71c1c;font-weight:700}
+.t3-st-2{color:#e65100;font-weight:700}
+.t3-st-1{color:#f9a825}
+.t3-st-ok{color:#2e7d32}
+.t3-st-miss{color:#78909c}
 .tail-actions{display:flex;gap:6px;align-items:center;margin-left:auto;flex-wrap:nowrap;white-space:nowrap}
 #tail-cards .card{max-width:none}
 .tail-note{padding:8px 16px;background:#FFF8E1;border-bottom:1px solid #FFE0B2;font-size:12px;color:#6D4C41;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
@@ -429,9 +434,9 @@ table.dt td.spark-td .spark-img{display:block;margin:0 auto}
       <div class="ms-wrap" id="t3-city"><div class="ms-btn" onclick="toggleMs('t3-city')"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="t3-city-drop"></div></div>
       <label>站点</label>
       <div class="ms-wrap" id="t3-site"><div class="ms-btn" onclick="toggleMs('t3-site')"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="t3-site-drop"></div></div>
-      <label>连续越线项</label>
+      <label>命中项数</label>
       <select id="t3-min" onchange="onT3Change()" style="padding:5px 8px;border:1px solid #8FB8DA;border-radius:4px;font-size:12px;">
-        <option value="1">≥1 项</option><option value="2" selected>≥2 项</option><option value="3">≥3 项</option>
+        <option value="1" selected>≥1 项</option><option value="2">≥2 项</option><option value="3">≥3 项</option><option value="4">=4 项</option>
       </select>
       <label>越线项</label>
       <div class="ms-wrap" id="t3-items"><div class="ms-btn" onclick="toggleMs('t3-items')"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="t3-items-drop"></div></div>
@@ -4003,8 +4008,8 @@ function renderTail(){
 }
 /* ════════════════════════════════════════════════════════════════════
    近3日城市站点尾部（子页2）
-   - 判定：某项连续3天均越目标线才算该项越线；展示3天原始率值，不算均值、不算风险分
-   - 分层：连续越线项数 0~4（入围门槛 ≥1/≥2/≥3）
+   - 判定：某项≥2天越目标线即命中该骑手（缺值日不计数）；展示3天原始率值，不算均值、不算风险分
+   - 分层：命中项数 0~4（入围门槛 ≥1/≥2/≥3/=4），四项达成情况逐项展示
    - 对比：城市单选 + 站点联动，透视只到站点，不跨城市混排
    ════════════════════════════════════════════════════════════════════ */
 var T3_SUB='month';
@@ -4019,7 +4024,7 @@ var T3_TH_CFG={
   rider:{label:'骑手名称',type:'list',key:'rider'},
   rid:{label:'骑手ID',type:'list',key:'rid'},
   qty:{label:'当日单量',type:'num',key:'qty'},
-  n:{label:'连续越线项',type:'num',key:'n'},
+  n:{label:'命中项数',type:'num',key:'n'},
   nr:{label:'红档项',type:'num',key:'nr'}
 };
 function t3SelKeyOf(cfg){return cfg.key==='subr'?'subregion':cfg.key;}
