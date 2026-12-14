@@ -503,6 +503,7 @@ table.dt td.cb-audit-col{min-width:96px}
     <button class="lv-btn active" id="lv-btn-site" onclick="toggleViewBtn('site')">站点行</button>
     <span class="sub-tab-sep"></span>
     <button class="lv-btn-reset" id="lv-btn-reset" onclick="resetViewBtns()">全部显示</button>
+    <button class="btn-rules" onclick="openSelfCheckRulesModal()">自检提交规则</button>
   </div>
   <div class="filter-bar" id="filter-bar-safety" style="margin-bottom:8px;">
     <label>大区</label><div class="ms-wrap" id="ms-region-safety"><div class="ms-btn" onclick="toggleMs('region-safety')"><span class="ms-label">全部</span><span class="ms-arrow">▼</span></div><div class="ms-drop"></div></div>
@@ -534,6 +535,25 @@ table.dt td.cb-audit-col{min-width:96px}
   </div>
 
   <div class="summary-row" id="summary-cards-safety"></div>
+
+  <!-- 自检提交进度（2026-12-14 新增：华北周一 / 华东周二(北京周一) / 中南周四，当日 20:00 截止） -->
+  <div id="insp-selfcheck-block" style="margin-top:14px;display:none;">
+    <div class="insp-h" style="justify-content:space-between;">
+      <span>自检提交进度<span class="insp-h-sub" id="insp-selfcheck-sub"></span></span>
+      <span style="display:flex;gap:6px;">
+        <button class="lv-btn active" id="sc-filter-all" onclick="inspSelfCheckFilter('all')">全部</button>
+        <button class="lv-btn" id="sc-filter-miss" onclick="inspSelfCheckFilter('miss')">仅看未提交</button>
+      </span>
+    </div>
+    <div id="insp-selfcheck-stats" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px;"></div>
+    <div id="insp-selfcheck-regions" style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px;"></div>
+    <div class="table-wrap" style="max-height:300px;border:1px solid #e3eaf3;border-radius:6px;">
+      <table class="dt" id="tbl-insp-selfcheck">
+        <thead id="thead-insp-selfcheck"></thead>
+        <tbody id="tbody-insp-selfcheck"></tbody>
+      </table>
+    </div>
+  </div>
 
   <!-- ① 巡检单据明细（当日提交检查：全量单据，含合规单，不再只有扣分） -->
   <div id="insp-tickets-block" style="margin-top:16px;">
@@ -1107,6 +1127,8 @@ table.dt td.cb-audit-col{min-width:96px}
 <script src="inspection_data.js"></script>
 <!-- 巡检平台 · 日维度实时数据（烽火巡检平台抓取聚合，inspection/build_inspection_v2.py 生成） -->
 <script src="inspection_daily_data.js"></script>
+<!-- 自检提交进度（2026-12-14 新增，inspection/selfcheck_build.py 生成） -->
+<script src="selfcheck_data.js"></script>
 <script src="penalty_weekly.js?v=202612141049"></script>
 <script src="penalty_monthly.js"></script>
 <script src="morning_review_data.js"></script>
@@ -2629,6 +2651,7 @@ function renderInspectionSub() {
   inspRenderMiss(days);
   inspRenderAlerts(days);
   inspRenderTickets(days);
+  inspRenderSelfCheck();
   inspFixZeroRate(days);
 }
 // 兜底：INSP2 数据文件缺失时，退回旧的 BI 归档表
@@ -2665,6 +2688,136 @@ function inspFixZeroRate(days) {
     var td = tds[off + idx.fix_rate];
     if (td) { td.textContent = '-'; td.className = 'rn'; }
   });
+}
+
+// ── 自检提交进度（2026-12-14）────────────────────────────────────────────
+var SC_FILTER = 'all';
+function inspSelfCheckFilter(f) {
+  SC_FILTER = f;
+  var a = document.getElementById('sc-filter-all'), m = document.getElementById('sc-filter-miss');
+  if (a) a.classList.toggle('active', f === 'all');
+  if (m) m.classList.toggle('active', f === 'miss');
+  inspRenderSelfCheck();
+}
+function inspRenderSelfCheck() {
+  var blk = document.getElementById('insp-selfcheck-block'); if (!blk) return;
+  if (typeof SC_TODAY === 'undefined' || !SC_TODAY) { blk.style.display = 'none'; return; }
+  var T = SC_TODAY;
+  blk.style.display = '';
+  // 2026-12-14：与页面筛选栏联动（大区/区域/城市/站点）
+  var fReg = (typeof sfState !== 'undefined' && sfState['region-safety']) || [];
+  var fSub = (typeof sfState !== 'undefined' && sfState['subregion-safety']) || [];
+  var fCity = (typeof sfState !== 'undefined' && sfState['city-safety']) || [];
+  var fSite = (typeof sfState !== 'undefined' && sfState['site-safety']) || [];
+  // 额外城市（2026-12-14：群截图场景，如「太原/运城」群的自检区块同时纳入西安，与强@文案一致）
+  var fExtra = (typeof window !== 'undefined' && window.SC_EXTRA_CITIES) || [];
+  var hasF = !!(fReg.length || fSub.length || fCity.length || fSite.length || fExtra.length);
+  var fltParts = [];
+  if (fReg.length) fltParts.push('大区：' + fReg.join('、'));
+  if (fSub.length) fltParts.push('区域：' + fSub.join('、'));
+  if (fCity.length) fltParts.push('城市：' + fCity.join('、'));
+  if (fSite.length) fltParts.push('站点：' + fSite.join('、'));
+  var fltTxt = fltParts.join('；');
+  var allRows = (T.rows || []).slice();
+  var rows = hasF ? allRows.filter(function (r) {
+    if (fReg.length && fReg.indexOf(r.region) < 0) return false;
+    if (fSub.length && fSub.indexOf(r.subregion) < 0) return false;
+    if (fCity.length && fCity.indexOf(r.city) < 0 && fExtra.indexOf(r.city) < 0) return false;
+    if (fSite.length && fSite.indexOf(r.site) < 0) return false;
+    return true;
+  }) : allRows;
+  // 筛选后重算统计
+  var nTotal = rows.length, nDone = 0, nMiss = 0, nLate = 0, nEarly = 0;
+  rows.forEach(function (r) {
+    if (r.status === 'ok') nDone++;
+    else if (r.status === 'early') { nDone++; nEarly++; }
+    else if (r.status === 'late') nLate++;
+    else nMiss++;
+  });
+  var nRate = nTotal ? nDone * 100 / nTotal : null;
+
+  var sub = document.getElementById('insp-selfcheck-sub');
+  var subTxt = T.date + ' ' + (T.weekdayLabel || '');
+  if (T.total > 0) {
+    subTxt += hasF ? ' · 已筛选：' + fltTxt + '（' + nTotal + '/' + T.total + ' 站）'
+                   : ' · 应提交：' + (T.regions || []).join('、');
+    subTxt += ' · 当日 20:00 截止';
+  } else {
+    subTxt += ' · 今日无大区应提交' + (T.next ? '（下一提交日：' + T.next.date + ' ' + T.next.weekdayLabel + ' ' + (T.next.regions || []).join('、') + ' ' + T.next.total + '站）' : '');
+  }
+  if (sub) sub.textContent = subTxt;
+
+  var stats = document.getElementById('insp-selfcheck-stats');
+  var box = function (label, val, sub2, color) {
+    return '<div style="min-width:120px;flex:0 0 auto;background:#f7fafd;border:1px solid #e3eaf3;border-radius:6px;padding:8px 12px;">'
+      + '<div style="font-size:12px;color:#7d90a5;">' + label + '</div>'
+      + '<div style="font-size:20px;font-weight:700;color:' + (color || '#1f3a5f') + ';">' + val + '</div>'
+      + (sub2 ? '<div style="font-size:11px;color:#8aa2b8;">' + sub2 + '</div>' : '') + '</div>';
+  };
+  if (T.total > 0) {
+    if (nTotal === 0) {
+      stats.innerHTML = box('应提交', '0', '所选筛选范围今日无应提交站点', null)
+        + box('已提交', '0', '', '#7d90a5') + box('未提交', '0', '', '#7d90a5') + box('20点后提交', '0', '', '#7d90a5');
+    } else {
+      var rate = nRate == null ? '-' : nRate.toFixed(1) + '%';
+      stats.innerHTML = box('应提交', fr(nTotal), hasF ? '筛选范围内' : (T.regions || []).join(' / '), null)
+        + box('已提交', fr(nDone), '覆盖率 ' + rate, nRate >= 95 ? '#2e9e5b' : (nRate >= 80 ? '#d99b16' : '#e64545'))
+        + box('未提交', fr(nMiss), '截至 20:00 未交', nMiss > 0 ? '#e64545' : '#2e9e5b')
+        + box('20点后提交', fr(nLate), '不计达标', nLate > 0 ? '#e6892e' : '#2e9e5b')
+        + (nEarly ? box('提前签（7点前）', fr(nEarly), '仍计达标', '#d99b16') : '');
+    }
+  } else stats.innerHTML = '';
+
+  var regs = document.getElementById('insp-selfcheck-regions');
+  var byReg = [];
+  if (nTotal > 0) {
+    var bg = {}, order = [];
+    if (!hasF && T.byRegion) {
+      T.byRegion.forEach(function (b) { bg[b.region] = { region: b.region, total: 0, done: 0 }; order.push(b.region); });
+    }
+    rows.forEach(function (r) {
+      var k = r.group || r.region || '';
+      if (!bg[k]) { bg[k] = { region: k, total: 0, done: 0 }; order.push(k); }
+      bg[k].total++;
+      if (r.status === 'ok' || r.status === 'early') bg[k].done++;
+    });
+    order.forEach(function (k) { var b = bg[k]; if (b && b.total > 0) byReg.push(b); });
+  }
+  if (byReg.length) {
+    regs.innerHTML = byReg.map(function (b) {
+      var pct = b.total ? Math.round(b.done * 100 / b.total) : 0;
+      return '<div style="flex:1 1 220px;max-width:340px;border:1px solid #e3eaf3;border-radius:6px;padding:6px 10px;background:#fff;">'
+        + '<div style="display:flex;justify-content:space-between;font-size:12px;color:#33485c;"><span>' + escHtml(b.region) + '</span><span>' + b.done + '/' + b.total + '（' + pct + '%）</span></div>'
+        + '<div style="height:6px;background:#eef3f8;border-radius:3px;margin-top:4px;overflow:hidden;"><div style="height:6px;width:' + pct + '%;background:' + (pct >= 95 ? '#2e9e5b' : (pct >= 80 ? '#d99b16' : '#e64545')) + ';"></div></div>'
+        + '</div>';
+    }).join('');
+  } else regs.innerHTML = '';
+
+  var thead = document.getElementById('thead-insp-selfcheck'), tbody = document.getElementById('tbody-insp-selfcheck');
+  if (!thead || !tbody) return;
+  if (!T.total) { thead.innerHTML = ''; tbody.innerHTML = ''; return; }
+  thead.innerHTML = '<tr><th style="width:120px;">状态</th><th>城市</th><th>站点</th><th>区域</th><th>大区</th><th style="width:90px;">提交时间</th></tr>';
+  var rank = { miss: 0, late: 1, ok: 2, early: 2 };
+  var rk = function (st) { return (st in rank) ? rank[st] : 3; };
+  rows.sort(function (a, b) {
+    var d = rk(a.status) - rk(b.status);
+    return d || String(a.city).localeCompare(String(b.city)) || String(a.site).localeCompare(String(b.site));
+  });
+  if (SC_FILTER === 'miss') rows = rows.filter(function (r) { return r.status === 'miss' || r.status === 'late'; });
+  if (!rows.length) {
+    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:#8aa2b8;padding:16px;">'
+      + (nTotal === 0 ? '所选筛选范围内今日无应提交站点' : '所选范围内暂无未提交站点') + '</td></tr>';
+    return;
+  }
+  var badge = function (s) {
+    if (s === 'ok') return '<span style="color:#2e9e5b;">已提交</span>';
+    if (s === 'early') return '<span style="color:#d99b16;">已提交（早签）</span>';
+    if (s === 'late') return '<span style="color:#e6892e;font-weight:700;">20点后提交</span>';
+    return '<span style="color:#e64545;font-weight:700;">未提交</span>';
+  };
+  tbody.innerHTML = rows.map(function (r) {
+    return '<tr><td>' + badge(r.status) + '</td><td>' + escHtml(r.city) + '</td><td>' + escHtml(r.site) + '</td><td>' + escHtml(r.subregion) + '</td><td>' + escHtml(r.region) + '</td><td>' + escHtml(r.time || '-') + '</td></tr>';
+  }).join('');
 }
 
 // ── KPI 卡片 ────────────────────────────────────────────────────────────
@@ -7017,6 +7170,12 @@ function openCheckRulesModal() {
 function closeCheckRulesModal() {
   document.getElementById('checkRulesModal').classList.remove('show');
 }
+function openSelfCheckRulesModal() {
+  document.getElementById('selfCheckRulesModal').classList.add('show');
+}
+function closeSelfCheckRulesModal() {
+  document.getElementById('selfCheckRulesModal').classList.remove('show');
+}
 </script>
 
 <!-- ─── 早会审核规则弹窗 ─── -->
@@ -7504,86 +7663,138 @@ function closeCheckRulesModal() {
 </div>
 </div>
 </div>
-<!-- ─── 站点检查管理规则弹窗（合作商标准化检查管理办法-2025年1月） ─── -->
+<!-- ─── 站点检查管理规则弹窗（对齐《合作商标准化检查管理办法》V66-20250395，2026年10月下发） ─── -->
 <div class="modal-overlay" id="checkRulesModal" onclick="if(event.target===this)closeCheckRulesModal()">
 <div class="modal-content">
 <div class="modal-header">
-<span class="modal-title">合作商站点检查管理规则（2025年1月）</span>
+<span class="modal-title">合作商站点检查管理规则（2026年10月版）</span>
 <button class="modal-close" onclick="closeCheckRulesModal()">&times;</button>
 </div>
 <div class="modal-body" style="max-height:70vh;overflow-y:auto;">
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">一、线下站点检核处罚（整改期4天，整改不达标承担双倍违约金）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">一、线下站点检核（整改期 4 天，整改不达标双倍）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>健康证：</b>证件不符 <span class="highlight">N元/人/次</span>（人数≤4时 N=300；4＜人数≤9时 N=400；人数＞9时 N=500）；<b>证件虚假</b>：人数=1时 <span class="highlight">500元/人/次</span>，人数≥2时 <span class="highlight">1000元/人/次</span>。</li>
-<li><b>200元/项/次：</b>标准站建设、视频监控、流媒体、站点环境、门头/灯箱、看板海报、充电区信息标识、宿舍信息标识、形象装备、内容交流。</li>
-<li><b>300元/项/次：</b>站点用电、安全通道、充电区选址、充电区悬挂式灭火器、宿舍毒面具。</li>
-<li><b>500元/项/次：</b>手提式灭火器、站点烟感。</li>
+<li><b>健康证：</b>证件不符按人数分档 <span class="highlight">≤4人不超300元、5–9人400元、＞9人500元/人次</span>；<b>证件虚假</b>按《合作商用工管理规范》约定承担。</li>
+<li><b>200元/项/次：</b>标准站建设、视频监控、流媒体、功能区配置、门头/灯箱、看板海报、站内宿舍、形象装备与内容交流（合并一条）、站外宿舍选址、站外宿舍环境。</li>
+<li><b>300元/项/次：</b>站点用电、安全通道、充电区选址。</li>
+<li><b>500元/项/次：</b>手提式灭火器、站点烟感、充电区维保、站外宿舍安全通道、站外宿舍灭火器、站外宿舍烟感。</li>
 <li><b>1000元/项/次：</b>大功率电器、高危火源。</li>
-<li><b>2000元/项/次：</b>易燃易爆物品、电瓶/充电（非充电区存放电池/私拉线路充电）。</li>
-<li><b>安全台账：</b>300元/项/次；虚假行为 <span class="highlight">2000元/项/次</span>。</li>
+<li><b>2000元/项/次：</b>易燃易爆、电瓶/充电（站内及站外宿舍）。</li>
+<li><b>安全台账（仅广东省加盟站点）：</b>300元/项/次；<b>代签/未本人签署视为虚假，2000元/次</b>。</li>
 <li><b>管制刀具：</b>按《合作商安全管理规范》单独问责。</li>
+<li><b>累计规则：</b>站点当月被检核 2 次及以上，按<b>累计求和</b>计算违约金。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">二、线上视频检核处罚（整改期2天）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">二、线上视频检核（整改期 2 天）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>200元/项/次：</b>账号绑定、视频在线、覆盖范围（可视区域达80%）、站点经营。</li>
-<li><b>故意调整/遮挡监控行为：</b><span class="highlight">1000元/次</span>；<b>站点消防：</b><span class="highlight">1000元/项/次</span>；<b>电池充电：</b><span class="highlight">2000元/人/次</span>。</li>
-<li>视频不在线需第一时间排查恢复；因停电断网致不在线，可走异常报备予顶预备。</li>
+<li><b>200元/项/次：</b>账号绑定、视频在线（含回放）、覆盖范围（可视区域≥80%）、站点经营。</li>
+<li><b>故意调整/遮挡监控：</b><span class="highlight">1000元/次</span>；<b>站点消防：</b><span class="highlight">1000元/项/次</span>；<b>电池充电：</b><span class="highlight">2000元/人/次</span>。</li>
+<li><b>自检整改不合格检核：</b><span class="highlight">100元/项/次</span>（整改项线上质检，1 项错误即 1 次不合规）。</li>
+<li><b>虚假行为（虚假提交/整改/报备/建站/宿舍）：</b><span class="highlight">2000元/站/次</span>。</li>
+<li><b>延期建站：</b>未按期完成标准化建设并审核通过，<span class="highlight">5000元/月/站</span>。</li>
+<li><b>废弃站点物料未拆除：</b><span class="highlight">5000元/站/次</span>（门头、看板、海报、信息牌、自检表等美团标识物料未取下销毁）。</li>
+<li>视频因停电断网不在线，可走异常报备-子项报备。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">三、自检机制违约说明</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">三、自检机制违约</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>基础检核（日常提交）：</b>未按要求有效提交即1日提交不合规，<span class="highlight">300元/天</span>。</li>
-<li><b>质量检核/自检整改不合格：</b>按驳回项数量计罚，存在1项错误即1项次不合规，<span class="highlight">100元/项/次</span>；若<span class="highlight">整改审核结果为整改不通过/整改驳回</span>，双倍处罚，即 <span class="highlight">200元/项/次</span>。（⚠️ 例外：质检原因=<b>健康证回执单过期/证件不符</b> 的驳回，自检与督导均按第一条「健康证」标准 <span class="highlight">N元/人次</span> 按人数分档计罚）</li>
-<li><b>虚假行为（虚假检核/整改/报备/建站）：</b><span class="highlight">2000元/站/次</span>。</li>
-<li><b>延期建站：</b>未按规定时间完成标准化建设并提交审核，<span class="highlight">5000元/月/站</span>。</li>
+<li><b>日常提交（站点）未有效提交：</b><span class="highlight">500元/次</span>（每周应提交 1 次）。</li>
+<li><b>日常提交（站外宿舍）未有效提交：</b><span class="highlight">1500元/次</span>。</li>
+<li><b>提交内容检核：</b>1 项错误即 1 次不合规，<span class="highlight">100元/项/次</span>；自行扣分不算内容错误，主要指自检结果未做审核得分（含站长、安全主管提交）。</li>
+<li><b>异常报备：</b>星火-履约检查-异常报备；报备期间可不自检，<b>一旦自检则报备期至结束日自动无效</b>（不算虚假报备）；报备驳回须正常自检。</li>
+<li>详细提交时点（大区提交日、20:00 截止、新站/退站任务）见「自检提交规则」弹窗。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">四、物防设备管理违规（烟感/监控绑定，违约金累计计算）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">四、物防设备管理违规（烟感/监控绑定，违约金累计）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
 <li><b>烟感绑定不规范：</b><span class="highlight">500元/次</span> × 当月出现次数。</li>
 <li><b>烟感紧急联系人异常：</b><span class="highlight">500元/次</span> × 异常站点出现次数。</li>
 <li><b>视频监控绑定不规范：</b><span class="highlight">500元/次</span> × 当月出现次数。</li>
-<li><b>虚假隐瞒/虚假谎报/隐瞒真实灾情：</b><span class="highlight">2000元/次</span>；情节严重的美团有权终止合作并扣除该站点全部保证金。</li>
+<li><b>虚假隐瞒/谎报/隐瞒真实灾情：</b><span class="highlight">2000元/次</span>；情节严重可终止合作并扣除全部保证金。</li>
 </ul>
 <div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">五、站点线上早会管控</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>日常早会审核不通过：</b>出勤率或仪容仪表鞋子被驳回 <span class="highlight">100元/次/项</span>；其余小项 <span class="highlight">50元/次/项</span>（加盟站点：同一天累计出勤率低于35%；驻点站点：出勤率低于50%）。</li>
-<li><b>报备早会未通过：</b><span class="highlight">500元/站/天</span>。</li>
+<li><b>日常早会审核不通过：</b>出勤率、仪容仪表鞋子驳回 <span class="highlight">100元/次/项</span>；其余小项 <span class="highlight">50元/次/项</span>（加盟站点同日累计出勤率低于 35%、驻点站点低于 50% 时适用）。</li>
+<li><b>报备早会审核不通过：</b><span class="highlight">500元/站/天</span>。</li>
 <li><b>未召开早会：</b><span class="highlight">1000元/站/天</span>。</li>
-<li><b>虚假早会（举证造假/虚假视频/多站报同一早会等）：</b>当月同一城市商第1次 <span class="highlight">1500元/站/天</span>；超3次 <span class="highlight">2000元/站/天</span>；超5次 <span class="highlight">2500元/站/天</span>；超10次 <span class="highlight">3000元/站/天</span>，并回溯前3个月数据追加管控。</li>
+<li><b>虚假早会</b>（举证造假/虚假视频/对屏拍摄/多站共用同一早会/一人多站参会等）：当月同一城市商第 1 次 <span class="highlight">1500元/站/天</span>；<span class="highlight">≥2 次 2000元/站/天</span>；≥5 次 2500元/站/天；≥10 次 3000元/站/天，并回溯前 3 个月追加管控。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">六、骑手餐箱消毒管控（按消毒标准化率5档承担）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">六、骑手餐箱消毒管控（按标准化率 5 档）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li>场景1 标准化率≥80%：不承担违约责任。</li>
-<li>场景2 [70%,80%)：<span class="highlight">1000元/站/月</span>。</li>
-<li>场景3 [60%,70%)：<span class="highlight">1500元/站/月</span>。</li>
-<li>场景4 [50%,60%)：<span class="highlight">2000元/站/月</span>。</li>
-<li>场景5 ＜50%：<span class="highlight">2500元/站/月</span>。</li>
-<li><b>虚假消毒：</b>累计1起在该站标准化率基础上降一档；超5起（含）降三档。<b>无消毒记录骑手：</b>1名降一档；超5名（含）降三档。降至最低档仍无法满足，直接按场景5的2倍承担；各项违约责任互不影响、累计计算。</li>
+<li>场景1 ≥80%：不承担违约责任。</li>
+<li>场景2 [70%,80%)：<span class="highlight">1000元/站/月</span>；场景3 [60%,70%)：1500元/站/月；场景4 [50%,60%)：2000元/站/月；场景5 ＜50%：<span class="highlight">2500元/站/月</span>。</li>
+<li><b>虚假消毒：</b>按次 <span class="highlight">1000元/次</span>，同时在率档基础上降档。</li>
+<li><b>降档规则：</b>考核周期内累计 1 起虚假（安全）事件 <span class="highlight">降一档</span>；超 1 起少于 5 起 <span class="highlight">降两档</span>；≥5 起 <span class="highlight">降三档</span>；质检到虚假的在此基础上翻倍。</li>
+<li><b>无消毒记录骑手：</b>累计 1 名降一档；超 1 名少于 5 名降两档；≥5 名降三档。</li>
+<li>降档至最低档仍无法满足的，直接按场景 5 的 <span class="highlight">2 倍</span>承担；各项违约责任互不影响、累计计算。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">七、骑手装备检核（详见「骑手装备处罚规则」）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">七、骑手装备检核</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li>非SKA：头盔200元、服装100元（其他平台150元）、餐箱100元（其他平台150元）、内存非配送商品100元/人/次。</li>
-<li>SKA品牌：头盔200元、服装200元（其他平台300元）、餐箱200元（其他平台300元）。</li>
-<li><b>虚假举证申诉：</b>当月同一站点1次 <span class="highlight">1500元/项/次</span>；超2次（含）<span class="highlight">2000元/项/次</span>。</li>
-<li><b>区域商服装标准化率＜90%不达标：</b>当月按实际违约金额核算；近3个月出现2次不达标按2倍核算；3次按3倍核算（单个区域商检核样本不足10人次则计为达标）。</li>
+<li><b>非SKA：</b>头盔 200元、服装 100元（其他平台 150元）、餐箱 100元（其他平台 150元）、餐箱存放非配送商品 100元/人/次。</li>
+<li><b>SKA品牌：</b>头盔 200元、服装 200元（其他平台 300元）、餐箱 200元（其他平台 300元）、非配送商品 100元/人/次。</li>
+<li><b>指定城市餐箱：</b>未按要求使用指定餐箱/冷餐箱未用冰板，<span class="highlight">100元/人次</span>。</li>
+<li><b>虚假举证申诉：</b>当月同一站点 1 次 <span class="highlight">1500元/项/次</span>；≥2 次 <span class="highlight">2000元/项/次</span>。</li>
+<li><b>区域商服装标准化率＜90% 不达标：</b>当月按实际金额核算；近 3 个月 2 次不达标按 2 倍、3 次按 3 倍（单个区域商样本不足 10 人次计为达标）。</li>
 </ul>
 <div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">八、重大安全隐患与消极协同</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>重大安全隐患：</b><span class="highlight">5000元/次</span>（含易燃易爆、管制刀具、非充电区充电或超3块电池、大功率电器、灭火器烟感50%功能性问题、电池摆放混乱、三合一站点未安全隔离、雨天露天充电等）。</li>
-<li><b>拒绝配合检查（阻拦/规避/不让检查）：</b><span class="highlight">5000元/次</span>。</li>
-<li><b>辱骂殴打、恐吓威胁、阻碍检查人员离开：</b><span class="highlight">10000元/次</span>。</li>
-<li><b>抢夺手机、暴力抗检、聚众围堵、媒体曝光等：</b><span class="highlight">20000元/次</span>；情节严重终止合作并扣除全部保证金。</li>
-<li>同月多次触发按单项总额累计翻倍核算（例：第1次5000元、第2次5000×2、第3次(5000+5000×2)×2=45000元）。</li>
+<li><b>重大安全隐患：</b><span class="highlight">5000元/次</span>，与线下/线上检核并行（易燃易爆、管制刀具、非充电区充电或超 3 块电池、大功率电器、灭火器烟感 50% 以上功能性问题、电池摆放混乱、三合一站点未隔离、雨天露天充电等 8 类判定）。</li>
+<li><b>拒绝配合检查 Ⅰ（阻拦/规避）：</b><span class="highlight">5000元/次</span>；<b>Ⅱ（辱骂/恐吓/阻碍离开）：</b>10000元/次；<b>Ⅲ（抢夺手机/暴力抗检/聚众围堵/媒体曝光）：</b>20000元/次，情节严重可终止合作并扣除保证金。</li>
+<li><b>站外宿舍火灾：</b>按《合作商安全管理规范》约定承担。</li>
+<li>同月多次触发按<b>单项总额累计翻倍</b>核算（例：5000 → 10000 → 45000）。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">九、标准化管控升级（尾部站提升）</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">九、站点诚信经营守则（禁止行贿）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li><b>站点标准化率＜90%进尾部：</b>当月首次进入通知警告；第2次进入在当月核算基础上再加收 <span class="highlight">2000元</span>；第3次加收 <span class="highlight">5000元</span>。</li>
-<li><b>早会标准化率＜90%（含加盟+驻点）：</b>当月进入尾部通知警告；近三个月命中尾部2次加收 <span class="highlight">2000元</span>；3次加收 <span class="highlight">5000元</span>。</li>
+<li>涉及金额 (0,1000]元：<span class="highlight">10000元/次</span>；(1000,2000]元：20000元/次；(2000,5000]元：50000元/次；(5000,+∞)元：80000元/次。</li>
 </ul>
-<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">十、站点诚信经营守则（禁止对检查人员行贿）</div>
+<div style="margin-top:8px;padding-top:8px;border-top:1px dashed #e0e0e0;"><b>说明：</b>内容对齐《合作商标准化检查管理办法》（MTPS-ZS-LY-V66-20250395，2026年10月下发，作为 11月续期考核依据）；新站保护期 7 天（首单日期起，保护期内检核数据剔除，不含装备数据）。另有月度「标准化率尾部加收」要求（站点＜90% 尾部：首次警告、第 2 次加收 2000 元、第 3 次 5000 元），不属本办法条款，按最新月度管控通知执行。</div>
+</div>
+</div>
+</div>
+<!-- ─── 自检提交规则弹窗（来源：合作商标准化检查管理办法 · 1.3 自检机制违约说明 + 特别说明（自检任务与建站报备）） ─── -->
+<div class="modal-overlay" id="selfCheckRulesModal" onclick="if(event.target===this)closeSelfCheckRulesModal()">
+<div class="modal-content">
+<div class="modal-header">
+<span class="modal-title">自检提交规则（合作商标准化检查）</span>
+<button class="modal-close" onclick="closeSelfCheckRulesModal()">&times;</button>
+</div>
+<div class="modal-body" style="max-height:70vh;overflow-y:auto;">
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">一、站点自检任务（站长）</div>
 <ul style="margin:0 0 8px;padding-left:20px;">
-<li>涉及金额 (0,1000]元：<span class="highlight">10000元/次</span>；(1000,2000]元：<span class="highlight">20000元/次</span>；(2000,5000]元：<span class="highlight">50000元/次</span>；(5000,+∞)元：<span class="highlight">80000元/次</span>。</li>
+<li><b>频次：</b>每周提交 <span class="highlight">1 次</span>；<b>华北每周一、华东每周二、华南每周三、中南每周四</b>提交。</li>
+<li><b>当月新建站（首单日期当月）：</b>按<span class="highlight">每日</span>任务提交，次月按大区任务自查。</li>
+<li><b>合并站点的副站</b>（合并绑定关系以标准站系统-标准站信息为依据）：自检只需提交 <span class="highlight">1—2 项</span>。</li>
+<li><b>提交时间：</b>均在<span class="highlight">当日 20:00 之前</span>完成；签到时间不得早于当日 7:00，最后提交不得晚于 20:00，<span class="highlight">20:00 之后的数据不予以记录</span>。</li>
 </ul>
-<div style="margin-top:8px;padding-top:8px;border-top:1px dashed #e0e0e0;"><b>说明：</b>内容来自《合作商标准化检查管理办法-2025年1月》（2025年1月1日生效）；新开站点保护期7天（首单日期起，保护期内检核数据剔除，不含装备数据）；站点被检核2次及以上按累计求和方式计算违约金；具体执行以最新合作商管理办法为准。</div>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">二、其他自检任务</div>
+<ul style="margin:0 0 8px;padding-left:20px;">
+<li><b>站外宿舍：</b>合作商管理人员需在<span class="highlight">每月最后一个自然日前</span>对本商全部站外宿舍线下检查并提交巡检平台。合并办公站点由标准站<span class="highlight">主站提交主副站全部站外宿舍</span>；主副站共用宿舍由主站提交即可，宿舍分开则分别提交；<b>主副站宿舍违约责任全部由主站承担</b>。</li>
+<li><b>安全主管：</b>每个站点巡检次数 <span class="highlight">≥1 次/月</span>；城市经理按需巡检，无固定提交任务。</li>
+</ul>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">三、当月新建站 / 退出站检查要求</div>
+<ul style="margin:0 0 8px;padding-left:20px;">
+<li><b>新建站（站长）：</b>按「每日」检查任务提交；新站有 <span class="highlight">7 天保护期</span>，保护期内被质检驳回的予以剔除。</li>
+<li><b>新建站（安全主管）：</b>当月 <span class="highlight">15 日（不含）之前</span>首单需完成 1 次检核；15 日（含）之后加入的站点无当日检任务。</li>
+<li><b>退出站（站长）：</b>按当月检查任务类型提交星火检查表，以系统<span class="highlight">最后一天有单日期</span>结束。</li>
+<li><b>退出站（安全主管）：</b>当月 15 日（不含）之前退出剔除违约责任；15 日（含）之后退出的按当月检查要求完成。</li>
+</ul>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">四、违约与处罚</div>
+<ul style="margin:0 0 8px;padding-left:20px;">
+<li><b>日常提交（站点）未有效提交：</b><span class="highlight">500 元/次</span>（基础检核：未按执行要求有效提交即 1 次提交不合规）。</li>
+<li><b>日常提交（站外宿舍）未有效提交：</b><span class="highlight">1500 元/次</span>。</li>
+<li><b>提交内容检核（质量检核）：</b>审核人员对提交内容质检，存在 1 项错误即 1 次不合规，<span class="highlight">100 元/项/次</span>；自行扣分不属于提交内容错误，此处主要指自检提交结果<b>未做审核得分</b>的情况（含站长、安全主管提交）。</li>
+<li><b>自查路径：</b>烽火台-数据中心-质控分析-标准化管理-子项检核明细，查看「检核结果」与「最终检核结果」不一致的子项计数。</li>
+</ul>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">五、异常报备（无法自检时）</div>
+<ul style="margin:0 0 8px;padding-left:20px;">
+<li><b>报备入口：</b>美团星火-履约检查-<b>异常报备</b>，及时报备。</li>
+<li>报备期间可不进行自检；<span class="highlight">一旦自检，视为自检日期到报备结束日期间的报备自动无效</span>（不算虚假报备）。</li>
+<li>报备审批<span class="highlight">驳回视为无效报备</span>，需正常自检。</li>
+</ul>
+<div style="font-weight:700;color:#0B4F8A;margin:6px 0 4px;">六、延迟建站报备</div>
+<ul style="margin:0 0 8px;padding-left:20px;">
+<li><b>报备时限：</b>需在建站时间（首单日期 +7 天）内报备，逾期不予受理；审批流程至<b>督导大区负责人</b>。</li>
+<li><b>邮件主题：</b>【延迟建站报备申请】【城市】【区域】；主送督导大区负责人及 zhangzhonghao03@meituan.com，抄送 odg.ddyy@meituan.com。</li>
+<li><b>正文要素：</b>区域 / 站点ID / 站点名称 / 标准站点建设承诺完成时间 / 无法按时建站原因 / 附件（如蒸汽邮件截图）。</li>
+<li>国庆、春节等 <span class="highlight">&gt;3 天法定节假日</span>建站时效自动顺延，无需单独报备。</li>
+</ul>
+<div style="margin-top:8px;padding-top:8px;border-top:1px dashed #e0e0e0;"><b>说明：</b>内容摘自《合作商标准化检查管理办法》（MTPS-ZS-LY-V66-20250395，2026年10月下发，作为 11月续期考核依据）1.3 自检机制违约说明及「特别说明（自检任务与建站报备）」；具体执行以最新合作商管理办法为准。</div>
 </div>
 </div>
 </div>
