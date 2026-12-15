@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-16 06:28:36",
+  "updated_at": "2026-12-16 06:29:49",
   "action_summary": {
     "total": 22,
     "ok": 19,
@@ -1751,7 +1751,7 @@ window.DATA_CENTER = {
             "latest": "_crawl_service.log",
             "mtime": "2026-12-09 06:02:04",
             "max_age_hours": 26,
-            "age_hours": 168.4,
+            "age_hours": 168.5,
             "ok": false,
             "note": "",
             "fail_hits": [],
@@ -1867,7 +1867,7 @@ window.DATA_CENTER = {
             "latest": "insurance_data.js",
             "mtime": "2026-12-15 07:14:47",
             "max_age_hours": 72,
-            "age_hours": 23.2,
+            "age_hours": 23.3,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2005,7 +2005,7 @@ window.DATA_CENTER = {
             "latest": "update_stations.log",
             "mtime": "2026-12-15 07:14:32",
             "max_age_hours": 26,
-            "age_hours": 23.2,
+            "age_hours": 23.3,
             "ok": true,
             "note": "",
             "fail_hits": [],
