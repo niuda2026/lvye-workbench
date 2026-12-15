@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-16 06:27:28",
+  "updated_at": "2026-12-16 06:28:36",
   "action_summary": {
     "total": 22,
     "ok": 19,
@@ -2041,7 +2041,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-16 06:08:40",
+        "data_mtime": "2026-12-16 06:27:42",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2052,9 +2052,9 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-16 06:08:40",
+            "mtime": "2026-12-16 06:27:42",
             "max_age_hours": 26,
-            "age_hours": 0.3,
+            "age_hours": 0.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
