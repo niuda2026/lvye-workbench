@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-16 06:37:47",
+  "updated_at": "2026-12-16 06:39:06",
   "action_summary": {
     "total": 22,
     "ok": 19,
@@ -1652,7 +1652,7 @@ window.DATA_CENTER = {
           "护航服装\\data.js",
           "护航服装\\data_excluded.js"
         ],
-        "data_mtime": "2026-12-16 06:34:48",
+        "data_mtime": "2026-12-16 06:39:02",
         "all_synced": false,
         "synced_count": 0,
         "missing_count": 2,
@@ -1676,7 +1676,7 @@ window.DATA_CENTER = {
             "label": "服装标准化数据更新",
             "path": "护航服装\\update_log.txt",
             "latest": "update_log.txt",
-            "mtime": "2026-12-16 06:37:41",
+            "mtime": "2026-12-16 06:39:04",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
@@ -2120,7 +2120,7 @@ window.DATA_CENTER = {
             "latest": "monthly_summary.js",
             "mtime": "2026-12-16 06:34:54",
             "max_age_hours": 72,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "月度归档，可适当放宽",
             "fail_hits": [],
