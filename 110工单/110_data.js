@@ -1,40 +1,40 @@
 const EMBEDDED_DATA = {
-  "lastUpdated": "2026-12-16 16:05:33",
+  "lastUpdated": "2026-12-17 06:12:31",
   "sourceUrl": "https://fxgl365.com/110/w/desktop/process/list?activeTab=CURRENT",
   "module": "事件处理",
   "kpi": {
-    "total": 1566,
+    "total": 1572,
     "pending": 6,
-    "processing": 596,
-    "done": 964,
-    "todayNew": 14,
+    "processing": 603,
+    "done": 963,
+    "todayNew": 0,
     "cityCount": 31,
     "regionCount": 4,
     "stationCount": 159,
-    "unfinished": 602,
-    "overdue": 583,
-    "overdueMonth": 111,
-    "overdueYear": 510,
+    "unfinished": 609,
+    "overdue": 590,
+    "overdueMonth": 118,
+    "overdueYear": 517,
     "overdueHistory": 73,
     "urgent": 0,
-    "soon": 0,
+    "soon": 1,
     "noDue": 0,
-    "monthNew": 218,
-    "yearNew": 1093,
+    "monthNew": 224,
+    "yearNew": 1099,
     "history": 473,
-    "avgHandleHours": 561.0,
-    "slaOverdueRate": 96.8,
-    "slaOverdueRateMonth": 94.9,
-    "slaOverdueRateYear": 96.4
+    "avgHandleHours": 561.6,
+    "slaOverdueRate": 96.9,
+    "slaOverdueRateMonth": 95.2,
+    "slaOverdueRateYear": 96.5
   },
   "statusDist": [
     {
       "name": "处理完成",
-      "value": 964
+      "value": 963
     },
     {
       "name": "处理中",
-      "value": 596
+      "value": 603
     },
     {
       "name": "待处理",
@@ -61,8 +61,8 @@ const EMBEDDED_DATA = {
     {
       "name": "秦皇岛市",
       "full": "秦皇岛市",
-      "count": 74,
-      "pending": 0,
+      "count": 75,
+      "pending": 1,
       "processing": 38,
       "done": 36
     },
@@ -78,9 +78,17 @@ const EMBEDDED_DATA = {
       "name": "青岛市",
       "full": "青岛市",
       "count": 62,
-      "pending": 1,
-      "processing": 0,
+      "pending": 0,
+      "processing": 1,
       "done": 61
+    },
+    {
+      "name": "上海市",
+      "full": "上海市",
+      "count": 45,
+      "pending": 0,
+      "processing": 19,
+      "done": 26
     },
     {
       "name": "锦州市",
@@ -91,19 +99,11 @@ const EMBEDDED_DATA = {
       "done": 26
     },
     {
-      "name": "上海市",
-      "full": "上海市",
-      "count": 44,
-      "pending": 0,
-      "processing": 18,
-      "done": 26
-    },
-    {
       "name": "张家口市",
       "full": "张家口市",
-      "count": 40,
+      "count": 41,
       "pending": 0,
-      "processing": 11,
+      "processing": 12,
       "done": 29
     },
     {
@@ -133,9 +133,9 @@ const EMBEDDED_DATA = {
     {
       "name": "阜新市",
       "full": "阜新市",
-      "count": 22,
+      "count": 24,
       "pending": 0,
-      "processing": 16,
+      "processing": 18,
       "done": 6
     },
     {
@@ -173,9 +173,9 @@ const EMBEDDED_DATA = {
     {
       "name": "阜阳市",
       "full": "阜阳市",
-      "count": 16,
+      "count": 17,
       "pending": 0,
-      "processing": 12,
+      "processing": 13,
       "done": 4
     },
     {
@@ -191,8 +191,8 @@ const EMBEDDED_DATA = {
       "full": "蚌埠市",
       "count": 13,
       "pending": 0,
-      "processing": 7,
-      "done": 6
+      "processing": 8,
+      "done": 5
     },
     {
       "name": "信阳市",
@@ -294,7 +294,7 @@ const EMBEDDED_DATA = {
   "typeDist": [
     {
       "name": "交通事故",
-      "value": 1214
+      "value": 1219
     },
     {
       "name": "意外事件",
@@ -330,7 +330,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "维稳事件",
-      "value": 2
+      "value": 3
     }
   ],
   "regionDist": [
@@ -470,10 +470,82 @@ const EMBEDDED_DATA = {
     },
     {
       "date": "2026-12-16",
-      "count": 14
+      "count": 20
     }
   ],
   "latest": [
+    {
+      "eventNo": "2026121636302",
+      "city": "秦皇岛市",
+      "type": "维稳事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "reportTime": "2026-12-16 20:28:05",
+      "source": "太平洋保险升级",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
+    {
+      "eventNo": "2026121636203",
+      "city": "张家口市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-16 19:48:46",
+      "source": "太平洋保险升级",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
+    {
+      "eventNo": "2026121635988",
+      "city": "阜新市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-16 18:21:49",
+      "source": "系统自动上报",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
+    {
+      "eventNo": "2026121635618",
+      "city": "阜阳市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-16 18:20:19",
+      "source": "风险线索升级",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
+    {
+      "eventNo": "2026121635511",
+      "city": "阜新市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-16 16:28:08",
+      "source": "系统自动上报",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
+    {
+      "eventNo": "2026121635469",
+      "city": "上海市",
+      "type": "交通事故",
+      "level": "黄色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-16 16:18:37",
+      "source": "太平洋保险升级",
+      "region": "未抓取",
+      "station": "未抓取"
+    },
     {
       "eventNo": "2026121635368",
       "city": "秦皇岛市",
@@ -491,8 +563,8 @@ const EMBEDDED_DATA = {
       "city": "青岛市",
       "type": "交通事故",
       "level": "蓝色",
-      "status": "待处理",
-      "statusRaw": 2,
+      "status": "处理中",
+      "statusRaw": 3,
       "reportTime": "2026-12-16 15:30:27",
       "source": "太平洋保险升级",
       "region": "中南大区--加盟",
@@ -641,78 +713,6 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "region": "华北大区--加盟",
       "station": "兴必达【信阳】平桥站"
-    },
-    {
-      "eventNo": "2026121533285",
-      "city": "张家口市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
-      "reportTime": "2026-12-15 21:13:11",
-      "source": "风险线索升级",
-      "region": "华北大区--加盟",
-      "station": "兴必达【张家口】武城站"
-    },
-    {
-      "eventNo": "2026121532826",
-      "city": "西安市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-12-15 18:08:34",
-      "source": "太平洋保险升级",
-      "region": "华北大区--加盟",
-      "station": "兴必达【西安】庆安站"
-    },
-    {
-      "eventNo": "2026121532182",
-      "city": "黄山市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-12-15 15:32:58",
-      "source": "太平洋保险升级",
-      "region": "中南大区--加盟",
-      "station": "兴必达【黄山】老街站"
-    },
-    {
-      "eventNo": "2026121530834",
-      "city": "马鞍山市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-12-15 09:43:07",
-      "source": "太平洋保险升级",
-      "region": "中南大区--加盟",
-      "station": "兴必达【马鞍山】鸿泰站"
-    },
-    {
-      "eventNo": "2026121430206",
-      "city": "阜阳市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-12-14 22:00:39",
-      "source": "太平洋保险升级",
-      "region": "未抓取",
-      "station": "兴必达【阜阳】人民路站"
-    },
-    {
-      "eventNo": "2026121429685",
-      "city": "蚌埠市",
-      "type": "意外事件",
-      "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
-      "reportTime": "2026-12-14 18:40:18",
-      "source": "太平洋保险升级",
-      "region": "中南大区--加盟",
-      "station": "兴必达【蚌埠】明珠站"
     }
   ],
   "records": [
@@ -731,7 +731,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 01:17:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10507676,
+      "remainSec": -10558494,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -895,7 +895,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 01:23:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10507328,
+      "remainSec": -10558146,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -1054,7 +1054,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-05 10:40:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -969913,
+      "remainSec": -1020731,
       "slaState": "已超时",
       "handleHours": 6098.2,
       "province": "山西省",
@@ -1230,7 +1230,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:02:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -349354,
+      "remainSec": -400172,
       "slaState": "已超时",
       "handleHours": 4512.4,
       "province": "山西省",
@@ -1407,7 +1407,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:04:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -349281,
+      "remainSec": -400099,
       "slaState": "已超时",
       "handleHours": 5777.4,
       "province": "山西省",
@@ -1586,7 +1586,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:21:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -348252,
+      "remainSec": -399070,
       "slaState": "已超时",
       "handleHours": 5804.0,
       "province": "山西省",
@@ -1766,7 +1766,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:21:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -348230,
+      "remainSec": -399048,
       "slaState": "已超时",
       "handleHours": 3484.2,
       "province": "山西省",
@@ -1944,7 +1944,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:22:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -348205,
+      "remainSec": -399023,
       "slaState": "已超时",
       "handleHours": 2452.4,
       "province": "山西省",
@@ -2090,156 +2090,6 @@ const EMBEDDED_DATA = {
       }
     },
     {
-      "id": "2026121635255",
-      "title": "交通事故-交通事故致财损",
-      "business": "履约业务-专送",
-      "source": "太平洋保险升级",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "待处理",
-      "statusRaw": 2,
-      "occurTime": "2026-12-16 14:07:44",
-      "reportTime": "2026-12-16 15:30:27",
-      "updateTime": "2026-12-16 15:30:28",
-      "dueTime": "2026-12-17 03:30:27",
-      "dueSrc": "平台截止时间",
-      "slaTargetH": 12,
-      "remainSec": 41094,
-      "slaState": "正常",
-      "handleHours": 0.0,
-      "province": "山东省",
-      "city": "青岛市",
-      "district": "城阳区",
-      "address": "山东省-青岛市-城阳区",
-      "summary": "商家表示第一个骑手出事故了，客户收到的东西坏了，要求平台联系客户处理",
-      "reporter": "李顺宇",
-      "handler": "卢生有，牛艳朝",
-      "handlers": [
-        "卢生有",
-        "牛艳朝"
-      ],
-      "region": "中南大区--加盟",
-      "area": "加盟山东区域",
-      "station": "兴必达【青岛】城阳国学公园站",
-      "stationId": "",
-      "orgPath": "",
-      "franchisee": "",
-      "riderName": "刘文健",
-      "riderPhone": "150****0056",
-      "riderStation": "兴必达【青岛】城阳国学公园站",
-      "detail": {
-        "eventNo": "2026121635255",
-        "title": "交通事故-交通事故致财损",
-        "source": "太平洋保险升级",
-        "type": "交通事故",
-        "level": "蓝色",
-        "statusRaw": 2,
-        "status": "待处理",
-        "occurTime": "2026-12-16 14:07:44",
-        "reportTime": "2026-12-16 15:30:27",
-        "updateTime": "2026-12-16 15:30:28",
-        "endTime": "",
-        "province": "山东省",
-        "city": "青岛市",
-        "district": "城阳区",
-        "address": "山东省-青岛市-城阳区",
-        "course": "商家表示第一个骑手出事故了，客户收到的东西坏了，要求平台联系客户处理",
-        "region": "中南大区--加盟",
-        "area": "加盟山东区域",
-        "station": "兴必达【青岛】城阳国学公园站",
-        "stationId": "",
-        "stationType": "",
-        "orgPath": "",
-        "franchisee": "",
-        "cityMerchant": "",
-        "riders": [
-          {
-            "entryDate": "2025-10-25",
-            "riderPhone": {
-              "data": null,
-              "token": "jbbHAnUZbqF0056",
-              "dataMask": "150****0056",
-              "unknown": null
-            },
-            "jobStatusDesc": "在职",
-            "orgTypeDesc": "加盟",
-            "userEmergencyContactName": "于春霞",
-            "orgEmergencyPhone": {
-              "data": null,
-              "token": "ik2kvJhQ7KS2053",
-              "dataMask": "186****2053",
-              "unknown": null
-            },
-            "riderName": "刘文健",
-            "userEmergencyContactMobile": {
-              "data": null,
-              "token": "jnCwmbNjMBt3408",
-              "dataMask": "151****3408",
-              "unknown": null
-            },
-            "genderDesc": "男",
-            "riderId": 66846890,
-            "riderIdentity": {
-              "data": null,
-              "token": "id_XXXXXsMdm8Lx07747",
-              "dataMask": "37142**********435",
-              "unknown": null
-            },
-            "stationName": "兴必达【青岛】城阳国学公园站",
-            "age": "20",
-            "stationId": "2088667"
-          }
-        ],
-        "tenantCustomInfo": {
-          "25": 2,
-          "0078fe3c": 2,
-          "31297c9b": 1,
-          "1e970e68": 2,
-          "4263fd60": 2
-        },
-        "eventTypeInfo": {
-          "5e889f75": 4,
-          "9": [
-            3
-          ],
-          "60": [
-            3
-          ],
-          "02cb5f53": 1
-        },
-        "attachments": [],
-        "extendInfo": {},
-        "processId": "108901871528",
-        "taskKey": "general",
-        "checkInfoStatus": "WAITING",
-        "checkInfoResult": "",
-        "createAccountId": "lishunyu03",
-        "updateAccountId": "lishunyu03",
-        "audit": {
-          "taskKeyTimeDtoList": [
-            {
-              "taskKey": "faqi",
-              "startTime": 1797406227000,
-              "latestTime": 1797406227000,
-              "startTimeLong": 1797406227000,
-              "latestTimeLong": 1797406227000
-            },
-            {
-              "taskKey": "general",
-              "startTime": 1797406227000,
-              "latestTime": 1797406227000,
-              "startTimeLong": 1797406227000,
-              "latestTimeLong": 1797406227000
-            }
-          ],
-          "processType": "NORMAL",
-          "delayTimeLong": 1797449427000,
-          "delayTime": 1797449427000
-        },
-        "related": null
-      }
-    },
-    {
       "id": "2026121634481",
       "title": "交通事故-交通事故致人伤",
       "business": "履约业务-专送",
@@ -2254,7 +2104,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "山西省",
@@ -2401,7 +2251,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -2409,12 +2259,12 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区平桥街道平桥大道209号",
       "summary": "骑手送餐途中骑电动车行驶至河南省信阳市平桥区平桥大道与平中大街红绿灯口时摔倒，碰到旁边路人，造成对方（女性，约60余岁）嘴唇破裂受伤。对方已前往平桥区第四人民医院检查并住院治疗。事故已报警，交警正在处理中，责任尚未划分。",
-      "reporter": "郭邦河",
-      "handler": "李彬，牛艳朝，郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "李彬，牛艳朝，bm_guobanghe04",
       "handlers": [
         "李彬",
         "牛艳朝",
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -2560,7 +2410,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1397133,
+      "remainSec": -1447951,
       "slaState": "已超时",
       "handleHours": 17.2,
       "province": "山西省",
@@ -2695,7 +2545,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1397133,
+      "remainSec": -1447951,
       "slaState": "已超时",
       "handleHours": 21.8,
       "province": "山西省",
@@ -2859,7 +2709,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1397133,
+      "remainSec": -1447951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -3019,7 +2869,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -3188,7 +3038,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 22.3,
       "province": "山西省",
@@ -3355,7 +3205,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "山西省",
@@ -3510,7 +3360,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -446733,
+      "remainSec": -497551,
       "slaState": "已超时",
       "handleHours": 39.9,
       "province": "北京市",
@@ -3660,11 +3510,11 @@ const EMBEDDED_DATA = {
       "address": "张家口市第二医院-二号综合楼 (2号楼10栋)",
       "summary": "服务单ID：2595330901\n事故事件等级：蓝色\n进线人角色：商家，被投诉方：用户\n事发时间：2026-12-11 13:26:58\n事发城市：河北省-张家口市-桥东区\n事发地点：张家口市第二医院-二号综合楼 (2号楼10栋)\n背景：商家进线反馈因餐具问题，用户要求商家给退款，商家表示有一双筷子，无法退款，后续用户联系平台按照食品变质导致退款成功，要求申诉餐损，扬言要跳楼",
       "reporter": "郭轶文",
-      "handler": "张晓佳，黄可鑫，李文龙，牛艳朝",
+      "handler": "bm_zhangxiaojia41，黄可鑫，bm_liwenlong113，牛艳朝",
       "handlers": [
-        "张晓佳",
+        "bm_zhangxiaojia41",
         "黄可鑫",
-        "李文龙",
+        "bm_liwenlong113",
         "牛艳朝"
       ],
       "region": "华北大区--加盟",
@@ -3798,7 +3648,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -705933,
+      "remainSec": -756751,
       "slaState": "已超时",
       "handleHours": 77.0,
       "province": "山东省",
@@ -3806,7 +3656,7 @@ const EMBEDDED_DATA = {
       "district": "薛城区",
       "address": "山东省枣庄市薛城区京福花苑东区",
       "summary": "事件经过：未知骑手撞杆后驶离  告知上传凭证 排查骑手\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：曹士龙/15154087008/【加盟】【配送员】兴必达【枣庄】站前广场站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：130****0801 （授权后提供）",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "system",
       "handlers": [
         "system"
@@ -3944,7 +3794,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1397133,
+      "remainSec": -1447951,
       "slaState": "已超时",
       "handleHours": 263.5,
       "province": "河北省",
@@ -4113,9 +3963,9 @@ const EMBEDDED_DATA = {
       "address": "商大里",
       "summary": "工单号：2584207483\n\n事件经过：1795849228498108550，1795848934401108154，骑手认为顾客恶意差评，站长告知骑手无法满足申诉，骑手告知马上去顾客家，杀死顾客\n\n我方受伤人数、伤情、财损金额：/\n\n其他方受伤人数、伤情、财损金额：/\n\n三者/用户年龄：/\n\n骑手信息：万永福152****5421\n\n涉及关键等级判断：蓝\n\n是否涉及订单问题需要处理：1\n\n需要协助处理的订单数量：1\n\n进线人诉求：要求申诉",
       "reporter": "任丽雯",
-      "handler": "裴磊，牛艳朝",
+      "handler": "bm_peilei02，牛艳朝",
       "handlers": [
-        "裴磊",
+        "bm_peilei02",
         "牛艳朝"
       ],
       "region": "华北大区--加盟",
@@ -4242,10 +4092,10 @@ const EMBEDDED_DATA = {
       "address": "骏兴园305号楼",
       "summary": "用户反馈骑手送餐时跟骑手同行的人把电梯里的各种通知给弄坏了，要求找到骑手处理\n唐英铭188****5752【加盟】【配送员】兴必达【唐山】信息大厦站，兴必达（江苏）网络科技有限公司",
       "reporter": "吉新星",
-      "handler": "黄可鑫，李文龙，牛艳朝",
+      "handler": "黄可鑫，bm_liwenlong113，牛艳朝",
       "handlers": [
         "黄可鑫",
-        "李文龙",
+        "bm_liwenlong113",
         "牛艳朝"
       ],
       "region": "华北大区--加盟",
@@ -4377,7 +4227,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2520333,
+      "remainSec": -2571151,
       "slaState": "已超时",
       "handleHours": 171.9,
       "province": "陕西省",
@@ -4532,10 +4382,10 @@ const EMBEDDED_DATA = {
       "address": "暂无",
       "summary": "服务单ID：2551235962\n致电骑手说本身按照6元一单给自己，但是后续按照薪动力结算的，发了3900元，少发了1700元（包含租电保险服务分和装备），9月3号入职的，有站长和副站长承诺的6元一单，骑手表示要拿刀去站点，骑手中途想离职，中途站长承诺自己跑满45天可以按照6元一单结算，但是站长没有实现，安抚核实次日21:00前回复\n骑手信息\n李宇超177****4937\n骑手配送公司\n大连益签信息科技有限公司\n骑手所在组织\n兴必达【唐山】八方站",
       "reporter": "孙延琳",
-      "handler": "黄可鑫，李文龙，牛艳朝",
+      "handler": "黄可鑫，bm_liwenlong113，牛艳朝",
       "handlers": [
         "黄可鑫",
-        "李文龙",
+        "bm_liwenlong113",
         "牛艳朝"
       ],
       "region": "华北大区--加盟",
@@ -4675,10 +4525,10 @@ const EMBEDDED_DATA = {
       "address": "麻辣赛道（川菜·水煮鱼）",
       "summary": "骑手进线，302383171981621891 商家虚假出餐 出餐慢严重，如果超时会判责到自己  申诉不过还要扣服务分，前期提及要和商家干一架，要天天投诉商家或者让让整个站点儿人全全部去投诉他呢。 \n诉求：屏蔽商家订单 投诉商家\n杨佳国175****2634 兴必达【唐山】万达站点 加盟",
       "reporter": "任文静",
-      "handler": "黄可鑫，李文龙，牛艳朝",
+      "handler": "黄可鑫，bm_liwenlong113，牛艳朝",
       "handlers": [
         "黄可鑫",
-        "李文龙",
+        "bm_liwenlong113",
         "牛艳朝"
       ],
       "region": "华北大区--加盟",
@@ -4818,10 +4668,10 @@ const EMBEDDED_DATA = {
       "address": "安徽省阜阳市颍州区",
       "summary": "2026年10月27日1时23分，安徽省阜阳市颍州区老厨蹄花商家门店（关联订单2302361663212978731），专送骑手王渝迪（兴必达阜阳人民路站）取餐时因商家出餐慢与商家发生口角，骑手自述被商家推搡辱骂并已报警。经处置人联系核实：双方冲突无具体凭证，无法明确责任方，无人员受伤及财物损失；骑手不予申诉，引导其上传涉警凭证后未提供，亦无警方处理进展记录。自10-29后群内无新进展，按言语冲突冷处理结案，事件等级降为蓝色。",
       "reporter": "王丹阳",
-      "handler": "赵飞翔，田发发，张旭阳，牛艳朝",
+      "handler": "bm_zhaofeixiang13，bm_tianfafa06，张旭阳，牛艳朝",
       "handlers": [
-        "赵飞翔",
-        "田发发",
+        "bm_zhaofeixiang13",
+        "bm_tianfafa06",
         "张旭阳",
         "牛艳朝"
       ],
@@ -4999,7 +4849,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4421133,
+      "remainSec": -4471951,
       "slaState": "已超时",
       "handleHours": 25.8,
       "province": "陕西省",
@@ -5141,7 +4991,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4593933,
+      "remainSec": -4644751,
       "slaState": "已超时",
       "handleHours": 415.4,
       "province": "山西省",
@@ -5427,7 +5277,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4853133,
+      "remainSec": -4903951,
       "slaState": "已超时",
       "handleHours": 123.4,
       "province": "陕西省",
@@ -5587,7 +5437,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4939533,
+      "remainSec": -4990351,
       "slaState": "已超时",
       "handleHours": 140.3,
       "province": "陕西省",
@@ -5726,7 +5576,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4939533,
+      "remainSec": -4990351,
       "slaState": "已超时",
       "handleHours": 630.7,
       "province": "陕西省",
@@ -5734,7 +5584,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "文艺路与友谊路交叉口东南角",
       "summary": "工单ID：2546558725\n事件经过：三者家属反馈家里90岁的老人被撞伤了，当时骑手帮忙给报了120，由于家属不在当地，就联系了骑手电话，随后骑手到交警队主动承认就是自己碰到的老人，已认定骑手全责。事后骑手有承担医疗费检查费，但是老人90岁了，骨裂需要康养和复查，老人的家属也80多岁了，照顾起来比较费力，每次就是复查的时候会联系骑手。但是本次复查有300多的费用，再联系骑手的时候，发现骑手已经把各种联系方式都拉黑了，很伤心也很担心，希望平台能协助联络骑手。或者让骑手站点领导给自己回个电话问问情况，已授权\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：不涉及敏感\n骑手信息：张欣 189****2774\n公司：兴必达【西安】南稍门站\n身份证号：62270120030228137X\n涉及关键等级判断：蓝",
-      "reporter": "贾钦雯",
+      "reporter": "jiaqinwen",
       "handler": "system",
       "handlers": [
         "system"
@@ -5869,7 +5719,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5025933,
+      "remainSec": -5076751,
       "slaState": "已超时",
       "handleHours": 191.5,
       "province": "陕西省",
@@ -6015,7 +5865,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5285133,
+      "remainSec": -5335951,
       "slaState": "已超时",
       "handleHours": 383.6,
       "province": "陕西省",
@@ -6158,7 +6008,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5544333,
+      "remainSec": -5595151,
       "slaState": "已超时",
       "handleHours": 135.9,
       "province": "陕西省",
@@ -6299,7 +6149,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5803533,
+      "remainSec": -5854351,
       "slaState": "已超时",
       "handleHours": 410.3,
       "province": "陕西省",
@@ -6515,7 +6365,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -6149133,
+      "remainSec": -6199951,
       "slaState": "已超时",
       "handleHours": 61.6,
       "province": "陕西省",
@@ -7550,7 +7400,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -8568333,
+      "remainSec": -8619151,
       "slaState": "已超时",
       "handleHours": 113.7,
       "province": "陕西省",
@@ -7705,7 +7555,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -9086733,
+      "remainSec": -9137551,
       "slaState": "已超时",
       "handleHours": 108.9,
       "province": "陕西省",
@@ -8007,7 +7857,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -9259533,
+      "remainSec": -9310351,
       "slaState": "已超时",
       "handleHours": 45.7,
       "province": "陕西省",
@@ -8336,7 +8186,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10987533,
+      "remainSec": -11038351,
       "slaState": "已超时",
       "handleHours": 117.8,
       "province": "陕西省",
@@ -8344,7 +8194,7 @@ const EMBEDDED_DATA = {
       "district": "莲湖区",
       "address": "西安市莲湖区昆明路与丈八北路交汇处",
       "summary": "服务单ID：2477058703\n联系用户家属，表示骑手和非机动车相撞，电车损坏，维修费用1000多，三者26岁，软组织损伤，保守治疗，骑手未受伤 ，骑手全责，表示保险一直未联系，要求保险对接同时想知道是否有免赔，电话可同步186****0183 \n骑手信息：罗宇坤 158****4737 兴必达【西安】枫林华府站\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：人伤、车损\n对方年龄：26\n需要协助处理的订单问题：/\n需要协助处理的订单数量：/\n诉求：保险对接\n三者信息：186****0183（可同步商侧）",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "system",
       "handlers": [
         "system"
@@ -8479,7 +8329,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -11160333,
+      "remainSec": -11211151,
       "slaState": "已超时",
       "handleHours": 73.1,
       "province": "陕西省",
@@ -8614,7 +8464,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -11419533,
+      "remainSec": -11470351,
       "slaState": "已超时",
       "handleHours": 131.3,
       "province": "陕西省",
@@ -9901,7 +9751,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -15221133,
+      "remainSec": -15271951,
       "slaState": "已超时",
       "handleHours": 295.6,
       "province": "山西省",
@@ -10066,7 +9916,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -16085133,
+      "remainSec": -16135951,
       "slaState": "已超时",
       "handleHours": 72.0,
       "province": "陕西省",
@@ -10209,7 +10059,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -16171533,
+      "remainSec": -16222351,
       "slaState": "已超时",
       "handleHours": 857.4,
       "province": "山西省",
@@ -10360,7 +10210,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -16387533,
+      "remainSec": -16438351,
       "slaState": "已超时",
       "handleHours": 926.4,
       "province": "山西省",
@@ -10704,7 +10554,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -16949133,
+      "remainSec": -16999951,
       "slaState": "已超时",
       "handleHours": 43.8,
       "province": "山西省",
@@ -12028,7 +11878,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -19022733,
+      "remainSec": -19073551,
       "slaState": "已超时",
       "handleHours": 390.8,
       "province": "陕西省",
@@ -12036,7 +11886,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "西安市海伦春天四期梧桐年华北门",
       "summary": "2026-05-08 12:50骑手唐龙辉在西安市海伦春天四期梧桐年华北门撞坏物业撞杆，骑手全责未报警，已自行处理赔付",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "system",
       "handlers": [
         "system"
@@ -12202,7 +12052,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -19195533,
+      "remainSec": -19246351,
       "slaState": "已超时",
       "handleHours": 141.6,
       "province": "山西省",
@@ -14167,7 +14017,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -22651533,
+      "remainSec": -22702351,
       "slaState": "已超时",
       "handleHours": 430.4,
       "province": "山西省",
@@ -14175,7 +14025,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "兴必达【运城】世纪广场站",
       "summary": "工单ID：2340709592\n事件经过：骑手进线表示在三月一号出了交通事故并在住院期间，站长要求他一直跑单刷单，直至三月二十三号才正式离职，骑手对此不满并希望投诉。骑手希望投诉站长要求他一直跑单刷单的行为，并反映账号被站长点为在职的情况，希望了解站长在这段时间内使用了他的账号做了什么。\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：不涉及敏感\n骑手信息：荆运福 188****5767\n公司：兴必达【运城】世纪广场站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：否\n进线人诉求：协助",
-      "reporter": "贾钦雯",
+      "reporter": "jiaqinwen",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -14678,7 +14528,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "中环名邸小区",
       "summary": "工单ID：2334944618\n事件名称：盗窃\n事发时间：2026-03-20 18:50:00\n事发地址：山西省-太原市-小店区中环名邸小区\n事件经过：骑手送餐时将电梯 jiangsha烟灰缸拿走\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n是否报警：否\n骑手信息：师宝宝 180****3987\n所在组织：兴必达【太原】千禧站\n涉及关键等级判断：未报警\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：要求骑手道歉并归还\n进线人信息：（授权后提供）",
-      "reporter": "邢少云",
+      "reporter": "xingshaoyun",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -15023,7 +14873,7 @@ const EMBEDDED_DATA = {
       "district": "迎泽区",
       "address": "山西省太原市迎泽区长风东街",
       "summary": "【蓝B#交通#0307太原市骑手李明订单外因横穿机动车道发生交通事故导致骑手门诊受伤及双方车损】\n2026年03月07日14时30分00秒在山西省太原市迎泽区长风东街，骑手李明（加盟运力）在订单外因横穿机动车道与三者营运车辆发生碰撞，导致骑手门诊受伤及双方车辆损失；交警判定骑手全责，已报警并授权处理，保险已对接理赔骑手人伤及定损，赔付已完成。",
-      "reporter": "陆志姣",
+      "reporter": "luzhijiao",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -15196,7 +15046,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -24638733,
+      "remainSec": -24689551,
       "slaState": "已超时",
       "handleHours": 1032.5,
       "province": "山西省",
@@ -17145,7 +16995,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "太原小店区南中环三大运环庄南门",
       "summary": "时间：2026-02-06 23:10\n地点：太原小店区南中环三大运环庄南门\n事件经过：用户反馈骑手和自己事故，同等责任，自己保险希望骑手保险介入赔偿，一直不回消息不处理\n我方受伤人数、伤情、0人；财损金额：车损1000元\n其他方受伤人数、伤情、0人；财损金额：车损3000-4000元\n三者/用户年龄：中年\n是否报警：是\n骑手信息：张哲，131****0487，站点名称：兴必达【太原】千禧站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：希望提供保险专员介入\n进线人信息：166****9331（授权后提供）",
-      "reporter": "窦燕杰",
+      "reporter": "douyanjie",
       "handler": "牛艳朝，许洁茹",
       "handlers": [
         "牛艳朝",
@@ -17283,7 +17133,7 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "建国门外环城南路",
       "summary": "工单ID：2298687438\n事件名称：交通事故致财损\n事发时间：2026-02-06 13:20:00\n事发地址：陕西省-西安市-碑林区建国门外环城南路\n事件经过：骑手与三者事故\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：车损\n三者/用户年龄：53\n是否报警：是\n骑手信息：张瑞欣 150****4066\n站点名称：兴必达【西安】南稍门站\n涉及关键等级判断：餐损3万以下\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：否\n进线人诉求：要求尽快修车\n进线人信息：（授权后提供）",
-      "reporter": "邢少云",
+      "reporter": "xingshaoyun",
       "handler": "吕维欢，牛艳朝，许洁茹",
       "handlers": [
         "吕维欢",
@@ -17766,7 +17616,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -27403533,
+      "remainSec": -27454351,
       "slaState": "已超时",
       "handleHours": 114.3,
       "province": "山西省",
@@ -18799,7 +18649,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -28440333,
+      "remainSec": -28491151,
       "slaState": "已超时",
       "handleHours": 52.7,
       "province": "山西省",
@@ -19301,7 +19151,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "华远君城西区东门",
       "summary": "【事发时间】：2026-01-02 17:18:00\n【事发地址】：陕西省-西安市-未央区  华远君城西区东门\n【事件经过】：三者进线反馈自己汽车停在路边被骑手撞坏，无人伤，报警骑手全责，之前微信群里已签过协议了，还让自己签署不认可，不签就不给钱\n【伤情财损】：骑手人数：无、伤情：无，财损金额：未知\n                          三者人数：无、伤情：无，财损金额：3300元左右\n                          三者/用户年龄：不涉及\n【是否报警】：是\n【骑手详细信息】：67084382，张磊，173****7497，兴必达【西安】八府庄站\n【有无媒体介入】：否\n【是否涉及敏感情况】：否\n【是否有视频音频照片等证据材料】：是\n【涉及关键等级判断】：\n【来电人诉求】：",
-      "reporter": "胡子虎",
+      "reporter": "huzihu",
       "handler": "吕维欢，牛艳朝，许洁茹",
       "handlers": [
         "吕维欢",
@@ -20230,7 +20080,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -28785933,
+      "remainSec": -28836751,
       "slaState": "已超时",
       "handleHours": 128.7,
       "province": "山西省",
@@ -21398,7 +21248,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "运城市葡萄园西口",
       "summary": "事件经过：事故认定书骑手全责。三者人伤财损，需要对接处理\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：骑手信息：无，\n有站长信息：连鹏军180****9974\n站点：兴必达【运城】世纪广场站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n三者电话已授权：183****4689",
-      "reporter": "严英琦",
+      "reporter": "yanyingqi",
       "handler": "牛艳朝，许洁茹",
       "handlers": [
         "牛艳朝",
@@ -21693,7 +21543,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -29736333,
+      "remainSec": -29787151,
       "slaState": "已超时",
       "handleHours": 68.9,
       "province": "陕西省",
@@ -21828,7 +21678,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -29736333,
+      "remainSec": -29787151,
       "slaState": "已超时",
       "handleHours": 74.7,
       "province": "山西省",
@@ -21980,7 +21830,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "文景路与未央路中断",
       "summary": "工单号：2267954139\n群：蓝#财损#0104西安市加盟白涪枫与三者事故\n事件经过：三者进线，与骑手事故导致三者摩托车有车损，双方人伤无大碍，骑手主责等保司定损，一直无保险对接，骑手轻微车损。安抚催办\n我方受伤人数、伤情、财损金额：车损\n其他方受伤人数、伤情、财损金额：车损\n三者/用户年龄：--\n骑手信息：\n骑手ID：68689713 \n骑手信息： 白涪枫 153****6129\n站点名称：兴必达【西安】汉城站 \n涉及关键等级判断：--\n是否涉及订单问题需要处理：--\n需要协助处理的订单数量：--\n进线人诉求：催办保险对接 \n进线人信息 ：三者 137****1451",
-      "reporter": "梁思奇",
+      "reporter": "liangsiqi",
       "handler": "吕维欢，牛艳朝，许洁茹",
       "handlers": [
         "吕维欢",
@@ -22451,7 +22301,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -30686733,
+      "remainSec": -30737551,
       "slaState": "已超时",
       "handleHours": 52.6,
       "province": "陕西省",
@@ -22776,7 +22626,7 @@ const EMBEDDED_DATA = {
       "district": "杏花岭区",
       "address": "迎春街富康苑",
       "summary": "三者进线，两非机动车相撞，骑手逆行，双方无人伤，三者30多岁有车损，三者电车前框，把歪了，骑手全责，车还未维修，要求骑手给修车，且支付半天的误工费，骑手告知三者说自己没钱，电话可同步\n骑手信息：李毅 181****1227 兴必达【太原】服装城站\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：无人伤，车损\n对方年龄：30多岁\n需要协助处理的订单问题：/\n需要协助处理的订单数量：/\n诉求：要求骑手给修车，且支付半天的误工费\n三者信息：158****7905 （可同步商侧）",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "牛艳朝，许洁茹",
       "handlers": [
         "牛艳朝",
@@ -22906,7 +22756,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -31637133,
+      "remainSec": -31687951,
       "slaState": "已超时",
       "handleHours": 209.4,
       "province": "山西省",
@@ -23058,7 +22908,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -31723533,
+      "remainSec": -31774351,
       "slaState": "已超时",
       "handleHours": 137.3,
       "province": "山西省",
@@ -23066,7 +22916,7 @@ const EMBEDDED_DATA = {
       "district": "杏花岭区",
       "address": "太铁佳苑-1号楼-1单元 (1-1-2602放门口别打电话)",
       "summary": "背景：骑手辱骂，踹门约架，威胁用户和用户家人人生安全，\n诉求：用户表示可以撤销投诉，不追究骑手责任，不希望骑手对家人有异常行为\n骑手：张俊杰 132****5716，兴必达【太原】服装城站",
-      "reporter": "黄慧",
+      "reporter": "huanghui22",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -23678,7 +23528,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32241933,
+      "remainSec": -32292751,
       "slaState": "已超时",
       "handleHours": 100.6,
       "province": "山西省",
@@ -23827,7 +23677,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "南内环西街奥林匹克花园南门门口",
       "summary": "2025年11月30日11时01分01秒，山西省太原市万柏林区南内环西街奥林匹克花园南门门口，骑手薛凯在非订单配送期间发生交通事故，造成车主机动车车损，交警判定骑手负主要责任；已经完成赔付，无人员伤亡。",
-      "reporter": "张爽",
+      "reporter": "zhangshuang37",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -25056,7 +24906,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32933133,
+      "remainSec": -32983951,
       "slaState": "已超时",
       "handleHours": 44.1,
       "province": "山西省",
@@ -25064,7 +24914,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "赞城",
       "summary": "事件经过：未知骑手撞杆\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：172****4463、高奇、兴必达【太原】九州站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：理赔\n进线人信息：185****8783 （授权后提供）",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "system",
       "handlers": [
         "system"
@@ -25400,7 +25250,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -33105933,
+      "remainSec": -33156751,
       "slaState": "已超时",
       "handleHours": 47.7,
       "province": "山西省",
@@ -26442,7 +26292,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -33624333,
+      "remainSec": -33675151,
       "slaState": "已超时",
       "handleHours": 162.9,
       "province": "山西省",
@@ -26450,7 +26300,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "圣惠路",
       "summary": "服务单ID：2222896401\n时间：2025.11.22.11:00\n地址：山西省运城市盐湖区圣惠路\n姓名：景世杰 177****0749\n骑手id：65621783\n常驻城市：运城\n配送类型：加盟\n站点名称：兴必达【运城】世纪广场站\n背景：当时拐弯的时候骑手车速过快 ，父母跟骑手说了下开慢点，骑手跟自己父母发生了不愉快然后骑手故意撞人，然后目前母亲在医院就医，诊断是手骨折了；要求负责人联系自己；",
-      "reporter": "罗芳",
+      "reporter": "luofang07",
       "handler": "system",
       "handlers": [
         "system"
@@ -26783,7 +26633,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34056333,
+      "remainSec": -34107151,
       "slaState": "已超时",
       "handleHours": 231.6,
       "province": "山西省",
@@ -26791,7 +26641,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "龙堡街同城虎院内",
       "summary": "工单号：2219743661\n事件名称：\n事发时间：2025-11-17 13:42:00\n事发地址：龙堡街同城虎院内\n事发原因：用户反馈骑手撞到了升降杆,查监控看到的,已联系上骑手,骑手说是杆把骑手头撞到了,用户已经报警,定责骑手全责\n反馈人伤情简述（含住院天数）：\n对方伤情简述（含住院天数）：\n诉求：赔偿\n是否报警：是\n骑手详细信息：贺钰芸 175****5871\n\n所在组织\n兴必达【太原】唐槐亭站\n身份证号\n141124198907010296\n有无媒体介入：否",
-      "reporter": "林蕊",
+      "reporter": "linrui11",
       "handler": "system",
       "handlers": [
         "system"
@@ -26941,7 +26791,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34056333,
+      "remainSec": -34107151,
       "slaState": "已超时",
       "handleHours": 88.2,
       "province": "陕西省",
@@ -27076,7 +26926,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34315533,
+      "remainSec": -34366351,
       "slaState": "已超时",
       "handleHours": 162.7,
       "province": "山西省",
@@ -27084,7 +26934,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "长凤东街双塔南路口",
       "summary": "用户被美团骑手撞伤，责任认定书已下，但对方拒绝理赔，保险工作人员拉了群但一直没有理赔",
-      "reporter": "赵世东",
+      "reporter": "zhaoshidong",
       "handler": "system",
       "handlers": [
         "system"
@@ -27742,7 +27592,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34401933,
+      "remainSec": -34452751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -28066,7 +27916,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34833933,
+      "remainSec": -34884751,
       "slaState": "已超时",
       "handleHours": 65.6,
       "province": "陕西省",
@@ -28074,7 +27924,7 @@ const EMBEDDED_DATA = {
       "district": "宝塔区",
       "address": "陕西省-延安市-宝塔区",
       "summary": "上报反馈",
-      "reporter": "张目澄",
+      "reporter": "zhangmucheng",
       "handler": "system",
       "handlers": [
         "system"
@@ -28386,7 +28236,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35136333,
+      "remainSec": -35187151,
       "slaState": "已超时",
       "handleHours": 3171.6,
       "province": "山西省",
@@ -28737,7 +28587,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "太原市小店区中东环街",
       "summary": "2025年6月15日22时00分，美团骑手苗俊杰在山西省太原市小店区东中环路许东路口送单回家途中自行摔伤，导致脚部扭伤住院3天以下，事发时骑手佩戴头盔，无其他人员伤亡。该事件经核实发生于非工作时间，已报保险但尚未完成赔付，警方有介入。事件等级为蓝色，舆情风险等级B。处置人牛艳朝协助处理，骑手已签署一次性了解协议，已经完成赔付",
-      "reporter": "刘欢",
+      "reporter": "liuhuan18",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -29793,7 +29643,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -36475533,
+      "remainSec": -36526351,
       "slaState": "已超时",
       "handleHours": 1460.3,
       "province": "山西省",
@@ -29801,7 +29651,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "运城市 盐湖区 中银大道葡萄园东口",
       "summary": "三者反馈骑手与其发生事故，骑手主责，三者次责，三者侧保险已给骑手赔付，但骑手保险一直迟迟未落实，财损约1260元，要求协助沟通保险尽快落实赔付事宜。\n骑手信息：梁民，182****6824，兴必达【运城】万达广场站\n涉及关键等级判断：蓝，财损低于3W\n是否涉及订单问题需要处理：不确定\n需要协助处理的订单数量：不确定\n进线人诉求：要求协助沟通保险尽快落实赔付事宜。\n进线人信息：车女士138****4504（信息可同步骑手及商侧）",
-      "reporter": "张佩璐",
+      "reporter": "zhangpeilu",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -30657,7 +30507,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -37512333,
+      "remainSec": -37563151,
       "slaState": "已超时",
       "handleHours": 60.8,
       "province": "陕西省",
@@ -30665,7 +30515,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "西安市高新区",
       "summary": "工单号：2178837467\n事发时间：10.8\n事发地址：陕西省-西安市-新城区\n事件经过：三者进线，反馈撞了骑手了，骑手担心扣款不给申诉，骑手表示是月结的，客服告知骑手保留好凭证找站点协助申诉 \n是否报警：是\n骑手详细信息：\n樊康辉\n19239315530\n【加盟】【配送员】兴必达【西安】田园都市站\n有无媒体介入：无\n是否涉及敏感情况：无\n是否有视频音频照片等证据材料：无\n涉及关键等级判断；无",
-      "reporter": "张佳美",
+      "reporter": "zhangjiamei03",
       "handler": "system",
       "handlers": [
         "system"
@@ -31327,7 +31177,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "太原市 小店区 万科城小区内部",
       "summary": "2025年8月8日17:30，太原市小店区万科城小区内发生一起交通事故，美团专送骑手高钦瑞（已离职）与潘女士车辆发生剐蹭，骑手全责导致潘女士车辆车衣受损，预估损失约3000元。事件等级为蓝色（财损低于3万元）。潘女士要求处理保险理赔事宜，但商侧未走主险或二保，提出三种解决方案：赔付500元、由商侧指定贴膜店更换车衣或由潘女士指定车膜店进群协商，均遭潘女士拒绝。商侧表示因潘女士未提供完整定损材料且不配合处理，建议通过诉讼解决。目前双方未达成一致，事件仍在跟进中。",
-      "reporter": "张佩璐",
+      "reporter": "zhangpeilu",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -31831,7 +31681,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -39240333,
+      "remainSec": -39291151,
       "slaState": "已超时",
       "handleHours": 51.9,
       "province": "陕西省",
@@ -32323,7 +32173,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "鼎鑫地标",
       "summary": "服务单ID：2148069504\n骑手ID：58729005\n杨一帆 195****2003\n用户为物业，反馈骑手送餐时把业主横批故意撕坏，业主要求骑手到现场",
-      "reporter": "耿聪伟",
+      "reporter": "gengcongwei",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -32461,7 +32311,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省太原市小店区许东北街锦东佳苑地库出口路段",
       "summary": "2025年9月3日17时01分，美团专送骑手吴非（在职，兴必达太原唐槐亭站）在太原市小店区许东北街锦东佳苑地库出口路段逆向行驶，与违规载人的电动车骑行者闫泽芳、陈娅婷发生碰撞。事故造成闫泽芳皮外伤，骑手无伤亡。警方认定骑手负主责，闫泽芳次责，陈娅婷无责。处置中，因三者方未完整提供医疗证明、车损凭证等材料（部分发票非医嘱用药，车行拒提供营业执照），保险核损受阻。经多次协商，双方最终同意私了。事件等级为蓝色，舆情风险等级B，无媒体及监管部门介入，未引发维稳风险。",
-      "reporter": "陶凯",
+      "reporter": "taokai03",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -32994,7 +32844,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -40795533,
+      "remainSec": -40846351,
       "slaState": "已超时",
       "handleHours": 96.5,
       "province": "山西省",
@@ -33002,7 +32852,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "粮油小区",
       "summary": "事件背景：骑手剐蹭三者机动车逃逸\n骑手信息：李恭、131****3424、\t\n【加盟】【配送员】兴必达【太原】九州站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n来电人诉求：理赔\n三者诉求：（如不涉及写无）\n三者信息：139****7842",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -33324,7 +33174,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -41573133,
+      "remainSec": -41623951,
       "slaState": "已超时",
       "handleHours": 27.7,
       "province": "陕西省",
@@ -33472,7 +33322,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "山西省运城市盐湖区南风广场水晶服饰",
       "summary": "2025年8月11日12时，骑手吉峰在山西省运城市盐湖区南风广场水晶服饰附近与非机动车发生碰撞，造成对方手部擦伤及车辆损坏，骑手无人伤物损。经责任认定，骑手负全责。",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -33624,7 +33474,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -41832333,
+      "remainSec": -41883151,
       "slaState": "已超时",
       "handleHours": 169.7,
       "province": "陕西省",
@@ -33762,7 +33612,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -41918733,
+      "remainSec": -41969551,
       "slaState": "已超时",
       "handleHours": 28.1,
       "province": "陕西省",
@@ -34743,7 +34593,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43041933,
+      "remainSec": -43092751,
       "slaState": "已超时",
       "handleHours": 353.0,
       "province": "陕西省",
@@ -34897,7 +34747,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43214733,
+      "remainSec": -43265551,
       "slaState": "已超时",
       "handleHours": 65.2,
       "province": "陕西省",
@@ -35055,7 +34905,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省太原市小店区龙园小区14号楼",
       "summary": "2025年07月27号11点15分左右骑手王朝巍在送完餐后，在山西省太原市小店区龙园小区14号楼倒车时刮蹭到停在小区得汽车，至车位灯有划痕破裂。已报交警，骑手全责。",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -35543,7 +35393,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43819533,
+      "remainSec": -43870351,
       "slaState": "已超时",
       "handleHours": 501.2,
       "province": "山西省",
@@ -35706,7 +35556,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省太原市小店区建设路许西桥下由南向北逆行",
       "summary": "2025-07-22 11:00，骑手在山西省太原市小店区建设路许西桥下由南向北逆行跟机动车发生了交通事故，骑手判全责，骑手轻伤，三者机动车物损",
-      "reporter": "董洛言",
+      "reporter": "dongluoyan",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -36420,7 +36270,7 @@ const EMBEDDED_DATA = {
       "district": "莲湖区",
       "address": "1",
       "summary": ":骑手原先注册过骑手并跑过单子，后来因为自己站长称没有工资也没有工资条，骑手对此不满，站长还威胁过骑手并打过电话。骑手前几天收到了工资条，但站长称他没有工资条，骑手现在不清楚自己的上个月的工资是多少。",
-      "reporter": "李雅男",
+      "reporter": "liyanan30",
       "handler": "吕维欢，牛艳朝",
       "handlers": [
         "吕维欢",
@@ -36906,7 +36756,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -44942733,
+      "remainSec": -44993551,
       "slaState": "已超时",
       "handleHours": 817.4,
       "province": "山西省",
@@ -37926,7 +37776,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省太原市小店区锦东花鸟市场",
       "summary": "2025-07-01 17:20，骑手在山西省太原市小店区锦东花鸟市场送单途中超车撞到了三者非机动车，骑手全责，三者无人伤和物损，骑手带三者去医院了下确定无人伤无物损，骑手无人伤无物损",
-      "reporter": "杨肖",
+      "reporter": "yangxiao04",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -40057,7 +39907,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -47361933,
+      "remainSec": -47412751,
       "slaState": "已超时",
       "handleHours": 1415.0,
       "province": "山西省",
@@ -40065,7 +39915,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "山西省太原市万柏林区蓝月湾小区 2号楼1单元",
       "summary": "2025-06-14 23:45，山西省太原市万柏林区蓝月湾小区 2号楼1单元物业进线 表示骑手拉坏了负一的单元门禁  需要找到骑手赔偿，已经确定非骑手所为。",
-      "reporter": "魏佳琳",
+      "reporter": "weijialin02",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -40227,7 +40077,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -47448333,
+      "remainSec": -47499151,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "山西省",
@@ -41258,7 +41108,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -49694733,
+      "remainSec": -49745551,
       "slaState": "已超时",
       "handleHours": 7.7,
       "province": "山西省",
@@ -41938,7 +41788,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "迎泽西大街居然之家门口",
       "summary": "【事发时间】：2025-04-18 15:30:00\n【事发地址】：山西省-太原市-万柏林区  迎泽西大街居然之家门口\n【事件经过】：三者进线反馈与骑手发生事故，导致自己车辆受损，双方无人员受伤，定责同等责任，自己保险已赔付一半，就等着骑手保险赔付完毕自己提车，一直拖车不给授权\n【是否报警】：是\n【骑手详细信息】：52747631  杨明敏 178****9904  兴必达【太原】九州站\n【有无媒体介入】：否\t\n【是否涉及敏感情况】：否\n【是否有视频音频照片等证据材料】：是\n【涉及关键等级判断】：\n【来电人诉求】：",
-      "reporter": "胡子虎",
+      "reporter": "huzihu",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -48536,7 +48386,7 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省太原市小店区北营街道万科城步行商业街1-1017号",
       "summary": "2025-02-25 19:08，骑手岳丽军在山西省太原市小店区北营街道万科城步行商业街1-1017号送单中撞到了机动车车尾，骑手轻伤，三者机动车物损，骑手责任",
-      "reporter": "彭芹玲",
+      "reporter": "pengqinling",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -49040,7 +48890,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "山西省太原市万柏林区长兴北街附近",
       "summary": "2025-02-03 19:50，骑手裴安定在山西省太原市万柏林区长兴北街南屯路交叉口与三者机动车发生碰撞，三者车损，骑手无伤",
-      "reporter": "于静",
+      "reporter": "yujing30",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -52383,7 +52233,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "小井峪街道小井峪路口",
       "summary": "\n2024-11-14 18:40，骑手在山西省太原市万柏林区小井峪街道小井峪路口送餐途中驾驶电动车与小车相撞骑手左小腿膝盖擦伤，在中铁十二局医院,目前花费 1500多元，还需要后续复查\n报警情况：现场已拍照， 已报交警，骑手主责，对方次责，对方保险公司已经对接骑手等治疗完毕后找对方保险公司进行赔付，骑手需要赔付对方车损。",
-      "reporter": "程莹",
+      "reporter": "chengying05",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -52905,7 +52755,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "小井峪街道小井峪路口",
       "summary": "2024-11-14 18:40，骑手在山西省太原市万柏林区小井峪街道小井峪路口送餐途中驾驶电动车与小车相撞骑手左小腿膝盖擦伤，在中铁十二局医院,目前花费 1500多元，还需要后续复查\n报警情况：现场已拍照， 已报交警，骑手主责，对方次责，对方保险公司已经对接骑手等治疗完毕后找对方保险公司进行赔付，骑手需要赔付对方车损。",
-      "reporter": "王杨杨",
+      "reporter": "wangyangyang23",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -53898,7 +53748,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -64123533,
+      "remainSec": -64174351,
       "slaState": "已超时",
       "handleHours": 105.6,
       "province": "山西省",
@@ -54388,7 +54238,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -64641933,
+      "remainSec": -64692751,
       "slaState": "已超时",
       "handleHours": 19.5,
       "province": "山西省",
@@ -54728,7 +54578,7 @@ const EMBEDDED_DATA = {
       "district": "迎泽区",
       "address": "太原坞城路坞城东街口",
       "summary": "事件经过：9月19日11时左右，骑手刘润宇在太原市坞城路坞城东街口与汽车发生碰撞，腿部轻微擦伤，就医未住院简单护理了下，报警后对方责任，骑手什么事情都没有，所以并未向对方索赔，双方私了离开，无其他问题",
-      "reporter": "李志伟",
+      "reporter": "lizhiwei14",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -55054,7 +54904,7 @@ const EMBEDDED_DATA = {
       "district": "杏花岭区",
       "address": "山西省太原市杏花岭区绿庭南街与绿景巷口",
       "summary": "工单号：1873383028\n事发时间：2024-11-16 15:30:00\n事发地址：山西省-太原市-杏花岭区\n事件经过：骑手武桂龙骑电动车在太原市山西省太原市杏花岭区绿庭南街与绿景巷口由南向北行驶中与骑摩托车由东向西行驶发生碰撞，对方车辆受损，骑手车辆受损。目前交警判责骑手全责，由于对方是机动车，骑手为非机动车在斑马线上发生碰撞，所以骑手不认可，骑手复议。",
-      "reporter": "张佳美",
+      "reporter": "zhangjiamei03",
       "handler": "牛艳朝",
       "handlers": [
         "牛艳朝"
@@ -57554,7 +57404,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -69825933,
+      "remainSec": -69876751,
       "slaState": "已超时",
       "handleHours": 58.9,
       "province": "山西省",
@@ -57719,7 +57569,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-03 09:31:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -45902060,
+      "remainSec": -45952878,
       "slaState": "已超时",
       "handleHours": 34.3,
       "province": "陕西省",
@@ -57727,7 +57577,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "西安",
       "summary": "工单号：2050347578\n地址：\n时间：\n问题描述：骑手反馈发生事故，后续关机联系不到骑手\n骑手ID57134174\n骑手信息康澜曦 193****6328\n虐待动物、高舆情风险、特殊群体、如老幼病残孕、媒体记者、外籍人士，及人伤核实伤者年龄，老人60+，小孩16-等）：未成年\n是否有视频音频照片等证据材料（若有需上传、是否有高舆情风险需备注）：否\n涉及关键等级判断：（住院天数、财产金额等）\n来电人诉求：",
-      "reporter": "焦伟红",
+      "reporter": "jiaoweihong",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -57890,7 +57740,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-09 08:35:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -45386980,
+      "remainSec": -45437798,
       "slaState": "已超时",
       "handleHours": 13.9,
       "province": "陕西省",
@@ -58051,7 +57901,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-21 10:26:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -44343567,
+      "remainSec": -44394385,
       "slaState": "已超时",
       "handleHours": 2149.2,
       "province": "陕西省",
@@ -58199,7 +58049,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-02 10:19:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -43307166,
+      "remainSec": -43357984,
       "slaState": "已超时",
       "handleHours": 14.3,
       "province": "陕西省",
@@ -58361,7 +58211,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-09 08:34:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42708648,
+      "remainSec": -42759466,
       "slaState": "已超时",
       "handleHours": 1120.5,
       "province": "陕西省",
@@ -58520,7 +58370,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-11 17:55:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42502182,
+      "remainSec": -42553000,
       "slaState": "已超时",
       "handleHours": 2158.7,
       "province": "陕西省",
@@ -58674,7 +58524,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-12 09:11:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42447219,
+      "remainSec": -42498037,
       "slaState": "已超时",
       "handleHours": 1794.7,
       "province": "陕西省",
@@ -58824,7 +58674,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-12 09:12:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42447202,
+      "remainSec": -42498020,
       "slaState": "已超时",
       "handleHours": 2157.2,
       "province": "陕西省",
@@ -58974,7 +58824,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-14 14:34:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42255073,
+      "remainSec": -42305891,
       "slaState": "已超时",
       "handleHours": 358.4,
       "province": "陕西省",
@@ -59129,7 +58979,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-14 14:44:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42254466,
+      "remainSec": -42305284,
       "slaState": "已超时",
       "handleHours": 1437.0,
       "province": "陕西省",
@@ -59300,7 +59150,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-15 00:00:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -42221108,
+      "remainSec": -42271926,
       "slaState": "已超时",
       "handleHours": 18.2,
       "province": "广东省",
@@ -59309,10 +59159,10 @@ const EMBEDDED_DATA = {
       "address": "广东省-东莞市-莞城街道",
       "summary": "骑手表示在今年4月22号发生了交通对方主责我次责，骨折，住了20天院，已经报了理赔了，一直没有处理，开始是众包骑上周五加了专送骑手，要求处理理赔\n骑手信息：众包王克平 177****5584 632122200303102514 青海省海东市民和县",
       "reporter": "褚梦然",
-      "handler": "万飞，段彬",
+      "handler": "万飞，duanbin04",
       "handlers": [
         "万飞",
-        "段彬"
+        "duanbin04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -59466,7 +59316,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-19 19:35:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41805015,
+      "remainSec": -41855833,
       "slaState": "已超时",
       "handleHours": 727.0,
       "province": "陕西省",
@@ -59474,7 +59324,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "未明确具体地址",
       "summary": "事件背景：骑手全责，之前有线下理赔群，但是一直无人回复，已经给了定损单找不到人对接，需要协助\n骑手信息：和雨宏 180****8229，配送公司：兴必达【西安】东关站\n涉及关键等级判断：\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n来电人诉求：协助反馈事故问题\n三者诉求：协助反馈事故问题\n三者信息：156****5023",
-      "reporter": "陆志姣",
+      "reporter": "luzhijiao",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -59615,7 +59465,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-22 09:24:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41582473,
+      "remainSec": -41633291,
       "slaState": "已超时",
       "handleHours": 2179.1,
       "province": "陕西省",
@@ -59774,7 +59624,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-22 09:24:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41582463,
+      "remainSec": -41633281,
       "slaState": "已超时",
       "handleHours": 1456.5,
       "province": "陕西省",
@@ -59943,7 +59793,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-27 11:30:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41142913,
+      "remainSec": -41193731,
       "slaState": "已超时",
       "handleHours": 2511.2,
       "province": "陕西省",
@@ -60102,7 +59952,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-31 10:19:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -40801582,
+      "remainSec": -40852400,
       "slaState": "已超时",
       "handleHours": 3259.1,
       "province": "陕西省",
@@ -60263,7 +60113,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-09-04 09:32:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -40458783,
+      "remainSec": -40509601,
       "slaState": "已超时",
       "handleHours": 147.6,
       "province": "陕西省",
@@ -60442,7 +60292,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-10-28 19:55:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -35755779,
+      "remainSec": -35806597,
       "slaState": "已超时",
       "handleHours": 2909.9,
       "province": "陕西省",
@@ -60450,10 +60300,10 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "西安市新城区",
       "summary": "跟进",
-      "reporter": "陈云晓",
-      "handler": "陈云晓",
+      "reporter": "chenyunxiao02",
+      "handler": "chenyunxiao02",
       "handlers": [
-        "陈云晓"
+        "chenyunxiao02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -60578,7 +60428,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-11-19 10:07:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -33890283,
+      "remainSec": -33941101,
       "slaState": "已超时",
       "handleHours": 28.7,
       "province": "山西省",
@@ -60741,7 +60591,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-09 23:10:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -21660902,
+      "remainSec": -21711720,
       "slaState": "已超时",
       "handleHours": 579.3,
       "province": "陕西省",
@@ -60749,7 +60599,7 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "153****9877",
       "summary": "工单ID：2316340078\n事件经过：骑手与三者三轮车发生事故，下周二开认定书，骑手骨折住院估计2-3周，手机摔坏了，三者是五十多岁的男士骑着三轮车，没有财损。骑手在当地没有亲人朋友，只有自己一个人，现在住院就医没钱无法缴纳医疗费用，治疗无法继续进行，现在骑手就在医院走廊躺着，自己也动不了，希望协助\n我方受伤人数、伤情、财损金额：骨折住院估计2-3周，手机摔坏了\n其他方受伤人数、伤情、财损金额：三者是五十多岁的男士骑着三轮车，没有财损\n三者/用户年龄：不涉及敏感\n骑手信息：何怀斌 153****9877\n公司：兴必达【西安】东关站\n身份证号：612426197602060012\n涉及关键等级判断：黄\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：否\n进线人诉求：协助\n进线人信息：骑手本人进线",
-      "reporter": "贾钦雯",
+      "reporter": "jiaqinwen",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -60911,7 +60761,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-09 23:10:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -21660883,
+      "remainSec": -21711701,
       "slaState": "已超时",
       "handleHours": 2135.5,
       "province": "陕西省",
@@ -61089,7 +60939,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-17 22:55:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20970577,
+      "remainSec": -21021395,
       "slaState": "已超时",
       "handleHours": 12.4,
       "province": "陕西省",
@@ -61246,7 +61096,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-17 22:57:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20970480,
+      "remainSec": -21021298,
       "slaState": "已超时",
       "handleHours": 6.4,
       "province": "陕西省",
@@ -61254,7 +61104,7 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "南三环",
       "summary": "工单号：2344867011\n群：蓝#人伤#0327西安市加盟武光辉与三者事故\n事件经过：三者进线反馈与骑手事故导致三者擦伤在家修养，三者女士53岁也有车损，骑手全责，有一个保险群。但是质疑理赔员身份，无任何与理赔相关的内容，材料提交后部分免赔的费用要求骑手承担，需要协助核实确认其身份，\n我方受伤人数、伤情、财损金额：--\n其他方受伤人数、伤情、财损金额：擦伤\n三者/用户年龄：--\n骑手信息: \n骑手ID：70979043 \n骑手信息：武光辉 155****7939\n站点名称：兴必达【西安】杜陵邑站 \n涉及关键等级判断：\n是否涉及订单问题需要处理：--\n进线人诉求：确认保司身份\n进线人信息：三者 133****0008",
-      "reporter": "梁思奇",
+      "reporter": "liangsiqi",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -61403,7 +61253,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-21 20:00:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20635514,
+      "remainSec": -20686332,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -61553,7 +61403,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-22 12:51:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20574864,
+      "remainSec": -20625682,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -61701,7 +61551,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-27 21:42:48",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20110965,
+      "remainSec": -20161783,
       "slaState": "已超时",
       "handleHours": 107.9,
       "province": "陕西省",
@@ -61870,7 +61720,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-01 20:34:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -19769466,
+      "remainSec": -19820284,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -61878,7 +61728,7 @@ const EMBEDDED_DATA = {
       "district": "莲湖区",
       "address": "西安市 莲湖区 汉城北路",
       "summary": "三者反馈骑手与三者家15岁孩子发生事故，骑手全责，孩子15岁，预计周五体育中考，事故后骑手没有出任何的费用，且是站长指导的骑手，让骑手不要介入，对于骑手及站点态度不满，当时有跟骑手沟通，赔付就医费，骑手拿走票据，但未进行任何费用赔付，自己阻拦骑手带着票据离开，骑手直接倒地，说三者发骑手且身体不舒服，报警警方抵达现场后，骑手自主起来，无不适，对于事故问题骑手及站点始终无任何关怀，对此不满，要求处置事故理赔及骑手态度事宜\n骑手信息：陈俊杰，133****9339，兴必达【西安】庆安站\n我方受伤人数、伤情、财损金额：无伤，电动车轻微损\n其他方受伤人数、伤情、财损金额：膝盖受伤，损失低于3W\n三者/用户年龄：15岁\n涉及关键等级判断：蓝，人伤未住院\n是否涉及订单问题需要处理：不涉及\n需要协助处理的订单数量：不涉及\n进线人诉求：要求处置事故理赔及骑手态度事宜\n进线人信息：陈先生181****9268（信息可同步骑手及商侧）",
-      "reporter": "张佩璐",
+      "reporter": "zhangpeilu",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -62035,7 +61885,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-02 13:41:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -19707820,
+      "remainSec": -19758638,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -62195,7 +62045,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-09 08:30:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -19121705,
+      "remainSec": -19172523,
       "slaState": "已超时",
       "handleHours": 372.5,
       "province": "陕西省",
@@ -62361,7 +62211,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-12 17:58:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -16150008,
+      "remainSec": -16200826,
       "slaState": "已超时",
       "handleHours": 20.6,
       "province": "陕西省",
@@ -62369,7 +62219,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "沿未央路由南向北行驶至凤城八路北侧超越前车时",
       "summary": "工单号：2399001458\n事发时间：5.27 晚上9点 \n事发地址：陕西省西安市未央区\n事件经过：用户骑行美团单车，被骑手剐蹭了，骑手全责，三者出院了，对保险理赔不满意，回复不及时，三者诉求（营养，精神损失，家属机票酒店退票差价）\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：\n刘俊杰\n19991396591\n610723200603017913\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人信息：137****8907",
-      "reporter": "张佳美",
+      "reporter": "zhangjiamei03",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -62521,7 +62371,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-21 21:01:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -15361470,
+      "remainSec": -15412288,
       "slaState": "已超时",
       "handleHours": 20.1,
       "province": "陕西省",
@@ -62679,7 +62529,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-22 22:40:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -15269103,
+      "remainSec": -15319921,
       "slaState": "已超时",
       "handleHours": 10.2,
       "province": "陕西省",
@@ -62834,7 +62684,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-29 17:14:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14683885,
+      "remainSec": -14734703,
       "slaState": "已超时",
       "handleHours": 22.6,
       "province": "陕西省",
@@ -63018,7 +62868,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-03 23:23:42",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14316111,
+      "remainSec": -14366929,
       "slaState": "已超时",
       "handleHours": 10.0,
       "province": "陕西省",
@@ -63026,7 +62876,7 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "白云·兴庆御苑-3号楼-2单元 (706)",
       "summary": "反馈骑手威胁恐吓，未报警，需要平台协助处理。",
-      "reporter": "吴泽锋",
+      "reporter": "wuzefeng04",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -63166,7 +63016,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-04 20:25:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14240395,
+      "remainSec": -14291213,
       "slaState": "已超时",
       "handleHours": 90.7,
       "province": "陕西省",
@@ -63323,7 +63173,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-05 09:06:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14194729,
+      "remainSec": -14245547,
       "slaState": "已超时",
       "handleHours": 360.5,
       "province": "陕西省",
@@ -63474,7 +63324,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-08 22:07:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13888670,
+      "remainSec": -13939488,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -63627,7 +63477,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-12 16:01:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13565023,
+      "remainSec": -13615841,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -63777,7 +63627,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-16 17:31:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13214023,
+      "remainSec": -13264841,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -63785,7 +63635,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "不清楚",
       "summary": "工单号：2446654454\n事件名称：蓝色# 加盟 #7.15##事情描述\n事发时间：2026-07-15 11:12:14\n事发地址：西安\n订单：1784083929212023011\n事件经过： 骑手曹铭，其表示是在下班回家路上摔伤的，当时去的诊所，诊所拍不了片，就开了药。目前主要是先上班看，要是严重了再去医院，现在是派单不合理有超时，方向相反导致超时，1784083929212023011这个是相反单导致 订单：1784083647258023958超时了，\n我方受伤人数、伤情、财损金额：人没事\n其他方受伤人数、伤情、财损金额：暂无\n三者/用户年龄：否\n是否报警：否\n骑手信息：曹铭159****4589\n站点名称：兴必达【西安】庆安站\n所属劳务公司：否\n有无媒体介入：否\n是否涉及敏感情况：\n是否有视频音频照片等证据材料：\n来电人诉求：",
-      "reporter": "杜煜辉",
+      "reporter": "duyuhui03",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -63931,7 +63781,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-22 17:31:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12695634,
+      "remainSec": -12746452,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -64103,7 +63953,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-23 09:57:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12636489,
+      "remainSec": -12687307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -64255,7 +64105,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-23 16:42:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12612182,
+      "remainSec": -12663000,
       "slaState": "已超时",
       "handleHours": 23.8,
       "province": "陕西省",
@@ -64405,7 +64255,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-24 01:04:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12582075,
+      "remainSec": -12632893,
       "slaState": "已超时",
       "handleHours": 10.1,
       "province": "陕西省",
@@ -64560,7 +64410,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-25 20:58:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -12424025,
+      "remainSec": -12474843,
       "slaState": "已超时",
       "handleHours": 4.3,
       "province": "陕西省",
@@ -64716,7 +64566,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-27 15:42:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12270197,
+      "remainSec": -12321015,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -64887,7 +64737,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-27 23:39:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12241555,
+      "remainSec": -12292373,
       "slaState": "已超时",
       "handleHours": 4.5,
       "province": "陕西省",
@@ -64895,7 +64745,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "贰号大院21号",
       "summary": "填写事件经过：联系骑手，表示因为地址问题，商家拿刀出来追自己，没有肢体接触和受伤，目前暂未报警，要求拉黑商家和商家道歉，告知尝试反馈协调，明天18点前不认可表示客服帮不上忙要报警挂断\n我方受伤人数、伤情、财损金额：无伤无损\n其他方受伤人数、伤情、财损金额：无伤无损\n三者/用户年龄：未告知\n骑手信息：张腾172****3953\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：0\n需要协助处理的订单数量：0\n进线人诉求：拉黑商家，要求商家道歉\n进线人信息：（授权后提供）",
-      "reporter": "汪豹",
+      "reporter": "wangbao07",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -65042,7 +64892,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-31 09:34:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11946634,
+      "remainSec": -11997452,
       "slaState": "已超时",
       "handleHours": 26.5,
       "province": "陕西省",
@@ -65185,7 +65035,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-03 20:12:26",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11649187,
+      "remainSec": -11700005,
       "slaState": "已超时",
       "handleHours": 2.9,
       "province": "陕西省",
@@ -65328,7 +65178,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-03 22:43:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11640116,
+      "remainSec": -11690934,
       "slaState": "已超时",
       "handleHours": 12.0,
       "province": "陕西省",
@@ -65470,7 +65320,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-06 20:13:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11389941,
+      "remainSec": -11440759,
       "slaState": "已超时",
       "handleHours": 49.9,
       "province": "陕西省",
@@ -65478,7 +65328,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "",
       "summary": "时间：2026-08-03 10:04:00\n地点：丹尼尔世纪华城小区\n事件经过：三者报警，警方进线反馈骑手偷电动车雨棚要求归还，警方进线调取骑手信息\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：不确定\n三者/用户年龄：无\n骑手信息：马忠(13110407207) 【加盟】【配送员】兴必达【西安】东关站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：调取骑手信息\n进线人信息：（授权后提供）",
-      "reporter": "张纬航",
+      "reporter": "zhangweihang02",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -65630,7 +65480,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-06 22:10:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11382900,
+      "remainSec": -11433718,
       "slaState": "已超时",
       "handleHours": 5.9,
       "province": "陕西省",
@@ -65788,7 +65638,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-07 16:21:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11317451,
+      "remainSec": -11368269,
       "slaState": "已超时",
       "handleHours": 2.0,
       "province": "陕西省",
@@ -65947,7 +65797,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-11 20:37:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -10956463,
+      "remainSec": -11007281,
       "slaState": "已超时",
       "handleHours": 3.4,
       "province": "陕西省",
@@ -66103,7 +65953,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 02:04:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10764039,
+      "remainSec": -10814857,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -66274,7 +66124,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 13:40:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10722306,
+      "remainSec": -10773124,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66445,7 +66295,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 22:22:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10690992,
+      "remainSec": -10741810,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66615,7 +66465,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 22:49:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10689352,
+      "remainSec": -10740170,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66784,7 +66634,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 00:42:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10682612,
+      "remainSec": -10733430,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66955,7 +66805,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 01:37:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10679267,
+      "remainSec": -10730085,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67134,7 +66984,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 01:39:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10679149,
+      "remainSec": -10729967,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67310,7 +67160,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 15:39:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10628748,
+      "remainSec": -10679566,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67482,7 +67332,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 16:02:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10627385,
+      "remainSec": -10678203,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -67654,7 +67504,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-16 19:55:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -10526978,
+      "remainSec": -10577796,
       "slaState": "已超时",
       "handleHours": 409.2,
       "province": "陕西省",
@@ -67821,7 +67671,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 15:36:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10456114,
+      "remainSec": -10506932,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67992,7 +67842,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 09:18:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10133212,
+      "remainSec": -10184030,
       "slaState": "已超时",
       "handleHours": 15.7,
       "province": "陕西省",
@@ -68000,7 +67850,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "阳光城檀悦-7号楼 (602)",
       "summary": "小区不让骑手进，跟保安产生了肢体冲突，打自己。",
-      "reporter": "崔振科",
+      "reporter": "cuizhenke",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -68145,7 +67995,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 14:47:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10113464,
+      "remainSec": -10164282,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -68305,7 +68155,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 17:46:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10102745,
+      "remainSec": -10153563,
       "slaState": "已超时",
       "handleHours": 22.0,
       "province": "陕西省",
@@ -68456,7 +68306,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-22 17:17:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10018067,
+      "remainSec": -10068885,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -68606,7 +68456,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-22 21:55:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10001387,
+      "remainSec": -10052205,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -68761,7 +68611,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 15:24:35",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9852058,
+      "remainSec": -9902876,
       "slaState": "已超时",
       "handleHours": 25.0,
       "province": "陕西省",
@@ -68918,7 +68768,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 17:25:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9844803,
+      "remainSec": -9895621,
       "slaState": "已超时",
       "handleHours": 42.5,
       "province": "陕西省",
@@ -69067,7 +68917,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 19:10:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9838502,
+      "remainSec": -9889320,
       "slaState": "已超时",
       "handleHours": 22.2,
       "province": "陕西省",
@@ -69238,7 +69088,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-26 23:18:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9650845,
+      "remainSec": -9701663,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -69408,7 +69258,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-26 23:20:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9650676,
+      "remainSec": -9701494,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -69571,7 +69421,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-27 15:46:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9591556,
+      "remainSec": -9642374,
       "slaState": "已超时",
       "handleHours": 22.1,
       "province": "陕西省",
@@ -69726,7 +69576,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-27 17:45:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9584404,
+      "remainSec": -9635222,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -69880,7 +69730,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-28 09:44:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9526844,
+      "remainSec": -9577662,
       "slaState": "已超时",
       "handleHours": 1024.7,
       "province": "陕西省",
@@ -70059,7 +69909,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-29 17:32:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9412374,
+      "remainSec": -9463192,
       "slaState": "已超时",
       "handleHours": 1636.8,
       "province": "陕西省",
@@ -70249,7 +70099,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-30 15:05:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9334784,
+      "remainSec": -9385602,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70422,7 +70272,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-30 15:37:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9332880,
+      "remainSec": -9383698,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70600,7 +70450,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:00:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9255925,
+      "remainSec": -9306743,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70775,7 +70625,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:06:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9255551,
+      "remainSec": -9306369,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70952,7 +70802,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:08:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9255409,
+      "remainSec": -9306227,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71131,7 +70981,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:12:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9255172,
+      "remainSec": -9305990,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71309,7 +71159,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:15:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9255004,
+      "remainSec": -9305822,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71488,7 +71338,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:19:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9254740,
+      "remainSec": -9305558,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71659,7 +71509,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:23:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9254534,
+      "remainSec": -9305352,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71838,7 +71688,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:26:35",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9254338,
+      "remainSec": -9305156,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72010,7 +71860,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:29:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9254161,
+      "remainSec": -9304979,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72185,7 +72035,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:33:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9253934,
+      "remainSec": -9304752,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72364,7 +72214,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:41:05",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9253468,
+      "remainSec": -9304286,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72535,7 +72385,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:43:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9253323,
+      "remainSec": -9304141,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -72712,7 +72562,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:53:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9252702,
+      "remainSec": -9303520,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72888,7 +72738,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:57:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9252477,
+      "remainSec": -9303295,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73067,7 +72917,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 14:00:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9252302,
+      "remainSec": -9303120,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73246,7 +73096,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:07:15",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9248298,
+      "remainSec": -9299116,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73423,7 +73273,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:31:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9246853,
+      "remainSec": -9297671,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73604,7 +73454,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:42:23",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9246190,
+      "remainSec": -9297008,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73781,7 +73631,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:48:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9245815,
+      "remainSec": -9296633,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73959,7 +73809,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:17:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9244109,
+      "remainSec": -9294927,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74130,7 +73980,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:30:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9243330,
+      "remainSec": -9294148,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74307,7 +74157,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:34:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9243093,
+      "remainSec": -9293911,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74480,7 +74330,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:49:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9242142,
+      "remainSec": -9292960,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74650,7 +74500,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 18:11:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9237256,
+      "remainSec": -9288074,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74820,7 +74670,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 19:00:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9234290,
+      "remainSec": -9285108,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "陕西省",
@@ -74984,7 +74834,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 19:47:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9231458,
+      "remainSec": -9282276,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -75159,7 +75009,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-04 21:39:47",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8879146,
+      "remainSec": -8929964,
       "slaState": "已超时",
       "handleHours": 3.9,
       "province": "陕西省",
@@ -75301,7 +75151,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-05 11:41:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -8828646,
+      "remainSec": -8879464,
       "slaState": "已超时",
       "handleHours": 1436.4,
       "province": "陕西省",
@@ -75488,7 +75338,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-07 15:54:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8640643,
+      "remainSec": -8691461,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -75660,7 +75510,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-07 19:19:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8628338,
+      "remainSec": -8679156,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -75668,7 +75518,7 @@ const EMBEDDED_DATA = {
       "district": "莲湖区",
       "address": "甲楼大院南门 甲楼大院甲一楼放2楼桌子上",
       "summary": "事件经过：用户反馈：自己 订单号:2102266304216862765的骑手偷走京东外卖订单\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：伊力亚斯·麦图荪(76580767) 电话：188****5156\n  站点：兴必达【西安】庆安站 配送类型：加盟\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：（授权后提供）",
-      "reporter": "严英琦",
+      "reporter": "yanyingqi",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -75824,7 +75674,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:16:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8441367,
+      "remainSec": -8492185,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -76002,7 +75852,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:24:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8440864,
+      "remainSec": -8491682,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -76177,7 +76027,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:40:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8439889,
+      "remainSec": -8490707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -76346,7 +76196,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-11 21:41:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8274257,
+      "remainSec": -8325075,
       "slaState": "已超时",
       "handleHours": 12.6,
       "province": "陕西省",
@@ -76511,7 +76361,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:49:15",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8043378,
+      "remainSec": -8094196,
       "slaState": "已超时",
       "handleHours": 1824.8,
       "province": "陕西省",
@@ -76682,7 +76532,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:49:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8043357,
+      "remainSec": -8094175,
       "slaState": "已超时",
       "handleHours": 1530.8,
       "province": "陕西省",
@@ -76853,7 +76703,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:52:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8043154,
+      "remainSec": -8093972,
       "slaState": "已超时",
       "handleHours": 1530.7,
       "province": "陕西省",
@@ -77028,7 +76878,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:53:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8043098,
+      "remainSec": -8093916,
       "slaState": "已超时",
       "handleHours": 1530.3,
       "province": "陕西省",
@@ -77207,7 +77057,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 15:52:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7431154,
+      "remainSec": -7481972,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77386,7 +77236,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 15:57:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7430869,
+      "remainSec": -7481687,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77557,7 +77407,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:00:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7430717,
+      "remainSec": -7481535,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77730,7 +77580,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:04:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7430461,
+      "remainSec": -7481279,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77901,7 +77751,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:07:58",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7430255,
+      "remainSec": -7481073,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78077,7 +77927,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:12:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7429975,
+      "remainSec": -7480793,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -78248,7 +78098,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:39:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7428357,
+      "remainSec": -7479175,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78419,7 +78269,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:41:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7428218,
+      "remainSec": -7479036,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78590,7 +78440,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:46:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427973,
+      "remainSec": -7478791,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78761,7 +78611,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:49:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427774,
+      "remainSec": -7478592,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78940,7 +78790,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:52:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427610,
+      "remainSec": -7478428,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79117,7 +78967,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:54:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427474,
+      "remainSec": -7478292,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79290,7 +79140,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:57:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427270,
+      "remainSec": -7478088,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79469,7 +79319,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:00:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7427108,
+      "remainSec": -7477926,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79640,7 +79490,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:03:05",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7426948,
+      "remainSec": -7477766,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79802,7 +79652,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:08:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7426621,
+      "remainSec": -7477439,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79966,7 +79816,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:11:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7426449,
+      "remainSec": -7477267,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80137,7 +79987,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:14:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7426292,
+      "remainSec": -7477110,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80315,7 +80165,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:18:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7426049,
+      "remainSec": -7476867,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80494,7 +80344,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:20:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7425920,
+      "remainSec": -7476738,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80665,7 +80515,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:24:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7425663,
+      "remainSec": -7476481,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80836,7 +80686,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:29:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7425353,
+      "remainSec": -7476171,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80998,7 +80848,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:33:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7425132,
+      "remainSec": -7475950,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81154,7 +81004,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:36:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7424965,
+      "remainSec": -7475783,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81325,7 +81175,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:39:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7424768,
+      "remainSec": -7475586,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81496,7 +81346,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:48:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7424202,
+      "remainSec": -7475020,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -81673,7 +81523,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:51:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7424072,
+      "remainSec": -7474890,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81851,7 +81701,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:57:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7423709,
+      "remainSec": -7474527,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82030,7 +81880,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:59:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7423587,
+      "remainSec": -7474405,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82201,7 +82051,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:01:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7423463,
+      "remainSec": -7474281,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82365,7 +82215,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:08:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7423052,
+      "remainSec": -7473870,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82542,7 +82392,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:12:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7422813,
+      "remainSec": -7473631,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82721,7 +82571,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:13:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7422699,
+      "remainSec": -7473517,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82883,7 +82733,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:19:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7422339,
+      "remainSec": -7473157,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83060,7 +82910,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:23:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7422135,
+      "remainSec": -7472953,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83231,7 +83081,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:26:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7421916,
+      "remainSec": -7472734,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83410,7 +83260,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:29:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7421750,
+      "remainSec": -7472568,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83577,7 +83427,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:32:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7421593,
+      "remainSec": -7472411,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83756,7 +83606,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 11:15:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7361422,
+      "remainSec": -7412240,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83936,7 +83786,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 11:33:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7360298,
+      "remainSec": -7411116,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -84107,7 +83957,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 18:48:58",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7334195,
+      "remainSec": -7385013,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -84287,7 +84137,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-27 02:40:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6960325,
+      "remainSec": -7011143,
       "slaState": "已超时",
       "handleHours": 36.8,
       "province": "陕西省",
@@ -84439,7 +84289,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-29 22:34:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6715874,
+      "remainSec": -6766692,
       "slaState": "已超时",
       "handleHours": 1.8,
       "province": "陕西省",
@@ -84597,7 +84447,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-01 19:56:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6552530,
+      "remainSec": -6603348,
       "slaState": "已超时",
       "handleHours": 17.9,
       "province": "陕西省",
@@ -84754,7 +84604,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-03 16:28:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6392224,
+      "remainSec": -6443042,
       "slaState": "已超时",
       "handleHours": 32.2,
       "province": "陕西省",
@@ -84904,7 +84754,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-06 20:59:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -6116790,
+      "remainSec": -6167608,
       "slaState": "已超时",
       "handleHours": 7.0,
       "province": "陕西省",
@@ -84913,9 +84763,9 @@ const EMBEDDED_DATA = {
       "address": "陕西省-西安市-碑林区",
       "summary": "工单id：2520442248\n背景：用户反馈自己家人下单点的外卖，骑手找不到位置并且大吼大叫骂人，自己家人就推了骑手，骑手躺地上不起来，已经报警要求处理\n骑手ID74755223\n骑手信息刘嘉乐 130****6863\n所属劳动派遣公司大连益签信息科技有限公司",
       "reporter": "陈志能",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -85062,7 +84912,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6053169,
+      "remainSec": -6103987,
       "slaState": "已超时",
       "handleHours": 2014.9,
       "province": "陕西省",
@@ -85242,7 +85092,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6053168,
+      "remainSec": -6103986,
       "slaState": "已超时",
       "handleHours": 2015.2,
       "province": "陕西省",
@@ -85419,7 +85269,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:48",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6053145,
+      "remainSec": -6103963,
       "slaState": "已超时",
       "handleHours": 2015.4,
       "province": "陕西省",
@@ -85613,7 +85463,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:42:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6052970,
+      "remainSec": -6103788,
       "slaState": "已超时",
       "handleHours": 1919.3,
       "province": "陕西省",
@@ -85788,7 +85638,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:44:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6052883,
+      "remainSec": -6103701,
       "slaState": "已超时",
       "handleHours": 2015.7,
       "province": "陕西省",
@@ -85952,7 +85802,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:45:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6052830,
+      "remainSec": -6103648,
       "slaState": "已超时",
       "handleHours": 1082.0,
       "province": "陕西省",
@@ -86127,7 +85977,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-09 21:41:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5855019,
+      "remainSec": -5905837,
       "slaState": "已超时",
       "handleHours": 3.3,
       "province": "陕西省",
@@ -86277,7 +86127,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-11 19:33:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5689928,
+      "remainSec": -5740746,
       "slaState": "已超时",
       "handleHours": 266.5,
       "province": "陕西省",
@@ -86452,7 +86302,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 14:28:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5449033,
+      "remainSec": -5499851,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -86632,7 +86482,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:04:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5446880,
+      "remainSec": -5497698,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -86808,7 +86658,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:06:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5446716,
+      "remainSec": -5497534,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -86985,7 +86835,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:15:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5446212,
+      "remainSec": -5497030,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87159,7 +87009,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:18:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5446020,
+      "remainSec": -5496838,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87337,7 +87187,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:21:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5445841,
+      "remainSec": -5496659,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87508,7 +87358,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:26:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5445562,
+      "remainSec": -5496380,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87670,7 +87520,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:29:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5445344,
+      "remainSec": -5496162,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87850,7 +87700,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:38:02",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5444851,
+      "remainSec": -5495669,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88021,7 +87871,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:44:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5444454,
+      "remainSec": -5495272,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88183,7 +88033,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:51:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5444024,
+      "remainSec": -5494842,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88345,7 +88195,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:00:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5443523,
+      "remainSec": -5494341,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88507,7 +88357,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:09:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442987,
+      "remainSec": -5493805,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88678,7 +88528,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:12:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442804,
+      "remainSec": -5493622,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88849,7 +88699,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:14:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442652,
+      "remainSec": -5493470,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89026,7 +88876,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:18:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442449,
+      "remainSec": -5493267,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89206,7 +89056,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:20:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442283,
+      "remainSec": -5493101,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89385,7 +89235,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:23:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5442145,
+      "remainSec": -5492963,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89556,7 +89406,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:26:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5441964,
+      "remainSec": -5492782,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89736,7 +89586,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:29:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5441772,
+      "remainSec": -5492590,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89910,7 +89760,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:33:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5441497,
+      "remainSec": -5492315,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -90087,7 +89937,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-15 10:38:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5376396,
+      "remainSec": -5427214,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -90258,7 +90108,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-15 10:47:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5375873,
+      "remainSec": -5426691,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -90266,7 +90116,7 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "陕西省西安市碑林区陕西省西安市碑林区文艺路街道测绘东路116号",
       "summary": "服务单ID：2526757535\n用户反馈骑手和机动车相撞，双方无人伤，三者车损，特斯拉，前杠底漆滑了，有龙膜，还有车牌，大概3600元，骑手全责，保险有拉群对接，咨询是否有报案号，电话可同步183****2542\n骑手信息：惠帆195****4286 兴必达【西安】南稍门站\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：车损\n对方年龄：/\n需要协助处理的订单问题：/\n需要协助处理的订单数量：/\n诉求:咨询是否有报案号\n三者信息：183****2542（可同步商侧）",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -90413,7 +90263,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-18 14:20:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5103930,
+      "remainSec": -5154748,
       "slaState": "已超时",
       "handleHours": 49.8,
       "province": "陕西省",
@@ -90562,7 +90412,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-19 16:35:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5009420,
+      "remainSec": -5060238,
       "slaState": "已超时",
       "handleHours": 48.3,
       "province": "陕西省",
@@ -90716,7 +90566,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-20 17:53:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -4918344,
+      "remainSec": -4969162,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "陕西省",
@@ -90724,7 +90574,7 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "陕西省西安市莲湖区DIO电竞(昆明路店)",
       "summary": "用户反馈，没有人员受伤，也没有物品受损。骑手给自己打了两通电话都没有接到，第三通接到了，骑手态度恶劣指责用户没有写备注，会面之后骑手一上来就是指责用户不会写字，打电话不接，用户已解释因为预订单不知道具体几号机，骑手态度不好，与用户的男性朋友在现场对峙，用户有拉着自己的朋友，也有网吧工作人员在现场，所以没有实际发生肢体冲突，后续骑手主动在三方会话群挑起纠纷，并且发言中有一些威胁的言语。所以对此不认可。表示自己会对沟通内容录音，会话中提及如果处理不好就升级12345，媒体曝光，而且自己昨晚担心骑手威胁后会实施报复，一路都非常害怕。目前暂未报警，如果需要监控的话可以报警，诉求1.平台核实情况后按照规则进行处罚，2.发用户电子邮箱并以书面形式发送在用户电子邮箱里，3.需要骑手正式道歉，4.内部排查保护用户个人隐私避免骑手报复。同时提出疑问，昨天案件发生的时候骑手好评率是100%，自己投诉之后变成了90%，质疑是不是会因此泄露自己的信息",
-      "reporter": "王曼",
+      "reporter": "wangman20",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -90875,7 +90725,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-20 20:55:14",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -4907419,
+      "remainSec": -4958237,
       "slaState": "已超时",
       "handleHours": 1.4,
       "province": "陕西省",
@@ -91029,7 +90879,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-26 14:35:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -4411822,
+      "remainSec": -4462640,
       "slaState": "已超时",
       "handleHours": 2.1,
       "province": "陕西省",
@@ -91173,7 +91023,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-30 15:51:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4061618,
+      "remainSec": -4112436,
       "slaState": "已超时",
       "handleHours": 50.1,
       "province": "陕西省",
@@ -91308,7 +91158,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-02 15:53:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3802336,
+      "remainSec": -3853154,
       "slaState": "已超时",
       "handleHours": 98.1,
       "province": "陕西省",
@@ -91464,7 +91314,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-02 23:34:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3774656,
+      "remainSec": -3825474,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -91651,7 +91501,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-03 13:50:02",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3723331,
+      "remainSec": -3774149,
       "slaState": "已超时",
       "handleHours": 1347.2,
       "province": "陕西省",
@@ -91846,7 +91696,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 11:59:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3643562,
+      "remainSec": -3694380,
       "slaState": "已超时",
       "handleHours": 20.5,
       "province": "陕西省",
@@ -91987,7 +91837,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 15:00:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3632730,
+      "remainSec": -3683548,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -92152,7 +92002,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 15:52:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3629604,
+      "remainSec": -3680422,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -92326,7 +92176,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-05 16:12:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3541995,
+      "remainSec": -3592813,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "河北省",
@@ -92479,7 +92329,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-08 15:21:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3285834,
+      "remainSec": -3336652,
       "slaState": "已超时",
       "handleHours": 405.1,
       "province": "北京市",
@@ -92628,7 +92478,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:05:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3128395,
+      "remainSec": -3179213,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "北京市",
@@ -92636,7 +92486,7 @@ const EMBEDDED_DATA = {
       "district": "通州区",
       "address": "无法确认",
       "summary": "工单号码：2566448073\n事件经过：骑行人进线表示于2026-11-01 15:00:00在北京市-北京市-通州区和美团骑士发生交通事故，骑手主责，骑行人次责\n我方受伤人数、伤情、财损金额：骑手车损：2000元（600）\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：秦飞   159****2721  兴必达【北京】果园站\n涉及关键等级判断：交通事故致人伤\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：要求我司和骑手协助沟通\n进线人信息：（授权后提供）",
-      "reporter": "王恒超",
+      "reporter": "wanghengchao",
       "handler": "石瑞",
       "handlers": [
         "石瑞"
@@ -92774,7 +92624,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:38:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3126413,
+      "remainSec": -3177231,
       "slaState": "已超时",
       "handleHours": 266.3,
       "province": "北京市",
@@ -92917,7 +92767,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:49:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3125743,
+      "remainSec": -3176561,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "河北省",
@@ -93074,7 +92924,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-11 15:41:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3025465,
+      "remainSec": -3076283,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -93251,7 +93101,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-18 15:18:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -2422000,
+      "remainSec": -2472818,
       "slaState": "已超时",
       "handleHours": 1033.0,
       "province": "陕西省",
@@ -93260,9 +93110,9 @@ const EMBEDDED_DATA = {
       "address": "高新园对面",
       "summary": "工单号码：2519168319\n事件经过：三者与骑手发生交通事故  有报警 有三者全责，\n我方受伤人数： 骑手无人伤 电动车受损  \n其他方受伤人数：三者腰部骨折 住院四五天了 无物损  \n三者/用户年龄：暂无\n骑手信息：李永强192****7480\n涉及关键等级判断：黄色\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：赔付问题\n进线人信息：骑手",
       "reporter": "田文超",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -93414,7 +93264,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-18 15:25:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2421577,
+      "remainSec": -2472395,
       "slaState": "已超时",
       "handleHours": 188.6,
       "province": "辽宁省",
@@ -93582,7 +93432,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-19 10:05:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2354382,
+      "remainSec": -2405200,
       "slaState": "已超时",
       "handleHours": 262.5,
       "province": "河南省",
@@ -93755,7 +93605,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-20 15:28:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2248602,
+      "remainSec": -2299420,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -93919,7 +93769,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-20 22:03:47",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -2224906,
+      "remainSec": -2275724,
       "slaState": "已超时",
       "handleHours": 2002.0,
       "province": "陕西省",
@@ -94081,7 +93931,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-21 17:25:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2155202,
+      "remainSec": -2206020,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -94089,10 +93939,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区云飞云飞大桥桥上",
       "summary": "2026-11-04 13:30 辽宁省锦州市凌河区云飞云飞大桥桥上 骑手骑摩托车与自行车发生碰撞，对面无伤，骑手受伤，我方全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -94259,7 +94109,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 17:44:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1894884,
+      "remainSec": -1945702,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -94439,7 +94289,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 17:53:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1894316,
+      "remainSec": -1945134,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -94603,7 +94453,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 18:25:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1892432,
+      "remainSec": -1943250,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -94776,7 +94626,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-06 21:19:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -845180,
+      "remainSec": -895998,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "河北省",
@@ -94785,9 +94635,9 @@ const EMBEDDED_DATA = {
       "address": "",
       "summary": "所属单位：河北省张家口市桥东分局工业路派出所，警号：069841，李警官【一警组】 ，03132012716，警官称接用户报警，平台下单302398621933466319 和骑手因送错问题发生口角，报警人说骑手威胁他， 提供了录音，但是没发现什么问题，现在想要联系骑手确认当时情况，需要提供骑手号码",
       "reporter": "苗米乐",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -94944,7 +94794,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-08 22:34:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -667881,
+      "remainSec": -718699,
       "slaState": "已超时",
       "handleHours": 13.8,
       "province": "陕西省",
@@ -94953,9 +94803,9 @@ const EMBEDDED_DATA = {
       "address": "1",
       "summary": "反馈内容：警方来电反馈接到骑手报警，自己的餐品被另一个送餐的骑手偷走 ，希望平台查找一下骑手，警方提供了偷餐骑手配送的订单号：4402421791104513817\n沟通记录：我处致电被偷餐骑手，其提供偷餐骑手姓名叫：陈佳宝",
       "reporter": "陈龙",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -95094,7 +94944,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 10:00:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -367497,
+      "remainSec": -418315,
       "slaState": "已超时",
       "handleHours": 1046.0,
       "province": "河北省",
@@ -95103,9 +94953,9 @@ const EMBEDDED_DATA = {
       "address": "河北省唐山市丰南区",
       "summary": "骑手ID：68267110\n骑手信息:王冬雪155****0531\n【加盟】【配送员】兴必达【唐山】银丰站\n背景：用户反馈自己母亲在河北省唐山市丰南区好想来品牌零食（唐山丰南区朝阳大街店）工作，骑手多次对其推搡并态度恶劣，今天未有推搡要求站点联系自己",
       "reporter": "宋杰",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -95268,6 +95118,48 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026121636302",
+      "title": "用工安全-群体性事件",
+      "business": "履约业务-专送",
+      "source": "太平洋保险升级",
+      "type": "维稳事件",
+      "level": "蓝色",
+      "status": "待处理",
+      "statusRaw": 2,
+      "occurTime": "2026-12-16 20:26:47",
+      "reportTime": "2026-12-16 20:28:05",
+      "updateTime": "2026-12-16 20:28:06",
+      "dueTime": "2026-12-17 08:28:05",
+      "dueSrc": "平台截止时间",
+      "slaTargetH": 12,
+      "remainSec": 8134,
+      "slaState": "临近",
+      "handleHours": 0.0,
+      "province": "河北省",
+      "city": "秦皇岛市",
+      "district": "海港区",
+      "address": "兴必达【秦皇岛】杜庄站",
+      "summary": "背景：骑手反映平台派单机制不公平，新人骑手派单量比老骑手多近20单，导致老骑手单量严重不足，已连续多日发生。扬言要组织13个骑手去投诉\n诉求：要求平台优化派单机制，解决老骑手派单量过少的问题，并质疑客服之前的反馈无实际效果。",
+      "reporter": "付少雄",
+      "handler": "付少雄",
+      "handlers": [
+        "付少雄"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121636302"
+      }
+    },
+    {
       "id": "2026112879698",
       "title": "毁坏（公共或他人）财产-毁坏（公共或他人",
       "business": "履约业务-专送",
@@ -95282,7 +95174,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-19 10:47:07",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 240094,
+      "remainSec": 189276,
       "slaState": "正常",
       "handleHours": 139.4,
       "province": "河北省",
@@ -95290,7 +95182,7 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "秦皇岛秦海港区铁佳园7栋",
       "summary": "工单号：2583370157\n事件经过：用户（物业）反馈： 订单号:302408172421948800骑手等电梯过程中骑手砸坏电梯显示屏。有监控无法上传可以去现场查看财损875元+100元人工费。\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n骑手名称：高萌(77669855) 电话：139****8780\n站点：兴必达【秦皇岛】北部站 配送类型：加盟\n进线人诉求：赔偿975元（可开票）\n物业授权电话：181****7817",
-      "reporter": "严英琦",
+      "reporter": "yanyingqi",
       "handler": "黄可鑫",
       "handlers": [
         "黄可鑫"
@@ -95444,7 +95336,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-20 12:06:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 331251,
+      "remainSec": 280433,
       "slaState": "正常",
       "handleHours": 622.2,
       "province": "河南省",
@@ -95452,10 +95344,10 @@ const EMBEDDED_DATA = {
       "district": "梁园区",
       "address": "河南省商丘市梁园区昆仑路与锦绣路交叉口",
       "summary": "骑手在步行送餐过程中摔倒，导致左腿膝盖受伤",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -95603,7 +95495,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-20 17:21:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 350130,
+      "remainSec": 299312,
       "slaState": "正常",
       "handleHours": 725.0,
       "province": "河南省",
@@ -95777,7 +95669,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-21 13:19:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 422034,
+      "remainSec": 371216,
       "slaState": "正常",
       "handleHours": 716.2,
       "province": "安徽省",
@@ -95785,10 +95677,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区塘西街道江东大道1956号",
       "summary": "骑手骑电动自行车行驶时，因前方有一辆三轮车，骑手绕过三轮车后急刹车导致车辆摔倒，摔倒后碰到路边一名步行老人",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -95940,7 +95832,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-21 13:19:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 422053,
+      "remainSec": 371235,
       "slaState": "正常",
       "handleHours": 716.2,
       "province": "安徽省",
@@ -95948,10 +95840,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区解放路街道商业街18-119号",
       "summary": "骑手骑电瓶车正常行驶过斑马线时，因未注意到红灯，与汽车发生碰撞，造成对方汽车前杠及大灯光内侧损坏，骑手本人手臂和左腿小腿肚受伤",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -96100,7 +95992,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-21 13:19:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 422063,
+      "remainSec": 371245,
       "slaState": "正常",
       "handleHours": 716.0,
       "province": "安徽省",
@@ -96108,10 +96000,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区桃源路街道江东大道1593号",
       "summary": "骑手刘亮于2026年10月28日下午1点50分送餐途中，在安徽省马鞍山市花山区桃源路街道江东大道1593号因逆行与对方九号电动车发生碰撞，造成本人右手和右脚踝受伤，对方电动车盖子摔开、磨损，交警认定骑手全责。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -96261,7 +96153,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-25 20:11:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 792338,
+      "remainSec": 741520,
       "slaState": "正常",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -96419,7 +96311,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-26 08:08:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 835369,
+      "remainSec": 784551,
       "slaState": "正常",
       "handleHours": 760.5,
       "province": "河南省",
@@ -96591,7 +96483,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-26 09:38:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 840748,
+      "remainSec": 789930,
       "slaState": "正常",
       "handleHours": 832.7,
       "province": "安徽省",
@@ -96599,10 +96491,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区湖东路街道湖南西路73号",
       "summary": "年度二次报案骑手孟超\n沿湖西路正常直行，对方右拐，骑手刹车刹不住撞翻了",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -96763,7 +96655,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-27 21:01:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 968158,
+      "remainSec": 917340,
       "slaState": "正常",
       "handleHours": 40.9,
       "province": "安徽省",
@@ -96920,7 +96812,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 08:42:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1010225,
+      "remainSec": 959407,
       "slaState": "正常",
       "handleHours": 23.0,
       "province": "陕西省",
@@ -97082,7 +96974,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 14:06:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1029627,
+      "remainSec": 978809,
       "slaState": "正常",
       "handleHours": 0.0,
       "province": "天津市",
@@ -97091,9 +96983,9 @@ const EMBEDDED_DATA = {
       "address": "",
       "summary": "服务单ID：2598105775\n警官186****0894，天津市公安局静海分局刑侦支队 ，警号450320，表示查询320721198510060435，李小阳，是否从事美团配送业务，涉及到合同诈骗类的案件。",
       "reporter": "艾纯慧",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -97249,7 +97141,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 17:03:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 1040258,
+      "remainSec": 989440,
       "slaState": "正常",
       "handleHours": 382.0,
       "province": "山东省",
@@ -97437,7 +97329,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 17:03:42",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 1040289,
+      "remainSec": 989471,
       "slaState": "正常",
       "handleHours": 1.1,
       "province": "河北省",
@@ -97446,9 +97338,9 @@ const EMBEDDED_DATA = {
       "address": "秦皇岛山海关区 老香港炸鸡·朴东杰古法炸制（兴华商城店）门口",
       "summary": "工单号： 2565704728\n事件名称：黄#冲突#1108秦皇岛加盟骑手姜俊豪被打事件\n事件经过：骑手反馈对方看骑手走路有点拽 然后对方的爱人把骑手打了 还辱骂自己. 骑手受伤了 还没去就医 眼镜坏了 目前在派出所处理\n我方受伤人数、伤情、财损金额：不涉及\n其他方受伤人数、伤情、财损金额：不涉及\n三者/用户年龄：不涉及\n骑手信息：  骑手：姜俊豪 电话：132****7709  加盟商：兴必达【秦皇岛】老龙头站",
       "reporter": "吕猛",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -97599,7 +97491,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 21:22:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1055807,
+      "remainSec": 1004989,
       "slaState": "正常",
       "handleHours": 81.9,
       "province": "北京市",
@@ -97607,7 +97499,7 @@ const EMBEDDED_DATA = {
       "district": "朝阳区",
       "address": "朝阳区",
       "summary": "工单ID 2593718053\n城市：北京市\n事发时间：2026-12-10 11:22:00\n来电身份：警方\n是否涉媒：否\n是否在网络曝光：否\n是否涉及敏感群体：否\n是否报警和警方信息：否\n有无证据：无\n骑手信息：姚盼欣、135****4759、130637197201122132、企客-上海企送【北京】朝阳东站\n背景：用户报警餐品丢失，前期取餐柜客服已核实，是该骑手取走的，目前用户报警了，需要提供骑手信息，辛苦对接，北京市朝阳区小武基派出所，袁警官，警号016214，电话 010-87335298",
-      "reporter": "阚连和",
+      "reporter": "kanlianhe",
       "handler": "殷实",
       "handlers": [
         "殷实"
@@ -97755,7 +97647,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 17:01:14",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1126541,
+      "remainSec": 1075723,
       "slaState": "正常",
       "handleHours": 505.7,
       "province": "陕西省",
@@ -97924,7 +97816,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 17:02:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 1126646,
+      "remainSec": 1075828,
       "slaState": "正常",
       "handleHours": 175.4,
       "province": "安徽省",
@@ -98085,7 +97977,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 19:17:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1134707,
+      "remainSec": 1083889,
       "slaState": "正常",
       "handleHours": 382.4,
       "province": "河南省",
@@ -98220,6 +98112,216 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026121636203",
+      "title": "交通事故致财损-交通事故致财损",
+      "business": "履约业务-专送",
+      "source": "太平洋保险升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-16 19:10:00",
+      "reportTime": "2026-12-16 19:48:46",
+      "updateTime": "2026-12-16 19:51:22",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -65551,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "河北省",
+      "city": "张家口市",
+      "district": "桥东区",
+      "address": "钻石南路由北向南",
+      "summary": "工单号码：2601104923\n事件经过：三者反馈骑手剐蹭自己汽车，提供骑手电话158****7754，告知优先配合交警划分责任，后续让骑手联系站点核实是否需要上报保险\n我方受伤人数 已添加\n其他方受伤人数   未涉及\n三者/用户年龄：未涉及敏感人群                                                                                                                                         \n骑手信息：刘奕辰 158****7754 兴必达【张家口】金悦站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：\n进线人诉求：处理\n进线人信息：177****1399",
+      "reporter": "王建磊",
+      "handler": "bm_zhangxiaojia41",
+      "handlers": [
+        "bm_zhangxiaojia41"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121636203"
+      }
+    },
+    {
+      "id": "2026121635988",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "系统自动上报",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-15 11:05:00",
+      "reportTime": "2026-12-16 18:21:49",
+      "updateTime": "2026-12-16 18:22:03",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -65551,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "辽宁省",
+      "city": "阜新市",
+      "district": "太平区",
+      "address": "高原路海燕针织西100米",
+      "summary": "2026年12月15日11时15分，骑手骑两轮电动车行驶至高原路海燕针织西100米处，与行人发生碰撞，对方受伤，骑手无伤，骑手全责。",
+      "reporter": "包佳齐",
+      "handler": "包佳齐",
+      "handlers": [
+        "包佳齐"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121635988"
+      }
+    },
+    {
+      "id": "2026121635618",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-14 14:28:00",
+      "reportTime": "2026-12-16 18:20:19",
+      "updateTime": "2026-12-16 18:20:30",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -65551,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "安徽省",
+      "city": "阜阳市",
+      "district": "颍州区",
+      "address": "安徽省阜阳市颍州区颍南路与庙东路交叉口",
+      "summary": "2026年12月14日14点28左右，骑手驾驶电动车，沿颍南路由东向西行驶至安徽省阜阳市颍州区颍南路与庙东路交叉口向南转弯时，。与沿庙东路由南向北行驶丁梓沂驾驶的皖KD0665小型新能源汽车发生碰撞，造成两车受损的交通事故，无人伤，对方车辆侧面损坏，已报警。",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
+      "handlers": [
+        "bm_tianfafa06"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121635618"
+      }
+    },
+    {
+      "id": "2026121635511",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "系统自动上报",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-16 07:30:00",
+      "reportTime": "2026-12-16 16:28:08",
+      "updateTime": "2026-12-16 16:28:15",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -65551,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "辽宁省",
+      "city": "阜新市",
+      "district": "细河区",
+      "address": "恒业七期东门",
+      "summary": "2026年12月16日骑手姜涛驾驶俩轮电动车由北向南同向行驶变道的机动车发生交通事故，造成双方无人员受伤，车辆受损的后果；骑手姜涛次责，三者主责",
+      "reporter": "李晓娜",
+      "handler": "李晓娜",
+      "handlers": [
+        "李晓娜"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121635511"
+      }
+    },
+    {
+      "id": "2026121635469",
+      "title": "交通事故-交通事故致人伤",
+      "business": "履约业务-专送",
+      "source": "太平洋保险升级",
+      "type": "交通事故",
+      "level": "黄色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2025-05-07 15:14:00",
+      "reportTime": "2026-12-16 16:18:37",
+      "updateTime": "2026-12-16 16:30:30",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 24,
+      "remainSec": -22351,
+      "slaState": "已超时",
+      "handleHours": 0.2,
+      "province": "上海市",
+      "city": "上海市",
+      "district": "浦东新区",
+      "address": "上海市上海市浦东新区陆家嘴街道",
+      "summary": "事发时间：2025-05-07 15:14\n事件地点：上海市上海市浦东新区陆家嘴街道\n事件经过：骑手反馈三方事故，一名老人受伤，机动未损坏，骑手全责\n我方受伤人数、伤情、财损金额：未涉及\n其他方受伤人数、伤情、财损金额：骨折手术，住院超3天，无车损\n三者/用户年龄：80+\n骑手信息：朱帅勇137****9553兴必达【上海】八佰伴站\n涉及关键等级判断：无\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：0\n进线人诉求：骑手表示伤者已起诉，骑手表示无人协调，群内一直沟通，直至近期收到诉讼的通知了，骑手表示也不清楚是怎么回事\n进线人信息：",
+      "reporter": "怀娇娇",
+      "handler": "葛凌晨",
+      "handlers": [
+        "葛凌晨"
+      ],
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
+      "detail": {
+        "_incomplete": true,
+        "eventNo": "2026121635469"
+      }
+    },
+    {
       "id": "2026121635368",
       "title": "交通事故致人伤-交通事故致人伤",
       "business": "履约业务-专送",
@@ -98234,7 +98336,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -98365,6 +98467,155 @@ const EMBEDDED_DATA = {
       }
     },
     {
+      "id": "2026121635255",
+      "title": "交通事故-交通事故致财损",
+      "business": "履约业务-专送",
+      "source": "太平洋保险升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-16 14:07:44",
+      "reportTime": "2026-12-16 15:30:27",
+      "updateTime": "2026-12-16 16:40:59",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -65551,
+      "slaState": "已超时",
+      "handleHours": 1.2,
+      "province": "山东省",
+      "city": "青岛市",
+      "district": "城阳区",
+      "address": "山东省-青岛市-城阳区",
+      "summary": "商家表示第一个骑手出事故了，客户收到的东西坏了，要求平台联系客户处理",
+      "reporter": "李顺宇",
+      "handler": "卢生有",
+      "handlers": [
+        "卢生有"
+      ],
+      "region": "中南大区--加盟",
+      "area": "加盟山东区域",
+      "station": "兴必达【青岛】城阳国学公园站",
+      "stationId": "",
+      "orgPath": "",
+      "franchisee": "",
+      "riderName": "刘文健",
+      "riderPhone": "150****0056",
+      "riderStation": "兴必达【青岛】城阳国学公园站",
+      "detail": {
+        "eventNo": "2026121635255",
+        "title": "交通事故-交通事故致财损",
+        "source": "太平洋保险升级",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 2,
+        "status": "待处理",
+        "occurTime": "2026-12-16 14:07:44",
+        "reportTime": "2026-12-16 15:30:27",
+        "updateTime": "2026-12-16 15:30:28",
+        "endTime": "",
+        "province": "山东省",
+        "city": "青岛市",
+        "district": "城阳区",
+        "address": "山东省-青岛市-城阳区",
+        "course": "商家表示第一个骑手出事故了，客户收到的东西坏了，要求平台联系客户处理",
+        "region": "中南大区--加盟",
+        "area": "加盟山东区域",
+        "station": "兴必达【青岛】城阳国学公园站",
+        "stationId": "",
+        "stationType": "",
+        "orgPath": "",
+        "franchisee": "",
+        "cityMerchant": "",
+        "riders": [
+          {
+            "entryDate": "2025-10-25",
+            "riderPhone": {
+              "data": null,
+              "token": "jbbHAnUZbqF0056",
+              "dataMask": "150****0056",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "加盟",
+            "userEmergencyContactName": "于春霞",
+            "orgEmergencyPhone": {
+              "data": null,
+              "token": "ik2kvJhQ7KS2053",
+              "dataMask": "186****2053",
+              "unknown": null
+            },
+            "riderName": "刘文健",
+            "userEmergencyContactMobile": {
+              "data": null,
+              "token": "jnCwmbNjMBt3408",
+              "dataMask": "151****3408",
+              "unknown": null
+            },
+            "genderDesc": "男",
+            "riderId": 66846890,
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXsMdm8Lx07747",
+              "dataMask": "37142**********435",
+              "unknown": null
+            },
+            "stationName": "兴必达【青岛】城阳国学公园站",
+            "age": "20",
+            "stationId": "2088667"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "0078fe3c": 2,
+          "31297c9b": 1,
+          "1e970e68": 2,
+          "4263fd60": 2
+        },
+        "eventTypeInfo": {
+          "5e889f75": 4,
+          "9": [
+            3
+          ],
+          "60": [
+            3
+          ],
+          "02cb5f53": 1
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108901871528",
+        "taskKey": "general",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "lishunyu03",
+        "updateAccountId": "lishunyu03",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1797406227000,
+              "latestTime": 1797406227000,
+              "startTimeLong": 1797406227000,
+              "latestTimeLong": 1797406227000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1797406227000,
+              "latestTime": 1797406227000,
+              "startTimeLong": 1797406227000,
+              "latestTimeLong": 1797406227000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTimeLong": 1797449427000,
+          "delayTime": 1797449427000
+        },
+        "related": null
+      }
+    },
+    {
       "id": "2026121635020",
       "title": "",
       "business": "履约业务-专送",
@@ -98387,10 +98638,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区小山街道胜利路146号",
       "summary": "2026年12月11日12点53分，兴必达【唐山】万达站骑手王宇森在送餐时途径河北省唐山市路南区小山街道胜利路146号与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手次责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -98539,7 +98790,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -98706,10 +98957,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区广场街道新华南街",
       "summary": "2026年12月13日15点46分，兴必达【唐山】银泰城站骑手尹绍平在送餐时途径河北省唐山市路南区广场街道新华南街与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -98866,10 +99117,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "中国河北省唐山市路南区梁家屯路和泰道北50米附近",
       "summary": "2026年12月11日11点25分，兴必达【唐山】十九各庄站骑手王志浩在送餐时途径中国河北省唐山市路南区梁家屯路和泰道北50米附近与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定，骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -99017,7 +99268,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -99181,10 +99432,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区乔屯街道车站路175号",
       "summary": "2026年12月06日20点22分，兴必达【唐山】万达站张雷在送餐时途径河北省唐山市路北区乔屯街道车站路175号下楼梯走路不慎踩空，导致骑手受伤，单方事故未经警方处置。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -99331,10 +99582,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区翔云道街道翔云道101小学",
       "summary": "2026年12月06日11点23分，兴必达【唐山】信息大厦一站骑手汪春雨在送餐时，途径河北省唐山市路北区翔云道街道翔云道101小学与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -99482,7 +99733,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -99632,7 +99883,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -99640,10 +99891,10 @@ const EMBEDDED_DATA = {
       "district": "睢阳区",
       "address": "河南省商丘市梁园区河南省商丘市梁园区白云街道11路58号",
       "summary": "骑手送餐途中骑电动车正常直行，对方骑电动三轮车左转，双方发生事故。骑手左肩拉伤、左腿膝盖破皮，尚未就医并计划尽快就诊；对方右手肘有外伤、红肿，未就医。对方电动三轮车车前脸车壳及前车轴变形破裂。交警已处理，认定对方主要责任。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -99793,7 +100044,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -14733,
+      "remainSec": -65551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -99801,10 +100052,10 @@ const EMBEDDED_DATA = {
       "district": "浉河区",
       "address": "河南省信阳市浉河区河南省信阳市浉河区五星街道",
       "summary": "骑手在送完餐返程途中，被一只无主人的狗咬伤，导致右手小拇指和左侧大腿受伤，随后已前往医院检查并接种狂犬疫苗。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -99947,10 +100198,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区宝善路与宣化路交叉口路段",
       "summary": "2026年12月13日13时13分许，兴必达【张家口】武城站，骑手王佳伟在送餐中途径河北省张家口市桥东区宝善路与宣化路交叉口路段与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -100098,7 +100349,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -101133,
+      "remainSec": -151951,
       "slaState": "已超时",
       "handleHours": 16.0,
       "province": "陕西省",
@@ -100106,7 +100357,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "模糊上报",
       "summary": "工单号：2599967553\n事故经过：骑手与三者发生交通事故\n事发时间：12-14 09:00:00\n事发地点：未提供\n我方受伤人数、伤情、    财损    金额：  明确不提供  \n其他方受伤人数、伤情、   财损     金额：嘴部、头部  门诊治疗  财损：未\n骑手信息：133****1699 张强  \n站点名称：兴必达【西安】庆安站\n骑手id\n79185536\n涉及关键等级判断：蓝色\n是否报警（是否立案，警方处理结果）：已报警\n是否涉及订单问题需要处理：不涉及\n需要协助处理的订单数量：不涉及\n进线人诉求：表示骑手不配合定责，询问平台处理流程",
-      "reporter": "刘德高",
+      "reporter": "liudegao",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -100245,7 +100496,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -101133,
+      "remainSec": -151951,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "安徽省",
@@ -100253,7 +100504,7 @@ const EMBEDDED_DATA = {
       "district": "屯溪区",
       "address": "并将路",
       "summary": "事件经过：三者与骑手发生电动车事故  三者受伤 未住院   骑手全责 就医费用加上修车钱一共900多  一直未理赔\n我方受伤人数、伤情、财损金额：0\n其他方受伤人数、伤情、财损金额：1\n三者/用户年龄：\n骑手信息：13955962173/林建平/兴必达【黄山】老街站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：150****5592 （授权后提供）",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "张旭阳",
       "handlers": [
         "张旭阳"
@@ -100388,7 +100639,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -101133,
+      "remainSec": -151951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -100397,9 +100648,9 @@ const EMBEDDED_DATA = {
       "address": "未知",
       "summary": "骑手对于账号被管控5天无法上报商家出餐慢不认可，表示要跳楼。",
       "reporter": "吕秋俐",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -100547,7 +100798,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 14.5,
       "province": "安徽省",
@@ -100689,17 +100940,17 @@ const EMBEDDED_DATA = {
       "source": "太平洋保险升级",
       "type": "意外事件",
       "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
+      "status": "处理中",
+      "statusRaw": 3,
       "occurTime": "2026-12-13 10:36:00",
       "reportTime": "2026-12-14 18:40:18",
-      "updateTime": "2026-12-15 16:08:57",
+      "updateTime": "2026-12-16 17:43:23",
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": null,
-      "slaState": "已完成",
-      "handleHours": 21.5,
+      "remainSec": -238351,
+      "slaState": "已超时",
+      "handleHours": 47.1,
       "province": "安徽省",
       "city": "蚌埠市",
       "district": "淮上区",
@@ -100844,7 +101095,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -144333,
+      "remainSec": -195151,
       "slaState": "已超时",
       "handleHours": 22.6,
       "province": "天津市",
@@ -100853,9 +101104,9 @@ const EMBEDDED_DATA = {
       "address": "天津市蓟州区",
       "summary": "骑手反馈发生事故要求提供2026/5/18号当天的日程",
       "reporter": "姚世康",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -100999,7 +101250,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -101169,7 +101420,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -101336,7 +101587,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -101506,7 +101757,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -101840,7 +102091,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -102007,7 +102258,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -102173,7 +102424,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "上海市",
@@ -105148,7 +105399,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -106852,7 +107103,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -187533,
+      "remainSec": -238351,
       "slaState": "已超时",
       "handleHours": 16.7,
       "province": "河北省",
@@ -107800,10 +108051,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区明德南路至善街口",
       "summary": "2026年12月13日12时05分许，兴必达【张家口】武城站，骑手肖博在送餐中途径河北省张家口市桥西区明德南路至善街口与三者步行发生交通事故，造成三者受伤，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -107979,10 +108230,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区石化新区C区",
       "summary": "2026-12-12 18:58 辽宁省锦州市太和区石化新区C区 骑手刘贵斌在配送订单过程中，骑手绊到电线导致摔倒，骑手就医中。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -108130,10 +108381,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区辽宁省锦州市太和区凌南街道吉祥街3-50号",
       "summary": "2026年12月9日19时18分，骑手王伟友送餐途中辽宁省锦州市太和区凌南街道吉祥街3-50号附近，因路面有冰滑倒，本人摔倒受伤，并前往附属三院门诊就诊。休养。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -108281,10 +108532,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区锦铁街道宜昌路6-55号",
       "summary": "2026-12-11 12:37 辽宁省锦州市凌河区锦铁街道宜昌路6-55号  骑手在送餐途中骑电动车与前方的电动车发生碰撞，造成对方车损，双方受伤的交通事故，骑手同责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -108459,10 +108710,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区锦铁街道延安路2号",
       "summary": "2026-12-09 20:32 辽宁省锦州市凌河区锦铁街道延安路2号 骑手由于雪天不慎摔倒，就医无大碍，休养中。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -108602,7 +108853,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -273933,
+      "remainSec": -324751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -108644,7 +108895,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -273933,
+      "remainSec": -324751,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "河北省",
@@ -108652,10 +108903,10 @@ const EMBEDDED_DATA = {
       "district": "宣化区",
       "address": "河北省张家口市宣化区宣化科技职业学院(东校区)",
       "summary": "2026年12月11日19时00分，兴必达【张家口】宣化站，骑手张文祺在送餐中途径河北省张家口市宣化区宣化科技职业学院(东校区)摔伤，已报警。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -108807,7 +109058,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -273933,
+      "remainSec": -324751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -108974,7 +109225,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -273933,
+      "remainSec": -324751,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "河北省",
@@ -109117,7 +109368,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -360333,
+      "remainSec": -411151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -109268,10 +109519,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区站前西大街张家口第四医院门口",
       "summary": "2026年12月10日15时20分许，兴必达【张家口】金悦站，骑手马利平在送餐中途径河北省张家口市桥东区站前西大街张家口第四医院门口与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -109419,7 +109670,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -360333,
+      "remainSec": -411151,
       "slaState": "已超时",
       "handleHours": 25.4,
       "province": "河北省",
@@ -109427,7 +109678,7 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "秦皇岛河北科技师范学院分校区",
       "summary": "工单号码：2596290122\n群：蓝#人伤#1211秦皇岛市加盟薛红元与老人事故\n事件经过：三者进线反馈，骑手逆行撞倒骑自行车老人，三者女士67岁，门诊治疗医药费用户自付，保险公司未联系，用户联系骑手，骑手说很忙一直在工作跑单呢，用户要求平台停止该骑手送餐，已告知骑手配合处置事故问题不会直接立刻停单。安抚反馈站长对接协商理赔事宜，安抚反馈\n我方受伤人数：--\n其他方受伤人数：1\n骑手ID:    78150959 \n骑手信息：薛红元 155****5153 \n站点名称宁：兴必达【秦皇岛】孟营二站 \n涉及关键等级判断：--\n是否涉及订单问题需要处理：--\n需要协助处理的订单数量：--\n进线人诉求：投诉骑手要求停单 \n进线人信息：三者 138****5338",
-      "reporter": "梁思奇",
+      "reporter": "liangsiqi",
       "handler": "黄可鑫",
       "handlers": [
         "黄可鑫"
@@ -109562,7 +109813,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -360333,
+      "remainSec": -411151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -109571,9 +109822,9 @@ const EMBEDDED_DATA = {
       "address": "二十铺商业街",
       "summary": "事发时间：2026-12-11 13:00:00\n事发地点：二十铺商业街\n事件背景：骑手配送逆行，骑手主责，要求报保险尽快沟通处理。\n我方受伤人数、伤情、财损金额：无人伤，具体财损未告知\n其他方受伤人数、伤情、财损金额：无人伤，1000元财损\n三者/用户年龄：未告知\n骑手信息：加盟骑手王汉礼180****9386，站点名称：兴必达【合肥】时代天街站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：否\n问题描述：骑手配送逆行，骑手主责，要求报保险尽快沟通处理。\n进线人诉求：骑手配送逆行，骑手主责，要求报保险尽快沟通处理。\n进线人信息：186****9188已授权联系（授权后提供）",
       "reporter": "吴梦雨",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -109699,7 +109950,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -317133,
+      "remainSec": -367951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -109707,7 +109958,7 @@ const EMBEDDED_DATA = {
       "district": "西工区",
       "address": "九都路81号",
       "summary": "工单号码：2595456694\n群：黄#人伤#1207洛阳市加盟张可心事故问题\n事件经过：骑手进线，与机动车事故造成骑手手腕骨折住院5天，对方无人伤，判责未出，因账号已被删除无法看到保险的理赔进度，需要咨询下保单内容，安抚反\n我方受伤人数：--\n其他方受伤人数：--\n骑手ID:    80171725 \n骑手信息：张可心  182****5067 \n站点名称宁：兴必达【洛阳】百货楼站\n涉及关键等级判断：--\n是否涉及订单问题需要处理：--\n需要协助处理的订单数量：--\n进线人诉求：咨询保单 \n进线人信息：骑手",
-      "reporter": "梁思奇",
+      "reporter": "liangsiqi",
       "handler": "岳跃文",
       "handlers": [
         "岳跃文"
@@ -109846,7 +110097,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -446733,
+      "remainSec": -497551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -110007,7 +110258,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -446733,
+      "remainSec": -497551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -110015,10 +110266,10 @@ const EMBEDDED_DATA = {
       "district": "浉河区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区平桥街道利民路8号",
       "summary": "骑手驾驶电动车在平桥大道与平东大街交叉口红绿灯处左拐时，被后方机动车追尾碰撞，造成骑手受伤、对方宝马车辆车头破损。骑手已离开现场，已报警，已前往医院检查治疗，诊断结果尚未出具。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -110333,7 +110584,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -446733,
+      "remainSec": -497551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -110493,7 +110744,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -446733,
+      "remainSec": -497551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -110655,7 +110906,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 17.3,
       "province": "北京市",
@@ -110823,7 +111074,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 18.0,
       "province": "北京市",
@@ -110975,7 +111226,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -110983,10 +111234,10 @@ const EMBEDDED_DATA = {
       "district": "北辰区",
       "address": "天津",
       "summary": "骑手信息 史富军 130****5463\n所属劳动派遣公司 大连益签信息科技有限公司\n所在组织 兴必达【天津】青光站\n用户反馈骑手将自己地址告知商家导致商家上门骚扰 要求处罚骑手",
-      "reporter": "魏佳琳",
-      "handler": "杨一鸣",
+      "reporter": "weijialin02",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -111117,7 +111368,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -111126,9 +111377,9 @@ const EMBEDDED_DATA = {
       "address": "科技路与吉祥街交叉口西北角北吉大药房",
       "summary": "单位：辽宁省锦州市太和区松山交警大队\n警方：何警官\n警号：653140\n电话：04164571122，138****2440\n背景：警方表示交通事故财损涉及骑手。\n\n警方诉求：排查骑手，调取骑手电话信息\n订单号：702417620973459697（骑手134****1844）702417620552195010（骑手电话189****3905）3402417610699863495（骑手电话138****7521）\n702417612246148594（骑手136****4879）",
       "reporter": "翟伟民",
-      "handler": "裴磊",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -111441,10 +111692,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "锦港大街与九阳药业南侧100米",
       "summary": "2026-12-08 18:03 太和区锦港大街与九阳药业南侧100米 骑手由于雪天路滑踩空发生自摔，就医无大碍。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -111584,7 +111835,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -111592,10 +111843,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区紫荆街道上海路七段1-28号",
       "summary": "2026-12-08 16:22 辽宁省锦州市凌河区紫荆街道上海路七段1-28号 骑手停车取餐时，车辆突然通电自行移动，撞到路边停放的宝骏牌轿车，导致对方车辆保险杠撞碎。骑手无伤，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -111751,10 +112002,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区凌南街道成都街134-28号",
       "summary": "2026-12-05 19:42 辽宁省锦州市太和区凌南街道成都街134-28号 骑手送餐途中因下雪路滑自行摔倒，送医无大碍，静养。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -111902,10 +112153,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区富景小区南门门口",
       "summary": "2026-12-09 13:31 辽宁省锦州市太和区富景小区南门门口 骑手在送餐途中骑电动自行车准备进入时，眼镜和头盔被雾气遮住视线，没有看清小区门口的杆，撞了上去。骑手本人未受伤，造成门口栏杆损坏，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -112059,7 +112310,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -112067,10 +112318,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区龙江街道洛阳路26-78号",
       "summary": "2026-12-05 15:00 辽宁省锦州市凌河区龙江街道洛阳路26-78号 骑手在取餐途中驾驶电动车行驶时，与前方电动车发生事故，造成骑手右脚脚踝处受伤。对方车损的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -112229,7 +112480,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -112383,7 +112634,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -533133,
+      "remainSec": -583951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -112391,10 +112642,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "锦州",
       "summary": "工单ID 2595161263\n城市：锦州\n事发时间：2026-12-10 09:46:00\n来电身份：骑手表哥\n是否涉媒：否\n是否在网络曝光：否\n是否涉及敏感群体：否\n是否报警和警方信息：否\n有无证据：无\n骑手信息：李遥、151****0098、210724199702211216、兴必达【锦州】曼哈顿站\n背景：表示是骑手表哥，联系不到骑手，让骑手和自己联系，骑手表哥电话181****9684",
-      "reporter": "阚连和",
-      "handler": "裴磊",
+      "reporter": "kanlianhe",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -112521,13 +112772,13 @@ const EMBEDDED_DATA = {
       "statusRaw": 3,
       "occurTime": "2026-12-09 17:00:00",
       "reportTime": "2026-12-09 18:20:03",
-      "updateTime": "2026-12-11 11:22:55",
+      "updateTime": "2026-12-16 20:45:01",
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
-      "handleHours": 41.0,
+      "handleHours": 170.4,
       "province": "北京市",
       "city": "北京市",
       "district": "石景山区",
@@ -112682,7 +112933,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -576333,
+      "remainSec": -627151,
       "slaState": "已超时",
       "handleHours": 6.2,
       "province": "安徽省",
@@ -112813,7 +113064,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 140.2,
       "province": "河北省",
@@ -112822,9 +113073,9 @@ const EMBEDDED_DATA = {
       "address": "龙源路交叉口",
       "summary": "工单号：2594343174\n事发时间：11月28日晚上8点20\n事发地点：唐山市路北区龙源路交叉口\n事件背景：\n我方受伤人数、伤情、财损金额：擦伤已就医车损\n其他方受伤人数、伤情、财损金额：无人伤车损\n三者/用户年龄：\n骑手信息：\n李金阳\n18903251878\n79892374\n站点名称：兴必达【唐山】信息大厦站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n问题描述：\n进线人信息：",
       "reporter": "韩鹏举",
-      "handler": "李文龙",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -112962,7 +113213,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -113126,10 +113377,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "湖东路街道益寿路停车场",
       "summary": "2026-12-06 11:13送餐途中在湖东路街道益寿路停车场，对方车辆从地下车库驶出，骑手避让车辆时轮胎打滑摔倒，头部受伤，未撞到对方车辆，骑手受伤，骑手车辆受损。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -113290,10 +113541,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区胜利北路帝达邻里路段",
       "summary": "2026年12月07日12时05分许，兴必达【张家口】百盛站，骑手冀延杰在送餐中途径河北省张家口市桥东区胜利北路帝达邻里路段与三者驾驶机动车发生交通事故，造成三者车辆受损，经警方判责骑手负同等责任。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -113442,7 +113693,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -113450,10 +113701,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "海外海名仕苑 60 栋路段",
       "summary": "二次报保险\n2026 年 11 月 29 日 13 时 20 分，骑手李雨飞驾驶电动自行车沿海外海名仕苑 60 栋路段由东往西行驶时，与三者马仁清皖 EDD7780 小型新能源汽车由南向北行驶至此相碰，两车受损、李雨飞受伤。马仁清负主要责任，李雨飞负次要责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -113609,7 +113860,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "安徽省",
@@ -113771,10 +114022,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "海园路钰儿美容店门口",
       "summary": "2026年11月26日19时29分，王丽驾驶皖BNN252号电动自行车从梅园路钰儿美容店门口由南向北\n驶入梅园路时，车辆前部与严凌(女44岁)驾驶的从该路段由东向西行驶的车牌号为皖EF08715小型新\n能源汽车碰撞，致车辆受损，王丽受伤。当事人王丽负全部责任，当事人严凌无责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -113932,7 +114183,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 23.9,
       "province": "安徽省",
@@ -113940,10 +114191,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区解放路街道汇成上东蓬莱路335号",
       "summary": "骑手取餐后下楼梯时崴脚滑倒，致左脚受伤，出现肿胀、活动受限，医生疑似骨折，检查报告尚未出具；事故中无第三方人员或车辆涉及。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -114088,10 +114339,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "湖南路雨山路路段",
       "summary": "2026年11月18日15时14分，与卜自水(男20岁)骑皖E206C1号电动自行车沿湖南路北侧斑马线自东向西行驶至湖南路雨山路路段，与黄琴(女57岁)骑无号牌电动自行车沿湖南路雨山路路段斑马线自南向北行驶至湖南路北侧非机动车道时发生碰撞，事故造成双方车辆受损，黄琴受伤，卜自水受伤。当事人黄琴负同等责任，当事人卜自水负同等责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -114255,10 +114506,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "中央花园停车场",
       "summary": "2026年11月15日13时55分，宋振华驾驶皖E102D7号电动自行车从中央花园北门停车场出口由北向南驶入停车场时，车辆左前部与方亚丽(女40岁)驾驶的从停车场内部道路由东向西行驶至北出口右转的车牌号为皖B7V890小型汽车碰撞，致车辆受损，宋振华受伤，宋振华陈述手机受损。当事人宋振华负全部责任，当事人方亚丽无责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -114421,10 +114672,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "雨山东路中加北门非机动车道路段",
       "summary": "2026年12月04日21时33分许，张勇(男27岁)骑电动自行车皖B6761R沿雨山东路南侧非机动车道由西往东骑电动自行车行驶至中加北门非机动车道路段时，与同向行驶的陶琼华(男47岁)发生碰撞，致上述二人均受伤，车辆均受损。当事人陶琼华负全部贵任，当事人张勇无责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -114577,7 +114828,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -619533,
+      "remainSec": -670351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -114737,7 +114988,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -705933,
+      "remainSec": -756751,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "安徽省",
@@ -114745,10 +114996,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "莲花路与繁华大道交口",
       "summary": "服务单ID：2593425028\n联系用户，骑手和机动车相撞，双方无人伤三者车损，广汽爱安电动车，金额在900-1000，后尾部，骑手失联，骑手有车损，700，保险 已理赔，同责，电话可同步，\n骑手信息：王建豪156****4981 兴必达【合肥】天珑广场\n我方受伤人数、伤情、财损金额：车损\n其他方受伤人数、伤情、财损金额：车损\n对方年龄：/\n需要协助处理的订单问题：/\n需要协助处理的订单数量：/\n诉求:找到骑手，处理车损\n三者信息：188****1152 （可同步商侧）",
-      "reporter": "付永闪",
-      "handler": "赵飞翔",
+      "reporter": "fuyongshan02",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -114874,7 +115125,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -705933,
+      "remainSec": -756751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -114883,9 +115134,9 @@ const EMBEDDED_DATA = {
       "address": "未知",
       "summary": "事件经过：反馈12月5日因订单粗粮时间酥脆煎饼(鸡蛋灌饼·烤冷面)5号订单1796429175089208022 上一取餐骑手因商家未及时出餐和门店吵架订单改派给自己导致超时，同时影响1796428756495208837超时，需要申诉\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：无\n三者/用户年龄：不涉及敏感人群\n骑手信息：杜汉昆186****1869兴必达【唐山】信息大厦站\n涉及关键等级判断：申诉\n是否涉及订单问题需要处理：是\n需要协助处理的订单数量：2\n进线人诉求：处理订单\n进线人信息：",
       "reporter": "刘蓓蓓",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -115007,7 +115258,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -705933,
+      "remainSec": -756751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -115169,7 +115420,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -705933,
+      "remainSec": -756751,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -115177,7 +115428,7 @@ const EMBEDDED_DATA = {
       "district": "涧西区",
       "address": "中弘中央广场 附近的大十字路口",
       "summary": "工单号：2592451261\n事发时间：12.8号 13点38前后一分钟 \n事发地址：洛阳  中弘中央广场 附近的大十字路口\n事件经过：骑手撞了自己的电动车，没有报警，加了微信，但是微信不回复，骑手最后的名字叫“渊”",
-      "reporter": "张佳美",
+      "reporter": "zhangjiamei03",
       "handler": "李彬",
       "handlers": [
         "李彬"
@@ -115507,7 +115758,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -662733,
+      "remainSec": -713551,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "陕西省",
@@ -115650,7 +115901,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -115658,10 +115909,10 @@ const EMBEDDED_DATA = {
       "district": "南谯区",
       "address": "安徽省滁州市南谯区金鹏玖玖广场-南门",
       "summary": "2026年11月26日13时38分左右骑手在取餐途中骑电动车行经金鹏玖玖广场南门附近时，与一名骑电摩的女性发生交通事故，造成双方人员受伤，车辆受损的交通事故，双方已就医，已报交警，暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -115812,7 +116063,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -115820,10 +116071,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区柳林路与广颖路交叉口",
       "summary": "2026年12月01日16点30分左右，骑手景博友在送餐途中，骑电动两轮车沿柳林路正常行驶至安徽省阜阳市颍州区柳林路与广颖路交叉口，遇一辆特斯拉电动车左转弯，骑手刹车不及与其发生碰撞，造成对方车辆前保险杠受损，骑手本人左脚受伤（无骨折），骑手已就医，已报交警，暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -115977,7 +116228,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -115985,10 +116236,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区颖淮大道与双清路交叉口",
       "summary": "2026年12月02日7点26分左右骑手驾驶电动车沿双清路由东向西至颖淮大道与双清路交叉口左转弯，与对方沿双清路由西向东直行闯红灯的电动车发生无接触事故，照成对方人员受伤，车辆受损，已报交警暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -116142,7 +116393,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -116150,10 +116401,10 @@ const EMBEDDED_DATA = {
       "district": "屯溪区",
       "address": "安徽省黄山市屯溪区昱中街道香榭大街维多利亚南苑内部道路",
       "summary": "。2026年12月2日18时30分左右骑手刘庆常，驾驶电动车行驶在维多利亚东苑内部道路，因天黑视线不清摔了一跤，造成骑手受伤车辆受损人员受伤的交通事故。未报警处理，已就医。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -116312,10 +116563,10 @@ const EMBEDDED_DATA = {
       "district": "南谯区",
       "address": "滁州市南谯区南谯南路辅路与石梁路交叉口处",
       "summary": "2026年12月05日14时04分许我方骑手送餐路上，沿南谯南路辅路逆行至南谯南路辅路与石梁路交叉口处，与从石梁路右转入南谯南路辅路的机动车相撞，造成对方车辆受损，骑手腿部受伤的交通事故，已报交警暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -116480,10 +116731,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区官塘一路与石城大道交叉口人行道路口",
       "summary": "2026年12月5日09时58分许骑手谢菲驾驶电动车送餐途中行至安徽省铜陵市铜官区官塘一路与石城大道交叉口过斑马线时与同向行驶的电动车发生碰撞，造成对方人员受伤，双方车辆受损的交通事故，三者已就医，经交警判定骑手主责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -116654,7 +116905,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -116662,10 +116913,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "安徽省蚌埠市蚌山区虎山东路银泰城桔子酒店门口",
       "summary": "2026年12月5日17点01分骑手在虎山东路送餐途中行至蚌山区虎山东路银泰城桔子酒店门口时与出租车发生追尾，出租车后保险杠撞裂，防护条损坏，双方人员无碍，已报警，骑手全责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -116811,7 +117062,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -116820,9 +117071,9 @@ const EMBEDDED_DATA = {
       "address": "文化楼小区南侧公共厕所北",
       "summary": "工单ID：2591733780\n事发经过：致电三者，三者反馈骑手剐蹭自己和逃逸，当时车子停着状态，车上没有人，哨兵模式有拍到，已经报警，车损2000左右，骑手穿着美团工装，要求找到骑手处理，安抚上传行车记录仪协助排查，\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：金学彪183****5986，兴必达【唐山】八方站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：",
       "reporter": "李涛",
-      "handler": "李文龙",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -116961,7 +117212,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -117102,7 +117353,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -749133,
+      "remainSec": -799951,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -117249,7 +117500,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -117257,7 +117508,7 @@ const EMBEDDED_DATA = {
       "district": "西工区",
       "address": "中迈上阳城9号楼2单元",
       "summary": "工单ID：2590739118\n事件经过：物业反馈骑手来小区送单子，撞坏道闸杆，维修也就一二百，先不报警，联系骑手协商\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：不涉及敏感\n骑手信息：刘长亮 181****7771\n公司：兴必达【洛阳】洛拖站\n身份证号：230231198610034510",
-      "reporter": "贾钦雯",
+      "reporter": "jiaqinwen",
       "handler": "李彬",
       "handlers": [
         "李彬"
@@ -117384,7 +117635,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -749133,
+      "remainSec": -799951,
       "slaState": "已超时",
       "handleHours": 71.9,
       "province": "辽宁省",
@@ -117690,7 +117941,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 20.3,
       "province": "陕西省",
@@ -117831,7 +118082,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -118788,7 +119039,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -749133,
+      "remainSec": -799951,
       "slaState": "已超时",
       "handleHours": 1.7,
       "province": "安徽省",
@@ -118796,7 +119047,7 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "安徽省马鞍山市花山区霍里街道雨山东路759号加油站附近",
       "summary": "工单ID：2590776672\n事件经过：三者家属反馈老人被骑手撞伤，当时老人断了7根肋骨，颅底骨折等伤情比较严重，但是现在就医已经告一段落， 住院费，护理费，和各项损失已经花了4万多了，想沟通保险，保险只说能赔付医疗费和伤残其余的不包含，所以想详细对接一下自己的疑问，可授权139****6976给商侧和保险\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：不涉及敏感\n骑手信息：孔维玉 187****2931\n公司：兴必达【马鞍山】市政中心站\n身份证号：342622198008293790",
-      "reporter": "贾钦雯",
+      "reporter": "jiaqinwen",
       "handler": "王宇晖",
       "handlers": [
         "王宇晖"
@@ -119255,7 +119506,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -749133,
+      "remainSec": -799951,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -119263,7 +119514,7 @@ const EMBEDDED_DATA = {
       "district": "细河区",
       "address": "辽宁省阜新市细河区辽宁省阜新市细河区玉丰街道",
       "summary": "工单号码：2592460153\n事件经过：骑手发生单方事故 目前住院至今 咨询保险理赔 站长也不知道怎么处理\n我方受伤人数：1\n其他方受伤人数：0\n三者/用户年龄：\n骑手信息：张津豪18804181084/兴必达【阜新】细河站\n涉及关键等级判断：黄\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "郝贤",
       "handlers": [
         "郝贤"
@@ -119400,7 +119651,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -119548,7 +119799,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -119695,7 +119946,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -119838,7 +120089,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -792333,
+      "remainSec": -843151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -120167,10 +120418,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区广场街道建设南路28-1菜之家便利店",
       "summary": "2026年12月5日17点25分，兴必达【唐山】万达站点骑手张帅在送餐时途径河北省唐山市路南区广场街道建设南路28-1菜之家便利店与三者驾驶非机动车发生交通事故，事故造成三者受伤，警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -120332,10 +120583,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区果园镇翔云道",
       "summary": "2026年12月04日14点55分，兴必达【唐山】信息大厦站骑手张心阳在送餐时，途径河北省唐山市路北区果园镇翔云道与三者步行发生交通事故，事故造成三者受伤，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -120497,10 +120748,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区文化路街道煤医道18号",
       "summary": "2026年12月03日22点05分，兴必达【唐山】银泰城站骑手孙宇赫，在送餐时途径河北省唐山市路北区文化路街道煤医道18号与三者机动车发生交通事故，事故造成三者车辆受损，警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -120648,7 +120899,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -878733,
+      "remainSec": -929551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -120656,10 +120907,10 @@ const EMBEDDED_DATA = {
       "district": "金水区",
       "address": "河南省郑州市金水区河南省郑州市金水区南阳新村街道南阳路南阳路15号",
       "summary": "骑手驾驶车辆由南向北行驶至郑州市金水区南阳路主干道，准备从左侧超车时看到后视镜有汽车，随即放弃超车操作，过程中与前方骑自行车的郑女士发生碰撞，造成郑女士受伤（尾椎骨位置），已由120送往医院就诊，对方自行车后车轮受损。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -120805,7 +121056,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -878733,
+      "remainSec": -929551,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -120813,7 +121064,7 @@ const EMBEDDED_DATA = {
       "district": "西工区",
       "address": "光华路",
       "summary": "事件经过：三者进线反馈于2026-12-05 17:03:00于河南省-洛阳市-西工区光华路发生交通事故\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：刘少奇   177****3772   兴必达【洛阳】百货楼站\n涉及关键等级判断：交通事故致人伤\n\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：要求我司联系骑士\n进线人信息：（授权后提供）",
-      "reporter": "王恒超",
+      "reporter": "wanghengchao",
       "handler": "李彬",
       "handlers": [
         "李彬"
@@ -122503,7 +122754,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -878733,
+      "remainSec": -929551,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -122804,7 +123055,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -878733,
+      "remainSec": -929551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -122812,10 +123063,10 @@ const EMBEDDED_DATA = {
       "district": "浉河区",
       "address": "河南省信阳市浉河区河南省信阳市浉河区老城街道师范胡同2号",
       "summary": "骑手给顾客送完餐后下楼时腰部突然扭伤，自述腰部扭伤、内伤，已前往医院检查，检查结果待出。无碰撞，无第三方参与。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -122949,7 +123200,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -965133,
+      "remainSec": -1015951,
       "slaState": "已超时",
       "handleHours": 237.0,
       "province": "陕西省",
@@ -122957,7 +123208,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "陕西省-西安市-未央区",
       "summary": "工单号：2587988058\n事件名称：骑手威胁辱骂\n事发时间：2026-12-03 14:00:00\n事发地址：陕西省-西安市-未央区\n订单：4402415692135680019\n事件经过：前台工作人人员进线，外卖不能送上楼，需要机器人配送，前面一个骑手已经放置了，前台好心提醒，表示一个机器人只能送一单，机器人下来后，配送骑手扫码后辱骂工作人员，骑手辱骂威胁，要求处理骑手\n是否报警：否\n骑手信息：（姓名景哲、ID79851601\n、号码177****9764）\n站点名称：兴必达【西安】汉城站\n有无媒体介入：无\n是否涉及敏感情况：否\n是否有视频音频照片等证据材料：\n来电人诉求：处理骑手",
-      "reporter": "臧晓华",
+      "reporter": "zangxiaohua",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -123084,7 +123335,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -965133,
+      "remainSec": -1015951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -123092,10 +123343,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区保安街道新安里4-42号",
       "summary": "2026-12-04 18:14 辽宁省锦州市古塔区保安街道新安里4-42号 骑手林柏冬送餐途中骑电动车行驶时，因刹车不及追尾前方小轿车，造成对方小轿车右后保险杠及漆面剐蹭受损。骑手本人未受伤，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -123252,10 +123503,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区龙江街道矿山街13号",
       "summary": "2026-12-03 09:38 辽宁省锦州市凌河区龙江街道矿山街13号 骑手送完餐后下楼时一脚踩空摔倒，右手手腕部着地受伤，经医院门诊检查诊断为右手手掌左下角挫伤伴小口，无骨折。事故无第三方参与。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -123402,10 +123653,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区凌南街道凌川路24甲-21号",
       "summary": "2026-11-07 22:07 辽宁省锦州市太和区凌南街道凌川路24甲-21号 骑手，因地面下雪路滑，与绿灯通行的出租车发生碰撞，造成出租车前保险杠受损，无人受伤，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -123571,10 +123822,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区古城街道人民街二段28号",
       "summary": "2026-11-21 14:20 辽宁省锦州市古塔区古城街道人民街二段28号 骑手骑电动车与出租碰撞，造成出租车车损，骑手受伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -123740,7 +123991,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -965133,
+      "remainSec": -1015951,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "安徽省",
@@ -123749,9 +124000,9 @@ const EMBEDDED_DATA = {
       "address": "海外海",
       "summary": "我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：车损\n三者/用户年龄：无\n骑手信息：蒋彭184****0641【加盟】【配送员】兴必达【马鞍山】金鹰站，兴必达（江苏）网络科技有限公司\n涉及关键等级判断：交通事故致财损\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n问题描述：三者反馈与骑手发生事故，骑手主责，三者车损2400元，走骑手保险理赔，价格一直没沟通好\n进线人信息：三者",
       "reporter": "吉新星",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -123877,7 +124128,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -921933,
+      "remainSec": -972751,
       "slaState": "已超时",
       "handleHours": 0.7,
       "province": "河北省",
@@ -123886,9 +124137,9 @@ const EMBEDDED_DATA = {
       "address": "文化路街道文化路西山道18号",
       "summary": "工单号码：2590320479\n事件经过：致电骑手跟机动车事故，对方全责，骨折住院一周，电车损失，对方无人伤，不清楚损失，职伤确认了，咨询生活保障金，告知400电话\n我方受伤人数：\n其他方受伤人数：\n三者/用户年龄：\n骑手信息：骑手ID74035256\n骑手信息陈宥嘉132****7922\n骑手配送公司大连益签信息科技有限公司\n骑手所在组织兴必达【唐山】银泰城站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：",
       "reporter": "侯肖萌",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -124026,7 +124277,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -965133,
+      "remainSec": -1015951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -124035,9 +124286,9 @@ const EMBEDDED_DATA = {
       "address": "模糊地址",
       "summary": "工单号码：2589311293\n事件经过：骑手表示爬楼腰受伤 需要走保险\n我方受伤人数：1\n其他方受伤人数：不涉及\n三者/用户年龄：不涉及\n骑手信息：罗刚159****7868  \n兴必达【信阳】和美站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：咨询保险\n进线人信息：",
       "reporter": "于廉达",
-      "handler": "郭邦河",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -124187,7 +124438,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -965133,
+      "remainSec": -1015951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -124346,7 +124597,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -124499,7 +124750,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1008333,
+      "remainSec": -1059151,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "陕西省",
@@ -124508,9 +124759,9 @@ const EMBEDDED_DATA = {
       "address": "圣远和园2号楼",
       "summary": "76595571\n文天航173****0417\n常驻城市：西安\n配送类型：加盟\n站点名称：兴必达【西安】八府庄站\n三者进线骑手送餐时偷走包裹，需要找回",
       "reporter": "付琼",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -124657,10 +124908,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区大里街道学院路33号",
       "summary": "2026年12月03日11点31分，兴必达【唐山】万达站点骑手张尧在送餐时途径河北省唐山市路北区大里街道学院路33号与三者骑电动车发生交通事故，事故造成三者受伤，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -124814,7 +125065,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 110.6,
       "province": "安徽省",
@@ -124823,9 +125074,9 @@ const EMBEDDED_DATA = {
       "address": "合肥",
       "summary": "工单号：2589090689\n事发时间：2026-12-04 12:00:00\n事发地点：合肥\n事件背景：骑手反馈产生事故，已经上报保险，但是没有人员对接，目前也没有钱做治疗手术，希望站点可以协助处理\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：李安东 173****6528\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n问题描述：骑手反馈产生事故，已经上报保险，但是没有人员对接，目前也没有钱做治疗手术，希望站点可以协助处理\n进线人信息：",
       "reporter": "黄渤",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -124975,7 +125226,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1008333,
+      "remainSec": -1059151,
       "slaState": "已超时",
       "handleHours": 89.3,
       "province": "北京市",
@@ -125151,10 +125402,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区翔云道街道友谊北路辅路",
       "summary": "2026年11🈷9日22点06分，兴必达【唐山】信息大厦站骑手鲁连生在送餐时途径河北省唐山市路北区翔云道街道友谊北路辅路与三者发生交通事故，事故造成三者受伤经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -125316,10 +125567,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区翔云道街道悦安街",
       "summary": "2026年11月28日16点52分，兴必达【唐山】信息大厦站骑手张秋卫在送餐时，途径河北省唐山市路北区翔云道街道悦安街与三者车辆发生碰撞，事故造成骑手受伤，经过警方判定骑手无责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -125478,10 +125729,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区果园镇龙源路朝阳道",
       "summary": "2026年11月28日20点20分，兴必达【唐山】信息大厦站骑手李金阳在送餐时途径河北省唐山市路北区果园镇龙源路朝阳道与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手同责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -125786,7 +126037,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -125933,7 +126184,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -126081,7 +126332,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -126238,7 +126489,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1051533,
+      "remainSec": -1102351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -126385,7 +126636,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1137933,
+      "remainSec": -1188751,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "河南省",
@@ -126532,7 +126783,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1137933,
+      "remainSec": -1188751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -126665,7 +126916,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1137933,
+      "remainSec": -1188751,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "江苏省",
@@ -126812,7 +127063,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1137933,
+      "remainSec": -1188751,
       "slaState": "已超时",
       "handleHours": 25.6,
       "province": "河北省",
@@ -126820,10 +127071,10 @@ const EMBEDDED_DATA = {
       "district": "宣化区",
       "address": "河北省张家口市宣化区建国街街道府城南大街70号",
       "summary": "工单号码：2589160473\n事件经过：三者与骑手发生电动车事故 三者骨折 未住院  骑手次责 需要骑手承担家属护理费和营养费 1000元\n我方受伤人数：0\n其他方受伤人数：1\n三者/用户年龄：\n骑手信息：17610515291/史鹏勇/兴必达【张家口】宣化东站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：赔偿\n进线人信息：177****5766  已授权",
-      "reporter": "袁晓杰",
-      "handler": "张晓佳",
+      "reporter": "yuanxiaojie03",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -126958,7 +127209,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1137933,
+      "remainSec": -1188751,
       "slaState": "已超时",
       "handleHours": 50.3,
       "province": "陕西省",
@@ -127137,7 +127388,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1094733,
+      "remainSec": -1145551,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "上海市",
@@ -127606,7 +127857,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -127614,10 +127865,10 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区平桥街道平中大街960号",
       "summary": "骑手骑电动车在非机动车道正常行驶时，因走机动车道且路滑未刹住车，追尾前方机动车，造成对方后保险杠破损，骑手无受伤。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -127768,10 +128019,10 @@ const EMBEDDED_DATA = {
       "district": "宣化区",
       "address": "河北省张家口市宣化区鼓楼前街路段",
       "summary": "2026年12月01日20:10分，兴必达【张家口】宣化站，骑手狄柄和在送餐中途径河北省张家口市宣化区鼓楼前街路段与三者机动车发生交通事故，造成三者车辆受损，经警方判责骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -127927,10 +128178,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区马路东街道学府西大街",
       "summary": "2026年12月01日23时59分，兴必达【张家口】金悦站，骑手苏阳在送餐中途径河北省张家口市桥东区马路东街道学府西大街与三者驾驶非机动车发生交通事故，造成三者受伤，经警方判责骑手为主要责任。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -128085,7 +128336,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 46.3,
       "province": "辽宁省",
@@ -128094,9 +128345,9 @@ const EMBEDDED_DATA = {
       "address": "南郡天玺 7号楼",
       "summary": "骑手把她东西拿走了 时间地点： 2026-12-02  06.33 ，锦州市太和区南郡天玺 7号楼一单元47-21 财损金额：40多 饮料 受伤情况：无 骑手信息：刘学 三者表示只知道名字，监控不让拍照",
       "reporter": "李帅",
-      "handler": "裴磊",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -128235,10 +128486,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区林园路超市发地下停车场出口",
       "summary": "2026年12月01日19时20分许，兴必达【张家口】百盛站，骑手魏广晔在送餐中途径河北省张家口市桥东区林园路超市发地下停车场出口与门发生碰撞，造成门损坏，骑手受伤，经警方判定骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -128393,7 +128644,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "河南省",
@@ -128401,10 +128652,10 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区信阳国际家居产业小镇新十一大道2号",
       "summary": "骑手驾驶电动车送餐途中正常行驶，前方出租车突然停车，骑手追尾撞到出租车右后部，造成出租车右后保险杠剐蹭一道印痕，骑手左腿小腿软组织受损。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -128563,10 +128814,10 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区平桥大道建业信阳府门口",
       "summary": "【蓝A#交通#1124信阳市张金凤订单内因违法占据行驶致车辆轻微剐蹭】\n2026年11月24日 10:52:00，骑手张金凤在河南省信阳市平桥区河南省信阳市平桥区平桥大道建业信阳府门口送餐途中因导航位置偏差调头后退，违法占据行驶，碰到一辆停放的小型车辆，造成对方车辆轻微剐蹭、指甲盖大小凹陷划痕，对方车辆仍可正常驾驶离开，未造成其他损失。交通事故判责为我方全责，骑手有责，已报保险，理赔完成，保险赔付金额1360元，平台及合作商赔付金额均为0，事件处置进展为理赔完成。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -128712,7 +128963,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -128720,10 +128971,10 @@ const EMBEDDED_DATA = {
       "district": "梁园区",
       "address": "河南省商丘市梁园区河南省商丘市梁园区平安街道长江东路6号",
       "summary": "骑手骑电动车沿路边向南行驶，被后方摩托车追尾，摩托车前部压到骑手腿部和脚部，造成骑手腿脚受伤、对方胳膊擦伤及摩托车前部和挡风板受损。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -128879,10 +129130,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市经开区盛华大街与中兴北路交叉口",
       "summary": "2026年12月01日23时30分许，兴必达【张家口】银座站，骑手刘欣在送餐中途径河北省张家口市经开区盛华大街与中兴北路交叉口与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -129030,7 +129281,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1181133,
+      "remainSec": -1231951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -129039,9 +129290,9 @@ const EMBEDDED_DATA = {
       "address": "天泰寺街道牌楼西街38号",
       "summary": "时间：11-29 11:50\n地点：张家口市宣化区天泰寺街道牌楼西街38号\n事件经过：骑手骑电动车正常直行，超越前方电动自行车时，对方车辆后部刮到骑手车辆，骑手被带倒；骑手本人自述没事，对方（26岁男性）锁骨骨折，由120送至宣化区医院；对方车辆是否受损骑手表示未看清，现场未发现其他随身物品损坏。\n我方受伤人数、伤情、财损金额：未受伤 财损未知 \n其他方受伤人数、伤情、财损金额：住院3+ 财损未知 \n三者/用户年龄：\n是否报警：是\n骑手信息：182****9668 陈文杰\n涉及关键等级判断：黄色\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：骑手进线说站长跟他讲没有驾驶证保险会拒赔 ，咨询下是什么情况，自己是电动车\n进线人信息：（授权后提供）",
       "reporter": "洪晟",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -129186,7 +129437,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -129194,10 +129445,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区贺兰山路逸海蓝湾小区对面",
       "summary": "2026-11-30 21:00 辽宁省锦州市太和区贺兰山路逸海蓝湾小区对面 骑手驾驶电瓶车与行人发生碰撞，造成对方受伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -129351,7 +129602,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -129359,10 +129610,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区古城街道解放路二段17-69号",
       "summary": "2026-11-29 11:40 辽宁省锦州市古塔区古城街道解放路二段17-69号 骑手驾驶电动车在送餐途中追尾前方轿车，造成轿车尾部轻微刮蹭，骑手无伤。骑手负全部责任。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -129512,7 +129763,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -129520,10 +129771,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区龙江街道广州街12-24号",
       "summary": "2026年11月29日15时10分许，辽宁省锦州市凌河区龙江街道广州街12-24号，骑手与张丽驾驶车牌号为辽GY7708小型汽车发生碰撞。对方车损，骑手受伤，三者负主要责任，骑手负次要责任。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -129681,7 +129932,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -129689,10 +129940,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区凌南街道市府路6-79号",
       "summary": "2026-11-28 19:40 辽宁省锦州市太和区凌南街道市府路6-79号 骑手李静骑电动车在与一辆电动车发生碰撞，造成三者电动车损坏，三者本人未受伤，骑手受伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -129850,7 +130101,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1224333,
+      "remainSec": -1275151,
       "slaState": "已超时",
       "handleHours": 24.9,
       "province": "辽宁省",
@@ -129858,10 +130109,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区古城街道解放路76-1号",
       "summary": "2026-11-27 17:04  辽宁省锦州市古塔区古城街道解放路76-1号，骑手从南往北行驶，与对方宝马小轿车发生剐蹭碰撞，造成对方车辆副驾驶侧前脸受损，骑手本人及对方均未受伤，报警后交警处理完毕，认定骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -130019,10 +130270,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和街道凌西大街90号",
       "summary": "2026-11-24 16:40 辽宁省锦州市太和区太和街道凌西大街90号 骑手送餐途中与轿车刮碰，对方车损，骑手无伤，我方全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -130180,7 +130431,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1310733,
+      "remainSec": -1361551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -130330,7 +130581,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1397133,
+      "remainSec": -1447951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -130487,10 +130738,10 @@ const EMBEDDED_DATA = {
       "district": "宣化区",
       "address": "河北省张家口市宣化区钟楼大街得月楼门口",
       "summary": "2026年11月29日11:30分许，兴必达 【张家口】宣化站，骑手陈文杰在送餐中途径河北省张家口市宣化区钟楼大街得月楼门口与三者驾驶非机动车发生交通事故，造成三者受伤，经警方判责骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -130652,10 +130903,10 @@ const EMBEDDED_DATA = {
       "district": "洛龙区",
       "address": "韵晴公寓 (506)",
       "summary": "用户反馈骑手送错了，没有收到，站长私下联系自己私了，担心隐私泄露",
-      "reporter": "张绍鹏",
-      "handler": "张绍鹏",
+      "reporter": "zhangshaopeng06",
+      "handler": "zhangshaopeng06",
       "handlers": [
-        "张绍鹏"
+        "zhangshaopeng06"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -130784,7 +131035,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -130931,7 +131182,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131078,7 +131329,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131223,7 +131474,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131370,7 +131621,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131517,7 +131768,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131662,7 +131913,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -131810,7 +132061,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -132593,7 +132844,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -132758,7 +133009,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -132920,7 +133171,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -133077,7 +133328,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -133247,7 +133498,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -134336,7 +134587,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 287.8,
       "province": "河北省",
@@ -134805,10 +135056,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区马路东街道长城西大街",
       "summary": "2026年11月28日23时25分许，兴必达【张家口】金悦站，骑手姜庆祥在送餐中途径河北省张家口市桥东区马路东街道长城西大街与三者驾驶机动车发生交通事故，造成三者车辆受损，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -134956,7 +135207,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1483533,
+      "remainSec": -1534351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -135274,10 +135525,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区建设路煤医道口东",
       "summary": "2026年11月26日17点40分，兴必达【唐山】八方站骑手车镇宇在送餐时途径河北省唐山市路北区建设路煤医道口东与三者骑电动车发生交通事故，事故造成三者受伤，警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -135439,10 +135690,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区大里街道西山道26号",
       "summary": "2026年11月26日19点45分，兴必达【唐山】八方站骑手在送餐时，途径河北省唐山市路北区大里街道西山道26号与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定，骑手次责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -135599,10 +135850,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区西坝岗路赐儿山街赐儿山小学对面人行横道",
       "summary": "2026年11月27日13时08分许，兴必达【张家口】金鼎站，骑手杨飞在送餐中途径河北省张家口市桥西区西坝岗路赐儿山街赐儿山小学对面人行横道与三者驾驶非机动车发生交通事故，造成三者受伤，经警方判责骑手为同责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -135757,7 +136008,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1569933,
+      "remainSec": -1620751,
       "slaState": "已超时",
       "handleHours": 290.0,
       "province": "天津市",
@@ -135909,9 +136160,9 @@ const EMBEDDED_DATA = {
       "address": "悦富强城2",
       "summary": "2026年11月27日 23:17:00，河北省唐山市路北区悦富强城2，兴必达【唐山】八方站专送骑手史新达在配送过程中被醉酒路人无故殴打，致其胳膊受伤，已门诊就医，对方无人伤、无物损，骑手全程未还手。",
       "reporter": "刘志奇",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -136061,7 +136312,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1569933,
+      "remainSec": -1620751,
       "slaState": "已超时",
       "handleHours": 143.7,
       "province": "辽宁省",
@@ -136223,7 +136474,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1569933,
+      "remainSec": -1620751,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "河北省",
@@ -136232,9 +136483,9 @@ const EMBEDDED_DATA = {
       "address": "盛景丽园-6号楼 (804)",
       "summary": "事件经过：商家进线反馈店员和骑手因为取餐问题双方发生口角了，双方未动手\n我方受伤人数、伤情、财损金额：不涉及\n其他方受伤人数、伤情、财损金额：不涉及\n三者/用户年龄：不涉及\n骑手信息：\n常海亮 199****9911\n涉及关键等级判断：未报警\n是否涉及订单问题需要处理：不涉及\n需要协助处理的订单数量：不涉及\n进线人诉求：店员家属说要带骑手去就医联系骑手处理此情况\n进线人信息：（授权后提供）上海电话181****5770",
       "reporter": "王怡明",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -136374,7 +136625,7 @@ const EMBEDDED_DATA = {
       "district": "市北区",
       "address": "重庆南路汉庭酒店门口",
       "summary": "2026-11-26 18:12，骑手在重庆南路汉庭酒店门口与三者机动车发生事故，三者车损，未报警，双方协商私了",
-      "reporter": "汪豹",
+      "reporter": "wangbao07",
       "handler": "卢生有",
       "handlers": [
         "卢生有"
@@ -136532,7 +136783,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -136699,7 +136950,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -136841,7 +137092,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -137161,7 +137412,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 3.0,
       "province": "江苏省",
@@ -137313,7 +137564,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 6.0,
       "province": "辽宁省",
@@ -137322,9 +137573,9 @@ const EMBEDDED_DATA = {
       "address": "太平东街3号",
       "summary": "事件经过：三者表示骑手撞了自己车 没人对接处理事故\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：未定\n三者/用户年龄：\n是否报警：\n骑手信息：陈浩  198****3193  \n兴必达【阜新】长虹站\n是否涉及订单问题需要处理：  \n需要协助处理的订单数量：\n进线人诉求：催促保司处理\n进线人信息：",
       "reporter": "于廉达",
-      "handler": "裴磊",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -137454,7 +137705,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1656333,
+      "remainSec": -1707151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -137462,10 +137713,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区锦华第一郡北苑",
       "summary": "2026年11月25日13时22分左右骑手送完单出小区，行至安徽省阜阳市颍州区锦华第一郡北苑小区门口，一小孩突然从路边停车位内两车之间穿出。骑手来不急刹车撞上孩子，已就医，已报警，未定责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -137614,7 +137865,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 17.4,
       "province": "辽宁省",
@@ -137623,9 +137874,9 @@ const EMBEDDED_DATA = {
       "address": "山西街26甲",
       "summary": "工单号码：2581375036\n事件经过：骑手盗窃自己东西，要找骑手处理问题\n我方受伤人数：无\n其他方受伤人数：无\n三者/用户年龄：无\n骑手信息：钟伟132****3183\n加盟站点：兴必达【锦州】锦绣前程站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：找骑手\n进线人信息：三者",
       "reporter": "肖荀",
-      "handler": "裴磊",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -137748,7 +137999,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -137898,7 +138149,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 16.7,
       "province": "河南省",
@@ -137907,9 +138158,9 @@ const EMBEDDED_DATA = {
       "address": "Helens小酒馆(",
       "summary": "工单号码：2579669546\n事件经过：11-23 20:30\n订单号:2802401693141358939\n骑手进线反馈当时没联系到用户，骑手是送到小酒馆的，用户自己出来了，报了手机的尾号 订单被用户拿走了 \n现在判定了骑手虚假送达，要求处置\n骑手信息：张培(72985466)187****7471 兴必达【郑州】龙子湖站\n提到买好安眠药，写好遗书",
       "reporter": "崔瞳茹",
-      "handler": "郭邦河",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "未抓取",
       "area": "未抓取",
@@ -138026,7 +138277,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 66.4,
       "province": "河北省",
@@ -138034,10 +138285,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区马路东街道沉广场路01号",
       "summary": "2026年11月25日16:46分许，兴必达【张家口】金悦站，骑手师国在河北省张家口市桥东区马路东街道沉广场路01号换电中与三者停放的机动车发生发生碰撞，造成三者车辆损坏。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -138170,7 +138421,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1699533,
+      "remainSec": -1750351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -138178,10 +138429,10 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "泰南路",
       "summary": "事件经过：是专送骑手事故，和车相撞，骑手住院10多天，双方物损骑手车损4500,对方车损4000元，骑手主责，已经上报保险，目前需要申请生活保障金，告知400电话\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：/\n三者/用户年龄：\n骑手信息：于洁131****8267，兴必达【秦皇岛】乐购站\n涉及关键等级判断：\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n进线人诉求：协助反馈\n进线人信息：",
-      "reporter": "陆志姣",
-      "handler": "杨一鸣",
+      "reporter": "luzhijiao",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -138510,7 +138761,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1699533,
+      "remainSec": -1750351,
       "slaState": "已超时",
       "handleHours": 52.5,
       "province": "山东省",
@@ -138657,7 +138908,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 22.1,
       "province": "陕西省",
@@ -138800,7 +139051,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1742733,
+      "remainSec": -1793551,
       "slaState": "已超时",
       "handleHours": 3.5,
       "province": "江苏省",
@@ -138941,7 +139192,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1699533,
+      "remainSec": -1750351,
       "slaState": "已超时",
       "handleHours": 239.4,
       "province": "江苏省",
@@ -139253,7 +139504,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 373.0,
       "province": "安徽省",
@@ -139262,9 +139513,9 @@ const EMBEDDED_DATA = {
       "address": "胖胖熊电竞酒店",
       "summary": "用户反馈前台给自己房间门口放了一盒白利群，价值19元，后续只有骑手一个人去过那，而且待了很久，有监控视频，认为是骑手拿走了香烟，自己没有联系骑手，不想和骑手沟通，希望平台协助联系确认下是否是骑手拿走了。客服联系骑手，骑手否认拿走用户香烟；客服回访用户，用户表示骑手刚刚联系自己，把钱转自己了，无其他问题，认可。",
       "reporter": "李涛",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -139435,7 +139686,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 135.5,
       "province": "上海市",
@@ -139738,7 +139989,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 455.1,
       "province": "河南省",
@@ -139921,7 +140172,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -139929,7 +140180,7 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "海港区",
       "summary": "工单号：2579858700\n事发时间：2026-11-09 12:19\n事发地址：河北省秦皇岛市海港区\n事件经过：雪天送餐，骑手自己摔骨折了， 住院超3天，咨询误工问题，客服解释保险理赔范围，可联系400咨询意外险，职伤建议问人社，骑手索要工伤，建议询问站点，\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：\n于宏伟 131****2019 \n常驻城市：秦皇岛\n配送类型：加盟\n站点名称：兴必达【秦皇岛】北部站\nPLD920261100Q011M11114",
-      "reporter": "张佳美",
+      "reporter": "zhangjiamei03",
       "handler": "黄可鑫",
       "handlers": [
         "黄可鑫"
@@ -140064,7 +140315,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "安徽省",
@@ -140073,9 +140324,9 @@ const EMBEDDED_DATA = {
       "address": "合肥市怀宁路宋都西湖花苑东门北侧停车场门口",
       "summary": "骑手胡海瑞\n2026 年 11 月 13 日 12 时 50 分，胡海瑞驾驶皖 AF92208 号电动自行车，沿合肥市怀宁路由南向北逆向行驶至宋都西湖花苑东门北侧停车场门口时，遇季梦媛驾驶皖 AM0N16 小型汽车从该停车场门口驶出，电动自行车前部与小型汽车前部右侧发生碰撞，致皖 AM0N16 小型汽车不同程度损坏。**当事人胡海瑞负全部责任，当事人季梦媛无责任。**",
       "reporter": "魏青霞",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -140239,10 +140490,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区广场街道陵园路2号",
       "summary": "2026年11月22日18点10分。兴必达【唐山】万达站骑手杨佳国在送餐时途径河北省唐山市路南区广场街道陵园路2号，与三者电动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -140398,10 +140649,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "中国河北省唐山市路北区果园镇光明北路",
       "summary": "2026年11月23日08点19分，，兴必达【唐山】信息大厦站骑手李佳逸在送餐时途径中国河北省唐山市路北区果园镇光明北路与三者机动车发生交通事故，事故造成三者车辆受损，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -140557,10 +140808,10 @@ const EMBEDDED_DATA = {
       "district": "南谯区",
       "address": "滁州市南谯区敬梓路吾悦广场门口",
       "summary": "2026年11月23日  20点21分左右骑手沿敬梓路行驶至吾悦广场门口时逆行与机动车发生碰撞，造成对方处理损坏，无人员受伤。认定书判骑手主责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -140707,7 +140958,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -140715,10 +140966,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "蚌埠市荆山路蚌埠新城实验学校南门门口",
       "summary": "2026年11月22号10点55分左右骑手郭勇驾驶电动自行车沿荆山路辅路由东向西正常行驶在经过蚌埠新城实验学校南门时，一个小孩突然窜出来导致骑手避让不及撞上，导致对方受伤，已报警，未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -140867,7 +141118,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1829133,
+      "remainSec": -1879951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -141024,7 +141275,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1915533,
+      "remainSec": -1966351,
       "slaState": "已超时",
       "handleHours": 20.9,
       "province": "河南省",
@@ -141356,7 +141607,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1872333,
+      "remainSec": -1923151,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "河北省",
@@ -141365,9 +141616,9 @@ const EMBEDDED_DATA = {
       "address": "张家口市第一医院(东院区)-住院部",
       "summary": "冲突模板填写事件经过：用户反馈订单骑手说定位不准，自己已经填这个地址点了几天外卖的，都能直接送过来，自己母亲说让他站着自己下去取，自己父亲过去骑手不给外卖，开口就骂人，还不让自己父亲走，说动手打他，现在已经报警了，等警方处置，要求处置骑手问题\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：郭奥辉 157****2583\n所在组织：兴必达【张家口】武城站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：\n进线人信息：（授权后提供）",
       "reporter": "许克成",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -141501,7 +141752,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1915533,
+      "remainSec": -1966351,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -141718,10 +141969,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区明德南路至善街口",
       "summary": "2026年11月23日18:40分许，兴必达【张家口】金鼎站，骑手张建慧在送餐中途径河北省张家口市桥西区明德南路至善街口与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手同责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -141870,7 +142121,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1915533,
+      "remainSec": -1966351,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "天津市",
@@ -142012,7 +142263,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1915533,
+      "remainSec": -1966351,
       "slaState": "已超时",
       "handleHours": 122.7,
       "province": "河北省",
@@ -142021,9 +142272,9 @@ const EMBEDDED_DATA = {
       "address": "后府路农贸市场西门",
       "summary": "工单号：2580169950\n事发时间：4月19号9:40左右\n事发地址：张家口市宣化区后府路农贸市场西门\n事件经过：三者表示自己家两位老人骑电动车和骑手发生事故，骑手骑电动车\n我方受伤人数、伤情、财损金额：未受伤，无财损\n其他方受伤人数、伤情、财损金额：两位老人门诊就医，车损\n三者/用户年龄：71岁和73岁\n是否报警：是，骑手全责\n骑手详细信息：苏霞 177****5682 兴必达【张家口】宣化站\n涉及关键等级判断：蓝色\n是否涉及订单问题需要处理：未涉及\n需要协助处理的订单数量：未涉及\n进线人诉求：处理理赔问题\n进线人信息：（授权后提供）",
       "reporter": "张福源",
-      "handler": "张晓佳",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -142165,7 +142416,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1915533,
+      "remainSec": -1966351,
       "slaState": "已超时",
       "handleHours": 49.4,
       "province": "天津市",
@@ -142464,7 +142715,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1958733,
+      "remainSec": -2009551,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "江苏省",
@@ -142608,7 +142859,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2001933,
+      "remainSec": -2052751,
       "slaState": "已超时",
       "handleHours": 46.7,
       "province": "河北省",
@@ -142893,7 +143144,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2001933,
+      "remainSec": -2052751,
       "slaState": "已超时",
       "handleHours": 34.7,
       "province": "天津市",
@@ -143058,7 +143309,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2001933,
+      "remainSec": -2052751,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -143067,9 +143318,9 @@ const EMBEDDED_DATA = {
       "address": "中学后街 (6号一单元",
       "summary": "2578096673\n背景：用户本机反馈因位置不准确问题，骑手辱骂且发短信威胁，实际未报警，不要处罚骑手，对骑手加强教育就行",
       "reporter": "孟贤",
-      "handler": "张晓佳",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -143198,7 +143449,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2001933,
+      "remainSec": -2052751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -143348,7 +143599,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2001933,
+      "remainSec": -2052751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -145696,10 +145947,10 @@ const EMBEDDED_DATA = {
       "district": "屯溪区",
       "address": "安徽省黄山市屯溪区栗园路燃料公司宿舍路段",
       "summary": "26年11月18日9时39分左右骑手曹雪娟，驾驶摩托车行驶至黄山市屯溪区栗园路燃料公司宿舍路段与对方电动车发生碰撞，造成骑手受伤车辆受损的交通事故。已报警处理，已就医，未定责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -145859,10 +146110,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区义安大道北段与长江中路交叉口",
       "summary": "2026年11月12日21时01分，骑手送餐途中，沿安徽省铜陵市铜官区义安大道北段与长江中路横穿马路导致多车相撞的交通事故，无人员受伤，经交警判定双方同等责任。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146021,10 +146272,10 @@ const EMBEDDED_DATA = {
       "district": "淮上区",
       "address": "蚌埠市淮上区双墩路与特步大道向东300米",
       "summary": "2026年11月14日11时30分许骑手王明辉在送完双墩家园订单返回商圈途中，经过蚌埠市淮上区双墩路与特步大道向东300米处，因刚下完雨路面湿滑导致摔伤，骑手已就医。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146175,7 +146426,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -146183,10 +146434,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "安徽省蚌埠市蚌山区安徽省蚌埠市蚌山区佳源东方都市小区西门朝阳路上",
       "summary": "2026年11月14日13:30许骑手下班途中骑电瓶车行驶至佳源东方都市小区西门时，车把被挂住/绊住导致车辆失控，碰到绿化带后连人带车摔倒，造成骑手肩部受伤。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146345,10 +146596,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区府前路与广颖路东200米处",
       "summary": "2026年11月15日21时00分左右，骑手送餐过程中在府前路与广颖路东200米处骑手由西向东行驶与前方掉头转弯的俩轮电动车碰撞，导致双方受伤，车辆受损已报警，已定责，骑手主责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146501,7 +146752,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -146509,10 +146760,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "蚌埠市涂山东路与航苑路交叉",
       "summary": "2026年11月17号09点08分左右骑手崔涛驾驶电动自行车沿涂山东路由西向东行驶在航苑路交叉遇红灯继续行驶，撞上一辆由北向南疑似逆行的电动车，导致对方受伤，双方车辆受损，车辆已被暂扣，未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146670,7 +146921,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 450.3,
       "province": "安徽省",
@@ -146678,10 +146929,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "安徽省蚌埠市蚌山区晨光花园",
       "summary": "骑手骑电瓶车在晨光花园岭南路十字路口送单途中，自述车速过快，与一辆出租车相撞，被出租车撞到。骑手头部及右腿受伤，已到医科大学第二附属医院门诊检查，诊断有脑出血可能，右腿检查未见骨折，产生医疗费用400元，医生安排后续复诊观察。出租车左侧车灯破损，可正常行驶，尚未维修。交警尚未到场，约定明天去定责，双方未私下协商赔偿。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -146830,7 +147081,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -146838,10 +147089,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "安徽省蚌埠市蚌山区航华路与荆山路交叉口",
       "summary": "2026年11月18号00点10分左右骑手袁家旺驾驶电动自行车沿航华路由南向北正常行驶，在经过该路口时遇一辆沿荆山路由东向西行驶的车辆撞到骑手，导致骑手受伤，车辆受损，已报警，未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -147338,7 +147589,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -147346,10 +147597,10 @@ const EMBEDDED_DATA = {
       "district": "颍泉区",
       "address": "安徽省阜阳市颍上北路与苏州街交叉口",
       "summary": "2026年11月21日12:22许，骑手取餐途中路径苏州街向颍上北路等待过斑马线对方骑电动三轮车由颍上北路从南向北行驶至苏州街路口撞到骑手，骑手车辆受损人员受伤，已报交警，暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -148167,10 +148418,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区胜利北路东安大街路口处",
       "summary": "2026年11月21日18:27分，兴必达【张家口】武城站，骑手李江涛在送餐中途径河北省张家口市桥东区胜利北路东安大街路口处与三者驾驶机动车发生交通事故，造成对方车辆受损，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -148318,7 +148569,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.9,
       "province": "安徽省",
@@ -148326,10 +148577,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "记不清楚了",
       "summary": "工单号码：2576999782\n群：蓝#财损#1121合肥市加盟杨从江与三者事故\n事件经过：三者与骑手事故造成人伤车损，门诊看的，骑手全责骑手手机有损坏，无人伤。涉及到误工费咨询如何理赔，误工费骑手说与三者协商处置，医生建休三天。工资单已提供三天1990元，骑手希望协商少赔付一些，但是给八百元无法接受。用户最低接受方案是一千元 安抚反馈协商赔付事宜\n我方受伤人数：--\n其他方受伤人数：--\n三者/用户年龄：--\n骑手ID:  79797967 \n骑手信息 ：杨从江  181****9954 \n所属劳务公司：兴必达【合肥】时代天街站\n涉及关键等级判断：--\n是否涉及订单问题需要处理：--\n需要协助处理的订单数量：--\n进线人诉求：协商误工费  \n进线人信息：三者 182****9805",
-      "reporter": "梁思奇",
-      "handler": "赵飞翔",
+      "reporter": "liangsiqi",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -148469,10 +148720,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区南站街道和谐东路与长城大街",
       "summary": "2026年11月21日10时25分，兴必达【张家口】金悦站，骑手张铜在送餐中途径河北省张家口市桥东区南站街道和谐东路与长城大街与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手次责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -148621,7 +148872,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 17.4,
       "province": "河北省",
@@ -149414,7 +149665,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -149730,7 +149981,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -150066,7 +150317,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2088333,
+      "remainSec": -2139151,
       "slaState": "已超时",
       "handleHours": 478.9,
       "province": "辽宁省",
@@ -150075,9 +150326,9 @@ const EMBEDDED_DATA = {
       "address": "辽宁省锦州市古塔区保安街道士英街51-15号",
       "summary": "工单号： 2577574489\n事件经过：三者进线反馈  骑行电动车与骑手事故  骑手主责  保外费用骑手不配合处理  还辱骂三者\n我方受伤人数、伤情、财损金额：不涉及\n其他方受伤人数、伤情、财损金额： 肋骨4根骨折 没有住院\n骑手id：74507881\n高思晴 157****3413\n兴必达【锦州】锦绣前程站\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：不涉及\n需要协助处理的订单数量：不涉及\n进线人诉求：营养费和护理费要求处理，要求提供保单信息\n进线人信息：三者",
       "reporter": "苑惠晴",
-      "handler": "裴磊",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -150572,7 +150823,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2174733,
+      "remainSec": -2225551,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -150580,7 +150831,7 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "西港路171号",
       "summary": "工单号码：2576992648\n事件经过：联系骑手，表示7月份和三者事故，保险对接理赔未达成一致，现在三者把自己起诉，自己已经回老家了没法出庭希望指导下一步\n我方受伤人数：无伤，财损无需协助\n其他方受伤人数：1，住院天数不确定，未知\n三者/用户年龄：未明确告知\n骑手信息：孙来福156****7623\n涉及关键等级判断：蓝\n是否涉及订单问题需要处理：0\n需要协助处理的订单数量：0\n进线人诉求：不确定\n进线人信息：骑手",
-      "reporter": "汪豹",
+      "reporter": "wangbao07",
       "handler": "黄可鑫",
       "handlers": [
         "黄可鑫"
@@ -150719,7 +150970,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2174733,
+      "remainSec": -2225551,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -151068,10 +151319,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区敬业街道工学里321-49号",
       "summary": "2026-11-14 12:42 辽宁省锦州市古塔区敬业街道工学里321-49号 骑手送餐途中骑电瓶车与一辆黑色新能源特斯拉SUV发生交通事故，骑手受伤，对方车损，骑手无责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -151226,7 +151477,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2174733,
+      "remainSec": -2225551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -151234,10 +151485,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区古城街道人民街二段40-12号",
       "summary": "2026-11-15 13:09 辽宁省锦州市古塔区古城街道人民街二段40-12号 骑手取餐期间将电动车停放在路边，砸到旁边的机动车，造成机动车受损，骑手无伤的交通事故。骑手全责/。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -151395,10 +151646,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区紫荆街道解放路7段2-1号",
       "summary": "2026-11-16 12:15 辽宁省锦州市凌河区紫荆街道解放路7段2-1号 骑手送餐途中骑电动自行车行驶时，与电动车发生碰撞，造成对方膝盖受伤。骑手本人未受伤，对方车辆未受损。骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -151571,10 +151822,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "锦州市古塔区古城街道",
       "summary": "2026-11-09 22:13 锦州市古塔区古城街道 骑手在送餐途中与通过该路口的的机动车发生碰撞，造成对方车损，无人受伤的交通事故，骑手主责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -151740,10 +151991,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区敬业街道汉口街21-54号",
       "summary": "2026-11-19 18:21 辽宁省锦州市古塔区辽宁省锦州市古塔区敬业街道汉口街21-54号 骑手送餐途中与两辆机动车发生碰撞，造成两车损坏，骑手无伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -151909,10 +152160,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区金山路与渤海大学南门路对面",
       "summary": "2026-11-20 13:12 辽宁省锦州市太和区金山路与渤海大学南门路对面 ，骑手驾驶电动自行车左拐时，对方驾驶的机动相撞，造成骑手受伤，对方车损的交通事故，骑手无责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -152068,7 +152319,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2174733,
+      "remainSec": -2225551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -152236,7 +152487,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2174733,
+      "remainSec": -2225551,
       "slaState": "已超时",
       "handleHours": 4.3,
       "province": "河南省",
@@ -152407,10 +152658,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区清水河北路解放桥上",
       "summary": "2026年11月20日14时56分许，兴必达【张家口】武城站，骑手郭鑫哲在送餐中途径河北省张家口市桥西区清水河北路解放桥上与三者驾驶机动车发生交通事故，造成骑手受伤，三者车辆损坏，经警方判责为骑手主责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -152589,10 +152840,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市经开区白云街与站前东大街交叉口处",
       "summary": "2026年11月20日13时05分，兴必达【张家口】金悦站，骑手王永博在送餐中途径河北省张家口市经开区白云街与站前东大街交叉口处与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -152762,7 +153013,7 @@ const EMBEDDED_DATA = {
       "district": "河东区",
       "address": "鲁商万科·新都会二期",
       "summary": "2026-11-20 14:46，骑手在鲁商万科·新都会二期小区送餐，在楼梯间方便，未报警",
-      "reporter": "陈晓佳",
+      "reporter": "chenxiaojia04",
       "handler": "卢生有",
       "handlers": [
         "卢生有"
@@ -152933,7 +153184,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2261133,
+      "remainSec": -2311951,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -153103,10 +153354,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区保安街道宜昌路三段21-70号",
       "summary": "2026-11-15 14:42 辽宁省锦州市古塔区保安街道宜昌路三段21-70号 骑手驾驶电动与对方电动车发生碰撞，造成双方受伤和车损的交通事故，骑手同责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -153429,7 +153680,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2304333,
+      "remainSec": -2355151,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "河北省",
@@ -153438,9 +153689,9 @@ const EMBEDDED_DATA = {
       "address": "山西南里-",
       "summary": "服务单ID：2576164410\n用户反馈骑手没有经过自己允许就直接放地上了，后续骑手才给自己打的电话，自己就联系平台退款，后续骑手来砸门还报警了\n骑手信息：77810299李文鹏 131****3097所在组织\n兴必达【唐山】万达站点",
       "reporter": "褚梦然",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -153560,7 +153811,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2304333,
+      "remainSec": -2355151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -153568,10 +153819,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "大里街道西山道226号",
       "summary": "【事发时间】：2026-08-10 20:41:00\n【事发地址】：河北省-唐山市-路北区  大里街道西山道226号\n【事件经过】：三者进线反馈，自己骑行电动车与骑手发生事故，致左侧胸骨骨折5根，住院8天，骑手没事，双方车辆受损未知，报警骑手次责，自己主责，保险已沟通好了一直未授权打款，告知对接同意授权\n【伤情财损】：骑手人数：无，伤情：无，财损金额：未知\n                      三者人数：1人，伤情：肋骨骨折5根，财损金额：未知\n                      三者/用户年龄：不涉及\n【是否报警】：是\n【骑手详细信息】：74869469，王文博，187****5198，兴必达【唐山】八方站\n【有无媒体介入】：否\n【是否涉及敏感情况】：否\n【是否有视频音频照片等证据材料】：是\n【涉及关键等级判断】：\n【来电人诉求】：",
-      "reporter": "胡子虎",
-      "handler": "杨一鸣",
+      "reporter": "huzihu",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -153710,7 +153961,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2347533,
+      "remainSec": -2398351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -153852,7 +154103,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2433933,
+      "remainSec": -2484751,
       "slaState": "已超时",
       "handleHours": 63.5,
       "province": "河北省",
@@ -153996,7 +154247,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2390733,
+      "remainSec": -2441551,
       "slaState": "已超时",
       "handleHours": 117.5,
       "province": "河南省",
@@ -154140,7 +154391,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2433933,
+      "remainSec": -2484751,
       "slaState": "已超时",
       "handleHours": 14.5,
       "province": "河南省",
@@ -154299,7 +154550,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2433933,
+      "remainSec": -2484751,
       "slaState": "已超时",
       "handleHours": 1.3,
       "province": "河北省",
@@ -154307,7 +154558,7 @@ const EMBEDDED_DATA = {
       "district": "海港区",
       "address": "燕山大街和海洋路交叉口",
       "summary": "事件经过：骑手全责，保险差授权，骑手一直没回复，双方无人伤，三者车损2700元，骑手没有，需要协助尽快授权理赔，授权电话\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：/\n三者/用户年龄：\n骑手信息：刘晓伟156****1730，兴必达【秦皇岛】环岛站\n涉及关键等级判断：\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n进线人诉求：协助反馈\n进线人信息：139****8577",
-      "reporter": "陆志姣",
+      "reporter": "luzhijiao",
       "handler": "黄可鑫",
       "handlers": [
         "黄可鑫"
@@ -154440,7 +154691,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2433933,
+      "remainSec": -2484751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -154602,7 +154853,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2520333,
+      "remainSec": -2571151,
       "slaState": "已超时",
       "handleHours": 22.0,
       "province": "陕西省",
@@ -154913,7 +155164,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2520333,
+      "remainSec": -2571151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -155229,7 +155480,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2520333,
+      "remainSec": -2571151,
       "slaState": "已超时",
       "handleHours": 215.5,
       "province": "安徽省",
@@ -155238,9 +155489,9 @@ const EMBEDDED_DATA = {
       "address": "习友路",
       "summary": "工单号码：2573929791\n事件经过：骑手与用户发生事故，已经出理赔方案，涉及3天误工费，骑手拒绝承担\n我方受伤人数：双方人伤：腿部肿，不需要住院，双方财损：车子损坏\n其他方受伤人数：\n三者/用户年龄：\n骑手信息：王华杰131****1685兴必达【合肥】奥体站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：要求赔偿误工费400-500\n进线人信息：186****0293",
       "reporter": "汪洁",
-      "handler": "赵飞翔",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -155383,10 +155634,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区解放路交通大厦门口路段",
       "summary": "2026年11月16日11时20分许，兴必达【张家口】武城站，骑手李献在送餐中途径河北省张家口市桥东区解放路交通大厦门口路段与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责骑手负次要责任。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -155535,7 +155786,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2520333,
+      "remainSec": -2571151,
       "slaState": "已超时",
       "handleHours": 24.3,
       "province": "河北省",
@@ -155845,7 +156096,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2477133,
+      "remainSec": -2527951,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "北京市",
@@ -155853,7 +156104,7 @@ const EMBEDDED_DATA = {
       "district": "石景山区",
       "address": "北京市石景山区苹果园南路69号院",
       "summary": "服务单ID：2573749808\n联系站长，表示骑手和商家起冲突，骑手有流血，有报警 ，双方都去派出所了，具体情况不详，应该是商家卡餐，站长表示自己手里有100多个骑手，要是不处理商家，自己会以自己的方式闹大，告知先对接骑手本人，骑手信息\n何文军159****3795，站长要求知道后续的处理结果\n骑手信息：何文军159****3795 兴必达【北京】苹果园站\n我方受伤人数、伤情、财损金额：人伤\n其他方受伤人数、伤情、财损金额：/\n三者/用户年龄：/\n涉及关键等级判断：黄\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：要求处罚商家\n进线人信息：177****7196站长",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "赵岩",
       "handlers": [
         "赵岩"
@@ -156170,7 +156421,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2606733,
+      "remainSec": -2657551,
       "slaState": "已超时",
       "handleHours": 9.8,
       "province": "陕西省",
@@ -156323,7 +156574,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2563533,
+      "remainSec": -2614351,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "北京市",
@@ -156331,7 +156582,7 @@ const EMBEDDED_DATA = {
       "district": "石景山区",
       "address": "远洋天著春秋晓山四期-3号楼",
       "summary": "工单号：2574180882\n事件经过：物业保安进线反馈：9月2日骑手送单时候，保安提供骑手规范停车，骑手直接辱骂保安，揪住保安衣领要打人，当时已报警未就医。今天骑手去小区送餐再次冲突，提供今日骑手配送订单号:302385932644395807\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n骑手名称：张韶尊(74363402) 电话：135****5971\n站点：兴必达【北京】苹果园站 配送类型：加盟\n进线人诉求：平台处罚骑手，骑手电话道歉\n三者授权电话：166****4328",
-      "reporter": "严英琦",
+      "reporter": "yanyingqi",
       "handler": "赵岩",
       "handlers": [
         "赵岩"
@@ -156465,7 +156716,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2606733,
+      "remainSec": -2657551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -156473,10 +156724,10 @@ const EMBEDDED_DATA = {
       "district": "细河区",
       "address": "王记老菜坊",
       "summary": "事件经过：11/9 20点左右骑手送餐时候撞到了自己的车，要求理赔 对接骑手核实，对接 \n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：车损\n三者/用户年龄：\n骑手信息：王兴新159****0237\n【加盟】【配送员】兴必达【阜新】细河站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：理赔问题\n进线人信息：131****5840",
-      "reporter": "伍雪岑",
-      "handler": "裴磊",
+      "reporter": "wuxuecen",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -158631,7 +158882,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2606733,
+      "remainSec": -2657551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -158951,7 +159202,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2606733,
+      "remainSec": -2657551,
       "slaState": "已超时",
       "handleHours": 1.8,
       "province": "河南省",
@@ -159094,7 +159345,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2606733,
+      "remainSec": -2657551,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "河北省",
@@ -159241,7 +159492,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2563533,
+      "remainSec": -2614351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -159250,9 +159501,9 @@ const EMBEDDED_DATA = {
       "address": "陕西省-西安市-雁塔区高新华府3期",
       "summary": "工单号：2573060912\n事件名称：黄#盗窃#1115疑似西安众包骑手拿走用户餐品\n事件经过：三者表示自己点了两个单子，一个烧烤，一个酒水，酒水骑手（王姓专职骑手）送达并拍照，将自己的烧烤单拿走了\n\n是否报警：是\n骑手信息：王飞(76481474)193****4005\n兴必达【西安】田园都市站\n有无媒体介入：\n是否涉及敏感群体：\n*是否有视频音频照片等证据材料：\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n诉求：",
       "reporter": "梁明坛",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -159380,10 +159631,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区西坝岗路西泽园小区内",
       "summary": "2026年11月14日12时20分许，兴必达【张家口】武城站，骑手良才在送餐中途径河北省张家口市桥西区西坝岗路西泽园小区内与三者驾驶非机动车发生交通事故，造成三者受伤，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -159700,10 +159951,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "绿洲西路与习友西路交口",
       "summary": "2026 年 11 月 11 日 13 时 00 分许，陈春风骑电动自行车，沿习友西路由东向西行驶至绿洲西路与习友西路交口附近时，遇张海涛驾驶车牌号为皖 AAV1069 小型新能源汽车沿绿洲西路由南向北行驶至此。陈春风骑电动自行车左侧车身与皖 AAV1069 小型新能源汽车右侧后部发生碰撞，致使皖 AAV1069 小型新能源汽车受损、陈春风电动自行车受损、陈春风受伤。**当事人陈春风负同等责任，当事人张海涛负同等责任。**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -159869,10 +160120,10 @@ const EMBEDDED_DATA = {
       "district": "雨山区",
       "address": "红旗北路与湖西路交叉口",
       "summary": "2026 年 11 月 12 日 19 时 17 分，崔倬源（男，25 岁）驾驶电动自行车沿红旗北路由南向北行驶至红旗北路与湖西路交叉口时，与秦维圣（女，62 岁）驾驶电动自行车沿湖西路由南向北行驶至此发生交通事故，致秦维圣受伤，两车受损。**当事人崔倬源负全部责任，当事人秦维圣无责任。**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -160037,10 +160288,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "湖北路与王家山路交叉口",
       "summary": "2026 年 11 月 13 日 10 时 24 分，许广平（男，52 岁）骑电动自行车皖 E680A8 从北向南经斑马线骑行过马路，与岳德锋（男，43 岁，驾驶证号 34050319830623061X）驾驶车牌号为皖 EBR623 小型汽车沿湖北路由东向西行驶至湖北路与王家山路交叉口时发生事故，致两车受损，许广平受伤。**当事人岳德锋负主要责任，当事人许广平负次要责任。**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -160206,10 +160457,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "慈湖河路与湖南路交叉口",
       "summary": "2026 年 11 月 14 日 19 时 23 分，鲁光禹（男，34 岁）驾驶无号牌电动自行车沿湖南路由西向东行驶至慈湖河路与湖南路交叉口右转时，疏于观察，车身右侧与沿慈湖河路西侧人行道由南向北行走的行人刘祖群相碰，事故致车辆受损，双方均受伤。**当事人鲁光禹负全部责任，当事人刘祖群无责任。**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -160375,7 +160626,7 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "新谨花园八号",
       "summary": "事件经过： 房东进线反馈兴必达合肥】龙居站的站长于一直未支付房租，水电费一直欠费，后续商侧表示不租了，后续房东燃气费水电费这些都没交门床柜子还有厕所都是一堆的这个垃圾还有损坏摆放的这个东西，且一直还没有撤出，表示商侧要求先将床铺搬出去，后续再去打扫，损坏的东西要自行扣押金，表示房租进行表示违约金提前退租本身就不退，还有半年还没有到期，要求额外补偿房屋的损伤，\n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：\n三者/用户年龄：\n骑手信息：朱伟  157****5552   【加盟】【加盟站长_主岗】兴必达【合肥】龙居站\n涉及关键等级判断：毁坏\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：要求投诉181****2034负责人的李昊，多次表示拒不赔付，爱去哪里告去哪里告\n进线人信息：（授权后提供）",
-      "reporter": "王恒超",
+      "reporter": "wanghengchao",
       "handler": "王宇晖",
       "handlers": [
         "王宇晖"
@@ -160497,7 +160748,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2693133,
+      "remainSec": -2743951,
       "slaState": "已超时",
       "handleHours": 45.4,
       "province": "河南省",
@@ -160653,7 +160904,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2693133,
+      "remainSec": -2743951,
       "slaState": "已超时",
       "handleHours": 57.0,
       "province": "上海市",
@@ -160840,7 +161091,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2779533,
+      "remainSec": -2830351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -160997,10 +161248,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区林园路金域首府路段",
       "summary": "2026年10月23日17时28分，兴必达【张家口】百盛站，骑手李奇在送餐中途径河北省张家口市桥东区林园路金域首府路段与三者驾驶机动车发生交通事故，造成三者车辆受损，经警方判责骑手为次要责任。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -161149,7 +161400,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2779533,
+      "remainSec": -2830351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -161157,10 +161408,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区辽宁省锦州市滨海新区/金山路",
       "summary": "2026-11-07 12:40 辽宁省锦州市古塔区辽宁省锦州市滨海新区/金山路 骑手驾驶电动摩托车正常直行时，与电动车发生碰撞，造成双方车辆受损，骑手腿部受伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -161311,7 +161562,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2779533,
+      "remainSec": -2830351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -161319,10 +161570,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区紫荆街道上海路七段1-173号",
       "summary": "2026-11-12 10:38 辽宁省锦州市凌河区紫荆街道上海路七段1-173号 骑手送餐完成后返回商圈途中，骑电动车为躲避车辆刮蹭旁边的机动车，造成机动车受损的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -161481,10 +161732,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区渤海大道与贺兰山路南侧200米",
       "summary": "2026-09-04 12:10 辽宁省锦州市太和区渤海大道与贺兰山路南侧200米 骑手刘丰在送餐过程中正常骑行时，被一辆机动车从内侧拐弯时撞上，导致骑手摔倒受伤。经交警处理认定对方全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -161646,10 +161897,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区渤海大道与玉山路交叉路口北侧100米",
       "summary": "2026-11-02 13:35 辽宁省锦州市太和区渤海大道与玉山路交叉路口北侧100米  骑手与非机动车发生事故，造成骑手受伤的交通事故。骑手无责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -161803,7 +162054,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2779533,
+      "remainSec": -2830351,
       "slaState": "已超时",
       "handleHours": 67.3,
       "province": "天津市",
@@ -161811,7 +162062,7 @@ const EMBEDDED_DATA = {
       "district": "河东区",
       "address": "荣兴温泉公寓-6号楼-2单元 (702)",
       "summary": "工单号：2571447686\n事件名称：用户反馈骑手恐吓\n事发时间：2026-11-14 14:41:07\n事发地址：天津市-天津市-河东区\n订单：302388061822689792\n事件经过：用户反馈骑手发在线会话威胁，表示与骑手未有交集\n是否报警：否\n骑手信息：（姓名黄兴、ID68552397、号码153****0239）\n站点名称：兴必达【天津】昆仑站\n有无媒体介入：无\n是否涉及敏感情况：否\n是否有视频音频照片等证据材料：是\n来电人诉求：处理",
-      "reporter": "臧晓华",
+      "reporter": "zangxiaohua",
       "handler": "赵光远",
       "handlers": [
         "赵光远"
@@ -161956,7 +162207,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2779533,
+      "remainSec": -2830351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -161964,10 +162215,10 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区龙飞山办事处二十二大街76号",
       "summary": "骑手取完餐后骑电动车行经下坡路段，准备左转时与一名直行的人发生碰撞，对方电动车受损。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -162127,10 +162378,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区广场街道康庄道1号",
       "summary": "2026年10月31日12点03分，兴必达【唐山】万达站，骑手代子轩在送完餐返回途中途经，河北省唐山市路南区广场街道康庄道1号步行下楼梯时不慎踩空，导致骑手摔倒，单方事故，未经警方处置。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -162277,10 +162528,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区万科公园都会",
       "summary": "2026年11月12日13点36分，兴必达【唐山】十九各庄骑手田宇航在送餐时，途径河北省唐山市路北区万科公园都会与三者发生交通事故，事故造成三者车辆受伤，经过警方判定骑手次责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -162437,10 +162688,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区万科金域华府北门口",
       "summary": "2026年11月10日11点00分，兴必达【唐山】信息大厦站骑手任家宝在送完餐返回途中河北省唐山市路北区万科金域华府北门口与三者步行发生交通事故，事故造成三者受伤，经过警方判定骑手全责。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -162602,10 +162853,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区光明街道德源街",
       "summary": "2026年11月07日14点09分，兴必达【唐山】八方站骑手孟滟在送餐时途径河北省唐山市路北区光明街道德源街与三者机动车发生交通事故，事故造成三者车辆受损，警方判定骑手全责",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -162761,10 +163012,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区市府北街山西北里小区南门口",
       "summary": "2026年11月07日11点45分，兴必达【唐山】万达站骑手王烨在送餐时，途径河北省唐山市路北区市府北街山西北里小区南门口与三者骑电动车发生交通事故，事故造成三者受伤，经过警方判定骑手主要责任。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -162927,10 +163178,10 @@ const EMBEDDED_DATA = {
       "district": "路南区",
       "address": "河北省唐山市路南区河北省唐山市路南区广场街道步行街7号",
       "summary": "2026年11月07日12点50分，兴必达【唐山】银泰城站骑手冶海成在送餐时走路下楼梯时，途径河北省唐山市路南区河北省唐山市路南区广场街道步行街7号不慎踩空摔倒，导致骑手受伤，单方事故，未经警方处置。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -163069,7 +163320,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2736333,
+      "remainSec": -2787151,
       "slaState": "已超时",
       "handleHours": 10.8,
       "province": "陕西省",
@@ -163078,9 +163329,9 @@ const EMBEDDED_DATA = {
       "address": "陕西省-西安市-",
       "summary": "服务单ID：2571145816\n业务线：骑手\n城市：西安\n警官姓名：赵警官\n警号：014846\n警官电话：185****3608\n所属单位：西安市公安局新城分局自强路派出所\n相关订单：2902387373793565246\n骑手ID：79627356\n骑手信息：姚宇航192****7371\n骑手配送公司：大连益签信息科技有限公司\n骑手所在组织：兴必达【西安】北院门站\n骑手所在组织类型：加盟\n骑手身份证号：610115200806303335\n问题背景：警方进线反馈接到报案称有骑手偷外卖，提供订单信息要求调取此订单送达骑手身份信息",
       "reporter": "孙源",
-      "handler": "赵晨淼",
+      "handler": "zhaochenmiao",
       "handlers": [
-        "赵晨淼"
+        "zhaochenmiao"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -163548,7 +163799,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2865933,
+      "remainSec": -2916751,
       "slaState": "已超时",
       "handleHours": 151.3,
       "province": "上海市",
@@ -163556,7 +163807,7 @@ const EMBEDDED_DATA = {
       "district": "闵行区",
       "address": "沪闵公路和春申路交叉路",
       "summary": "工单ID：2570862015\n事件名称：交通事故致人伤\n事发时间：2026-10-02 23:00:00\n事发地址：上海市-上海市-闵行区沪闵公路和春申路交叉路\n事件经过：骑手与三者事故，到现在无人联系对接，催促尽快处理\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：腿部受伤\n三者/用户年龄：58\n是否报警：是\n骑手信息：喻壮壮134****6719\n站点名称：兴必达【上海】莘庄站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n进线人诉求：催促尽快对接保险\n进线人信息：（授权后提供）",
-      "reporter": "邢少云",
+      "reporter": "xingshaoyun",
       "handler": "张庆胜",
       "handlers": [
         "张庆胜"
@@ -163690,7 +163941,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2865933,
+      "remainSec": -2916751,
       "slaState": "已超时",
       "handleHours": 454.2,
       "province": "安徽省",
@@ -163837,7 +164088,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2865933,
+      "remainSec": -2916751,
       "slaState": "已超时",
       "handleHours": 21.9,
       "province": "吉林省",
@@ -163992,7 +164243,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2822733,
+      "remainSec": -2873551,
       "slaState": "已超时",
       "handleHours": 1.5,
       "province": "北京市",
@@ -164287,7 +164538,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2865933,
+      "remainSec": -2916751,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -164433,7 +164684,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -164603,10 +164854,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区官塘路中央华庭五栋",
       "summary": "2026年11月10日11时31分，骑手取餐途中，在安徽省铜陵市铜官区官塘路中央华庭五栋与一辆轿车发生碰撞，双方车辆受损无人员受伤，目前交警未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -164750,7 +165001,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -164758,10 +165009,10 @@ const EMBEDDED_DATA = {
       "district": "龙子湖区",
       "address": "安徽省蚌埠市龙子湖区华夏第一街内部路",
       "summary": "2026年5月1号16：50分左右，骑手齐佳启驾驶两轮电动自行车在取餐途中，沿华夏第一街内部路由东向西行驶，因路面存在坑洼，车辆驶入坑内发生倾斜，不慎剐蹭到行人腿部，造成骑手、行人双方人员受伤，电动车受损。已报警，目前事故责任尚未认定。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165070,7 +165321,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 711.8,
       "province": "安徽省",
@@ -165078,10 +165329,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区金山路与淮河大道交叉口200米",
       "summary": "2026年11月8日21时50分，骑手在送餐途中，在机动车道行驶与前方出租车发生碰撞，致使双方车辆受损，无人伤。目前交警已经定责，骑手全责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165240,10 +165491,10 @@ const EMBEDDED_DATA = {
       "district": "南谯区",
       "address": "安徽省滁州市南谯区梧桐郡东门门口辅道",
       "summary": "2026年11月07日21:13分许骑手由北向南辅道正常行驶至梧桐郡东门门口时，从小区突然驶出一机动车，骑手急刹车摔倒机动车车头前，造成骑手受伤，已报交警，暂未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165394,7 +165645,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -165402,10 +165653,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区庙东路与府前路交叉口",
       "summary": "骑手沿庙东路由南向北行驶至府前路交叉口左转时与沿庙东路由南向北行驶的对方发生刮擦，造成两车受损，骑手左手左腿受伤，已报警，骑手全责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165561,7 +165812,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -165569,10 +165820,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区绿地紫峰公馆南门处",
       "summary": "2026年11月9号8点40分左右骑手上班行驶至绿地紫峰公馆南门处，骑手由东向西靠右，对方由西向东实线转弯，骑手双脚受伤右手受伤，车辆右前方受损，对方车头左前方受损，已报警，未定责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165731,10 +165982,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区金山路锐龙公馆附近",
       "summary": "2026年11月7日20时16分，骑手在前往商家取餐途中，在机动车道行驶至金山路锐龙公馆附近与一辆欲调头的出租车发生碰撞，致使双方车辆受损，骑手受伤。目前交警已经定责，双方同责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -165886,7 +166137,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -165894,10 +166145,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区京九路街道柳林路与林颖路交叉口",
       "summary": "2026年11月07日10:27分许骑手由南向北行驶至柳林路与林颖路交叉口与对方由东向西行驶的机动车发生碰撞，导致骑手左腿受伤，腰部受伤，对方左侧车前中部受损凹陷\n已报警未定责，",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -166051,7 +166302,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 306.4,
       "province": "安徽省",
@@ -166059,10 +166310,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区阜阳开发区京九路街道颍淮大道333号",
       "summary": "2026年11月9号18点30分左右骑手在颖淮大道西侧辅路送餐途中由北向南正常行驶，行至阜阳开发区京九路街道颍淮大道333号与对方由北向南左侧超车时挂到骑手左侧导致骑手摔倒，骑手左侧身体受伤，车子左侧受损，对方人员未受伤车子未受损，已报警，未定责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -166214,7 +166465,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -166370,10 +166621,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区解放路:杰瑞自助洗车门前",
       "summary": "2026年11月10号11点08分左右骑手高如传驾驶两轮电动自行车沿东海大道辅路由西向东正常行驶，在行驶到解放路:杰瑞自助洗车门前时，一辆在机动车道行驶的电动车右转弯，骑手避让不及撞上，导致两车受损，双方无人员受伤，已报警，骑手全责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -166528,10 +166779,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "蚌埠市东海大道与富华路交叉",
       "summary": "2026年11月6号11点38分左右骑手高如传驾驶两轮电动自行车沿东海大道辅路由西向东正常行驶，在行驶到东海大道与富华路交叉路口时，一辆在机动车道行驶的电动车右转弯，骑手避让不及撞上，导致两车受损，骑手受伤，已报警，未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -166686,7 +166937,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -166694,10 +166945,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "安徽省阜阳市颍州区蓝色雅典小区门口",
       "summary": "2026年11月3日  11点55分左右骑手送餐过程中正常直行至安徽省阜阳市颍州区蓝色雅典小区门口，与对方逆行人员发生碰撞，车子损坏，骑手左膝挫伤。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -166856,10 +167107,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区长江西路与井湖路交叉口",
       "summary": "2026年11月4日10时30分，骑手在送餐过程中，沿安徽省铜陵市铜官区长江西路与井湖路交叉口左转弯时，与一辆右转弯的机动车发生碰撞，造成骑手受伤，双方车辆受损。目前交警未定责，骑手已就医。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -167014,7 +167265,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -167022,10 +167273,10 @@ const EMBEDDED_DATA = {
       "district": "梁园区",
       "address": "河南省商丘市睢阳区河南省商丘市睢阳区文化街道长江西路1136号",
       "summary": "骑手驾驶两轮电动车在送餐途中正常行驶，对方小汽车（长安糯玉米）左转弯未打转向灯、急转弯掉头，骑手撞上对方车辆，致对方车辆左门、左后视镜、左叶子板及左侧轮胎轮毂受损；骑手受伤后被救护车送医，左脚骨折、右腿擦伤。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -167173,7 +167424,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -167181,10 +167432,10 @@ const EMBEDDED_DATA = {
       "district": "包河区",
       "address": "安徽省合肥市包河区望江西路与合作化南路往东100米",
       "summary": "骑手江成纲\n2026-11-08 17:30江成纲骑电动车行驶至包河区望江西路与合作化南路往东100米，与同向行驶的丰田小轿车发生碰撞，小轿车右拐进小区，造成骑手左小腿疼痛伴破皮出血（伤情待查），对方小轿车右前部剐蹭破损。交警判定骑手次责",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -167348,10 +167599,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区龙江街道南京路六段31-103号",
       "summary": "2026-11-11 06:13辽宁省锦州市凌河区龙江街道南京路六段31-103号  骑手在侯记早餐取完餐出门时，踩到门口冰面滑倒摔伤，骑手就医中。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -167491,7 +167742,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 307.2,
       "province": "安徽省",
@@ -167499,10 +167750,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "安徽省合肥市蜀山区安徽省合肥市蜀山区荷叶地街道习友路潜山路交口和111号",
       "summary": "二次 骑手王华杰\n送餐途中逆行至习友路潜山路交口附近，对方骑手分心玩手机未注意到骑手，骑手减速靠边后对方车辆仍与其发生接触碰撞。双方车辆均有损伤，骑手膝盖及手部轻微擦伤，对方膝盖擦伤并已去医院检查。交警到场处理并出具认定书，认定骑手全责。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -167652,10 +167903,10 @@ const EMBEDDED_DATA = {
       "district": "太和区",
       "address": "辽宁省锦州市太和区渤海大道与井冈山路南侧200米",
       "summary": "2026-11-09 13:34 辽宁省锦州市太和区渤海大道与井冈山路南侧200米 骑手贺宏博送餐途中驾驶电动车直行，对方车辆右转弯时未注意观察，与骑手相撞，造成骑手受伤。交警到场处理并出具事故认定书，认定对方全责、骑手无责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -168275,7 +168526,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2909133,
+      "remainSec": -2959951,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "河北省",
@@ -168284,9 +168535,9 @@ const EMBEDDED_DATA = {
       "address": "张家口市桥东区建设东街富海广场北门路段",
       "summary": "时间：2026-11-09 10:50:00\n地点： 张家口市桥东区建设东街富海广场北门路段\n事件经过：用户表示骑手和自己家人事故，目前2个受伤住院中，站点和自己沟通态度特别差，要求换人和自己联系沟通，后续协商处理理赔的问题\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：2人住院\n三者/用户年龄：老人\n骑手信息：侯志伟133****8494兴必达【张家口】银座站\n涉及关键等级判断：黄\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：协助处理事故问题",
       "reporter": "刘子健",
-      "handler": "杨一鸣",
+      "handler": "yangyiming03",
       "handlers": [
-        "杨一鸣"
+        "yangyiming03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -168425,7 +168676,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -168433,10 +168684,10 @@ const EMBEDDED_DATA = {
       "district": "梁园区",
       "address": "河南省商丘市梁园区河南省商丘市梁园区平原街道文化西路69号",
       "summary": "骑手骑电瓶车送餐途中发生事故，导致腿部受伤、牙齿碎裂、软组织挫伤，对方逃逸，骑手已被120送往商丘市第一人民医院治疗",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -168582,7 +168833,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2952333,
+      "remainSec": -3003151,
       "slaState": "已超时",
       "handleHours": 126.2,
       "province": "河北省",
@@ -169831,7 +170082,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 281.3,
       "province": "河北省",
@@ -169984,7 +170235,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 23.2,
       "province": "上海市",
@@ -170131,7 +170382,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 430.0,
       "province": "陕西省",
@@ -170276,7 +170527,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2995533,
+      "remainSec": -3046351,
       "slaState": "已超时",
       "handleHours": 475.7,
       "province": "河南省",
@@ -170421,7 +170672,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -170561,7 +170812,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 69.4,
       "province": "河北省",
@@ -170737,7 +170988,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 217.7,
       "province": "上海市",
@@ -171047,7 +171298,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3038733,
+      "remainSec": -3089551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -171219,10 +171470,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市经开区马路东街道胜利中路",
       "summary": "2026年11月08日20时10分许，兴必达【张家口】金悦站，骑手管鑫在送餐中途径河北省张家口市经开区马路东街道胜利中路与三者驾驶机动车发生交通事故，造成三者车辆受损，经警方判责骑手为同等责任。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -171371,7 +171622,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3125133,
+      "remainSec": -3175951,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "辽宁省",
@@ -171520,10 +171771,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "安徽省合肥市蜀山区蜀兴雅苑小区18栋楼下",
       "summary": "2026 年 11 月 07 日 11 时 45 分，王启民（男，32 岁）骑电动自行车行驶至蜀山区蜀兴雅苑小区18栋楼下时疏于观察，与王文祥（男，20 岁）骑电动自行车小区内行驶时未确保安全，两车发生碰撞，导致王启民受伤及两车损坏的交通事故。与三者王文祥**同等责任**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -171682,10 +171933,10 @@ const EMBEDDED_DATA = {
       "district": "包河区",
       "address": "合肥市芜湖路四十三号大院小区门口",
       "summary": "2026 年 11 月 08 日 12 时 45 分许，吴世豪（男，20 岁）骑电动自行车沿芜湖路由西向东行驶至合肥市芜湖路四十三号大院小区门口，遇到朱柏林（男，28 岁）骑电动自行车，在合肥市芜湖路四十三号大院小区门口左转逆向行驶时，吴世豪避让时摔倒，随后两车发生碰撞，致吴世豪受伤，双方车辆受损的交通事故。当事人朱柏林负主要责任，当事人吴世豪负次要责任。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -171848,10 +172099,10 @@ const EMBEDDED_DATA = {
       "district": "花山区",
       "address": "解放路杏花村 1 栋（杏花村内部道路）",
       "summary": "2026 年 11 月 08 日 21 时 15 分许李雨飞（男，19 岁）驾驶的沿杏花村内部道路由南向北行驶至花山区解放路杏花村 1 栋（杏花村内部道路）时，与章进（男，32 岁，驾驶证号 340503199402130437）驾驶车牌号为皖 EF18187 小型新能源汽车沿杏花村内部道路由东向西行驶至杏花村 1 栋时，发生交通事故，造成两车受损，李雨飞受伤。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -172014,10 +172265,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "合肥市欧风东街润泽明珠瑞园西门门口",
       "summary": "2026 年 11 月 08 日 17 时 21 分许，孙天要（男，23 岁）驾驶皖 AR7635 号电动自行车沿欧风东街由南向北直行，行驶至合肥市欧风东街润泽明珠瑞园西门门口。与陈小俊（女，35 岁）驾驶皖 AD35773 号小型新能源汽车，沿合肥市欧风东街由北向南行驶至欧风东街润泽明珠瑞园西门门口向左转弯至此发生碰撞，致孙天要受伤，两车受损的交通事故。**当事人陈小俊负同等责任，当事人孙天要负同等责任。**",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -172180,10 +172431,10 @@ const EMBEDDED_DATA = {
       "district": "瑶海区",
       "address": "安徽省合肥市瑶海区北一环路银屏花园小区门口公交站牌处",
       "summary": "2026年11月8日16时15分左右，倪俊杰骑电动自行车（皖 A7P6818），沿安徽省合肥市瑶海区北一环路非机动车道由西向东行驶至银屏花园小区门口公交站牌处，遇行人李依依由公交站牌下来走入非机动车道，双方发生碰撞，造成李依依受伤，骑手主责。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -172663,10 +172914,10 @@ const EMBEDDED_DATA = {
       "district": "宣化区",
       "address": "河北省张家口市宣化区清远路步行街塔斯汀路段",
       "summary": "2026年11月08日14时20分许，兴必达【张家口】宣化东站，骑手刘伟在送餐中途径河北省张家口市宣化区清远路步行街塔斯汀路段与三者驾驶非机动车发生交通事故，造成三者受伤及车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -172822,7 +173073,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3125133,
+      "remainSec": -3175951,
       "slaState": "已超时",
       "handleHours": 47.4,
       "province": "河南省",
@@ -173104,7 +173355,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3125133,
+      "remainSec": -3175951,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "陕西省",
@@ -173249,10 +173500,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区林园路东兴街路段",
       "summary": "2026年11月07日17时42分许，兴必达【张家口】百盛站，骑手武元康在送餐中途径河北省张家口市桥东区林园路东兴街路段与三者驾驶非机动车发生交通事故，造成三者车辆受损，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -173414,7 +173665,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3211533,
+      "remainSec": -3262351,
       "slaState": "已超时",
       "handleHours": 72.1,
       "province": "上海市",
@@ -173582,10 +173833,10 @@ const EMBEDDED_DATA = {
       "district": "二七区",
       "address": "河南省郑州市二七区五里堡街道棉纺东路10号附2号",
       "summary": "【蓝#交通#1108郑州市骑手丁超宇订单内因未按车道行驶左转弯掉头与机动车碰撞致车辆受损】\n2026年11月08日 21:51:28，河南省郑州市二七区五里堡街道棉纺东路10号附2号，骑手丁超宇在订单内送单途中因未按车道行驶左转弯掉头时与正常行驶的小型机动车发生碰撞，导致车辆受损，财产损失3万以下，骑手有责且交通事故判责为我方全责，我方原因登记为横穿机动车道，骑行工具合规合法，有警方介入并由交警处理，伤亡情况未明确。事件处置进展未提供，补充记录显示跟进中；风险等级为B，无维稳风险；已报保险，保司赔付成功2800元，是否完成赔付为已完成，平台赔付0元，合作商赔付0元。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -173754,10 +174005,10 @@ const EMBEDDED_DATA = {
       "district": "平桥区",
       "address": "河南省信阳市平桥区河南省信阳市平桥区前进街道新七大道98-28号",
       "summary": "【蓝B#交通#1108信阳市刘传宏订单内因违法占据行驶发生交通事故致财损】\n2026年11月08日 12:40:00，河南省信阳市平桥区骑手刘传宏在订单内驾驶电动车从南向北行驶并左转时，与对方红旗小轿车发生碰撞，造成两车接触，财产损失3万以下，骑手有责且我方主责，事件性质为财损。事件处置进展为跟进中，已报保险，保险赔付金额480元，已完成赔付，平台及合作商赔付金额均为0，是否诉讼为否。",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -174960,7 +175211,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3211533,
+      "remainSec": -3262351,
       "slaState": "已超时",
       "handleHours": 39.9,
       "province": "上海市",
@@ -174968,7 +175219,7 @@ const EMBEDDED_DATA = {
       "district": "杨浦区",
       "address": "上海杨浦区周家嘴路上海大花园",
       "summary": "业务线：到家\n工单号：2564619227\n事件名称：骑手#蓝#事故#1107#骑手李国龙事故问题\n事发时间：2026-11-07/15:50分\n事发位置：  上海杨浦区周家嘴路上海大花园\n事件经过：致电骑手，时间：11.7日，下午15:50分左右，骑手和机动车，对方全责，骑手门诊做了检查，骑手胫骨和腓骨骨折， 上海杨浦区周家嘴路上海大花园。骑手反馈已经上报保险，保险告知骑手通过app上传材料，但是站点给骑手账号注销了，骑手无法通过app上传材料，并且上午10点就需要会老家治疗，骑手担心需要重新注册账号才能上传理赔，担心回老家后无法注册上传，骑手站长说可以通过客服链接上传材料，安抚反馈确认后答复，安抚加急，骑手联系4000025600电话无人接，表示之前反馈客服未回复骑手，安抚加急\n骑手信息：李国龙175****8967集约配送-兴必达【上海】隆昌站\n是否报警：是\n是否涉及敏感群体： 否\n是否有视频音频照片等证据材料\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：",
-      "reporter": "张宏山",
+      "reporter": "zhanghongshan02",
       "handler": "张庆胜",
       "handlers": [
         "张庆胜"
@@ -175128,10 +175379,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区新华街街道",
       "summary": "2026年11月08日14:18分，兴必达【张家口】金鼎站，骑手汪子豪在河北省张家口市桥西区新华街街道与三者驾驶机动车发生交通事故，造成三者车辆受损，未经警方判责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -175314,10 +175565,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区林园南街东方苑小区",
       "summary": "2026年11月08日11:27分，兴必达【张家口】百盛站，骑手赵振洋在送餐中途径河北省张家口市桥东区林园南街东方苑小区与三者驾驶机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -175853,10 +176104,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区林园路林园北街路口",
       "summary": "2026年11月07日08时30分许，兴必达【张家口】百盛站，骑手苏晓磊在送餐中途径河北省张家口市桥东区林园路林园北街路口与三者驾驶非机动车发生交通事故，造成三者受伤，车辆损坏，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -176034,10 +176285,10 @@ const EMBEDDED_DATA = {
       "district": "瑶海区",
       "address": "合肥市大通路与东一环交口过街天桥附近",
       "summary": "2026年11月07日20时42分许，梁银东驾驶皖AFR2550号电动自行车，沿合肥市大通路与东一环交口过街天桥附近时由西向东行驶时，因操作不当致车辆摔倒，造成梁银东受伤。单方事故",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -176379,7 +176630,7 @@ const EMBEDDED_DATA = {
       "district": "涧西区",
       "address": "周山大道景华路口南怪兽烧烤门口",
       "summary": "2026年11月07日23时40分，兰俊驾驶二轮电动车沿周山大道由北向东左转弯行驶，在中国河南省洛阳市涧西区周山大道景华路口南怪兽烧烤门口，与张德清驾驶二轮电动车沿周山大道由南向北行驶，致使兰俊电动车右前部与张德清电动车前部接触，造成车辆受损、张德清受伤的交通事故。当事人兰俊的行为违反了《中华人民共和国道路交通安全法》有关\"第五十七条驾驶非机动车在道路上行驶应当遵守有关交通安全的规定。非机动车应当在非机动车道内行驶;在没有非机动车道的道路上，应当靠车行道的右侧行驶。\"之规定，负全部责任:当事人张德清无责任。",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "李彬",
       "handlers": [
         "李彬"
@@ -178487,10 +178738,10 @@ const EMBEDDED_DATA = {
       "district": "凌河区",
       "address": "辽宁省锦州市凌河区榴花街道解放路6段30号",
       "summary": "2026-11-06 12:00 辽宁省锦州市凌河区榴花街道解放路6段30号 骑手刘佳欣骑电动车送餐途中电动车发生事故，造成对方车辆受损、对方人员受伤，骑手本人未受伤。骑手同责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -178678,10 +178929,10 @@ const EMBEDDED_DATA = {
       "district": "路北区",
       "address": "河北省唐山市路北区翔云道街道朝阳西道金域缇香辅路",
       "summary": "2026年11月06日12点10分，兴必达【唐山】信息大厦站骑手马松铃，在送餐时骑电动车突击河北省唐山市路北区翔云道街道朝阳西道金域缇香辅路与三者驾驶机动车发生交通事故，事故造成三者车辆受损，警方判定骑手主要责任。",
-      "reporter": "李文龙",
-      "handler": "李文龙",
+      "reporter": "bm_liwenlong113",
+      "handler": "bm_liwenlong113",
       "handlers": [
-        "李文龙"
+        "bm_liwenlong113"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -178852,10 +179103,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区西坝岗路碧秀园小区人行横道",
       "summary": "2026年11月05日14时50分许，兴必达【张家口】武城站，骑手韩占基在送餐中途径河北省张家口市桥西区西坝岗路碧秀园小区人行横道与三者驾驶非机动车发生交通事故，造成三者车辆损坏，经警方判责为骑手同责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -179575,9 +179826,9 @@ const EMBEDDED_DATA = {
       "address": "哈灵现炒上海本帮面馆(莘朱路店)",
       "summary": "2026-11-04 20:06  哈灵现炒上海本帮面馆(莘朱路店)商家反馈骑手辱骂员工，骑手称商家员工先动手，商家报警，骑手将站长叫至派出所，站长在派出所威胁要关商家的店。经监控核实，双方沟通过程中情绪均较激动，商家情绪更激动并先动手推搡骑手，骑手未还手、就地坐下。平台核实后维持判责，对商家作出下线处罚，商家拒绝与骑手沟通调解。后警方出警介入调解，双方已和解。商家原诉求为要求站长和骑手道歉并赔偿员工半天缺勤工资。",
       "reporter": "叶红",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华东大区--加盟",
       "area": "加盟上海区域",
@@ -179755,10 +180006,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区保安街道新安里12号",
       "summary": "2026-11-05 12:34 辽宁省锦州市古塔区保安街道新安里12号  骑手送餐过程中与对方电动车发生碰撞，无人伤，对方车辆受损，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -179937,10 +180188,10 @@ const EMBEDDED_DATA = {
       "district": "肥西县",
       "address": "合肥市金寨南路加油站门口附近",
       "summary": "2026-10-30 10:45朱亚飞骑电动车沿金寨南路东侧机动车道加油站门口附近由北向南逆向行驶，和从加油站驶出的王义成小车相撞，朱亚飞受伤、两车受损，骑手主责。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -180120,10 +180371,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区保安街道士英街40-40号",
       "summary": "2026-11-03 11:51 辽宁省锦州市古塔区保安街道士英街40-40号 骑手许明迪骑电动自行车由南向北直行闯红灯，与由西向北右拐骑自行车的对方发生碰撞，造成对方人员受伤。交警认定骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -180311,10 +180562,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "安徽省合肥市蜀山区南七街道",
       "summary": "2026-11-01 21:50刘明柱当天下雨，骑手骑电动车行驶至安徽省合肥市蜀山区南七街道，过红绿灯减速时车辆打滑摔倒，导致自身受伤，未经交警处理。",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -180485,10 +180736,10 @@ const EMBEDDED_DATA = {
       "district": "古塔区",
       "address": "辽宁省锦州市古塔区中融国际首府",
       "summary": "2026-11-02 07:35 辽宁省锦州市古塔区中融国际首府 骑手骑电动自行车在机动车道行驶，对方骑电动车从非机动车道往机动车道变道时，侧面刮碰到对方电动车，造成对方电动车左侧破损、对方手腕扭伤的交通事故，骑手全责。",
-      "reporter": "裴磊",
-      "handler": "裴磊",
+      "reporter": "bm_peilei02",
+      "handler": "bm_peilei02",
       "handlers": [
-        "裴磊"
+        "bm_peilei02"
       ],
       "region": "华北大区--加盟",
       "area": "加盟辽宁区域",
@@ -180676,10 +180927,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "安徽省合肥市蜀山区安徽省合肥市蜀山区祁门路亨门路银泰in77北二门附近",
       "summary": "2026年11月01日15时36分许，康权驾驶电动自行车，沿合肥市祁门路由西向东行驶至合肥亨门路银泰in77北二门附近时，因未与前车保持安全距离，遇袁柱六驾驶车牌号为统AY886G小型汽车，沿合肥市祁门路由西向东行驶至此，康权驾驶的电动自行车的车前部与统AY886G小型汽车的车尾部发生碰撞，致两车不同程度损坏。当事人康权负全部责任，当事人袁柱六无责任。\n",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -180852,10 +181103,10 @@ const EMBEDDED_DATA = {
       "district": "蜀山区",
       "address": "安徽省合肥市蜀山区潜山路与祁门路交叉口",
       "summary": "2026-11-02 13:24邱子峻骑电动车行驶至蜀山区潜山路与祁门路交叉口，闯红灯与张晓茹沿潜山路由东向西行驶的小车前部碰撞，两车受损。邱子峻全责",
-      "reporter": "赵飞翔",
-      "handler": "赵飞翔",
+      "reporter": "bm_zhaofeixiang13",
+      "handler": "bm_zhaofeixiang13",
       "handlers": [
-        "赵飞翔"
+        "bm_zhaofeixiang13"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -181558,10 +181809,10 @@ const EMBEDDED_DATA = {
       "district": "桥西区",
       "address": "河北省张家口市桥西区西苑南路高家屯天秀三期路段",
       "summary": "2026年11月05日11时40分许，兴必达【张家口】银座站，骑手王瑜在送餐中途径河北省张家口市桥西区西苑南路高家屯天秀三期路段与三者驾驶非机动车发生交通事故，造成三者受伤，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -181737,10 +181988,10 @@ const EMBEDDED_DATA = {
       "district": "桥东区",
       "address": "河北省张家口市桥东区胜利中路工人村北街路口",
       "summary": "2026年11月05日12时33分许，兴必达【张家口】银座站，骑手何刚在送餐中途径河北省张家口市桥东区胜利中路工人村北街路口与三者驾驶的机动车发生交通事故，造成三者车辆受损，经警方判责为骑手全责。",
-      "reporter": "张晓佳",
-      "handler": "张晓佳",
+      "reporter": "bm_zhangxiaojia41",
+      "handler": "bm_zhangxiaojia41",
       "handlers": [
-        "张晓佳"
+        "bm_zhangxiaojia41"
       ],
       "region": "华北大区--加盟",
       "area": "加盟津冀区域",
@@ -182805,7 +183056,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3643533,
+      "remainSec": -3694351,
       "slaState": "已超时",
       "handleHours": 15.9,
       "province": "安徽省",
@@ -182813,10 +183064,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区淮河大道中段非机动车道",
       "summary": "2026年07月28日18时40分许，骑手在送餐路上，在安徽省铜陵市铜官区淮河大道中段非机动车道因逆行与对向电瓶车发生碰撞，导致对方手指受伤，双方车辆受损。目前交警以定责，骑手全责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -182986,10 +183237,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "蚌埠市航华路市直机关第二幼儿园瀚林园门口",
       "summary": "2026年10月30号13点10分左右骑手孙文斌送完单子返回商圈途中在行驶到航华路市直机关第二幼儿园瀚林园时，车辆发生爆胎，导致骑手摔倒，导致骑手受伤，车辆损坏",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -183165,10 +183416,10 @@ const EMBEDDED_DATA = {
       "district": "颍州区",
       "address": "阜阳市颍州区颍南春天小区林颍路与易景路交叉口",
       "summary": "2026年10月29日22时44分左右，骑手送餐途中经过阜阳市颍州区颍南春天小区林颍路与易景路交叉口，与对方机动车相撞，骑手受伤，车辆损坏，目前骑手已就医",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -183345,10 +183596,10 @@ const EMBEDDED_DATA = {
       "district": "铜官区",
       "address": "安徽省铜陵市铜官区官塘路与校园路交叉口",
       "summary": "2026年10月31日15时25分，骑手送餐途中，沿安徽省铜陵市铜官区官塘路与校园路交叉口左拐与一辆正常行驶的电动车发生碰撞，对脚部受伤已去医院检查，目前交警未定责。",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -183521,10 +183772,10 @@ const EMBEDDED_DATA = {
       "district": "蚌山区",
       "address": "蚌埠市珍珠街世贸官邸小区南门门口",
       "summary": "2026年11月3号21点09分左右骑手计彭驾驶两轮电动自行车，沿珍珠街由东向西行驶至蚌埠市珍珠街世贸官邸小区南门门口时，撞上一辆拐弯的小型汽车，导致骑手受伤，现已去医院就医，车辆损坏，已报警，未定责",
-      "reporter": "田发发",
-      "handler": "田发发",
+      "reporter": "bm_tianfafa06",
+      "handler": "bm_tianfafa06",
       "handlers": [
-        "田发发"
+        "bm_tianfafa06"
       ],
       "region": "中南大区--加盟",
       "area": "加盟安徽区域",
@@ -183698,10 +183949,10 @@ const EMBEDDED_DATA = {
       "district": "梁园区",
       "address": "河南省商丘市梁园区平安街道星林路八号",
       "summary": "【蓝B#交通#1103商丘市骑手杨鑫宇订单内因违法超车与电动车碰撞致双方受伤】\n2026年11月03日 11:42:29，河南省商丘市梁园区平安街道星林路八号，兴必达【商丘】平台站在职骑手杨鑫宇在订单内配送取餐途中，于非机动车道自北向南行驶时因违法超车与对方小鸟牌电动二轮车左转发生碰撞，造成双方人员受伤、车辆受损，伤者均为门诊就医，财产损失3万以下。交警介入，我方次责，骑手有责，已报保险，赔付完成",
-      "reporter": "郭邦河",
-      "handler": "郭邦河",
+      "reporter": "bm_guobanghe04",
+      "handler": "bm_guobanghe04",
       "handlers": [
-        "郭邦河"
+        "bm_guobanghe04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟河南区域",
@@ -183880,11 +184131,11 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "鱼化尚苑-1栋",
       "summary": "事件经过：用户刷到评论区  自己的地址被骑手发到视频网站上 \n我方受伤人数、伤情、财损金额：\n其他方受伤人数、伤情、财损金额：三者/用户年龄：\n骑手信息：潘敬尧 173****3673\n涉及关键等级判断：\n是否涉及订单问题需要处理：1\n需要协助处理的订单数量：1\n进线人诉求：投诉\n进线人信息：（授权后提供）",
-      "reporter": "王云龙",
-      "handler": "樊立波，荣诗焰",
+      "reporter": "wangyunlong13",
+      "handler": "樊立波，rongshiyan",
       "handlers": [
         "樊立波",
-        "荣诗焰"
+        "rongshiyan"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -184184,7 +184435,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -7704333,
+      "remainSec": -7755151,
       "slaState": "已超时",
       "handleHours": 74.3,
       "province": "陕西省",
@@ -184192,7 +184443,7 @@ const EMBEDDED_DATA = {
       "district": "新城区",
       "address": "未提供",
       "summary": "事件经过：因商家打包，服务员先点了出餐，骑手就辱骂商家，后续双方以后口角，没人受伤，没物损，没报警，筷子砸自己反馈骑手行为\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：/\n三者/用户年龄：\n骑手信息：郑欢192****2342，兴必达【西安】东关站\n涉及关键等级判断：\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n进线人诉求：协助反馈\n进线人信息：",
-      "reporter": "陆志姣",
+      "reporter": "luzhijiao",
       "handler": "system",
       "handlers": [
         "system"
@@ -184327,7 +184578,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -8913933,
+      "remainSec": -8964751,
       "slaState": "已超时",
       "handleHours": 6.8,
       "province": "陕西省",
@@ -184475,10 +184726,10 @@ const EMBEDDED_DATA = {
       "address": "文景尚品",
       "summary": "服务单ID：2495885849\n订单ID：302275012105467260\n门店ID：26148557\n商家名称：兰州拉面（凤城二路店）\n骑手ID：67200124\n骑手信息：丁立成 181****1918\n问题：餐品异物导致订单退款，后商家有上门找用户要货，用户表示已经把餐丢了，商家上门后没有开门，后商家离开，核实隐私号录音是骑手告知商家地址",
       "reporter": "桓斌涵",
-      "handler": "樊立波，荣诗焰",
+      "handler": "樊立波，rongshiyan",
       "handlers": [
         "樊立波",
-        "荣诗焰"
+        "rongshiyan"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -184596,7 +184847,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -184772,7 +185023,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -184951,7 +185202,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -185129,7 +185380,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -185308,7 +185559,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "陕西省",
@@ -185652,7 +185903,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10555533,
+      "remainSec": -10606351,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "陕西省",
@@ -197644,7 +197895,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -17035533,
+      "remainSec": -17086351,
       "slaState": "已超时",
       "handleHours": 889.7,
       "province": "山东省",
@@ -198341,7 +198592,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -17553933,
+      "remainSec": -17604751,
       "slaState": "已超时",
       "handleHours": 42.7,
       "province": "陕西省",
@@ -200585,10 +200836,10 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "曲江保障性住房小区6号楼",
       "summary": "2026-05-20 13:21，在陕西省西安市雁塔区曲江保障性住房小区6号楼，骑手拿走了三者的手机苹果14promax价值5000左右，已报警。\n",
-      "reporter": "程莹",
-      "handler": "闫莉",
+      "reporter": "chengying05",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -204992,10 +205243,10 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "公园北路31号",
       "summary": "2026-03-03 15:26，在陕西省西安市未央区公园北路31号，骑手驾驶电动车与三者行人发生事故，三者受伤，骑手同责。",
-      "reporter": "付永闪",
-      "handler": "闫莉",
+      "reporter": "fuyongshan02",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -206033,7 +206284,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -21744333,
+      "remainSec": -21795151,
       "slaState": "已超时",
       "handleHours": 243.4,
       "province": "山西省",
@@ -207063,7 +207314,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -22305933,
+      "remainSec": -22356751,
       "slaState": "已超时",
       "handleHours": 295.3,
       "province": "陕西省",
@@ -208779,7 +209030,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -23645133,
+      "remainSec": -23695951,
       "slaState": "已超时",
       "handleHours": 1201.1,
       "province": "山西省",
@@ -208788,9 +209039,9 @@ const EMBEDDED_DATA = {
       "address": "山西省太原市尖草坪区汇丰街道和平北路176号",
       "summary": "时间：2025-11-11 13:34:00\n地点：山西省太原市尖草坪区汇丰街道和平北路176号\n事件经过：骑手出现事故，单方事故，当时在送单，现在要做伤残鉴定，但是站点不给出证明我当时在跑单，导致无法做鉴定\n我方受伤人数、伤情、财损金额：有住院，财损有3W多\n其他方受伤人数、伤情、财损金额：无\n三者/用户年龄：无\n是否报警：是\n骑手信息：李峰153****5749\n加盟站点：兴必达【太原】九州站\n涉及关键等级判断：黄\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：要盖章做鉴定\n进线人信息：（授权后提供）",
       "reporter": "肖荀",
-      "handler": "闫莉",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -208952,10 +209203,10 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "融恩·星光荟",
       "summary": "2026-03-10 21:50，在山西省太原市万柏林区融恩·星光荟，用户进线反馈自己在电梯口拿外卖，结果骑手摸用户屁股，用户已成年，暂时还没有报警，楼道有监控，在物业那，用户手里暂时没有监控，要求解决问题，心里有很大阴影。",
-      "reporter": "于静",
-      "handler": "闫莉",
+      "reporter": "yujing30",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -209835,7 +210086,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -25243533,
+      "remainSec": -25294351,
       "slaState": "已超时",
       "handleHours": 94.5,
       "province": "陕西省",
@@ -209843,7 +210094,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "凤城二路信达云溪",
       "summary": "工单号：2312507665\n群：蓝#人伤#0226西安市疑似美团骑手肇事逃逸\n事件经过：三者进线与骑手事故导致脚部受伤，骨头有事暂无法自主行动，已报警，无车损，三者女士54岁。事发时间：15点45分左右。地址：陕西省西安市未央区凤城二路信达云溪2号楼与3号楼之间的公交站，黄色头盔黄色工装，面罩不清楚，电话同意授权。建议及时就诊\n我方受伤人数、伤情、财损金额：脚部受伤\n其他方受伤人数、伤情、财损金额--：--\n三者/用户年龄：54岁\n疑似骑手信息：-\n骑手ID：68008877 \n骑手信息:  马成华  173****6443 \n站点名称：兴必达【西安】汉城站  \n涉及关键等级判断：\n是否涉及订单问题需要处理：--\n需要协助处理的订单数量：--\n进线人诉求 :  排查骑手  \n进线人信息：三者  198****1216",
-      "reporter": "梁思奇",
+      "reporter": "liangsiqi",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -212091,9 +212342,9 @@ const EMBEDDED_DATA = {
       "address": "华尔兹花园店门口",
       "summary": "工单号：2292401643\n事发时间：12月12号21:00左右\n事发地址：西安市雁塔区华尔兹花园店门口\n事件经过：骑手反馈单方事故，保险一直没有对接自己\n我方受伤人数\n其他方受伤人数、伤情、财损金额：未涉及\n三者/用户年龄：未涉及\n是否报警：是\n骑手详细信息：王康凯182****6733 兴必达【西安】等驾坡站\n涉及关键等级判断：黄色\n是否涉及订单问题需要处理：未涉及\n需要协助处理的订单数量：未涉及\n进线人诉求：保险一直没有对接自己\n进线人信息：（授权后提供）",
       "reporter": "张福源",
-      "handler": "闫莉",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -213340,7 +213591,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "汉神百货购物广场",
       "summary": "【事发时间】：2026-01-28 12:48:53\n【事发地址】：陕西省-西安市-未央区   汉神百货购物广场\n【事件经过】：外卖商家进线反馈门店订单较多，骑手到店一直催餐，店员说在做呢，骑手随后就骂人了，随后就动手打了店员头部一巴掌，骑手就离开，随后自己报警在派出所做笔录，自己找了站长无所谓的样子不想管，要求反馈处理\n【伤情财损】：骑手人数：无、伤情：无，财损金额：无\n                          三者人数：1人、伤情：头部受伤，财损金额：无\n                          三者/用户年龄：不涉及\n【是否报警】：是\n【骑手详细信息】：66622882，杨凯，151****9206，兴必达【西安】汉城站\n【有无媒体介入】：否\n【是否涉及敏感情况】：否\n【是否有视频音频照片等证据材料】：是\n【涉及关键等级判断】：\n【来电人诉求】：",
-      "reporter": "胡子虎",
+      "reporter": "huzihu",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -213515,7 +213766,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -27965133,
+      "remainSec": -28015951,
       "slaState": "已超时",
       "handleHours": 33.1,
       "province": "陕西省",
@@ -214547,7 +214798,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -28613133,
+      "remainSec": -28663951,
       "slaState": "已超时",
       "handleHours": 119.0,
       "province": "陕西省",
@@ -215753,7 +216004,7 @@ const EMBEDDED_DATA = {
       "district": "迎泽区",
       "address": "东景苑 (三号楼四单元",
       "summary": "工单号：2278561165\n地址：东景苑 (三号楼四单元\n时间：2026-01-14 21:55:25\n骑手：高重钰(15034688799)\n问题描述：警方进线反馈骑手送餐的时候拿了用户个人物品需要调取信息\n记者、外籍人士，及人伤核实伤者年龄，老人60+，小孩16-等）：\n是否有视频音频照片等证据材料（若有需上传、是否有高舆情风险需备注）：否\n涉及关键等级判断：（住院天数、财产金额等）\n来电人诉求：",
-      "reporter": "焦伟红",
+      "reporter": "jiaoweihong",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -217321,7 +217572,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -29952333,
+      "remainSec": -30003151,
       "slaState": "已超时",
       "handleHours": 1634.5,
       "province": "山西省",
@@ -217330,9 +217581,9 @@ const EMBEDDED_DATA = {
       "address": "山西省太原市迎泽区桥东街道双塔北路255号地锅联盟A8-1号",
       "summary": "投诉骑手扔杯子到门店",
       "reporter": "孙梦",
-      "handler": "任建宇",
+      "handler": "bm_renjianyu05",
       "handlers": [
-        "任建宇"
+        "bm_renjianyu05"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -220574,7 +220825,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32069133,
+      "remainSec": -32119951,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -220743,10 +220994,10 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "陕西省-西安市-未央区 浐灞一路",
       "summary": "工单号：2243651361\n事发时间：2025-12-29 晚上8\n事发地址：陕西省-西安市-未央区\n事件经过：:骑手上个月新入职，月底出车祸导致骨折住院，站里要求注销账号，但骑手认为新人奖励600单或者800单是不一样的，和车补500左右没有退回，站里表示无法解决。\n我方受伤人数、伤情、财损金额：骑手骨折 ， 住院一周  ，现在无需处理事故\n其他方受伤人数、伤情、财损金额：全责  ，\n三者/用户年龄：\n骑手信息：\n李克 158****2119\n兴必达【西安】八府庄站\nPLD920254403Q111S65168\n涉及关键等级判断：住院超3天\n是否涉及订单问题需要处理：无\n需要协助处理的订单数量：无\n进线人诉求：薪资问题\n进线人信息：",
-      "reporter": "张佳美",
-      "handler": "闫莉",
+      "reporter": "zhangjiamei03",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -221439,7 +221690,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32069133,
+      "remainSec": -32119951,
       "slaState": "已超时",
       "handleHours": 12.0,
       "province": "陕西省",
@@ -221767,7 +222018,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32414733,
+      "remainSec": -32465551,
       "slaState": "已超时",
       "handleHours": 18.7,
       "province": "陕西省",
@@ -224337,7 +224588,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -33321933,
+      "remainSec": -33372751,
       "slaState": "已超时",
       "handleHours": 676.9,
       "province": "山西省",
@@ -225009,10 +225260,10 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "马明小炒泡馍（正荣彩虹谷店）",
       "summary": "工单ID 2221502094\n事件经过：骑手反馈去取餐和商家发生冲突，一会送完单后会报警，有个取消罚单，希望申诉\n我方受伤人数、伤情、财损金额：未受伤\n其他方受伤人数、伤情、财损金额：未就医\n三者/用户年龄：\n骑手ID：67047274\n骑手信息：黄太俊 173****6653\n所在组织：兴必达【西安】杜陵邑站\n所属劳动派遣公司：\n涉及关键等级判断：\n是否涉及订单问题需要处理：是\n需要协助处理的订单数量：无\n进线人诉求：处理罚单",
-      "reporter": "李璐",
-      "handler": "张景文",
+      "reporter": "lilu68",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -226705,7 +226956,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35049933,
+      "remainSec": -35100751,
       "slaState": "已超时",
       "handleHours": 505.1,
       "province": "山西省",
@@ -226713,7 +226964,7 @@ const EMBEDDED_DATA = {
       "district": "盐湖区",
       "address": "河东东街",
       "summary": "事件经过：骑手与三者发生事故，三者住院7天，车损坏100元左右，已经定责，骑手全责，骑手联系不到，也没保险对接，授权电话，协助对接，\n我方受伤人数、伤情、财损金额：无\n其他方受伤人数、伤情、财损金额：三者住院7天，车损坏100元左右\n三者/用户年龄：38\n骑手信息：尚吉瑞 177****3377，配送公司：兴必达【运城】万达广场站\n涉及关键等级判断：\n是否涉及订单问题需要处理：否\n需要协助处理的订单数量：无\n进线人诉求：协助反馈事故问题\n进线人信息：156****0269",
-      "reporter": "陆志姣",
+      "reporter": "luzhijiao",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -226856,7 +227107,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35049933,
+      "remainSec": -35100751,
       "slaState": "已超时",
       "handleHours": 507.2,
       "province": "陕西省",
@@ -226865,9 +227116,9 @@ const EMBEDDED_DATA = {
       "address": "旭景崇盛园",
       "summary": "事件经过： 三者反馈孩子与骑手事故，当时拉了理赔群，现在找不到了，需要保险尽快联系下\n我方受伤人数、伤情、财损金额：/\n其他方受伤人数、伤情、财损金额：/\n三者/用户年龄：5岁\n骑手信息：\n蔡智超157****8834\n兴必达【西安】河址西站\n涉及关键等级判断：/\n是否涉及订单问题需要处理：/\n需要协助处理的订单数量：/\n进线人诉求：/\n进线人信息：/",
       "reporter": "郭瑞",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -227179,7 +227430,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -35179533,
+      "remainSec": -35230351,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -227868,7 +228119,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35222733,
+      "remainSec": -35273551,
       "slaState": "已超时",
       "handleHours": 560.0,
       "province": "陕西省",
@@ -227876,10 +228127,10 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "未央路凤城三路和四路之间",
       "summary": "骑手进线，和机动车相撞，骑手上班途中骑电动车与私家车发生碰撞，骑手腿骨骨折住院，住院10多天，三者车损无人伤，双方同责，骑手表示之前联系站点说是报了保险，但后来询问才知道站点没有提报，自己又重新提报的，要求保险对接处理\n骑手信息：刘鹏 132****3639  集约配送-兴必达【西安】汉城湖站\n我方受伤人数、伤情、财损金额：腿骨骨折住院，住院10多天\n其他方受伤人数、伤情、财损金额：无人伤有车损\n对方年龄：30多\t\t\t\n需要协助处理的订单问题：/\n需要协助处理的订单数量：/\n诉求：处理保险问题",
-      "reporter": "付永闪",
-      "handler": "张景文",
+      "reporter": "fuyongshan02",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "未抓取",
       "area": "未抓取",
@@ -229559,7 +229810,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -37296333,
+      "remainSec": -37347151,
       "slaState": "已超时",
       "handleHours": 1131.4,
       "province": "山西省",
@@ -230053,7 +230304,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -37425933,
+      "remainSec": -37476751,
       "slaState": "已超时",
       "handleHours": 12.1,
       "province": "陕西省",
@@ -230061,7 +230312,7 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "未明确具体地址",
       "summary": "事件背景：自称骑手兄弟进线反馈站点通知骑手发生事故\n骑手信息：邢孝安、152****5471、兴必达【西安】等驾坡站\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：\n来电人诉求：\n三者诉求：（如不涉及写无）\n三者信息：（如不涉及写无）",
-      "reporter": "袁晓杰",
+      "reporter": "yuanxiaojie03",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -230385,7 +230636,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -37641933,
+      "remainSec": -37692751,
       "slaState": "已超时",
       "handleHours": 1227.5,
       "province": "山西省",
@@ -230394,9 +230645,9 @@ const EMBEDDED_DATA = {
       "address": "太原市山西大学西门北侧",
       "summary": "骑手在山西省太原市山西大学西门北侧人行横道被美团骑手撞了家人，骑手逆行闯红灯，导致家人骨折住院，需要医药费报销。骑手已交五千块钱押金，但后续需要两万块钱押金才能进行手术",
       "reporter": "杨志星",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -230559,7 +230810,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "旭景崇盛园",
       "summary": "2025-10-06 12:00骑手蔡智超在西安市未央区旭景崇盛园小区内送餐中，行驶碰倒小孩，导致小孩受伤",
-      "reporter": "程莹",
+      "reporter": "chengying05",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -231244,7 +231495,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -38549133,
+      "remainSec": -38599951,
       "slaState": "已超时",
       "handleHours": 2909.6,
       "province": "山西省",
@@ -231253,9 +231504,9 @@ const EMBEDDED_DATA = {
       "address": "太杅路府道",
       "summary": "三者扭动车吧撞到了骑手正常行驶的电动车上",
       "reporter": "苑惠晴",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -235376,7 +235627,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -42134733,
+      "remainSec": -42185551,
       "slaState": "已超时",
       "handleHours": 3479.9,
       "province": "陕西省",
@@ -235385,9 +235636,9 @@ const EMBEDDED_DATA = {
       "address": "西安市新城区八府庄隧道",
       "summary": "事件名称：黄#冲突#0806西安加盟骑手隆均涛被路人掰断手指事件   \n骑手详细信息：骑手：隆均涛 电话：187****1816 加盟商：兴必达【西安】东关站\n入职日期：2025-05-26\n事件经过：骑手反馈配送途中在西安市新城区八府庄隧道因路人行驶问题就让路人注意安全，结果对方就骂骑手还把骑手的脖子脸部也被抓花，骑手就报警结果对方想跑 骑手拦着对方然后对方就把骑手的手指掰断了，在警方处理的时候对方就愿意赔偿3000元 骑手不认可 骑手咨询被打事件怎么处理。 骑手反馈受伤无法配送 副站长说让骑手先把账号注销了 但是骑手反馈奖励怎么处理担心无法发放\n",
       "reporter": "吕猛",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -236404,10 +236655,10 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "西安雁塔区丈八二路南三环交叉路口",
       "summary": "2025-07-17 12:40:00骑手刘乾在西安雁塔区丈八二路南三环交叉路口因轿车变道导致的事故，骑手受伤，对方全责，",
-      "reporter": "贾钦雯",
-      "handler": "张景文",
+      "reporter": "jiaqinwen",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -236736,7 +236987,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43905933,
+      "remainSec": -43956751,
       "slaState": "已超时",
       "handleHours": 4255.0,
       "province": "山西省",
@@ -236745,9 +236996,9 @@ const EMBEDDED_DATA = {
       "address": "山西省运城市盐湖区东城街道",
       "summary": "2025年7月26日16时02分，美团专送骑手樊晖（在职，加盟运力）在山西省运城市盐湖区蜜雪冰城（新象城沃尔玛店）取餐时，与商家发生肢体冲突，遭对方推搡及辱骂。事件未造成人员伤亡及财产损失，无警方介入。经核实为蓝色等级事件，骑手方未涉及施害行为，冲突原因为骑手与商家间的服务纠纷。当前处置结论显示事件与配送工作直接相关，商家为责任方，平台无直接风险。",
       "reporter": "秦利",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -236914,10 +237165,10 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "优活城-2号楼",
       "summary": ":用户反馈骑手送到后敲门，自己忙着说让骑手放到门口，骑手问自己电话，因为自己是新办的电话不清楚，自己让骑手打电话确认就行，骑手给自己打电话辱骂威胁自己，并且还把门砸坏了，现在已经报警，",
-      "reporter": "张旭",
-      "handler": "张景文",
+      "reporter": "zhangxu98",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -237264,9 +237515,9 @@ const EMBEDDED_DATA = {
       "address": "山西省-太原市-杏花岭区",
       "summary": "2025年7月22日9时26分，山西省太原市杏花岭区发生一起骑手与顾客言语冲突事件。美团专送骑手王锋（加盟骑手，所属兴必达太原服装城站）在取餐过程中因商家两次未及时出餐，与催单顾客发生口角。顾客通过电话辱骂骑手",
       "reporter": "杨康",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -237750,7 +238001,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -44294733,
+      "remainSec": -44345551,
       "slaState": "已超时",
       "handleHours": 3079.8,
       "province": "山西省",
@@ -237758,10 +238009,10 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "山西省-太原市-小店区",
       "summary": "2025-07-15 23:03，骑手在山西省太原市小店区碧柳苑门口送餐途中与机动车，还有一辆非机动车发生事故，机动车车损无伤，非机动车三者人伤，骑手无伤无物损",
-      "reporter": "张佳美",
-      "handler": "张景文",
+      "reporter": "zhangjiamei03",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -238105,7 +238356,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -44683533,
+      "remainSec": -44734351,
       "slaState": "已超时",
       "handleHours": 4476.8,
       "province": "陕西省",
@@ -238114,9 +238365,9 @@ const EMBEDDED_DATA = {
       "address": "西安市莲湖区俭家巷",
       "summary": "2025-07-17 00:00\n骑手ID50137635骑手姓名张浩电话183****9405\n集约配送-兴必达【西安】北院门站\n在西安市莲湖区俭家巷提出离职，但被告知需要提前一个月通知，骑手提前四十五天提出离职，但站长不让走，骑手自动离职，但工资一分没有，账号无法删除。目前已经处理完成",
       "reporter": "王茜",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -239633,9 +239884,9 @@ const EMBEDDED_DATA = {
       "address": "西安市莲湖区青年路路口",
       "summary": "\n2024-09-21 11:30骑手石天硕送餐中在西安市莲湖区青年路路口和直行的非机动车辆相撞，骑手电动车受损 对方右腿脚腕受伤，电动车受损，已报交警骑手全责",
       "reporter": "郭瑞",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "未抓取",
       "area": "未抓取",
@@ -240664,7 +240915,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -46757133,
+      "remainSec": -46807951,
       "slaState": "已超时",
       "handleHours": 5052.5,
       "province": "山西省",
@@ -240673,9 +240924,9 @@ const EMBEDDED_DATA = {
       "address": "山西省-运城市-盐湖区",
       "summary": "2025年6月23日10点16分，山西省运城市盐湖区美团专送骑手蔡开元因订单调度问题与站点队长柳润财发生争执，双方发生肢体冲突（推搡），无人员受伤。事件起因是系统将星巴克订单调度给蔡开元后，其未接单且拒接电话，导致订单被转走，蔡开元随后恶意收工下线。柳润财在理论过程中推搡蔡开元，经城市经理调解后无问题",
       "reporter": "焦聪宁",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -240845,9 +241096,9 @@ const EMBEDDED_DATA = {
       "address": "山西省 / 太原市 / 万柏林区",
       "summary": "订单号：401654363729482707\n骑手信息：程仪伟 178****8234\n组织;兴必达【太原】九州站\n背景：用户反馈骑手第一次敲门让孩子快开门拿餐自己没穿衣服不方便，对方让孩子关门等一下，第二次敲门，问孩子是不是一个人在家，说完之后推开孩子直接进入家门，自己只穿了个内裤，和胸罩，对骑手不认可。",
       "reporter": "汪巧",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -241313,9 +241564,9 @@ const EMBEDDED_DATA = {
       "address": "新城区迎祥南坊长乐新城小区DK5-10106房",
       "summary": "商家今天跟骑手发生了争执，要求客服提供电话录音给警察处理。",
       "reporter": "毛文婷",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -242508,10 +242759,10 @@ const EMBEDDED_DATA = {
       "district": "小店区",
       "address": "太原市小店区许坦东街",
       "summary": "2025年02月26日11时40分，刘鹏丽驾驶车牌号为晋ADY2245小型新能源汽车，在山西省太原市小店区许坦东街由\n东向西行驶时与樊吉文骑电动自行车发生碰撞，致樊吉文受伤的交通事故。当事人刘鹏丽负全部责任；当事人樊吉文\n无责任。",
-      "reporter": "刘欢",
-      "handler": "张景文",
+      "reporter": "liuhuan18",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -243377,10 +243628,10 @@ const EMBEDDED_DATA = {
       "district": "灞桥区",
       "address": "咸宁东路张家坡村内道路",
       "summary": "工单ID：2030913285\n骑手ID：52445606\n骑手姓名：杨占昆\n手机：137****6408\n常驻城市：西安\n配送类型：加盟\n站点名称：兴必达【西安】等驾坡站\n地址：咸宁东路张家坡村内道路\n时间：2025年3月01日 17时10分\n背景：骑手给人撞骨折了 几个月了美团不负责 ，所有手续都有 交警责任认定书，在保险平台提供过，如果再次沟通没效果 就只能诉讼了",
-      "reporter": "罗芳",
-      "handler": "张景文",
+      "reporter": "luofang07",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -243887,7 +244138,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -49997133,
+      "remainSec": -50047951,
       "slaState": "已超时",
       "handleHours": 6954.2,
       "province": "山西省",
@@ -243895,7 +244146,7 @@ const EMBEDDED_DATA = {
       "district": "万柏林区",
       "address": "南寒街道西机路65号",
       "summary": "2024年11月17日9：35，骑手曹焕金在太原市万柏林区西机路与安宁街交叉口往北约200米处停下车，身体为躲避来往车辆，滑倒摔倒导致自己腿部扭伤",
-      "reporter": "胡子虎",
+      "reporter": "huzihu",
       "handler": "樊立波",
       "handlers": [
         "樊立波"
@@ -244229,9 +244480,9 @@ const EMBEDDED_DATA = {
       "address": "西安市高新区",
       "summary": "2025-05-13 19:55骑手王俊在西安市高新区送餐过程中当时订单因为超时，顾客申请退款（订单未取消状态），骑手电话联系顾客未接听，骑手便按照地址前往正常配送，也是当面正常沟通，无任何过激行为，顾客所描述不属实，",
       "reporter": "谢含青",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -245564,7 +245815,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -51897933,
+      "remainSec": -51948751,
       "slaState": "已超时",
       "handleHours": 388.1,
       "province": "山西省",
@@ -245573,9 +245824,9 @@ const EMBEDDED_DATA = {
       "address": "太原市远洋尚郡东门",
       "summary": "事件名称：黄#毁坏#0423太原加盟骑手辱骂保安并砸坏刷卡机事件\n骑手详细信息：骑手：李锋  电话：185****7978  加盟商：兴必达【太原】服装城站\n入职日期：2021-09-11\n事件经过：物业反馈骑手出小区需要登记 骑手不愿意登记 骑手就辱骂报案 然后砸坏了刷卡机并辱骂保安， 后面骑手直接跑了，物业报警了 警方还在调查，来电客服要求跟骑手的负责人沟通处理  反馈维修费2000多\n要协助处理的订单数量：  \n来电人诉求：沟通维修费\n来电人电话：物业 182****8899 (同意提供电话）",
       "reporter": "吕猛",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -247587,7 +247838,7 @@ const EMBEDDED_DATA = {
       "district": "未央区",
       "address": "西安市未央区凤城二路与未央路交叉口东南角",
       "summary": "2025-03-30 12:00骑手沈志康在西安市未央区凤城二路与未央路交叉口东南角撞了行人，受伤不严重，骑手全责",
-      "reporter": "刘欢",
+      "reporter": "liuhuan18",
       "handler": "吕维欢",
       "handlers": [
         "吕维欢"
@@ -248689,7 +248940,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -53841933,
+      "remainSec": -53892751,
       "slaState": "已超时",
       "handleHours": 10.0,
       "province": "陕西省",
@@ -249006,10 +249257,10 @@ const EMBEDDED_DATA = {
       "district": "碑林区",
       "address": "西安市碑林区宏信国际花园正大门",
       "summary": "业务线：到家\n工单号：1976219350\n事件名称：骑手#黄#盗窃#0329#骑手反馈另一骑手偷餐\n事发时间：2025-03-29、22:20分左右\n事发地址： 西安市碑林区宏信国际花园正大门\n事件经过： 致电骑手，骑手丢失餐品，时间：3.29日，时间：22：20左右丢失，位置：西安市碑林区宏信国际花园正大门，后续骑手找保安查了下，后发现是穿着美团衣服拿走吧了，订单64.9元。未保留监控，骑手已经报警，安抚对接警，安抚反馈18点前回复\n骑手信息：马鑫 188****2427、集约配送-兴必达【西安】北院门站\n是否报警：是，王警官133****4690，单位安市公安局碑林分局长安路派出所。警号016961\n是否涉及敏感群体：否\n是否有视频音频照片等证据材料：否\n涉及关键等级判断：\n是否涉及订单问题需要处理：\n需要协助处理的订单数量：",
-      "reporter": "张宏山",
-      "handler": "张景文",
+      "reporter": "zhanghongshan02",
+      "handler": "zhangjingwen04",
       "handlers": [
-        "张景文"
+        "zhangjingwen04"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -250490,7 +250741,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -55483533,
+      "remainSec": -55534351,
       "slaState": "已超时",
       "handleHours": 404.8,
       "province": "陕西省",
@@ -250829,7 +251080,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -55829133,
+      "remainSec": -55879951,
       "slaState": "已超时",
       "handleHours": 240.2,
       "province": "陕西省",
@@ -252000,7 +252251,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -56520333,
+      "remainSec": -56571151,
       "slaState": "已超时",
       "handleHours": 808.0,
       "province": "陕西省",
@@ -253510,7 +253761,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -57038733,
+      "remainSec": -57089551,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -257763,7 +258014,7 @@ const EMBEDDED_DATA = {
       "district": "雁塔区",
       "address": "小寨路街道小寨东路71号",
       "summary": "2024年12月1日00时21分左右，骑手刘海兵送餐行驶至陕西省西安市雁塔区小寨路街道小寨东路71号附近，与三者骑电动车发生碰撞，造成三者车辆受损，三者受伤。",
-      "reporter": "付永闪",
+      "reporter": "fuyongshan02",
       "handler": "王鹤",
       "handlers": [
         "王鹤"
@@ -258422,9 +258673,9 @@ const EMBEDDED_DATA = {
       "address": "山西省-太原市-迎泽区",
       "summary": "事件背景：骑手张炳锐去站点核实奖励问题，站长当时已经在帮其他骑手核对工资中，刚开始让骑手张炳锐等下，该骑手就开始吵闹，站长让他出去等着，该骑手就开始骂人，站长就还口让他滚出去，后续互相辱骂，骑手报警但是因为没有动手，警方调节让骑手找劳动局问，不让骑手在站点办公室闹事，骑手的所有工资已经全部发放，并且还为骑手补贴了500元，骑手因为跑单少感觉比别人发的少就一直找站点泄火。",
       "reporter": "董芸芸",
-      "handler": "闫莉",
+      "handler": "yanli03",
       "handlers": [
-        "闫莉"
+        "yanli03"
       ],
       "region": "华北大区--加盟",
       "area": "加盟中西区域",
@@ -258798,9 +259049,24 @@ const EMBEDDED_DATA = {
       "风险线索升级"
     ],
     "handlers": [
+      "bm_guobanghe04",
+      "bm_liwenlong113",
+      "bm_peilei02",
+      "bm_renjianyu05",
+      "bm_tianfafa06",
+      "bm_zhangxiaojia41",
+      "bm_zhaofeixiang13",
+      "chenyunxiao02",
+      "duanbin04",
+      "rongshiyan",
       "system",
+      "yangyiming03",
+      "yanli03",
+      "zhangjingwen04",
+      "zhangshaopeng06",
+      "zhaochenmiao",
       "万飞",
-      "任建宇",
+      "付少雄",
       "兰墨轩",
       "包佳齐",
       "卢生有",
@@ -258809,21 +259075,15 @@ const EMBEDDED_DATA = {
       "康帅",
       "张庆胜",
       "张旭阳",
-      "张晓佳",
-      "张景文",
       "张树森",
       "张汝",
-      "张绍鹏",
       "张金玲",
       "李婧",
       "李庆柳",
       "李彬",
-      "李文龙",
       "李晓娜",
       "李晓雨",
-      "杨一鸣",
       "樊立波",
-      "段彬",
       "殷实",
       "沙振禹",
       "牛艳朝",
@@ -258833,23 +259093,15 @@ const EMBEDDED_DATA = {
       "王聪",
       "王静",
       "王鹤",
-      "田发发",
       "石瑞",
       "秦利",
-      "荣诗焰",
       "葛凌晨",
-      "裴磊",
       "许洁茹",
       "许骏峰",
       "赵光远",
       "赵岩",
-      "赵晨淼",
-      "赵飞翔",
       "郝贤",
       "郭瑞",
-      "郭邦河",
-      "闫莉",
-      "陈云晓",
       "黄可鑫"
     ],
     "status": [
@@ -258868,15 +259120,19 @@ const EMBEDDED_DATA = {
   "slaDist": [
     {
       "name": "已完成",
-      "value": 964
+      "value": 963
     },
     {
       "name": "已超时",
-      "value": 583
+      "value": 590
     },
     {
       "name": "正常",
-      "value": 19
+      "value": 18
+    },
+    {
+      "name": "临近",
+      "value": 1
     }
   ],
   "handlerStats": [
@@ -258902,8 +259158,8 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "牛艳朝",
-      "total": 301,
-      "pending": 4,
+      "total": 300,
+      "pending": 3,
       "processing": 32,
       "done": 265,
       "overdue": 35,
@@ -258941,17 +259197,17 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "田发发",
-      "total": 38,
+      "name": "bm_tianfafa06",
+      "total": 39,
       "pending": 0,
-      "processing": 20,
+      "processing": 21,
       "done": 18,
-      "overdue": 20,
+      "overdue": 21,
       "urgent": 0,
       "soon": 0
     },
     {
-      "name": "裴磊",
+      "name": "bm_peilei02",
       "total": 45,
       "pending": 0,
       "processing": 19,
@@ -258981,7 +259237,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "郭邦河",
+      "name": "bm_guobanghe04",
       "total": 19,
       "pending": 1,
       "processing": 14,
@@ -258991,7 +259247,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "赵飞翔",
+      "name": "bm_zhaofeixiang13",
       "total": 37,
       "pending": 0,
       "processing": 17,
@@ -259001,7 +259257,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "杨一鸣",
+      "name": "yangyiming03",
       "total": 16,
       "pending": 0,
       "processing": 15,
@@ -259011,7 +259267,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "张景文",
+      "name": "zhangjingwen04",
       "total": 22,
       "pending": 0,
       "processing": 10,
@@ -259032,10 +259288,20 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "李晓娜",
-      "total": 11,
+      "total": 12,
+      "pending": 0,
+      "processing": 7,
+      "done": 5,
+      "overdue": 7,
+      "urgent": 0,
+      "soon": 0
+    },
+    {
+      "name": "bm_zhangxiaojia41",
+      "total": 35,
       "pending": 0,
       "processing": 6,
-      "done": 5,
+      "done": 29,
       "overdue": 6,
       "urgent": 0,
       "soon": 0
@@ -259051,7 +259317,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "赵晨淼",
+      "name": "zhaochenmiao",
       "total": 6,
       "pending": 0,
       "processing": 6,
@@ -259061,22 +259327,12 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "张晓佳",
-      "total": 34,
-      "pending": 0,
-      "processing": 5,
-      "done": 29,
-      "overdue": 5,
-      "urgent": 0,
-      "soon": 0
-    },
-    {
       "name": "张旭阳",
       "total": 6,
       "pending": 0,
-      "processing": 4,
-      "done": 2,
-      "overdue": 4,
+      "processing": 5,
+      "done": 1,
+      "overdue": 5,
       "urgent": 0,
       "soon": 0
     },
@@ -259131,7 +259387,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "李文龙",
+      "name": "bm_liwenlong113",
       "total": 29,
       "pending": 0,
       "processing": 2,
@@ -259151,12 +259407,32 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
+      "name": "葛凌晨",
+      "total": 2,
+      "pending": 0,
+      "processing": 2,
+      "done": 0,
+      "overdue": 2,
+      "urgent": 0,
+      "soon": 0
+    },
+    {
       "name": "许骏峰",
       "total": 2,
       "pending": 0,
       "processing": 2,
       "done": 0,
       "overdue": 2,
+      "urgent": 0,
+      "soon": 0
+    },
+    {
+      "name": "卢生有",
+      "total": 87,
+      "pending": 0,
+      "processing": 1,
+      "done": 86,
+      "overdue": 1,
       "urgent": 0,
       "soon": 0
     },
@@ -259171,7 +259447,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "闫莉",
+      "name": "yanli03",
       "total": 7,
       "pending": 0,
       "processing": 1,
@@ -259185,6 +259461,16 @@ const EMBEDDED_DATA = {
       "total": 3,
       "pending": 0,
       "processing": 2,
+      "done": 1,
+      "overdue": 1,
+      "urgent": 0,
+      "soon": 0
+    },
+    {
+      "name": "包佳齐",
+      "total": 2,
+      "pending": 0,
+      "processing": 1,
       "done": 1,
       "overdue": 1,
       "urgent": 0,
@@ -259211,7 +259497,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "段彬",
+      "name": "duanbin04",
       "total": 1,
       "pending": 1,
       "processing": 0,
@@ -259221,7 +259507,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "陈云晓",
+      "name": "chenyunxiao02",
       "total": 1,
       "pending": 1,
       "processing": 0,
@@ -259242,16 +259528,6 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "沙振禹",
-      "total": 1,
-      "pending": 0,
-      "processing": 1,
-      "done": 0,
-      "overdue": 1,
-      "urgent": 0,
-      "soon": 0
-    },
-    {
-      "name": "葛凌晨",
       "total": 1,
       "pending": 0,
       "processing": 1,
@@ -259301,7 +259577,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "任建宇",
+      "name": "bm_renjianyu05",
       "total": 1,
       "pending": 0,
       "processing": 1,
@@ -259311,17 +259587,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "卢生有",
-      "total": 87,
-      "pending": 1,
-      "processing": 0,
-      "done": 86,
-      "overdue": 0,
-      "urgent": 0,
-      "soon": 0
-    },
-    {
-      "name": "荣诗焰",
+      "name": "rongshiyan",
       "total": 2,
       "pending": 0,
       "processing": 0,
@@ -259329,6 +259595,16 @@ const EMBEDDED_DATA = {
       "overdue": 0,
       "urgent": 0,
       "soon": 0
+    },
+    {
+      "name": "付少雄",
+      "total": 1,
+      "pending": 1,
+      "processing": 0,
+      "done": 0,
+      "overdue": 0,
+      "urgent": 0,
+      "soon": 1
     },
     {
       "name": "殷实",
@@ -259341,17 +259617,7 @@ const EMBEDDED_DATA = {
       "soon": 0
     },
     {
-      "name": "张绍鹏",
-      "total": 1,
-      "pending": 0,
-      "processing": 0,
-      "done": 1,
-      "overdue": 0,
-      "urgent": 0,
-      "soon": 0
-    },
-    {
-      "name": "包佳齐",
+      "name": "zhangshaopeng06",
       "total": 1,
       "pending": 0,
       "processing": 0,
@@ -259421,7 +259687,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-09-29 21:55:18",
       "dueTime": "",
-      "remainSec": -69825933,
+      "remainSec": -69876751,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259435,7 +259701,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-11-28 15:52:23",
       "dueTime": "",
-      "remainSec": -64641933,
+      "remainSec": -64692751,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259449,7 +259715,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-12-04 11:38:57",
       "dueTime": "",
-      "remainSec": -64123533,
+      "remainSec": -64174351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259463,7 +259729,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-02-24 16:03:07",
       "dueTime": "",
-      "remainSec": -57038733,
+      "remainSec": -57089551,
       "slaState": "已超时",
       "handler": "王鹤",
       "dueSrc": "按时限推算"
@@ -259477,7 +259743,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-02 16:58:07",
       "dueTime": "",
-      "remainSec": -56520333,
+      "remainSec": -56571151,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -259491,7 +259757,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-10 14:33:11",
       "dueTime": "",
-      "remainSec": -55829133,
+      "remainSec": -55879951,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -259505,7 +259771,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-14 21:45:12",
       "dueTime": "",
-      "remainSec": -55483533,
+      "remainSec": -55534351,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -259519,7 +259785,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-02 11:11:44",
       "dueTime": "",
-      "remainSec": -53841933,
+      "remainSec": -53892751,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -259533,9 +259799,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-24 15:36:38",
       "dueTime": "",
-      "remainSec": -51897933,
+      "remainSec": -51948751,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259547,7 +259813,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-16 15:17:02",
       "dueTime": "",
-      "remainSec": -49997133,
+      "remainSec": -50047951,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -259561,7 +259827,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-20 13:18:05",
       "dueTime": "",
-      "remainSec": -49694733,
+      "remainSec": -49745551,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259575,7 +259841,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-15 14:43:32",
       "dueTime": "",
-      "remainSec": -47448333,
+      "remainSec": -47499151,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259589,7 +259855,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-16 11:04:07",
       "dueTime": "",
-      "remainSec": -47361933,
+      "remainSec": -47412751,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259603,9 +259869,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-23 10:36:15",
       "dueTime": "",
-      "remainSec": -46757133,
+      "remainSec": -46807951,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259617,7 +259883,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-16 23:11:58",
       "dueTime": "2025-07-03 09:31:13",
-      "remainSec": -45902060,
+      "remainSec": -45952878,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259631,7 +259897,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-23 21:12:41",
       "dueTime": "2025-07-09 08:35:53",
-      "remainSec": -45386980,
+      "remainSec": -45437798,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259645,7 +259911,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-14 08:25:00",
       "dueTime": "",
-      "remainSec": -44942733,
+      "remainSec": -44993551,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259659,9 +259925,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-17 10:21:10",
       "dueTime": "",
-      "remainSec": -44683533,
+      "remainSec": -44734351,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259673,7 +259939,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-07 21:14:25",
       "dueTime": "2025-07-21 10:26:06",
-      "remainSec": -44343567,
+      "remainSec": -44394385,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259687,9 +259953,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-21 11:31:24",
       "dueTime": "",
-      "remainSec": -44294733,
+      "remainSec": -44345551,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259701,9 +259967,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-26 16:07:57",
       "dueTime": "",
-      "remainSec": -43905933,
+      "remainSec": -43956751,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259715,7 +259981,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-27 12:30:55",
       "dueTime": "",
-      "remainSec": -43819533,
+      "remainSec": -43870351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -259729,7 +259995,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-18 00:44:10",
       "dueTime": "2025-08-02 10:19:27",
-      "remainSec": -43307166,
+      "remainSec": -43357984,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259743,7 +260009,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-03 16:27:03",
       "dueTime": "",
-      "remainSec": -43214733,
+      "remainSec": -43265551,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -259757,7 +260023,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-05 17:07:49",
       "dueTime": "",
-      "remainSec": -43041933,
+      "remainSec": -43092751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -259771,7 +260037,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-08 16:02:53",
       "dueTime": "2025-08-09 08:34:45",
-      "remainSec": -42708648,
+      "remainSec": -42759466,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259785,7 +260051,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-28 19:12:51",
       "dueTime": "2025-08-11 17:55:51",
-      "remainSec": -42502182,
+      "remainSec": -42553000,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259799,7 +260065,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-14 14:28:23",
       "dueTime": "2025-08-12 09:11:54",
-      "remainSec": -42447219,
+      "remainSec": -42498037,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259813,7 +260079,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-29 11:58:35",
       "dueTime": "2025-08-12 09:12:11",
-      "remainSec": -42447202,
+      "remainSec": -42498020,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259827,7 +260093,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-15 16:09:03",
       "dueTime": "2025-08-14 14:34:20",
-      "remainSec": -42255073,
+      "remainSec": -42305891,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259841,7 +260107,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-31 17:42:08",
       "dueTime": "2025-08-14 14:44:27",
-      "remainSec": -42254466,
+      "remainSec": -42305284,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259855,9 +260121,9 @@ const EMBEDDED_DATA = {
       "status": "待处理",
       "reportTime": "2025-08-14 20:00:25",
       "dueTime": "2025-08-15 00:00:25",
-      "remainSec": -42221108,
+      "remainSec": -42271926,
       "slaState": "已超时",
-      "handler": "万飞，段彬",
+      "handler": "万飞，duanbin04",
       "dueSrc": "平台截止时间"
     },
     {
@@ -259869,9 +260135,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-15 14:22:12",
       "dueTime": "",
-      "remainSec": -42134733,
+      "remainSec": -42185551,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -259883,7 +260149,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-18 13:30:47",
       "dueTime": "",
-      "remainSec": -41918733,
+      "remainSec": -41969551,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -259897,7 +260163,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-19 12:03:16",
       "dueTime": "",
-      "remainSec": -41832333,
+      "remainSec": -41883151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -259911,7 +260177,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-05 12:36:11",
       "dueTime": "2025-08-19 19:35:18",
-      "remainSec": -41805015,
+      "remainSec": -41855833,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259925,7 +260191,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-08 14:18:25",
       "dueTime": "2025-08-22 09:24:20",
-      "remainSec": -41582473,
+      "remainSec": -41633291,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259939,7 +260205,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-07 16:52:47",
       "dueTime": "2025-08-22 09:24:30",
-      "remainSec": -41582463,
+      "remainSec": -41633281,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259953,7 +260219,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-22 11:18:40",
       "dueTime": "",
-      "remainSec": -41573133,
+      "remainSec": -41623951,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -259967,7 +260233,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-29 20:21:09",
       "dueTime": "2025-08-27 11:30:20",
-      "remainSec": -41142913,
+      "remainSec": -41193731,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259981,7 +260247,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-02 15:15:21",
       "dueTime": "2025-08-31 10:19:11",
-      "remainSec": -40801582,
+      "remainSec": -40852400,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -259995,7 +260261,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-31 16:32:16",
       "dueTime": "",
-      "remainSec": -40795533,
+      "remainSec": -40846351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260009,7 +260275,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-19 14:51:35",
       "dueTime": "2025-09-04 09:32:30",
-      "remainSec": -40458783,
+      "remainSec": -40509601,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260023,7 +260289,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-09-18 16:04:18",
       "dueTime": "",
-      "remainSec": -39240333,
+      "remainSec": -39291151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260037,9 +260303,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-09-26 14:00:20",
       "dueTime": "",
-      "remainSec": -38549133,
+      "remainSec": -38599951,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -260051,9 +260317,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-06 15:50:20",
       "dueTime": "",
-      "remainSec": -37641933,
+      "remainSec": -37692751,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -260065,7 +260331,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-08 20:54:36",
       "dueTime": "",
-      "remainSec": -37512333,
+      "remainSec": -37563151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260079,7 +260345,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-09 21:21:12",
       "dueTime": "",
-      "remainSec": -37425933,
+      "remainSec": -37476751,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260093,7 +260359,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-10 15:55:41",
       "dueTime": "",
-      "remainSec": -37296333,
+      "remainSec": -37347151,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -260107,7 +260373,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-20 14:21:33",
       "dueTime": "",
-      "remainSec": -36475533,
+      "remainSec": -36526351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260121,9 +260387,9 @@ const EMBEDDED_DATA = {
       "status": "待处理",
       "reportTime": "2025-10-28 15:55:54",
       "dueTime": "2025-10-28 19:55:54",
-      "remainSec": -35755779,
+      "remainSec": -35806597,
       "slaState": "已超时",
-      "handler": "陈云晓",
+      "handler": "chenyunxiao02",
       "dueSrc": "平台截止时间"
     },
     {
@@ -260135,9 +260401,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-03 11:19:39",
       "dueTime": "",
-      "remainSec": -35222733,
+      "remainSec": -35273551,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -260149,7 +260415,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 18:12:30",
       "dueTime": "",
-      "remainSec": -35179533,
+      "remainSec": -35230351,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260163,7 +260429,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 10:54:02",
       "dueTime": "",
-      "remainSec": -35136333,
+      "remainSec": -35187151,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260177,7 +260443,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-05 18:15:11",
       "dueTime": "",
-      "remainSec": -35049933,
+      "remainSec": -35100751,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -260191,9 +260457,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-05 16:09:35",
       "dueTime": "",
-      "remainSec": -35049933,
+      "remainSec": -35100751,
       "slaState": "已超时",
-      "handler": "张景文",
+      "handler": "zhangjingwen04",
       "dueSrc": "按时限推算"
     },
     {
@@ -260205,7 +260471,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-08 18:40:07",
       "dueTime": "",
-      "remainSec": -34833933,
+      "remainSec": -34884751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260219,7 +260485,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-13 13:58:38",
       "dueTime": "",
-      "remainSec": -34401933,
+      "remainSec": -34452751,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260233,7 +260499,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-14 15:50:03",
       "dueTime": "",
-      "remainSec": -34315533,
+      "remainSec": -34366351,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260247,7 +260513,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-17 18:02:08",
       "dueTime": "",
-      "remainSec": -34056333,
+      "remainSec": -34107151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260261,7 +260527,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-17 15:57:23",
       "dueTime": "",
-      "remainSec": -34056333,
+      "remainSec": -34107151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260275,7 +260541,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 07:07:58",
       "dueTime": "2025-11-19 10:07:30",
-      "remainSec": -33890283,
+      "remainSec": -33941101,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "平台截止时间"
@@ -260289,7 +260555,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-22 14:41:09",
       "dueTime": "",
-      "remainSec": -33624333,
+      "remainSec": -33675151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260303,7 +260569,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-25 11:21:44",
       "dueTime": "",
-      "remainSec": -33321933,
+      "remainSec": -33372751,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -260317,7 +260583,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-28 17:51:46",
       "dueTime": "",
-      "remainSec": -33105933,
+      "remainSec": -33156751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260331,7 +260597,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-30 13:27:33",
       "dueTime": "",
-      "remainSec": -32933133,
+      "remainSec": -32983951,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260345,7 +260611,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-06 15:59:19",
       "dueTime": "",
-      "remainSec": -32414733,
+      "remainSec": -32465551,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260359,7 +260625,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-08 10:42:04",
       "dueTime": "",
-      "remainSec": -32241933,
+      "remainSec": -32292751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260373,7 +260639,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-10 21:13:51",
       "dueTime": "",
-      "remainSec": -32069133,
+      "remainSec": -32119951,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260387,7 +260653,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-10 10:14:55",
       "dueTime": "",
-      "remainSec": -32069133,
+      "remainSec": -32119951,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260401,7 +260667,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-14 17:22:44",
       "dueTime": "",
-      "remainSec": -31723533,
+      "remainSec": -31774351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260415,7 +260681,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-15 17:00:47",
       "dueTime": "",
-      "remainSec": -31637133,
+      "remainSec": -31687951,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260429,7 +260695,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-26 11:35:46",
       "dueTime": "",
-      "remainSec": -30686733,
+      "remainSec": -30737551,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260443,9 +260709,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-03 14:49:57",
       "dueTime": "",
-      "remainSec": -29952333,
+      "remainSec": -30003151,
       "slaState": "已超时",
-      "handler": "任建宇",
+      "handler": "bm_renjianyu05",
       "dueSrc": "按时限推算"
     },
     {
@@ -260457,7 +260723,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-06 20:29:32",
       "dueTime": "",
-      "remainSec": -29736333,
+      "remainSec": -29787151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260471,7 +260737,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-06 14:38:47",
       "dueTime": "",
-      "remainSec": -29736333,
+      "remainSec": -29787151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260485,7 +260751,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-17 09:46:40",
       "dueTime": "",
-      "remainSec": -28785933,
+      "remainSec": -28836751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260499,7 +260765,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-19 14:23:18",
       "dueTime": "",
-      "remainSec": -28613133,
+      "remainSec": -28663951,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260513,7 +260779,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-21 11:03:07",
       "dueTime": "",
-      "remainSec": -28440333,
+      "remainSec": -28491151,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260527,7 +260793,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-26 11:18:11",
       "dueTime": "",
-      "remainSec": -27965133,
+      "remainSec": -28015951,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -260541,7 +260807,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-02 20:28:37",
       "dueTime": "",
-      "remainSec": -27403533,
+      "remainSec": -27454351,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260555,7 +260821,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-27 11:36:33",
       "dueTime": "",
-      "remainSec": -25243533,
+      "remainSec": -25294351,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260569,7 +260835,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-06 11:52:41",
       "dueTime": "",
-      "remainSec": -24638733,
+      "remainSec": -24689551,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260583,9 +260849,9 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-17 10:12:20",
       "dueTime": "",
-      "remainSec": -23645133,
+      "remainSec": -23695951,
       "slaState": "已超时",
-      "handler": "闫莉",
+      "handler": "yanli03",
       "dueSrc": "按时限推算"
     },
     {
@@ -260597,7 +260863,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-29 19:08:52",
       "dueTime": "",
-      "remainSec": -22651533,
+      "remainSec": -22702351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260611,7 +260877,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 10:43:29",
       "dueTime": "",
-      "remainSec": -22305933,
+      "remainSec": -22356751,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -260625,7 +260891,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-08 11:00:00",
       "dueTime": "",
-      "remainSec": -21744333,
+      "remainSec": -21795151,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -260639,7 +260905,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-01 19:51:59",
       "dueTime": "2026-04-09 23:10:31",
-      "remainSec": -21660902,
+      "remainSec": -21711720,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260653,7 +260919,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-28 15:12:12",
       "dueTime": "2026-04-09 23:10:50",
-      "remainSec": -21660883,
+      "remainSec": -21711701,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260667,7 +260933,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 10:34:24",
       "dueTime": "2026-04-17 22:55:56",
-      "remainSec": -20970577,
+      "remainSec": -21021395,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260681,7 +260947,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 16:33:36",
       "dueTime": "2026-04-17 22:57:33",
-      "remainSec": -20970480,
+      "remainSec": -21021298,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260695,7 +260961,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-20 19:59:48",
       "dueTime": "2026-04-21 20:00:19",
-      "remainSec": -20635514,
+      "remainSec": -20686332,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260709,7 +260975,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-21 12:50:03",
       "dueTime": "2026-04-22 12:51:09",
-      "remainSec": -20574864,
+      "remainSec": -20625682,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260723,7 +260989,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-12 21:41:19",
       "dueTime": "2026-04-27 21:42:48",
-      "remainSec": -20110965,
+      "remainSec": -20161783,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260737,7 +261003,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-15 20:32:17",
       "dueTime": "2026-05-01 20:34:27",
-      "remainSec": -19769466,
+      "remainSec": -19820284,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260751,7 +261017,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-17 13:33:15",
       "dueTime": "2026-05-02 13:41:53",
-      "remainSec": -19707820,
+      "remainSec": -19758638,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260765,7 +261031,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-08 19:30:31",
       "dueTime": "",
-      "remainSec": -19195533,
+      "remainSec": -19246351,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -260779,7 +261045,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-08 20:01:54",
       "dueTime": "2026-05-09 08:30:28",
-      "remainSec": -19121705,
+      "remainSec": -19172523,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -260793,7 +261059,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-10 10:33:33",
       "dueTime": "",
-      "remainSec": -19022733,
+      "remainSec": -19073551,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260807,7 +261073,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-27 19:31:49",
       "dueTime": "",
-      "remainSec": -17553933,
+      "remainSec": -17604751,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -260942,7 +261208,7 @@ const EMBEDDED_DATA = {
       "31": "履约业务-专送",
       "32": "履约业务-众包"
     },
-    "userCount": 259,
+    "userCount": 199,
     "statusNote": "status=4 推断为「处理中（跟进/待关单）」，原始整数保留于 statusRaw",
     "detailNote": "详情字段来自 getEventDetail.tenantBasicInfo（大区/区域/站点/组织路径）",
     "slaNote": "截止时间取列表 delayTime（平台口径）；缺失时按等级时限兜底：红48h/橙36h/黄24h/蓝12h，页面已标注来源",
