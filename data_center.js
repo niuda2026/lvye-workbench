@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-18 06:48:02",
+  "updated_at": "2026-12-18 06:49:13",
   "action_summary": {
     "total": 22,
     "ok": 21,
@@ -109,7 +109,7 @@ window.DATA_CENTER = {
             "latest": "update_log.txt",
             "mtime": "2026-12-18 06:40:06",
             "max_age_hours": 26,
-            "age_hours": 0.1,
+            "age_hours": 0.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -312,14 +312,14 @@ window.DATA_CENTER = {
             "label": "每日刷新·抓取成败",
             "path": "daily_refresh_log.txt",
             "latest": "daily_refresh_log.txt",
-            "mtime": "2026-12-18 06:01:35",
+            "mtime": "2026-12-18 06:48:21",
             "max_age_hours": 13,
-            "age_hours": 0.8,
+            "age_hours": 0.0,
             "ok": true,
             "note": "解析最后一次刷新日志：抓取失败即告警（文件新≠数据新）",
             "fail_hits": [],
             "fail_lines": [],
-            "block_time": "2026-12-18 06:01:35"
+            "block_time": "2026-12-18 06:48:21"
           }
         ],
         "action_stats": {
@@ -1943,7 +1943,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-18 06:40:04",
             "max_age_hours": 26,
-            "age_hours": 0.1,
+            "age_hours": 0.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2130,7 +2130,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-18 06:47:31",
+        "data_mtime": "2026-12-18 06:48:38",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2141,7 +2141,7 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-18 06:47:31",
+            "mtime": "2026-12-18 06:48:38",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
@@ -2332,7 +2332,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-18 06:40:04",
             "max_age_hours": 26,
-            "age_hours": 0.1,
+            "age_hours": 0.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
