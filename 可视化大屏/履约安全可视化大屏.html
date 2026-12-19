@@ -94,6 +94,25 @@ body.light{background:#eef3f8}
 .scroll{overflow:auto;flex:1;min-height:0}
 .scroll::-webkit-scrollbar{width:5px}.scroll::-webkit-scrollbar-thumb{background:rgba(64,158,255,.35);border-radius:3px}
 
+/* ── 章节01 · 交通安全四项：趋势 / 大区 + 站点·城市 TOP10 ── */
+.s1-top{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:306px}
+.s1-top .panel{min-height:0}
+.s1-risk{display:flex;flex-direction:column;gap:14px;margin-top:14px}
+.risk4{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.rk{display:flex;flex-direction:column;min-width:0;padding:0 14px}
+.rk:first-child{padding-left:0}
+.rk:last-child{padding-right:0}
+.rk + .rk{border-left:1px dashed rgba(64,158,255,.18)}
+.rkh{font-size:15px;font-weight:700;margin-bottom:6px;display:flex;align-items:center;gap:6px;white-space:nowrap;color:#cfe4f7}
+.rkh .tgt{margin-left:auto;font-size:12px;font-weight:400;color:#6f9fc4}
+.rk .tbl th{padding:5px 6px}
+.rk .tbl td{padding:5px 6px}
+.rk .tbl .nm{max-width:122px}
+.rk-hm .rkh,.rk-hm .tbl td.rate{color:#00d68f}
+.rk-sp .rkh,.rk-sp .tbl td.rate{color:#ffb020}
+.rk-rl .rkh,.rk-rl .tbl td.rate{color:#ff5b5b}
+.rk-rv .rkh,.rk-rv .tbl td.rate{color:#a78bfa}
+
 /* ── 同步状态 ── */
 .sync-list{display:flex;flex-direction:column;gap:8px;overflow:auto;padding-right:2px}
 .sync-row{display:flex;align-items:center;gap:8px;font-size:14px;color:#cfe4f7;
@@ -146,6 +165,13 @@ body.light .tbl td{color:#33475b;border-bottom-color:rgba(70,110,160,.12)}
 body.light .tbl td.rate{color:#b26a00}
 body.light .tbl td.num{color:#5a7186}
 body.light .scroll::-webkit-scrollbar-thumb{background:rgba(70,110,160,.35)}
+body.light .rk + .rk{border-left-color:rgba(70,110,160,.2)}
+body.light .rkh{color:#1f3347}
+body.light .rkh .tgt{color:#7a8ea3}
+body.light .rk-hm .rkh,body.light .rk-hm .tbl td.rate{color:#03996a}
+body.light .rk-sp .rkh,body.light .rk-sp .tbl td.rate{color:#b26a00}
+body.light .rk-rl .rkh,body.light .rk-rl .tbl td.rate{color:#d9502a}
+body.light .rk-rv .rkh,body.light .rk-rv .tbl td.rate{color:#6d48c9}
 body.light .sync-row{color:#33475b;background:rgba(10,110,189,.05)}
 body.light .sync-row .n{color:#5a7186}
 body.light .sync-row .t{color:#5a7186}
@@ -201,29 +227,57 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
         <div class="ring" id="r_rev"></div>
       </div>
 
-      <div class="body c2" style="height:466px">
-        <div class="col">
-          <div class="panel" style="flex:1.15">
-            <h3>交通安全四项 · 近 9 天趋势<span class="sub" id="trendSub"></span></h3>
-            <div class="chart" id="c_trend"></div>
-          </div>
-          <div class="panel" style="flex:1">
-            <h3>各大区安全指标对比</h3>
-            <div class="chart" id="c_region"></div>
+      <div class="s1-top">
+        <div class="panel">
+          <h3>交通安全四项 · 近 9 天趋势<span class="sub" id="trendSub"></span></h3>
+          <div class="chart" id="c_trend"></div>
+        </div>
+        <div class="panel">
+          <h3>各大区安全指标对比<span class="sub">戴盔系带率越高越好，其余三项越低越好</span></h3>
+          <div class="chart" id="c_region"></div>
+        </div>
+      </div>
+
+      <div class="s1-risk">
+        <div class="panel">
+          <h3>高风险站点 TOP10 · 交通安全四项<span class="sub">站点级 · 按分母过滤（戴盔≥200 单 · 超速≥200 单 · 闯红灯≥100 单 · 逆行≥1000 单）</span></h3>
+          <div class="risk4">
+            <div class="rk rk-hm">
+              <div class="rkh">🪖 戴盔系带率最低<span class="tgt" id="gt_helmet"></span></div>
+              <table class="tbl" id="t_helmet"></table>
+            </div>
+            <div class="rk rk-sp">
+              <div class="rkh">⚡ 超速率最高<span class="tgt" id="gt_speed"></span></div>
+              <table class="tbl" id="t_speed"></table>
+            </div>
+            <div class="rk rk-rl">
+              <div class="rkh">🚦 闯红灯率最高<span class="tgt" id="gt_red"></span></div>
+              <table class="tbl" id="t_red"></table>
+            </div>
+            <div class="rk rk-rv">
+              <div class="rkh">↩️ 里程逆行率最高<span class="tgt" id="gt_rev"></span></div>
+              <table class="tbl" id="t_rev"></table>
+            </div>
           </div>
         </div>
-        <div class="col">
-          <div class="panel" style="flex:1">
-            <h3>高风险站点 TOP10<span class="sub">超速 · 闯红灯（按分母大小过滤）</span></h3>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;min-height:0">
-              <div style="display:flex;flex-direction:column;min-height:0">
-                <div style="font-size:14px;color:#ffb020;margin-bottom:4px">⚡ 超速率最高</div>
-                <div class="scroll"><table class="tbl" id="t_speed"></table></div>
-              </div>
-              <div style="display:flex;flex-direction:column;min-height:0">
-                <div style="font-size:14px;color:#ff8a8a;margin-bottom:4px">🚦 闯红灯率最高</div>
-                <div class="scroll"><table class="tbl" id="t_red"></table></div>
-              </div>
+        <div class="panel">
+          <h3>高风险城市 TOP10 · 交通安全四项<span class="sub">城市级 · 汇总该城市全部站点的分子 / 分母后再算率</span></h3>
+          <div class="risk4">
+            <div class="rk rk-hm">
+              <div class="rkh">🪖 戴盔系带率最低<span class="tgt" id="gc_helmet"></span></div>
+              <table class="tbl" id="t_c_helmet"></table>
+            </div>
+            <div class="rk rk-sp">
+              <div class="rkh">⚡ 超速率最高<span class="tgt" id="gc_speed"></span></div>
+              <table class="tbl" id="t_c_speed"></table>
+            </div>
+            <div class="rk rk-rl">
+              <div class="rkh">🚦 闯红灯率最高<span class="tgt" id="gc_red"></span></div>
+              <table class="tbl" id="t_c_red"></table>
+            </div>
+            <div class="rk rk-rv">
+              <div class="rkh">↩️ 里程逆行率最高<span class="tgt" id="gc_rev"></span></div>
+              <table class="tbl" id="t_c_rev"></table>
             </div>
           </div>
         </div>
@@ -512,6 +566,7 @@ function _tLine(name, arr, color, pos, dist){
   return {name:name, type:'line', smooth:true, data:arr, itemStyle:{color:color}, lineStyle:{width:2},
     showSymbol:true, symbolSize:5,
     label:{show:true, position:pos, distance:(dist!=null?dist:4), color:color, fontSize:11, fontWeight:700,
+      backgroundColor:C.tipBg, padding:[1,3], borderRadius:2,
       formatter:function(p){ return (p.dataIndex===_tLast && p.value!=null) ? Number(p.value).toFixed(2)+'%' : ''; }}};
 }
 mk('c_trend', {
@@ -631,17 +686,36 @@ ring('r_red',    _rl.rate, '#ff5b5b', {name:'闯红灯率', goalNum:GO.redlight,
   detail:'目标 ≤ '+gTxt(GO.redlight)+'%（越低越好）｜ 分子 ' + fmt(_rl.num) + ' / 分母 ' + fmt(_rl.den)});
 ring('r_rev',    _rv.rate, '#a78bfa', {name:'里程逆行率', goalNum:GO.reverse, ok:(_rv.rate != null && _rv.rate <= GO.reverse),
   detail:'目标 ≤ '+gTxt(GO.reverse)+'%（越低越好）｜ 分子 ' + fmt(_rv.num) + ' / 分母 ' + fmt(_rv.den)});
-/* ---------- 6. 风险站点表格 ---------- */
-function tbl(id, rows, unit){
-  var html = '<thead><tr><th>#</th><th>站点</th><th>大区</th><th style="text-align:right">比率</th><th style="text-align:right">分子/分母</th></tr></thead><tbody>';
+/* ---------- 6. 风险 TOP10 表格（站点 / 城市 × 四项） ---------- */
+function tbl(id, rows, opts){
+  opts = opts || {};
+  var label = opts.label || '站点';
+  var el = document.getElementById(id); if(!el) return;
+  var html = '<thead><tr><th>#</th><th>'+label+'</th><th>大区</th><th style="text-align:right">比率</th><th style="text-align:right">分子/分母</th></tr></thead><tbody>';
   (rows||[]).forEach(function(r,i){
-    html += '<tr><td>'+(i+1)+'</td><td class="nm" title="'+r.name+'">'+r.name+'</td><td>'+(r.region||'-')+'</td>'+
+    var nm = (opts.short && r.short) ? r.short : r.name;
+    html += '<tr><td>'+(i+1)+'</td><td class="nm" title="'+(r.name||'')+'">'+nm+'</td><td>'+(r.region||'-')+'</td>'+
       '<td class="rate">'+(r.rate==null?'-':r.rate.toFixed(2)+'%')+'</td><td class="num">'+fmt(r.num)+' / '+fmt(r.den)+'</td></tr>';
   });
-  document.getElementById(id).innerHTML = html + '</tbody>';
+  el.innerHTML = html + '</tbody>';
 }
-tbl('t_speed', D.topSpeed, '%');
-tbl('t_red',   D.topRedlight, '%');
+/* 目标说明（同交通四项看板） */
+var _gt = {helmet:'≥ '+gTxt(GO.helmet)+'%', speed:'≤ '+gTxt(GO.speed)+'%', red:'≤ '+gTxt(GO.redlight)+'%', rev:'≤ '+gTxt(GO.reverse)+'%'};
+['helmet','speed','red','rev'].forEach(function(k){
+  var a=document.getElementById('gt_'+k), b=document.getElementById('gc_'+k);
+  if(a) a.textContent = '目标 '+_gt[k];
+  if(b) b.textContent = '目标 '+_gt[k];
+});
+/* 站点级 */
+tbl('t_helmet', D.topHelmet,    {short:true});
+tbl('t_speed',  D.topSpeed,     {short:true});
+tbl('t_red',    D.topRedlight,  {short:true});
+tbl('t_rev',    D.topReverse,   {short:true});
+/* 城市级 */
+tbl('t_c_helmet', D.cityHelmet,   {label:'城市'});
+tbl('t_c_speed',  D.citySpeed,    {label:'城市'});
+tbl('t_c_red',    D.cityRedlight, {label:'城市'});
+tbl('t_c_rev',    D.cityReverse,  {label:'城市'});
 
 /* ---------- 7. 城市点位 & 保险赔付 ---------- */
 var sc = (D.siteCity||[]).slice(0,12);
