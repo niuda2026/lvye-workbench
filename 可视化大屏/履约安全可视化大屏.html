@@ -95,8 +95,9 @@ body.light{background:#eef3f8}
 .scroll::-webkit-scrollbar{width:5px}.scroll::-webkit-scrollbar-thumb{background:rgba(64,158,255,.35);border-radius:3px}
 
 /* ── 章节01 · 交通安全四项：趋势 / 大区 + 站点·城市 TOP10 ── */
-.s1-top{display:grid;grid-template-columns:1fr 1fr;gap:16px;height:306px}
-.s1-top .panel{min-height:0}
+.s1-top{display:flex;flex-direction:column;gap:14px}
+.s1-top .panel{min-height:0;height:368px}
+.s1-top .panel.s1-region{height:342px}
 .s1-risk{display:flex;flex-direction:column;gap:14px;margin-top:14px}
 .risk4{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .rk{display:flex;flex-direction:column;min-width:0;padding:0 14px}
@@ -229,37 +230,16 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
 
       <div class="s1-top">
         <div class="panel">
-          <h3>交通安全四项 · 近 9 天趋势<span class="sub" id="trendSub"></span></h3>
+          <h3><span id="trendTitle">交通安全四项 · 趋势</span><span class="sub" id="trendSub"></span></h3>
           <div class="chart" id="c_trend"></div>
         </div>
-        <div class="panel">
-          <h3>各大区安全指标对比<span class="sub">戴盔系带率越高越好，其余三项越低越好</span></h3>
+        <div class="panel s1-region">
+          <h3>各大区交通四项对比<span class="sub">大区口径 · <b style="color:#00d68f">绿柱 ✓</b> 达标 / <b style="color:#ff5b5b">红柱 ✗</b> 未达标 · 虚线为目标线 · 四项各自独立刻度</span></h3>
           <div class="chart" id="c_region"></div>
         </div>
       </div>
 
       <div class="s1-risk">
-        <div class="panel">
-          <h3>高风险站点 TOP10 · 交通安全四项<span class="sub">站点级 · 按分母过滤（戴盔≥200 单 · 超速≥200 单 · 闯红灯≥100 单 · 逆行≥1000 单）</span></h3>
-          <div class="risk4">
-            <div class="rk rk-hm">
-              <div class="rkh">🪖 戴盔系带率最低<span class="tgt" id="gt_helmet"></span></div>
-              <table class="tbl" id="t_helmet"></table>
-            </div>
-            <div class="rk rk-sp">
-              <div class="rkh">⚡ 超速率最高<span class="tgt" id="gt_speed"></span></div>
-              <table class="tbl" id="t_speed"></table>
-            </div>
-            <div class="rk rk-rl">
-              <div class="rkh">🚦 闯红灯率最高<span class="tgt" id="gt_red"></span></div>
-              <table class="tbl" id="t_red"></table>
-            </div>
-            <div class="rk rk-rv">
-              <div class="rkh">↩️ 里程逆行率最高<span class="tgt" id="gt_rev"></span></div>
-              <table class="tbl" id="t_rev"></table>
-            </div>
-          </div>
-        </div>
         <div class="panel">
           <h3>高风险城市 TOP10 · 交通安全四项<span class="sub">城市级 · 汇总该城市全部站点的分子 / 分母后再算率</span></h3>
           <div class="risk4">
@@ -278,6 +258,27 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
             <div class="rk rk-rv">
               <div class="rkh">↩️ 里程逆行率最高<span class="tgt" id="gc_rev"></span></div>
               <table class="tbl" id="t_c_rev"></table>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>高风险站点 TOP10 · 交通安全四项<span class="sub">站点级 · 按分母过滤（戴盔≥200 单 · 超速≥200 单 · 闯红灯≥100 单 · 逆行≥1000 单）</span></h3>
+          <div class="risk4">
+            <div class="rk rk-hm">
+              <div class="rkh">🪖 戴盔系带率最低<span class="tgt" id="gt_helmet"></span></div>
+              <table class="tbl" id="t_helmet"></table>
+            </div>
+            <div class="rk rk-sp">
+              <div class="rkh">⚡ 超速率最高<span class="tgt" id="gt_speed"></span></div>
+              <table class="tbl" id="t_speed"></table>
+            </div>
+            <div class="rk rk-rl">
+              <div class="rkh">🚦 闯红灯率最高<span class="tgt" id="gt_red"></span></div>
+              <table class="tbl" id="t_red"></table>
+            </div>
+            <div class="rk rk-rv">
+              <div class="rkh">↩️ 里程逆行率最高<span class="tgt" id="gt_rev"></span></div>
+              <table class="tbl" id="t_rev"></table>
             </div>
           </div>
         </div>
@@ -558,49 +559,165 @@ paintKpis('kpis2', [
 ]);
 sub('sec2Desc', '保费月 ' + (meta.prem_month||'-') + ' ｜ 赔付月 ' + (meta.bi_month||'-') + ' ｜ 理赔数据 ' + (meta.claim_date||'-'));
 
-/* ---------- 1. 四项趋势 ---------- */
+/* ---------- 1. 四项趋势（分轨折线：同一张图 4 条独立刻度轨道，线上标注每日实际率值） ---------- */
 var t = D.trend || {};
-document.getElementById('trendSub').textContent = (t.dates||[]).length + ' 天 · 全司口径';
-var _tLast = (t.dates||[]).length - 1;
-function _tLine(name, arr, color, pos, dist){
-  return {name:name, type:'line', smooth:true, data:arr, itemStyle:{color:color}, lineStyle:{width:2},
-    showSymbol:true, symbolSize:5,
-    label:{show:true, position:pos, distance:(dist!=null?dist:4), color:color, fontSize:11, fontWeight:700,
-      backgroundColor:C.tipBg, padding:[1,3], borderRadius:2,
-      formatter:function(p){ return (p.dataIndex===_tLast && p.value!=null) ? Number(p.value).toFixed(2)+'%' : ''; }}};
-}
-mk('c_trend', {
-  tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
-  grid:{left:8, right:58, top:42, bottom:8, containLabel:true},
-  xAxis:Object.assign({type:'category',data:t.dates||[]}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
-  series:[
-    _tLine('戴盔系带率', t.helmet, '#00d68f', 'top'),
-    _tLine('超速率', t.speed, '#ffb020', 'top', 4),
-    _tLine('闯红灯率', t.redlight, '#ff5b5b', 'top', 20),
-    _tLine('逆行率', t.reverse, '#a78bfa', 'top', 19)
-  ]
-});
-
-/* ---------- 2. 大区对比 ---------- */
-var rg = D.regions || [];
-var _rgLbl = {show:true, position:'top', distance:2, rotate:90, align:'left', verticalAlign:'middle',
-  color:C.label, fontSize:9, fontWeight:600,
-  formatter:function(p){ return (p.value==null?'':Number(p.value).toFixed(2)+'%'); }};
-mk('c_region', {
-  tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
-  grid:{left:8, right:12, top:30, bottom:8, containLabel:true},
-  xAxis:Object.assign({type:'category',data:rg.map(function(x){return x.name;})}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value', max:155, axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
-  series:[
-    {name:'戴盔系带率', type:'bar', data:rg.map(function(x){return x.helmet;}), itemStyle:{color:'#00d68f'}, barMaxWidth:16, label:_rgLbl},
-    {name:'超速率', type:'bar', data:rg.map(function(x){return x.speed;}), itemStyle:{color:'#ffb020'}, barMaxWidth:16, label:_rgLbl},
-    {name:'闯红灯率', type:'bar', data:rg.map(function(x){return x.redlight;}), itemStyle:{color:'#ff5b5b'}, barMaxWidth:16, label:_rgLbl},
-    {name:'逆行率', type:'bar', data:rg.map(function(x){return x.reverse;}), itemStyle:{color:'#a78bfa'}, barMaxWidth:16, label:_rgLbl}
-  ]
-});
+var _tDates = t.dates || [];
+document.getElementById('trendTitle').textContent = '交通安全四项 · ' + (_tDates[0] || '-') + ' 至今趋势';
+document.getElementById('trendSub').textContent = _tDates.length + ' 天 · 全司口径 · 分轨展示（每项独立刻度，看波动更清楚）· 线上为实际率值';
+var _tDefs = [
+  {key:'helmet',   name:'戴盔系带率', color:'#00d68f', raw:t.helmet,   goal:GO.helmet,   gt:'≥ ' + gTxt(GO.helmet) + '%'},
+  {key:'speed',    name:'超速率',     color:'#ffb020', raw:t.speed,    goal:GO.speed,    gt:'≤ ' + gTxt(GO.speed) + '%'},
+  {key:'redlight', name:'闯红灯率',   color:'#ff5b5b', raw:t.redlight, goal:GO.redlight, gt:'≤ ' + gTxt(GO.redlight) + '%'},
+  {key:'reverse',  name:'里程逆行率', color:'#a78bfa', raw:t.reverse,  goal:GO.reverse,  gt:'≤ ' + gTxt(GO.reverse) + '%'}
+];
+(function buildTrendLanes(){
+  var el = document.getElementById('c_trend'); if (!el) return;
+  var Hc = el.clientHeight || 316;
+  var GT = 34, GB = 26, GL = 150, GR = 26;      /* grid：上/下/左/右 */
+  var plotTop = GT, plotBot = Hc - GB, plotH = plotBot - plotTop;
+  var laneH = plotH / 4;
+  var axes = [], series = [], graphic = [];
+  _tDefs.forEach(function(s, si){
+    var vals = (s.raw || []).filter(function(v){ return v != null && isFinite(v); });
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (!(hi > lo)) { var pad0 = Math.abs(hi) * 0.02 || 0.1; lo -= pad0; hi += pad0; }
+    /* 每条轨道：顶部留 22px 给率值标签，底部留 6px，数据只占轨道中间这一段 */
+    var bandTop = plotTop + si * laneH + 22;
+    var bandBot = plotTop + (si + 1) * laneH - 6;
+    var fLow = (plotBot - bandBot) / plotH;
+    var fHigh = (plotBot - bandTop) / plotH;
+    var span = (hi - lo) / (fHigh - fLow);
+    var axMin = lo - fLow * span, axMax = axMin + span;
+    axes.push({ type:'value', min:axMin, max:axMax, show:false });
+    var lastV = (function(){ for (var i = (s.raw||[]).length - 1; i >= 0; i--) if (s.raw[i] != null) return s.raw[i]; return null; })();
+    series.push({
+      id:s.key, name:s.name, type:'line', yAxisIndex:si, smooth:0.3,
+      data:(s.raw||[]).map(function(v){ return {value:v}; }),
+      itemStyle:{color:s.color}, lineStyle:{width:2.4}, symbol:'circle', symbolSize:5,
+      markArea:{silent:true, itemStyle:{color: si % 2 ? 'rgba(120,180,230,.028)' : 'rgba(120,180,230,.055)'},
+        data:[[{yAxis:axMin},{yAxis:axMax}]]},
+      label:{show:true, position:'top', distance:3, color:s.color, fontSize:10.5, fontWeight:700,
+        backgroundColor:C.tipBg, padding:[1,3], borderRadius:2,
+        formatter:function(p){ return p.value == null ? '' : Number(p.value).toFixed(2) + '%'; }}
+    });
+    graphic.push({ type:'text', silent:true, left:12, top:Math.round(plotTop + si * laneH + 4),
+      style:{text:s.name, fill:s.color, font:'700 14px "Microsoft YaHei",sans-serif'} });
+    graphic.push({ type:'text', silent:true, left:12, top:Math.round(plotTop + si * laneH + 24),
+      style:{text:'目标 ' + s.gt + (lastV != null ? ' · 最新 ' + Number(lastV).toFixed(2) + '%' : ''), fill:C.axis, font:'12px "Microsoft YaHei",sans-serif'} });
+  });
+  var _tc = mk('c_trend', {
+    tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
+      formatter:function(ps){
+        if (!ps || !ps.length) return '';
+        var h = ps[0].axisValue + ' · 全司口径<br/>';
+        ps.forEach(function(p){
+          var s = _tDefs[p.seriesIndex]; var v = p.value;
+          if (v == null) return;
+          h += p.marker + s.name + '：<b>' + Number(v).toFixed(2) + '%</b>（目标 ' + s.gt + '）<br/>';
+        });
+        return h;
+      }},
+    legend:{show:false},
+    grid:{left:GL, right:GR, top:GT, bottom:GB},
+    xAxis:Object.assign({type:'category', data:_tDates, boundaryGap:false}, AXIS, {splitLine:{show:false}}),
+    yAxis:axes,
+    series:series,
+    graphic:graphic
+  });
+  /* 差异对比线：把阴影带边缘描出来 */
+  return _tc;
+})();
+/* ---------- 2. 各大区交通四项对比（一张图 4 个子图并排；绿=达标 红=未达标，逐区 ✓/✗ + 汇总） ---------- */
+(function buildRegionCompare(){
+  var rg = D.regions || [];
+  var el = document.getElementById('c_region'); if (!el || !rg.length) return;
+  var OK = '#00d68f', NG = '#ff5b5b', OKT = '#00c48c', NFT = '#ff6b6b';
+  var defs = [
+    {key:'helmet',   name:'戴盔系带率', color:'#00d68f', goal:GO.helmet,   gt:'≥ ' + gTxt(GO.helmet) + '%'},
+    {key:'speed',    name:'超速率',     color:'#ffb020', goal:GO.speed,    gt:'≤ ' + gTxt(GO.speed) + '%'},
+    {key:'redlight', name:'闯红灯率',   color:'#ff5b5b', goal:GO.redlight, gt:'≤ ' + gTxt(GO.redlight) + '%'},
+    {key:'reverse',  name:'里程逆行率', color:'#a78bfa', goal:GO.reverse,  gt:'≤ ' + gTxt(GO.reverse) + '%'}
+  ];
+  function isOk(d, v){
+    if (v == null || !isFinite(v) || d.goal == null) return false;
+    return d.key === 'helmet' ? v >= d.goal : v <= d.goal;
+  }
+  var COLS = defs.length, colW = 100 / COLS;
+  var GT = 68, GB = 26;
+  var plotH = (el.clientHeight || 296) - GT - GB - 6;
+  var grids = [], xAxes = [], yAxes = [], series = [], graphic = [];
+  defs.forEach(function(d, i){
+    var rawVals = rg.map(function(r){ return r[d.key]; });
+    var vals = rawVals.filter(function(v){ return v != null && isFinite(v); });
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (!(hi > lo)) { var pdx = Math.abs(hi) * 0.02 || 0.1; lo -= pdx; hi += pdx; }
+    var span = hi - lo;
+    var axMin = lo - span * 0.20;
+    var axMax = hi + span * 0.48;
+    var raw = (axMax - axMin) / 4;
+    var mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10));
+    var norm = raw / mag;
+    var step = (norm <= 1 ? 1 : norm <= 2 ? 2 : norm <= 2.5 ? 2.5 : norm <= 3 ? 3 : norm <= 5 ? 5 : 10) * mag;
+    axMin = Math.floor(axMin / step + 1e-9) * step;
+    axMax = Math.ceil(axMax / step - 1e-9) * step;
+    var dec = step < 0.1 ? 2 : (step < 1 ? (String(step).length > 3 ? 2 : 1) : 0);
+    var leftPct = i * colW + 3.4, wPct = colW - 5.4;
+    var oks = rawVals.map(function(v){ return isOk(d, v); });
+    var passN = oks.filter(Boolean).length;
+    var fails = rg.filter(function(r, k){ return !oks[k]; }).map(function(r){ return r.name; });
+    var sumTxt = passN === rg.length ? '5 区全部达标 ✓'
+               : (passN === 0 ? '5 区全未达标 ✗' : '达标 ' + passN + '/' + rg.length + ' · 未达标：' + fails.join('、'));
+    var sumColor = passN === rg.length ? OKT : (passN === 0 ? NFT : '#ffa726');
+    grids.push({ left: leftPct + '%', width: wPct + '%', top: GT, bottom: GB });
+    var xRich = { ok:{ color:C.axis, fontSize:11.5, fontWeight:400 }, bad:{ color:NFT, fontSize:11.5, fontWeight:700 } };
+    xAxes.push({ type:'category', gridIndex:i, data: rg.map(function(r){ return r.name; }),
+      axisLabel:{ color:C.axis, fontSize:11.5, interval:0, margin:8, rich:xRich,
+        formatter:function(name, idx){ return '{' + (oks[idx] ? 'ok' : 'bad') + '|' + name + '}'; } },
+      axisTick:{ show:false }, axisLine:{ lineStyle:{ color:C.line } } });
+    yAxes.push({ type:'value', gridIndex:i, min:axMin, max:axMax, interval:step,
+      axisLabel:{ color:C.axis, fontSize:10.5, formatter:function(v){ return Number(v).toFixed(dec) + '%'; } },
+      splitLine:{ lineStyle:{ color:C.split } }, axisLine:{ show:false } });
+    var showGoal = (d.goal != null && d.goal >= lo && d.goal <= hi);
+    series.push({
+      name:d.name, type:'bar', xAxisIndex:i, yAxisIndex:i,
+      data: rawVals.map(function(v, k){
+        if (v == null) return null;
+        var ok = oks[k];
+        var c = ok ? OK : NG;
+        var pxH = (v - axMin) / (axMax - axMin) * plotH;
+        var out = pxH < 28;
+        return { value:v, itemStyle:{ color: new echarts.graphic.LinearGradient(0, 0, 0, 1,
+            [{offset:0, color:c}, {offset:1, color:c + '66'}]), borderRadius:[4, 4, 0, 0] },
+          label:{ show:true, position: out ? 'top' : 'insideTop', distance: out ? 4 : 5,
+            color: out ? (ok ? OKT : NFT) : '#04122a', fontSize: out ? 11.5 : 10.5, fontWeight:700,
+            formatter:(ok ? '✓ ' : '✗ ') + Number(v).toFixed(2) + '%' } };
+      }),
+      barMaxWidth: 48,
+      label:{ show:false },
+      markLine: showGoal ? { silent:true, symbol:'none', z:5,
+        data:[{ yAxis:d.goal, lineStyle:{ color:'#ffb020', type:'dashed', width:1.4 }, label:{ show:false } }] } : undefined
+    });
+    graphic.push({ type:'text', silent:true, left:leftPct + '%', top:6,
+      style:{ text:d.name, fill:d.color, font:'700 14px "Microsoft YaHei",sans-serif' } });
+    graphic.push({ type:'text', silent:true, left:leftPct + '%', top:25,
+      style:{ text:'目标 ' + d.gt + (showGoal ? '' : (d.goal < axMin ? '（目标线低于显示区间）' : '（目标线高于显示区间）')), fill:C.axis, font:'11.5px "Microsoft YaHei",sans-serif' } });
+    graphic.push({ type:'text', silent:true, left:leftPct + '%', top:43,
+      style:{ text:sumTxt, fill:sumColor, font:'700 12px "Microsoft YaHei",sans-serif' } });
+  });
+  mk('c_region', {
+    tooltip:{ trigger:'axis', axisPointer:{ type:'shadow' }, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)',
+      textStyle:{ color:C.tipTx },
+      formatter:function(ps){
+        if (!ps || !ps.length) return '';
+        var p = ps[0], d = defs[p.seriesIndex], r = rg[p.dataIndex];
+        if (!r) return '';
+        var ok = isOk(d, p.value);
+        return r.name + '（' + fmt(r.riders) + ' 骑手）<br/>' + p.marker + d.name + '：<b>' + Number(p.value).toFixed(2) + '%</b>（目标 ' + d.gt + '）<br/>' +
+          (ok ? '<span style="color:' + OK + '">✓ 达标</span>' : '<span style="color:' + NG + '">✗ 未达标</span>');
+      }},
+    grid: grids, xAxis: xAxes, yAxis: yAxes, series: series, graphic: graphic
+  });
+})();
 
 /* ---------- 3. 服装标准化 ---------- */
 var cr = D.clothingRegion || [];
@@ -691,7 +808,7 @@ function tbl(id, rows, opts){
   opts = opts || {};
   var label = opts.label || '站点';
   var el = document.getElementById(id); if(!el) return;
-  var html = '<thead><tr><th>#</th><th>'+label+'</th><th>大区</th><th style="text-align:right">比率</th><th style="text-align:right">分子/分母</th></tr></thead><tbody>';
+  var html = '<thead><tr><th>#</th><th>'+label+'</th><th>大区</th><th style="text-align:right">达成率</th><th style="text-align:right">分子/分母</th></tr></thead><tbody>';
   (rows||[]).forEach(function(r,i){
     var nm = (opts.short && r.short) ? r.short : r.name;
     html += '<tr><td>'+(i+1)+'</td><td class="nm" title="'+(r.name||'')+'">'+nm+'</td><td>'+(r.region||'-')+'</td>'+
