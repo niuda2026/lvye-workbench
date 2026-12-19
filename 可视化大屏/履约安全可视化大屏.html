@@ -17,11 +17,11 @@ body.light{background:#eef3f8}
 .sec{padding:8px 26px 2px}
 .sec-hd{height:46px;display:flex;align-items:center;gap:10px;margin-bottom:10px;padding-left:12px;border-radius:4px;
   border-left:3px solid #00d2ff;background:linear-gradient(90deg,rgba(0,150,255,.12),rgba(0,150,255,0) 62%)}
-.sec-hd .no{font-size:20px;font-weight:800;color:#00d2ff;font-variant-numeric:tabular-nums;letter-spacing:1px}
-.sec-hd .tt{font-size:17px;font-weight:700;color:#cfe9ff;letter-spacing:2px}
-.sec-hd .desc{font-size:12px;color:#6f9fc4}
+.sec-hd .no{font-size:22px;font-weight:800;color:#00d2ff;font-variant-numeric:tabular-nums;letter-spacing:1px}
+.sec-hd .tt{font-size:19px;font-weight:700;color:#cfe9ff;letter-spacing:2px}
+.sec-hd .desc{font-size:14px;color:#6f9fc4}
 .sec-hd .ln{flex:1;height:1px;background:linear-gradient(90deg,rgba(64,158,255,.4),rgba(64,158,255,0))}
-.shot{cursor:pointer;font-size:12px;padding:3px 11px;border-radius:12px;font-family:inherit;
+.shot{cursor:pointer;font-size:13px;padding:3px 11px;border-radius:12px;font-family:inherit;
   border:1px solid rgba(64,158,255,.45);background:rgba(0,150,255,.12);color:#7de3ff}
 .shot:hover{background:rgba(0,150,255,.25)}
 .shot:disabled{opacity:.6;cursor:wait}
@@ -30,17 +30,17 @@ body.light{background:#eef3f8}
 .hero{height:70px;flex-shrink:0;display:flex;align-items:center;position:relative;margin:14px 26px 2px;
   background:linear-gradient(90deg,rgba(0,150,255,.10),rgba(0,229,255,.05) 50%,rgba(0,150,255,.10));
   border:1px solid rgba(64,158,255,.25);border-radius:6px}
-.hero .side{width:382px;display:flex;align-items:center;gap:9px;padding-left:14px;font-size:13px;color:#7fb3e0;
+.hero .side{width:382px;display:flex;align-items:center;gap:9px;padding-left:14px;font-size:15px;color:#7fb3e0;
   white-space:nowrap;overflow:hidden}
 .hero .side.r{justify-content:flex-end;padding-right:14px;flex-wrap:nowrap}
 .hero .side > *{flex-shrink:0;white-space:nowrap}
-.hero h1{flex:1;text-align:center;font-size:30px;font-weight:800;letter-spacing:6px;
+.hero h1{flex:1;text-align:center;font-size:34px;font-weight:800;letter-spacing:6px;
   background:linear-gradient(180deg,#ffffff,#63d7ff);-webkit-background-clip:text;background-clip:text;color:transparent;
   text-shadow:0 0 24px rgba(0,180,255,.35)}
-.hero .tag{font-size:12px;padding:3px 10px;border:1px solid rgba(0,229,255,.45);border-radius:12px;color:#7de3ff}
-.hero .clock{font-size:20px;font-weight:700;color:#eaf6ff;font-variant-numeric:tabular-nums;letter-spacing:1px;
+.hero .tag{font-size:13px;padding:3px 10px;border:1px solid rgba(0,229,255,.45);border-radius:12px;color:#7de3ff}
+.hero .clock{font-size:22px;font-weight:700;color:#eaf6ff;font-variant-numeric:tabular-nums;letter-spacing:1px;
   white-space:nowrap;flex-shrink:0}
-.hero .date{font-size:12px;color:#8fc4e8;margin-left:6px;white-space:nowrap;flex-shrink:0}
+.hero .date{font-size:13px;color:#8fc4e8;margin-left:6px;white-space:nowrap;flex-shrink:0}
 
 /* ── KPI 卡片行 ── */
 .kpis{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;margin-bottom:16px;flex-shrink:0}
@@ -49,10 +49,10 @@ body.light{background:#eef3f8}
 .kpi::after{content:'';position:absolute;left:0;top:0;width:3px;height:100%;background:#00d2ff}
 .kpi.g::after{background:#00d68f}.kpi.o::after{background:#ff9500}
 .kpi.r::after{background:#ff5b5b}.kpi.p::after{background:#a78bfa}
-.kpi .k{font-size:12px;color:#8fc4e8;letter-spacing:.5px}
-.kpi .v{font-size:26px;font-weight:800;color:#fff;line-height:1.25;font-variant-numeric:tabular-nums}
-.kpi .v small{font-size:13px;font-weight:600;color:#9fd0f0;margin-left:2px}
-.kpi .s{font-size:11px;color:#6f9fc4;margin-top:2px}
+.kpi .k{font-size:14px;color:#8fc4e8;letter-spacing:.5px}
+.kpi .v{font-size:30px;font-weight:800;color:#fff;line-height:1.25;font-variant-numeric:tabular-nums}
+.kpi .v small{font-size:15px;font-weight:600;color:#9fd0f0;margin-left:2px}
+.kpi .s{font-size:13px;color:#6f9fc4;margin-top:2px}
 
 /* ── 主体三列 ── */
 .body{display:grid;grid-template-columns:470px 1fr 470px;gap:16px;min-height:0}
@@ -60,10 +60,10 @@ body.light{background:#eef3f8}
 .col{display:flex;flex-direction:column;gap:14px;min-height:0;overflow:hidden}
 .panel{background:linear-gradient(180deg,rgba(12,42,78,.5),rgba(7,26,50,.5));
   border:1px solid rgba(64,158,255,.2);border-radius:6px;padding:12px 16px 10px;display:flex;flex-direction:column;position:relative;min-height:0}
-.panel > h3{font-size:14px;font-weight:700;color:#8fe0ff;letter-spacing:1px;margin-bottom:10px;
+.panel > h3{font-size:16px;font-weight:700;color:#8fe0ff;letter-spacing:1px;margin-bottom:10px;
   display:flex;align-items:center;gap:8px}
 .panel > h3::before{content:'';width:4px;height:14px;background:linear-gradient(180deg,#00e5ff,#0077ff);border-radius:2px}
-.panel > h3 .sub{margin-left:auto;font-size:11px;font-weight:400;color:#6f9fc4}
+.panel > h3 .sub{margin-left:auto;font-size:13px;font-weight:400;color:#6f9fc4}
 .chart{flex:1;min-height:0}
 
 /* ── 中部环形指标（2026-10-06 加达成说明：环内副注 + 卡底目标/分子分母） ── */
@@ -72,44 +72,44 @@ body.light{background:#eef3f8}
   border:1px solid rgba(64,158,255,.22);border-radius:6px;padding:6px 9px 9px;display:flex;flex-direction:column}
 .ring .rb{height:142px;flex-shrink:0}
 .ring .lb{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;padding-top:3px}
-.ring .lb .rn{font-size:13px;color:#9fd0f0;display:flex;align-items:center;gap:6px;white-space:nowrap}
-.ring .lb .rn .bd{font-size:10px;line-height:15px;padding:0 6px;border-radius:8px;border:1px solid;font-weight:600}
+.ring .lb .rn{font-size:15px;color:#9fd0f0;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.ring .lb .rn .bd{font-size:12px;line-height:17px;padding:0 6px;border-radius:8px;border:1px solid;font-weight:600}
 .ring .lb .rn .bd.ok{color:#00d68f;border-color:rgba(0,214,143,.55);background:rgba(0,214,143,.12)}
 .ring .lb .rn .bd.bad{color:#ff7a7a;border-color:rgba(255,91,91,.55);background:rgba(255,91,91,.12)}
-.ring .lb .rt{font-size:12px;color:#8fe0ff;letter-spacing:.3px;white-space:nowrap}
+.ring .lb .rt{font-size:14px;color:#8fe0ff;letter-spacing:.3px;white-space:nowrap}
 .ring .lb .rt .dl{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
 .ring .lb .rt .dl.ok{color:#00d68f}
 .ring .lb .rt .dl.bad{color:#ff8a6b}
-.ring .lb .rf{font-size:11px;color:#6f9fc4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ring .lb .rf{font-size:13px;color:#6f9fc4;font-variant-numeric:tabular-nums;white-space:nowrap}
 
 /* ── 风险站点表格 ── */
-.tbl{width:100%;border-collapse:collapse;font-size:12px}
-.tbl th{background:rgba(0,120,220,.22);color:#8fe0ff;font-weight:600;padding:6px 8px;text-align:left;
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{background:rgba(0,120,220,.22);color:#8fe0ff;font-weight:600;padding:6px 6px;text-align:left;white-space:nowrap;
   border-bottom:1px solid rgba(64,158,255,.25);position:sticky;top:0}
-.tbl td{padding:5.5px 8px;border-bottom:1px solid rgba(64,158,255,.08);color:#cfe4f7}
+.tbl td{padding:5.5px 6px;border-bottom:1px solid rgba(64,158,255,.08);color:#cfe4f7;white-space:nowrap}
 .tbl tr:nth-child(even) td{background:rgba(255,255,255,.02)}
 .tbl td.rate{text-align:right;font-weight:800;color:#ffb020;font-variant-numeric:tabular-nums}
 .tbl td.num{text-align:right;color:#8fc4e8;font-variant-numeric:tabular-nums}
-.tbl .nm{max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbl .nm{max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .scroll{overflow:auto;flex:1;min-height:0}
 .scroll::-webkit-scrollbar{width:5px}.scroll::-webkit-scrollbar-thumb{background:rgba(64,158,255,.35);border-radius:3px}
 
 /* ── 同步状态 ── */
 .sync-list{display:flex;flex-direction:column;gap:8px;overflow:auto;padding-right:2px}
-.sync-row{display:flex;align-items:center;gap:8px;font-size:12px;color:#cfe4f7;
+.sync-row{display:flex;align-items:center;gap:8px;font-size:14px;color:#cfe4f7;
   background:rgba(255,255,255,.03);border-radius:4px;padding:7px 10px}
 .sync-row .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
 .sync-row.ok .dot{background:#00d68f;box-shadow:0 0 8px #00d68f}
 .sync-row.bad .dot{background:#ff5b5b;box-shadow:0 0 8px #ff5b5b}
-.sync-row .n{margin-left:auto;font-size:11px;color:#7fb3e0}
-.sync-row .t{color:#8fc4e8;font-size:11px;margin-left:6px}
+.sync-row .n{margin-left:auto;font-size:13px;color:#7fb3e0}
+.sync-row .t{color:#8fc4e8;font-size:13px;margin-left:6px}
 
-.foot{text-align:center;font-size:11px;color:#4a7398;margin:16px 26px 8px}
-.badge{font-size:11px;color:#7fb3e0;border:1px solid rgba(64,158,255,.25);border-radius:10px;padding:1px 8px;
+.foot{text-align:center;font-size:13px;color:#4a7398;margin:16px 26px 8px}
+.badge{font-size:13px;color:#7fb3e0;border:1px solid rgba(64,158,255,.25);border-radius:10px;padding:1px 8px;
   white-space:nowrap;flex-shrink:0}
 
 /* ── 主题切换 / 截图 按钮 ── */
-#themeBtn,.shot{cursor:pointer;font-size:12px;padding:4px 12px;margin-right:9px;border-radius:12px;
+#themeBtn,.shot{cursor:pointer;font-size:13px;padding:4px 12px;margin-right:9px;border-radius:12px;
   border:1px solid rgba(64,158,255,.45);background:rgba(0,150,255,.12);color:#7de3ff;font-family:inherit;
   white-space:nowrap;flex-shrink:0}
 #themeBtn:hover,.shot:hover{background:rgba(0,150,255,.25)}
@@ -217,11 +217,11 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
             <h3>高风险站点 TOP10<span class="sub">超速 · 闯红灯（按分母大小过滤）</span></h3>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;min-height:0">
               <div style="display:flex;flex-direction:column;min-height:0">
-                <div style="font-size:12px;color:#ffb020;margin-bottom:4px">⚡ 超速率最高</div>
+                <div style="font-size:14px;color:#ffb020;margin-bottom:4px">⚡ 超速率最高</div>
                 <div class="scroll"><table class="tbl" id="t_speed"></table></div>
               </div>
               <div style="display:flex;flex-direction:column;min-height:0">
-                <div style="font-size:12px;color:#ff8a8a;margin-bottom:4px">🚦 闯红灯率最高</div>
+                <div style="font-size:14px;color:#ff8a8a;margin-bottom:4px">🚦 闯红灯率最高</div>
                 <div class="scroll"><table class="tbl" id="t_red"></table></div>
               </div>
             </div>
@@ -435,7 +435,7 @@ function applyTheme(){
 }
 function syncColors(){ C = themeColors(); }
 syncColors();
-var AXIS = { axisLine:{lineStyle:{color:C.line}}, axisLabel:{color:C.axis,fontSize:11},
+var AXIS = { axisLine:{lineStyle:{color:C.line}}, axisLabel:{color:C.axis,fontSize:12},
   splitLine:{lineStyle:{color:C.split}} };
 function toggleTheme(){
   LIGHT = !LIGHT;
@@ -479,14 +479,19 @@ document.getElementById('genTime').textContent = '汇总生成 ' + (meta.generat
 
 /* ---------- KPI 卡片 ---------- */
 var k = D.kpi || {};
+/* 四项目标值：统一取 _大屏数据.js 的 goals（由 build_screen_data.js 从「骑手交通安全行为四项看板」FOUR_METRICS 解析），不再写死 */
+var _gRaw = D.goals || {};
+function gv(key, def){ var x = Number(_gRaw[key]); return (_gRaw[key] != null && _gRaw[key] !== '' && isFinite(x)) ? x : def; }
+function gTxt(x){ return String(Math.round(x * 100) / 100); }
+var GO = { helmet: gv('helmet', 99.2), speed: gv('speed', 2.5), redlight: gv('redlight', 15), reverse: gv('reverse', 2.3) };
 /* 章节 01 · 安全总览 */
 paintKpis('kpis', [
   {c:'',  k:'在职骑手',    v:fmt(k.riders), s:'排班全量（含预离职已通过 '+fmt((D.hc||{}).preleave||0)+' 人）' },
   {c:'g', k:'站点 / 宿舍',  v:fmt(k.sites)+' / '+fmt(k.dorms), s:'覆盖 '+fmt(k.cities)+' 个城市' },
-  {c:'g', k:'戴盔系带率',   v:(k.helmet&&k.helmet.rate!=null?Number(k.helmet.rate).toFixed(2):'-'), u:'%', s:'目标 ≥ 99%' },
-  {c:'o', k:'超速率',      v:(k.speed&&k.speed.rate!=null?Number(k.speed.rate).toFixed(2):'-'),   u:'%', s:'目标 ≤ 2.58%' },
-  {c:'r', k:'闯红灯率',    v:(k.redlight&&k.redlight.rate!=null?Number(k.redlight.rate).toFixed(2):'-'), u:'%', s:'目标 ≤ 16.23%' },
-  {c:'r', k:'里程逆行率',  v:(k.reverse&&k.reverse.rate!=null?Number(k.reverse.rate).toFixed(2):'-'), u:'%', s:'目标 ≤ 2.45%' }
+  {c:'g', k:'戴盔系带率',   v:(k.helmet&&k.helmet.rate!=null?Number(k.helmet.rate).toFixed(2):'-'), u:'%', s:'目标 ≥ '+gTxt(GO.helmet)+'%' },
+  {c:'o', k:'超速率',      v:(k.speed&&k.speed.rate!=null?Number(k.speed.rate).toFixed(2):'-'),   u:'%', s:'目标 ≤ '+gTxt(GO.speed)+'%' },
+  {c:'r', k:'闯红灯率',    v:(k.redlight&&k.redlight.rate!=null?Number(k.redlight.rate).toFixed(2):'-'), u:'%', s:'目标 ≤ '+gTxt(GO.redlight)+'%' },
+  {c:'r', k:'里程逆行率',  v:(k.reverse&&k.reverse.rate!=null?Number(k.reverse.rate).toFixed(2):'-'), u:'%', s:'目标 ≤ '+gTxt(GO.reverse)+'%' }
 ]);
 sub('sec1Desc', '全司排班 ' + fmt(k.riders) + ' 名骑手（含预离职已通过 ' + fmt((D.hc||{}).preleave||0) + ' 人，不剔除）· ' + fmt(k.sites) + ' 站 / ' + fmt(k.dorms) + ' 宿舍 · 覆盖 ' + fmt(k.cities) + ' 城');
 
@@ -502,33 +507,43 @@ sub('sec2Desc', '保费月 ' + (meta.prem_month||'-') + ' ｜ 赔付月 ' + (met
 /* ---------- 1. 四项趋势 ---------- */
 var t = D.trend || {};
 document.getElementById('trendSub').textContent = (t.dates||[]).length + ' 天 · 全司口径';
+var _tLast = (t.dates||[]).length - 1;
+function _tLine(name, arr, color, pos, dist){
+  return {name:name, type:'line', smooth:true, data:arr, itemStyle:{color:color}, lineStyle:{width:2},
+    showSymbol:true, symbolSize:5,
+    label:{show:true, position:pos, distance:(dist!=null?dist:4), color:color, fontSize:11, fontWeight:700,
+      formatter:function(p){ return (p.dataIndex===_tLast && p.value!=null) ? Number(p.value).toFixed(2)+'%' : ''; }}};
+}
 mk('c_trend', {
   tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:12, itemHeight:8},
-  grid:GRID,
+  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  grid:{left:8, right:58, top:42, bottom:8, containLabel:true},
   xAxis:Object.assign({type:'category',data:t.dates||[]}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:11,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:[
-    {name:'戴盔系带率', type:'line', smooth:true, data:t.helmet, itemStyle:{color:'#00d68f'}, lineStyle:{width:2}, showSymbol:false},
-    {name:'超速率', type:'line', smooth:true, data:t.speed, itemStyle:{color:'#ffb020'}, lineStyle:{width:2}, showSymbol:false},
-    {name:'闯红灯率', type:'line', smooth:true, data:t.redlight, itemStyle:{color:'#ff5b5b'}, lineStyle:{width:2}, showSymbol:false},
-    {name:'逆行率', type:'line', smooth:true, data:t.reverse, itemStyle:{color:'#a78bfa'}, lineStyle:{width:2}, showSymbol:false}
+    _tLine('戴盔系带率', t.helmet, '#00d68f', 'top'),
+    _tLine('超速率', t.speed, '#ffb020', 'top', 4),
+    _tLine('闯红灯率', t.redlight, '#ff5b5b', 'top', 20),
+    _tLine('逆行率', t.reverse, '#a78bfa', 'top', 19)
   ]
 });
 
 /* ---------- 2. 大区对比 ---------- */
 var rg = D.regions || [];
+var _rgLbl = {show:true, position:'top', distance:2, rotate:90, align:'left', verticalAlign:'middle',
+  color:C.label, fontSize:9, fontWeight:600,
+  formatter:function(p){ return (p.value==null?'':Number(p.value).toFixed(2)+'%'); }};
 mk('c_region', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:12, itemHeight:8},
-  grid:GRID,
+  legend:{data:['戴盔系带率','超速率','闯红灯率','逆行率'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  grid:{left:8, right:12, top:30, bottom:8, containLabel:true},
   xAxis:Object.assign({type:'category',data:rg.map(function(x){return x.name;})}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:11,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  yAxis:Object.assign({type:'value', max:155, axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:[
-    {name:'戴盔系带率', type:'bar', data:rg.map(function(x){return x.helmet;}), itemStyle:{color:'#00d68f'}, barMaxWidth:16},
-    {name:'超速率', type:'bar', data:rg.map(function(x){return x.speed;}), itemStyle:{color:'#ffb020'}, barMaxWidth:16},
-    {name:'闯红灯率', type:'bar', data:rg.map(function(x){return x.redlight;}), itemStyle:{color:'#ff5b5b'}, barMaxWidth:16},
-    {name:'逆行率', type:'bar', data:rg.map(function(x){return x.reverse;}), itemStyle:{color:'#a78bfa'}, barMaxWidth:16}
+    {name:'戴盔系带率', type:'bar', data:rg.map(function(x){return x.helmet;}), itemStyle:{color:'#00d68f'}, barMaxWidth:16, label:_rgLbl},
+    {name:'超速率', type:'bar', data:rg.map(function(x){return x.speed;}), itemStyle:{color:'#ffb020'}, barMaxWidth:16, label:_rgLbl},
+    {name:'闯红灯率', type:'bar', data:rg.map(function(x){return x.redlight;}), itemStyle:{color:'#ff5b5b'}, barMaxWidth:16, label:_rgLbl},
+    {name:'逆行率', type:'bar', data:rg.map(function(x){return x.reverse;}), itemStyle:{color:'#a78bfa'}, barMaxWidth:16, label:_rgLbl}
   ]
 });
 
@@ -536,14 +551,16 @@ mk('c_region', {
 var cr = D.clothingRegion || [];
 mk('c_cloth', {
   tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['日美团工装率','月订单视觉覆盖率'], textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:12, itemHeight:8},
-  grid:GRID,
+  legend:{data:['日美团工装率','月订单视觉覆盖率'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  grid:{left:8, right:16, top:34, bottom:8, containLabel:true},
   xAxis:Object.assign({type:'category',data:cr.map(function(x){return x.name;})}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value',max:100,axisLabel:{color:C.axis,fontSize:11,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  yAxis:Object.assign({type:'value',max:105,axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:[
     {name:'日美团工装率', type:'bar', data:cr.map(function(x){return x.day;}), itemStyle:{color:'#00d2ff'}, barMaxWidth:22,
-      markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{formatter:'目标92%',color:'#ffb020',fontSize:10}, lineStyle:{color:'#ffb020',type:'dashed'}}]}},
-    {name:'月订单视觉覆盖率', type:'line', smooth:true, data:cr.map(function(x){return x.month;}), itemStyle:{color:'#ff9500'}, lineStyle:{width:2}, symbolSize:6}
+      label:{show:true, position:'inside', rotate:90, align:'center', verticalAlign:'middle', color:'#04122a', fontSize:10, fontWeight:700, formatter:function(p){return p.value==null?'':Number(p.value).toFixed(2)+'%';}},
+      markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{position:'insideEndBottom',formatter:'目标92%',color:'#ffb020',fontSize:11,backgroundColor:C.tipBg,padding:[1,3],borderRadius:2}, lineStyle:{color:'#ffb020',type:'dashed'}}]}},
+    {name:'月订单视觉覆盖率', type:'line', smooth:true, data:cr.map(function(x){return x.month;}), itemStyle:{color:'#ff9500'}, lineStyle:{width:2}, symbolSize:6,
+      label:{show:true, position:'top', distance:4, color:'#ffb020', fontSize:10, fontWeight:700, formatter:function(p){return p.value==null?'':Number(p.value).toFixed(2)+'%';}}}
   ]
 });
 
@@ -553,13 +570,16 @@ var PM_COLORS = ['#00d2ff', '#00d68f', '#ffb020', '#a78bfa'];
 mk('c_proj', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
     valueFormatter:function(v){ return v + '%'; }},
-  legend:{data:pr.metrics, textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:12, itemHeight:8},
-  grid:GRID,
+  legend:{data:pr.metrics, textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  grid:{left:8, right:12, top:28, bottom:8, containLabel:true},
   xAxis:Object.assign({type:'category',data:(pr.rows||[]).map(function(x){return x.name;})}, AXIS, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value',max:100,axisLabel:{color:C.axis,fontSize:11,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  yAxis:Object.assign({type:'value',max:125,axisLabel:{color:C.axis,fontSize:12,formatter:'{value}%'}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:pr.metrics.map(function(m,i){
     return {name:m, type:'bar', barMaxWidth:14, data:(pr.rows||[]).map(function(x){return x[m];}),
-      itemStyle:{color:PM_COLORS[i % PM_COLORS.length]}};
+      itemStyle:{color:PM_COLORS[i % PM_COLORS.length]},
+      label:{show:true, position:'top', rotate:90, align:'left', verticalAlign:'middle', distance:2,
+        color:PM_COLORS[i % PM_COLORS.length], fontSize:9, fontWeight:700,
+        formatter:function(p){ return p.value==null ? '' : Number(p.value).toFixed(2); }}};
   })
 });
 
@@ -579,7 +599,7 @@ function ring(id, value, color, info){
   var dTxt = ppDelta(v, info.goalNum);
   var vTxt = (v == null ? '-' : v.toFixed(2) + '%');
   /* 数值字号自适应：100.00% 这种 7 字符要缩一级，保证始终落在内孔里 */
-  var vFont = (vTxt.length >= 7 ? 20 : 24);
+  var vFont = (vTxt.length >= 7 ? 22 : 26);
   el.innerHTML =
     '<div class="rb"></div>' +
     '<div class="lb">' +
@@ -603,14 +623,14 @@ function ring(id, value, color, info){
   });
 }
 var _hk = k.helmet||{}, _sp = k.speed||{}, _rl = k.redlight||{}, _rv = k.reverse||{};
-ring('r_helmet', _hk.rate, '#00d68f', {name:'戴盔系带率', goalNum:99, ok:(_hk.rate != null && _hk.rate >= 99),
-  detail:'目标 ≥ 99%（越高越好）｜ 分子 ' + fmt(_hk.num) + ' / 分母 ' + fmt(_hk.den)});
-ring('r_speed',  _sp.rate, '#ffb020', {name:'超速率', goalNum:2.58, ok:(_sp.rate != null && _sp.rate <= 2.58),
-  detail:'目标 ≤ 2.58%（越低越好）｜ 分子 ' + fmt(_sp.num) + ' / 分母 ' + fmt(_sp.den)});
-ring('r_red',    _rl.rate, '#ff5b5b', {name:'闯红灯率', goalNum:16.23, ok:(_rl.rate != null && _rl.rate <= 16.23),
-  detail:'目标 ≤ 16.23%（越低越好）｜ 分子 ' + fmt(_rl.num) + ' / 分母 ' + fmt(_rl.den)});
-ring('r_rev',    _rv.rate, '#a78bfa', {name:'里程逆行率', goalNum:2.45, ok:(_rv.rate != null && _rv.rate <= 2.45),
-  detail:'目标 ≤ 2.45%（越低越好）｜ 分子 ' + fmt(_rv.num) + ' / 分母 ' + fmt(_rv.den)});
+ring('r_helmet', _hk.rate, '#00d68f', {name:'戴盔系带率', goalNum:GO.helmet, ok:(_hk.rate != null && _hk.rate >= GO.helmet),
+  detail:'目标 ≥ '+gTxt(GO.helmet)+'%（越高越好）｜ 分子 ' + fmt(_hk.num) + ' / 分母 ' + fmt(_hk.den)});
+ring('r_speed',  _sp.rate, '#ffb020', {name:'超速率', goalNum:GO.speed, ok:(_sp.rate != null && _sp.rate <= GO.speed),
+  detail:'目标 ≤ '+gTxt(GO.speed)+'%（越低越好）｜ 分子 ' + fmt(_sp.num) + ' / 分母 ' + fmt(_sp.den)});
+ring('r_red',    _rl.rate, '#ff5b5b', {name:'闯红灯率', goalNum:GO.redlight, ok:(_rl.rate != null && _rl.rate <= GO.redlight),
+  detail:'目标 ≤ '+gTxt(GO.redlight)+'%（越低越好）｜ 分子 ' + fmt(_rl.num) + ' / 分母 ' + fmt(_rl.den)});
+ring('r_rev',    _rv.rate, '#a78bfa', {name:'里程逆行率', goalNum:GO.reverse, ok:(_rv.rate != null && _rv.rate <= GO.reverse),
+  detail:'目标 ≤ '+gTxt(GO.reverse)+'%（越低越好）｜ 分子 ' + fmt(_rv.num) + ' / 分母 ' + fmt(_rv.den)});
 /* ---------- 6. 风险站点表格 ---------- */
 function tbl(id, rows, unit){
   var html = '<thead><tr><th>#</th><th>站点</th><th>大区</th><th style="text-align:right">比率</th><th style="text-align:right">分子/分母</th></tr></thead><tbody>';
@@ -628,22 +648,22 @@ var sc = (D.siteCity||[]).slice(0,12);
 mk('c_city', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
   grid:{left:8,right:26,top:10,bottom:4,containLabel:true},
-  xAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:11}}),
+  xAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:12}}),
   yAxis:Object.assign({type:'category',data:sc.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
   series:[{type:'bar', data:sc.map(function(x){return x.n;}).reverse(), barMaxWidth:12,
     itemStyle:{color:new echarts.graphic.LinearGradient(0,0,1,0,[{offset:0,color:'#0077ff'},{offset:1,color:'#00e5ff'}]), borderRadius:[0,3,3,0]},
-    label:{show:true,position:'right',color:C.label,fontSize:11}}]
+    label:{show:true,position:'right',color:C.label,fontSize:12}}]
 });
 
 var ie = (D.insTopSubsidy||[]).slice(0,10);
 mk('c_ins', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
   grid:{left:8,right:40,top:10,bottom:4,containLabel:true},
-  xAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:11,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  xAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   yAxis:Object.assign({type:'category',data:ie.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
   series:[{type:'bar', data:ie.map(function(x){return x.sub;}).reverse(), barMaxWidth:12,
     itemStyle:{color:new echarts.graphic.LinearGradient(0,0,1,0,[{offset:0,color:'#ff5b5b'},{offset:1,color:'#ffb020'}]), borderRadius:[0,3,3,0]},
-    label:{show:true,position:'right',color:C.label,fontSize:11,formatter:function(p){return (p.value/1000).toFixed(1)+'k';}}}]
+    label:{show:true,position:'right',color:C.label,fontSize:12,formatter:function(p){return (p.value/1000).toFixed(1)+'k';}}}]
 });
 
 /* ---------- 8. 保费 & 赔付（柱+线） ---------- */
@@ -651,14 +671,18 @@ var ip = (D.insTopPrem||[]).slice(0,10);
 document.getElementById('insSub').textContent = (meta.prem_month||'') + ' 保费 · ' + (meta.bi_month||'') + ' 赔付';
 mk('c_prem', {
   tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['当月保费','测算补贴金额'], textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:12, itemHeight:8},
-  grid:GRID,
-  xAxis:Object.assign({type:'category',data:ip.map(function(x){return x.city;}), axisLabel:{color:C.axis,fontSize:11,interval:0,rotate:32}}, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:11,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  legend:{data:['当月保费','测算补贴金额'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  grid:{left:8, right:16, top:34, bottom:8, containLabel:true},
+  xAxis:Object.assign({type:'category',data:ip.map(function(x){return x.city;}), axisLabel:{color:C.axis,fontSize:12,interval:0,rotate:32}}, {splitLine:{show:false}}),
+  yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:[
-    {name:'当月保费', type:'bar', data:ip.map(function(x){return x.premium;}), itemStyle:{color:'#00d2ff'}, barMaxWidth:20},
+    {name:'当月保费', type:'bar', data:ip.map(function(x){return x.premium;}), itemStyle:{color:'#00d2ff'}, barMaxWidth:20,
+      label:{show:true, position:'insideBottom', distance:4, color:'#04122a', fontSize:9, fontWeight:700,
+        formatter:function(p){ return p.value==null ? '' : (Number(p.value)/1000).toFixed(0)+'k'; }}},
     {name:'测算补贴金额', type:'line', smooth:true, data:ip.map(function(x){ var m={}; (D.insTopSubsidy||[]).forEach(function(y){m[y.city]=y.sub;}); return m[x.city]||0; }),
-      itemStyle:{color:'#ffb020'}, lineStyle:{width:2}, symbolSize:6}
+      itemStyle:{color:'#ffb020'}, lineStyle:{width:2}, symbolSize:6,
+      label:{show:true, position:'top', distance:4, color:'#ffb020', fontSize:10, fontWeight:700,
+        formatter:function(p){ return p.value==null ? '' : (Number(p.value)/1000).toFixed(1)+'k'; }}}
   ]
 });
 
@@ -669,10 +693,11 @@ mk('c_claim', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
     formatter:function(ps){ var c=(D.claimTop||[]).find(function(x){return x.city===ps[0].name;}); return ps[0].name+'<br/>案件 '+ps[0].value+' 起'; }},
   grid:{left:8,right:30,top:10,bottom:4,containLabel:true},
-  xAxis:Object.assign({type:'category',data:ct.map(function(x){return x.city;}), axisLabel:{color:C.axis,fontSize:11,interval:0,rotate:32}}, {splitLine:{show:false}}),
-  yAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:11}}),
+  xAxis:Object.assign({type:'category',data:ct.map(function(x){return x.city;}), axisLabel:{color:C.axis,fontSize:12,interval:0,rotate:32}}, {splitLine:{show:false}}),
+  yAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:12}}),
   series:[{type:'bar', data:ct.map(function(x){return x.cases;}), barMaxWidth:18,
-    itemStyle:{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'#a78bfa'},{offset:1,color:'#5b6bff'}]), borderRadius:[3,3,0,0]}}]
+    itemStyle:{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'#a78bfa'},{offset:1,color:'#5b6bff'}]), borderRadius:[3,3,0,0]},
+    label:{show:true, position:'top', distance:3, color:C.label, fontSize:11, formatter:function(p){ return p.value==null ? '' : fmt(p.value); }}}]
 });
 }
 
@@ -680,43 +705,58 @@ mk('c_claim', {
 function ringChart(id, parts, center){
   mk(id, {
     tooltip:{trigger:'item', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-    legend:{bottom:0, itemWidth:11, itemHeight:8, textStyle:{color:C.axis,fontSize:11}},
+    legend:{bottom:0, itemWidth:10, itemHeight:8, itemGap:10, textStyle:{color:C.axis,fontSize:12},
+      formatter:function(name){ var it=null; for(var i=0;i<parts.length;i++){ if(parts[i].name===name){it=parts[i];break;} } return name+' '+fmt(it?it.value:0)+'人'; }},
     series:[{
-      type:'pie', radius:['52%','72%'], center:['50%','44%'],
-      label:{show:true, color:C.label, fontSize:11, formatter:'{b}\n{c} · {d}%'},
-      labelLine:{length:8, length2:8, lineStyle:{color:C.line}},
+      type:'pie', radius:['48%','70%'], center:['50%','43%'],
+      label:{show:false}, labelLine:{show:false},
       data: parts
     }],
-    graphic:[{type:'text', left:'center', top:'34%', style:{text:center, fill:C.tipTx, fontSize:20, fontWeight:800}}]
+    graphic:[{type:'text', left:'center', top:'34%', style:{text:center, fill:C.tipTx, fontSize:21, fontWeight:800}}]
   });
 }
 /* 横向条形（站点名长，横向更易读） */
-function hbar(id, rows, nameKey, valKey, color, unit){
+function hbar(id, rows, nameKey, valKey, color, unit, opts){
   nameKey = nameKey || 'short';
+  opts = opts || {};
   var d = (rows||[]).slice(0, 10);
   mk(id, {
     tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)',
       textStyle:{color:C.tipTx}, valueFormatter: function(v){ return fmt(v) + (unit||''); }},
-    grid:{left:6, right:46, top:6, bottom:4, containLabel:true},
-    xAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:10}}),
+    grid:{left:6, right:opts.right!=null?opts.right:46, top:6, bottom:4, containLabel:true},
+    xAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{show:!opts.hideX,color:C.axis,fontSize:11}}),
     yAxis:Object.assign({type:'category', data:d.map(function(x){ return x[nameKey]; }).reverse(),
-      axisLabel:{color:C.axis,fontSize:10, width:92, overflow:'truncate', ellipsis:'…', lineHeight:13}}, {splitLine:{show:false}, axisLine:{lineStyle:{color:C.line}}}),
+      axisLabel:{color:C.axis,fontSize:11, width:92, overflow:'truncate', ellipsis:'…', lineHeight:13}}, {splitLine:{show:false}, axisLine:{lineStyle:{color:C.line}}}),
     series:[{type:'bar', data:d.map(function(x){ return x[valKey]; }).reverse(), barMaxWidth:12,
       itemStyle:{color:color, borderRadius:[0,3,3,0]},
-      label:{show:true, position:'right', color:C.label, fontSize:10,
+      label:{show:true, position:'right', color:C.label, fontSize:11,
         formatter:function(p){ return (p.value==null?'-':fmt(p.value)) + (unit||''); }}}]
   });
 }
 /* 纵向柱（分类少、系列多） */
 function vbar(id, cats, series, opts){
   opts = opts || {};
+  /* 2026-12-19：默认给柱系列加数值标签（opts.labels===false 关闭；已带 label 的系列保留原样；line 系列不自动加） */
+  if(opts.labels !== false){
+    var _lf = opts.labelFmt || opts.valueFormatter;
+    series = series.map(function(s){
+      if(s.label || s.type === 'line' || (s.data && s.data[0] && typeof s.data[0] === 'object')) return s;
+      var o = Object.assign({}, s);
+      o.label = {show:true, position:opts.labelPos||'top', distance:opts.labelDistance!=null?opts.labelDistance:4,
+        rotate:opts.labelRotate||0, color:opts.labelColor||C.label, fontSize:opts.labelFontSize||11, fontWeight:opts.labelFontWeight||400,
+        align:opts.labelAlign||'center', verticalAlign:opts.labelVerticalAlign||'middle',
+        backgroundColor:opts.labelBg, padding:opts.labelBg?[1,3]:undefined, borderRadius:opts.labelBg?2:undefined, z:10,
+        formatter:function(p){ if(p.value==null) return ''; return _lf ? _lf(p.value) : fmt(p.value); }};
+      return o;
+    });
+  }
   mk(id, {
     tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)',
       textStyle:{color:C.tipTx}, valueFormatter: opts.valueFormatter},
-    legend: opts.legend === false ? undefined : {data:series.map(function(s){return s.name;}), textStyle:{color:C.axis,fontSize:10}, top:0, itemWidth:10, itemHeight:7},
-    grid:{left:6, right:10, top:opts.legend===false?14:24, bottom:4, containLabel:true},
-    xAxis:Object.assign({type:'category', data:cats, axisLabel:{color:C.axis,fontSize:10, interval:(opts.interval!=null?opts.interval:0), rotate:opts.rotate||0}}, {splitLine:{show:false}}),
-    yAxis:Object.assign({type:'value', max:opts.max, axisLabel:{color:C.axis,fontSize:10, formatter:opts.yFormatter||'{value}'}},
+    legend: opts.legend === false ? undefined : {data:series.map(function(s){return s.name;}), textStyle:{color:C.axis,fontSize:11}, top:0, itemWidth:10, itemHeight:7},
+    grid:{left:6, right:opts.right!=null?opts.right:10, top:opts.top!=null?opts.top:(opts.legend===false?14:24), bottom:4, containLabel:true},
+    xAxis:Object.assign({type:'category', data:cats, axisLabel:{color:C.axis,fontSize:11, interval:(opts.interval!=null?opts.interval:0), rotate:opts.rotate||0}}, {splitLine:{show:false}}),
+    yAxis:Object.assign({type:'value', max:opts.max, axisLabel:{color:C.axis,fontSize:11, formatter:opts.yFormatter||'{value}'}},
       {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
     series:series
   });
@@ -767,7 +807,8 @@ hbar('c2_hc_city',   (H.byCity||[]).filter(function(x){return x.risk>0;}), 'city
 sub('mrSub', '应交 ' + fmt(MR.expected) + ' · 已交 ' + fmt(MR.submitted) + ' ｜ ' + (MR.gen||'').slice(5,16));
 vbar('c2_mr_region', (MR.byRegion||[]).map(function(x){return x.name;}),
   [{name:'提交率', type:'bar', data:(MR.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:20, itemStyle:{color:'#00d2ff'}}],
-  {max:100, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
+  {legend:false, max:125, top:16, rotate:32, labelRotate:90, labelAlign:'left', labelVerticalAlign:'middle', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(2)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
 hbar('c2_mr_top', (MR.top||[]).filter(function(x){return x.rejected>0 || x.missing>0;}), 'short', 'rejected', '#ff9500', ' 次');
 
 /* ---- 3b. 服装标准化率（无源数据时整块隐藏，不占位） ---- */
@@ -777,8 +818,9 @@ if(CS && CS.den>0){
   vbar('c2_cloth', (CS.byRegion||[]).map(function(x){return x.name;}), [
     {name:'工装率', type:'bar', data:(CS.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:22,
       itemStyle:{color:'#00d2ff', borderRadius:[3,3,0,0]},
-      markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{formatter:'目标92%',color:'#ffb020',fontSize:10}, lineStyle:{color:'#ffb020',type:'dashed'}}]}}
-  ], {max:100, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
+      markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{position:'insideEndTop',formatter:'目标92%',color:'#ffb020',fontSize:11}, lineStyle:{color:'#ffb020',type:'dashed'}}]}}
+  ], {legend:false, max:112, top:22, labelFontSize:11, labelFontWeight:700,
+      labelFmt:function(v){return (v==null?'':Number(v).toFixed(2)+'%');}, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
 } else if(pCloth) {
   pCloth.style.display = 'none';
 }
@@ -788,43 +830,56 @@ sub('cbpSub', '统计至 ' + (CB.dateMax||'-') + ' ｜ ' + fmt(CB.siteN) + ' 站
 var cbCity = CB.byCity || [];
 vbar('c2_cbp_blood', cbCity.map(function(x){return x.city;}),
   [{name:'血压', type:'bar', data:cbCity.map(function(x){return x.blood;}), barMaxWidth:14, itemStyle:{color:'#ff5b5b'}}],
-  {legend:false, rotate:32});
+  {legend:false, rotate:32, top:18, labelFontSize:10, labelFontWeight:700, labelFmt:function(v){return fmt(v);}});
 vbar('c2_cbp_swap', cbCity.map(function(x){return x.city;}),
   [{name:'换电', type:'bar', data:cbCity.map(function(x){return x.swap;}), barMaxWidth:14, itemStyle:{color:'#00d2ff'}}],
-  {legend:false, rotate:32});
+  {legend:false, rotate:32, top:18, labelFontSize:10, labelFontWeight:700, labelFmt:function(v){return fmt(v);}});
 
 /* ---- 5. 餐箱消毒 ---- */
 sub('boxSub', '应消毒 ' + fmt(BX.den) + ' 箱 · 合格 ' + fmt(BX.ok) + ' ｜ 生成 ' + (BX.gen||'').slice(5,16));
 vbar('c2_box_region', (BX.byRegion||[]).map(function(x){return x.name;}),
   [{name:'合格率', type:'bar', data:(BX.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:20,
     itemStyle:{color:'#00d68f'},
-    markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{formatter:'目标92%',color:'#ffb020',fontSize:10}, lineStyle:{color:'#ffb020',type:'dashed'}}]}}],
-  {max:100, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
+    markLine:{silent:true, symbol:'none', data:[{yAxis:92, label:{position:'insideEndTop',formatter:'目标92%',color:'#ffb020',fontSize:11}, lineStyle:{color:'#ffb020',type:'dashed'}}]}}],
+  {legend:false, max:108, top:22, labelPos:'inside', labelRotate:90, labelAlign:'center', labelVerticalAlign:'middle',
+   labelColor:'#04122a', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(2)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
 hbar('c2_box_top', (BX.top||[]).filter(function(x){return x.bad>0;}), 'short', 'bad', '#ff9500', ' 箱');
 
 /* ---- 6. 带刀巡检 ---- */
 sub('knifeSub', '已检 ' + fmt(KN.checked) + ' ｜ 合格 ' + fmt(KN.ok) + ' ｜ 覆盖率 ' + pctTxt(KN.cover));
 vbar('c2_knife_region', (KN.byRegion||[]).map(function(x){return x.name;}),
   [{name:'合格率', type:'bar', data:(KN.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:20, itemStyle:{color:'#00d2ff'}}],
-  {max:100, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
+  {legend:false, max:112, top:22, labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(2)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return v+'%';}});
 hbar('c2_knife_top', (KN.top||[]).filter(function(x){return x.bad>0;}), 'short', 'bad', '#a78bfa', ' 人次');
 
 /* ---- 7. 110 工单 ---- */
 sub('c110Sub', '完成 ' + fmt(C1.done) + ' ｜ 覆盖 ' + fmt(C1.cityCount) + ' 城 / ' + fmt(C1.stationCount) + ' 站 · 数据 ' + (C1.date||''));
-vbar('c2_110_trend', (C1.trend||[]).map(function(x){return (x.date||'').slice(5);}),
-  [{name:'工单量', type:'line', smooth:true, showSymbol:false, data:(C1.trend||[]).map(function(x){return x.count;}),
-    lineStyle:{width:2, color:'#00d2ff'}, areaStyle:{color:'rgba(0,210,255,.15)'}}],
-  {legend:false, rotate:40, interval:'auto'});
-vbar('c2_110_type', (C1.typeDist||[]).map(function(x){return x.name;}),
-  [{name:'案件数', type:'bar', data:(C1.typeDist||[]).map(function(x){return x.value;}), barMaxWidth:16, itemStyle:{color:'#5b6bff'}}],
-  {legend:false, rotate:40});
+(function(){
+  var _tr = C1.trend || [];
+  var _mi = 0, _mx = -1;
+  _tr.forEach(function(x,i){ var v=x.count||0; if(v>_mx){_mx=v;_mi=i;} });
+  var _li = _tr.length - 1, _lv = _tr.length ? (_tr[_li].count||0) : 0;
+  var _mk = [{coord:[_mi,_mx], value:_mx, itemStyle:{color:'#ff5b5b'}, symbolSize:6,
+    label:{show:true, position:'top', distance:4, color:'#ff8a8a', fontSize:11, fontWeight:700, formatter:'最高 '+fmt(_mx)}}];
+  if(_li !== _mi) _mk.push({coord:[_li,_lv], value:_lv, itemStyle:{color:'#00d2ff'}, symbolSize:6,
+    label:{show:true, position:'top', distance:4, color:'#00d2ff', fontSize:11, fontWeight:700, formatter:'最新 '+fmt(_lv)}});
+  vbar('c2_110_trend', _tr.map(function(x){return (x.date||'').slice(5);}),
+    [{name:'工单量', type:'line', smooth:true, showSymbol:false, data:_tr.map(function(x){return x.count;}),
+      lineStyle:{width:2, color:'#00d2ff'}, areaStyle:{color:'rgba(0,210,255,.15)'},
+      markPoint:{symbol:'circle', data:_mk}}],
+    {legend:false, rotate:40, interval:'auto', labels:false, top:26, right:44});
+})();
+hbar('c2_110_type', C1.typeDist||[], 'name', 'value', '#5b6bff', ' 单', {hideX:true, right:54});
 
 /* ---- 8. 履约处罚 ---- */
 sub('penSub', PN.period ? ('统计周 ' + PN.period) : '周度汇总');
 vbar('c2_pen_type', (PN.byType||[]).map(function(x){return x.name;}),
   [{name:'罚款', type:'bar', data:(PN.byType||[]).map(function(x){return x.value;}), barMaxWidth:20,
     itemStyle:{color:new echarts.graphic.LinearGradient(0,0,0,1,[{offset:0,color:'#ff5b5b'},{offset:1,color:'#ff9500'}])}}],
-  {legend:false, rotate:30, valueFormatter:function(v){return '¥'+fmt(v);}});
+  {legend:false, rotate:30, max:3800, top:24, labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return '¥'+fmt(v);}, valueFormatter:function(v){return '¥'+fmt(v);}});
 hbar('c2_pen_top', PN.top||[], 'short', 'fine', '#ff5b5b', ' 元');
 
 /* ---- 9. 考核文件库 + 源数据同步 ---- */
@@ -832,8 +887,8 @@ sub('ckSub', '共 ' + fmt(CK.total) + ' 份 ｜ 已索引 ' + fmt(CK.indexed) + 
 vbar('c2_ck', (CK.byGroup||[]).map(function(x){return x.name;}),
   [{name:'文件数', type:'bar', data:(CK.byGroup||[]).map(function(x){return x.value;}), barMaxWidth:22,
     itemStyle:{color:'#a78bfa', borderRadius:[3,3,0,0]},
-    label:{show:true,position:'top',color:C.label,fontSize:10}}],
-  {legend:false, rotate:18});
+    label:{show:true,position:'top',color:C.label,fontSize:11,fontWeight:700}}],
+  {legend:false, rotate:18, max:20, top:22});
 var sy = document.getElementById('c2_sync');
 if(sy){
   sy.innerHTML = (D.sync||[]).map(function(g){
