@@ -299,22 +299,22 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
       <div class="body" style="height:556px">
         <div class="col">
           <div class="panel" style="flex:1">
-            <h3>保险概览 · 保费与赔付<span class="sub" id="insSub"></span></h3>
+            <h3>城市保费与赔付 TOP10<span class="sub" id="insSub"></span></h3>
             <div class="chart" id="c_prem"></div>
           </div>
         </div>
         <div class="col">
           <div class="panel" style="flex:1">
-            <h3>站点分布 & 保险风险<span class="sub">左：城市点位数 TOP12 ｜ 右：城市测算补贴金额 TOP10</span></h3>
+            <h3>城市补贴 & 城市赔付率<span class="sub">左：城市测算补贴金额 TOP10（区域补贴×城市保费占比）｜ 右：城市赔付率 TOP10（预估赔付÷保费）</span></h3>
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;min-height:0">
-              <div class="chart" id="c_city"></div>
+              <div class="chart" id="c_sub"></div>
               <div class="chart" id="c_ins"></div>
             </div>
           </div>
         </div>
         <div class="col">
           <div class="panel" style="flex:1">
-            <h3>美团保险理赔案件 TOP10<span class="sub" id="claimSub">按城市案件数</span></h3>
+            <h3>理赔案件 TOP10<span class="sub" id="claimSub">全年累计</span></h3>
             <div class="chart" id="c_claim"></div>
           </div>
         </div>
@@ -555,7 +555,7 @@ paintKpis('kpis2', [
   {c:'p', k:'当月保费',     v:money1(k.premium_total), s:(meta.prem_month||'')+' · '+fmt(k.premium_cities)+' 城' },
   {c:'p', k:'测算补贴金额', v:money1(k.bi_subsidy),    s:'综合得分率 '+(k.premium_total?Math.round(k.bi_subsidy/k.premium_total*1000)/10:0)+'% ｜ 含税保费 '+money1(k.premium_total) },
   {c:'o', k:'月累计赔付率', v:(k.ins_rate_est!=null?Number(k.ins_rate_est).toFixed(2):'-'), u:'%', s:'已报案件 '+fmt(k.bi_reported)+' 起 ｜ 已决 '+fmt(k.bi_resolved) },
-  {c:'r', k:'理赔案件',     v:fmt(k.claim_cnt), u:'起', s:'数据 '+(meta.claim_date||'-')+' ｜ 已赔付 '+money1(k.claim_paid) }
+  {c:'r', k:'理赔案件',     v:fmt(k.claim_cnt), u:'起', s:'报案 '+String(meta.claim_from||'').slice(5)+'~'+String(meta.claim_to||'').slice(5)+' 累计 ｜ 抓取 '+String(meta.claim_fetch||meta.claim_date||'-').slice(5,16) }
 ]);
 sub('sec2Desc', '保费月 ' + (meta.prem_month||'-') + ' ｜ 赔付月 ' + (meta.bi_month||'-') + ' ｜ 理赔数据 ' + (meta.claim_date||'-'));
 
@@ -834,52 +834,67 @@ tbl('t_c_speed',  D.citySpeed,    {label:'城市'});
 tbl('t_c_red',    D.cityRedlight, {label:'城市'});
 tbl('t_c_rev',    D.cityReverse,  {label:'城市'});
 
-/* ---------- 7. 城市点位 & 保险赔付 ---------- */
-var sc = (D.siteCity||[]).slice(0,12);
-mk('c_city', {
-  tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  grid:{left:8,right:26,top:10,bottom:4,containLabel:true},
-  xAxis:Object.assign({type:'value'}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:12}}),
-  yAxis:Object.assign({type:'category',data:sc.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
-  series:[{type:'bar', data:sc.map(function(x){return x.n;}).reverse(), barMaxWidth:12,
-    itemStyle:{color:new echarts.graphic.LinearGradient(0,0,1,0,[{offset:0,color:'#0077ff'},{offset:1,color:'#00e5ff'}]), borderRadius:[0,3,3,0]},
-    label:{show:true,position:'right',color:C.label,fontSize:12}}]
-});
-
-var ie = (D.insTopSubsidy||[]).slice(0,10);
-mk('c_ins', {
-  tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  grid:{left:8,right:40,top:10,bottom:4,containLabel:true},
+/* ---------- 7. 城市测算补贴金额 TOP10 & 城市赔付率 ---------- */
+var sc = (D.insTopSubsidy||[]).slice(0,10);
+mk('c_sub', {
+  tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
+    formatter:function(ps){ var x=sc.find(function(y){return y.city===ps[0].name;}); if(!x) return ps[0].name;
+      return x.city+'<br/>测算补贴金额 <b>'+money1(x.sub)+'</b>'; }},
+  grid:{left:8,right:48,top:10,bottom:4,containLabel:true},
   xAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
-  yAxis:Object.assign({type:'category',data:ie.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
-  series:[{type:'bar', data:ie.map(function(x){return x.sub;}).reverse(), barMaxWidth:12,
-    itemStyle:{color:new echarts.graphic.LinearGradient(0,0,1,0,[{offset:0,color:'#ff5b5b'},{offset:1,color:'#ffb020'}]), borderRadius:[0,3,3,0]},
-    label:{show:true,position:'right',color:C.label,fontSize:12,formatter:function(p){return (p.value/1000).toFixed(1)+'k';}}}]
+  yAxis:Object.assign({type:'category',data:sc.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
+  series:[{type:'bar', data:sc.map(function(x){return x.sub;}).reverse(), barMaxWidth:12,
+    itemStyle:{color:new echarts.graphic.LinearGradient(0,0,1,0,[{offset:0,color:'#ff8a3d'},{offset:1,color:'#ffd166'}]), borderRadius:[0,3,3,0]},
+    label:{show:true,position:'right',color:C.label,fontSize:12,fontWeight:700,formatter:function(p){return (p.value/1000).toFixed(0)+'k';}}}]
 });
 
-/* ---------- 8. 保费 & 赔付（柱+线） ---------- */
+/* 城市赔付率 TOP10：预估赔付 ÷ 当月保费，>100% 红（收不抵支） */
+var ir = (D.insRateTop||[]).slice(0,10);
+mk('c_ins', {
+  tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
+    formatter:function(ps){ var x=ir.find(function(y){return y.city===ps[0].name;}); if(!x) return ps[0].name;
+      return x.city+'<br/>赔付率 <b>'+x.rate.toFixed(1)+'%</b><br/>预估赔付 '+money1(x.est)+' ｜ 当月保费 '+money1(x.premium); }},
+  grid:{left:8,right:48,top:16,bottom:4,containLabel:true},
+  xAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:function(v){return v+'%';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
+  yAxis:Object.assign({type:'category',data:ir.map(function(x){return x.city;}).reverse()}, AXIS, {splitLine:{show:false}}),
+  series:[{type:'bar', data:ir.map(function(x){return x.rate;}).reverse(), barMaxWidth:12,
+    itemStyle:{borderRadius:[0,3,3,0], color:function(p){ return p.value>100 ? '#ff5b5b' : (p.value>80 ? '#ffb020' : '#00b8ff'); }},
+    label:{show:true,position:'right',color:C.label,fontSize:12,fontWeight:700,textBorderColor:C.tipBg,textBorderWidth:2,
+      formatter:function(p){ return p.value.toFixed(1)+'%'; }},
+    markLine:{silent:true, symbol:'none', data:[{xAxis:100}],
+      lineStyle:{color:'#ff5b5b', type:'dashed', width:1, opacity:.75},
+      label:{formatter:'100%', color:'#ff5b5b', fontSize:11, position:'end'}}}]
+});
+
+/* ---------- 8. 城市保费 & 预估赔付（柱+线） ---------- */
 var ip = (D.insTopPrem||[]).slice(0,10);
-document.getElementById('insSub').textContent = (meta.prem_month||'') + ' 保费 · ' + (meta.bi_month||'') + ' 赔付';
+document.getElementById('insSub').textContent = (meta.prem_month||'') + ' 当月保费 · ' + (meta.bi_month||'') + ' 预估赔付';
 mk('c_prem', {
-  tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx}},
-  legend:{data:['当月保费','测算补贴金额'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
+  tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
+    formatter:function(ps){ var x=ip[ps[0].dataIndex]; if(!x) return '';
+      var rr = x.premium>0 ? (x.est/x.premium*100).toFixed(1)+'%' : '-';
+      return x.city+'<br/>当月保费 '+money1(x.premium)+'<br/>预估赔付 '+money1(x.est)+'<br/>赔付率 <b>'+rr+'</b>'; }},
+  legend:{data:['当月保费','预估赔付'], textStyle:{color:C.axis,fontSize:12}, top:0, itemWidth:12, itemHeight:8},
   grid:{left:8, right:16, top:34, bottom:8, containLabel:true},
   xAxis:Object.assign({type:'category',data:ip.map(function(x){return x.city;}), axisLabel:{color:C.axis,fontSize:12,interval:0,rotate:32}}, {splitLine:{show:false}}),
   yAxis:Object.assign({type:'value', axisLabel:{color:C.axis,fontSize:12,formatter:function(v){return (v/1000)+'k';}}}, {splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}}),
   series:[
     {name:'当月保费', type:'bar', data:ip.map(function(x){return x.premium;}), itemStyle:{color:'#00d2ff'}, barMaxWidth:20,
-      label:{show:true, position:'insideBottom', distance:4, color:'#04122a', fontSize:9, fontWeight:700,
+      label:{show:true, position:'insideBottom', distance:4, color:'#04122a', fontSize:10, fontWeight:700,
         formatter:function(p){ return p.value==null ? '' : (Number(p.value)/1000).toFixed(0)+'k'; }}},
-    {name:'测算补贴金额', type:'line', smooth:true, data:ip.map(function(x){ var m={}; (D.insTopSubsidy||[]).forEach(function(y){m[y.city]=y.sub;}); return m[x.city]||0; }),
-      itemStyle:{color:'#ffb020'}, lineStyle:{width:2}, symbolSize:6,
-      label:{show:true, position:'top', distance:4, color:'#ffb020', fontSize:10, fontWeight:700,
-        formatter:function(p){ return p.value==null ? '' : (Number(p.value)/1000).toFixed(1)+'k'; }}}
+    {name:'预估赔付', type:'line', smooth:true, data:ip.map(function(x){return x.est;}), connectNulls:true,
+      itemStyle:{color:'#ff5b5b'}, lineStyle:{width:2.2}, symbolSize:6,
+      label:{show:true, position:'top', distance:4, color:'#ff5b5b', fontSize:10.5, fontWeight:700,
+        backgroundColor:C.tipBg, padding:[1,2], borderRadius:2,
+        formatter:function(p){ return p.value==null ? '' : (Number(p.value)/1000).toFixed(0)+'k'; }}}
   ]
 });
 
 /* ---------- 9. 理赔案件 ---------- */
-document.getElementById('claimSub').textContent = '按城市案件数' + (meta.claim_date ? ' · 数据 ' + meta.claim_date : '');
 var ct = (D.claimTop||[]).slice(0,10);
+var _ctSum = ct.reduce(function(s,x){ return s + (x.cases||0); }, 0);
+var _ctShare = D.claimCnt>0 ? (_ctSum / D.claimCnt * 100).toFixed(1) : null;
+document.getElementById('claimSub').textContent = '全年累计 · ' + (_ctShare!=null ? 'TOP10 占全司 ' + _ctShare + '%' : '案件数');
 mk('c_claim', {
   tooltip:{trigger:'axis', axisPointer:{type:'shadow'}, backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
     formatter:function(ps){ var c=(D.claimTop||[]).find(function(x){return x.city===ps[0].name;}); return ps[0].name+'<br/>案件 '+ps[0].value+' 起'; }},
