@@ -151,6 +151,8 @@ tr.lv-merchant td.cell-bad{background:rgba(198,40,40,.16)!important;color:#c6282
 <script src="../护航服装/data.js?20261221"></script>
 <script>window.__ESCORT_ALL=(window.ESCORT_DATA||null);</script>
 <script src="../护航服装/data_excluded.js?20261002"></script>
+<!-- 2026-12-21：月环比改善率 + 新骑手线下培训覆盖率（build_rating_data.py 自动生成） -->
+<script src="rating_extra.js?20261221"></script>
 <!-- XD_AREA_GUARD_INJECTED -->
 <script src="../_libs/area_guard.js"></script>
 </head>
@@ -161,18 +163,18 @@ tr.lv-merchant td.cell-bad{background:rgba(198,40,40,.16)!important;color:#c6282
     
     <div>
       <div class="header-title">⭐ 站长安全评级看板</div>
-      <div class="header-sub">闯红灯率 · 里程逆行率</div>
+      <div class="header-sub">闯红灯率 · 里程逆行率 · 订单视觉覆盖率 · 新骑手线下培训覆盖率</div>
     </div>
   </div>
   <div class="header-right">
     <div id="dataRange">数据范围: 08-01 ~ 08-11</div>
-    <div>闯红灯率目标 ≤ <strong style="color:#80deea">23%</strong> &nbsp;|&nbsp; 逆行率目标 ≤ <strong style="color:#80deea">3%</strong> &nbsp;|&nbsp; 工装检核率目标 ≥ <strong style="color:#B3D0E8">80%</strong> &nbsp;|&nbsp; 美团工服率目标 ≥ <strong style="color:#B3D0E8">92%</strong></div>
+    <div>闯红灯率满分线 ≤ <strong style="color:#80deea">15%</strong> &nbsp;|&nbsp; 逆行率满分线 ≤ <strong style="color:#80deea">2%</strong> &nbsp;|&nbsp; 订单视觉覆盖率 ≥ <strong style="color:#B3D0E8">96%</strong> 不扣分 &nbsp;|&nbsp; 新骑手线下培训覆盖率 ≥ <strong style="color:#B3D0E8">98%</strong></div>
   </div>
 </div>
 
 <div class="tab-bar">
   <div class="tab-item active" onclick="switchClothingView(&#39;main&#39;)">🏅 闯红灯率/逆行率</div>
-  <div class="tab-item" onclick="switchClothingView(&#39;clothing&#39;)">🦺 工装检核率/美团工服率（剔除恶劣天气）</div>
+  <div class="tab-item" onclick="switchClothingView(&#39;clothing&#39;)">🦺 订单视觉覆盖率（美团工服率 · 剔除恶劣天气）</div>
 </div>
 <!-- ══ 安全权益看板（站维度：戴盔系带率 + 路口超速率） ══ -->
 <div class="panel" id="panel-rating">
@@ -300,26 +302,40 @@ function scoreSpeed(ratePct){
   return -1;
 }
 // ══════════════════════════════════════════════════════════
-// 得分公式（站长安全评级看板：闯红灯率得分 / 里程逆行率得分）
+// 得分公式（站长安全评级看板 · 2026-12《专送合作商站长服务能力评价标准》）
 // 输入 rate 为百分数形式（如 19.2 表示 19.2%），公式内部换算为小数比例
+// 闯红灯占比 / 考核里程逆行率：全国划线 + 月环比改善 两者取高
+//   momPct = 月环比改善率（正=改善），无法取数时传 null → 只按划线赋分
 // ══════════════════════════════════════════════════════════
-function scoreRedlight(ratePct){
+function scoreRedlight(ratePct, momPct){
   if(ratePct===null||ratePct===undefined||isNaN(ratePct))return null;
-  var r=ratePct/100;
-  if(r<=0.15)return (0.15-r)/0.15*2+8;
-  if(r<=0.25)return (0.25-r)/0.1*2+6;
-  if(r<=0.35)return (0.35-r)/0.1+5;
-  if(r<=0.45)return (0.45-r)/0.1*2+3;
-  return 0;
+  var r=ratePct, base;
+  if(r<=15)base=10-r/15*2;               // [0,15%]: [10,8]
+  else if(r<=25)base=8-(r-15)/10*2;      // (15%,25%]: [8,6]
+  else if(r<=35)base=6-(r-25)/10*1;      // (25%,35%]: [6,5]
+  else if(r<=45)base=5-(r-35)/10*2;      // (35%,45%]: [5,3]
+  else base=0;                           // >45%: 0
+  base=Math.round(base*100)/100;
+  var mom=0;
+  if(momPct!==null&&momPct!==undefined&&!isNaN(momPct)){
+    if(momPct>15)mom=8;else if(momPct>10)mom=6;else if(momPct>5)mom=5;
+  }
+  return Math.max(base,mom);
 }
-function scoreReverse(ratePct){
+function scoreReverse(ratePct, momPct){
   if(ratePct===null||ratePct===undefined||isNaN(ratePct))return null;
-  var r=ratePct/100;
-  if(r<=0.02)return 10;
-  if(r<=0.04)return (0.04-r)/0.02*3+7;
-  if(r<=0.07)return (0.07-r)/0.03*3+4;
-  if(r<=0.1)return (0.1-r)/0.03*4;
-  return 0;
+  var r=ratePct, base;
+  if(r<=2)base=10;                       // [0,2%]: 10
+  else if(r<=4)base=10-(r-2)/2*3;        // (2%,4%]: [10,7]
+  else if(r<=7)base=7-(r-4)/3*3;         // (4%,7%]: [7,4]
+  else if(r<=10)base=4-(r-7)/3*4;        // (7%,10%]: [4,0]
+  else base=0;                           // >10%: 0
+  base=Math.round(base*100)/100;
+  var mom=0;
+  if(momPct!==null&&momPct!==undefined&&!isNaN(momPct)){
+    if(momPct>15)mom=8;else if(momPct>10)mom=6;else if(momPct>5)mom=5;
+  }
+  return Math.max(base,mom);
 }
 // 保护规则：当月新接站（以系统首单日期为准）、蓝海拓展站、集约站、兼职站及新疆瑞晨【乌鲁木齐】南郊站不参与评价
 // 自动识别：站名以"集约配送"开头=集约站；站名含"蓝海"=蓝海拓展站；站名含"兼职"=兼职站；站名含"瑞晨"且含"南郊"=新疆瑞晨南郊站
@@ -334,16 +350,34 @@ function isProtectedSite(siteName){
   if(siteName.indexOf('瑞晨')>=0&&siteName.indexOf('南郊')>=0)return true;
   return false;
 }
-// 美团工服率得分（评分规则）：工装检核率<80%直接-5；≥80%按美团工服率(vis_rate=Σvc/Σto)分段扣分
-function scoreVisRule(clothRate,visRate){
-  if(clothRate===null||clothRate===undefined||isNaN(clothRate))return null;
+// 订单视觉覆盖率得分（评分规则 2026-12）：只按订单视觉覆盖率(vis_rate=Σvc/Σto)分段扣分，不再设工装检核率门槛
+// ≥96%:0 / [94,96%):-2 / [92,94%):-3 / [90,92%):-4 / <90%:-5
+function scoreVisRule(visRate){
   if(visRate===null||visRate===undefined||isNaN(visRate))return null;
-  if(clothRate<80)return -5;
-  if(visRate>=92)return 0;
-  if(visRate>90)return -2;
-  if(visRate>88)return -3;
-  if(visRate>85)return -4;
+  if(visRate>=96)return 0;
+  if(visRate>=94)return -2;
+  if(visRate>=92)return -3;
+  if(visRate>=90)return -4;
   return -5;
+}
+// 新骑手线下培训覆盖率得分：权重【0,5】 [98%,100%]:[2,5] 线性 / <98%:0
+function scoreTrain(ratePct){
+  if(ratePct===null||ratePct===undefined||isNaN(ratePct))return null;
+  if(ratePct<98)return 0;
+  var r=Math.min(ratePct,100);
+  return Math.round((2+(r-98)/2*3)*100)/100;
+}
+// 扩展数据：月环比改善率 / 新骑手线下培训覆盖率（rating_extra.js）
+function ratingExtraOf(r){
+  var X=window.RATING_EXTRA;
+  if(!X||!X.rows||!r)return null;
+  var k=[r.level||'',r.region||'',r.subregion||'',r.city||'',r.name||''].join('|');
+  return X.rows[k]||null;
+}
+function momCellHtml(v){
+  if(v===null||v===undefined||isNaN(v))return '<span class="rn">-</span>';
+  var col=v>0?'#2e7d32':(v<0?'#c62828':'#546e7a');
+  return '<span style="color:'+col+';font-weight:600;">'+(v>0?'+':'')+v.toFixed(1)+'%</span>';
 }
 function fscore(v){
   if(v===null||v===undefined||isNaN(v))return '<span class="rn">-</span>';
@@ -429,14 +463,14 @@ var METRIC_CFG={
   },
   rating:{
     rows: null,
-    m1:{key:'redlight', label:'闯红灯率', target:23, goodHigh:false, numLabel:'闯红灯次数', denLabel:'遇到红灯次数'},
-    m2:{key:'reverse',  label:'里程逆行率', target:3, goodHigh:false, numLabel:'考核逆行里程', denLabel:'行驶里程'}
+    m1:{key:'redlight', label:'闯红灯率', target:15, goodHigh:false, redAt:25, numLabel:'闯红灯次数', denLabel:'遇到红灯次数'},
+    m2:{key:'reverse',  label:'里程逆行率', target:2, goodHigh:false, redAt:4, numLabel:'考核逆行里程', denLabel:'行驶里程'}
   }
 ,
   clothing:{
     rows: null,
-    m1:{key:'cloth', label:'工装检核率', target:80, goodHigh:true, numLabel:'服装可检核骑手数', denLabel:'有完成单骑手数', scoreLabel:'达标判定'},
-    m2:{key:'vis', label:'美团工服率', target:92, goodHigh:true, numLabel:'订单视觉覆盖量', denLabel:'配送完成运单量', scoreLabel:'美团工服率得分'}
+    m1:{key:'cloth', label:'工装检核率', target:80, goodHigh:true, numLabel:'服装可检核骑手数', denLabel:'有完成单骑手数', scoreLabel:'参考'},
+    m2:{key:'vis', label:'订单视觉覆盖率', target:96, goodHigh:true, numLabel:'订单视觉覆盖量', denLabel:'配送完成运单量', scoreLabel:'订单视觉覆盖率得分'}
   }};
 
 var sfState={equity:{region:[],subregion:[],city:[],site:[],date:[]}, rating:{region:[],subregion:[],city:[],site:[],date:[]}, clothing:{region:[],subregion:[],city:[],site:[],date:[]}};
@@ -944,35 +978,37 @@ function renderStation(tab){
     subHtml2+=egDays.map(function(d){return '<th class="eg-g4">'+d+'</th>';}).join('');
     if(!egDays.length)subHtml2+='<th class="eg-g4">-</th>';
     subHtml2+='<th class="eg-g4">趋势</th>';
-    var subCloth='<th>工装检核率</th><th>美团工服率</th><th>得分</th>';
-    var subRed='<th class="eg-g1">达成率</th><th class="eg-g1">得分</th>';
-    var subFix2='<th class="eg-g3">达成率</th><th class="eg-g3">得分</th>';
+    var subCloth='<th style="min-width:66px" title="工装检核率（仅作参考，不计分）">工装检核率</th><th style="min-width:86px">订单视觉覆盖率</th><th style="min-width:52px">得分</th>';
+    var subTrain='<th style="min-width:86px" title="考核期内入职新骑手线下培训考试通过数 / 应参培新骑手数">覆盖率</th><th style="min-width:52px">得分</th>';
+    var subRed='<th class="eg-g1">达成率</th><th class="eg-g1">月环比</th><th class="eg-g1">得分</th>';
+    var subFix2='<th class="eg-g3">达成率</th><th class="eg-g3">月环比</th><th class="eg-g3">得分</th>';
     theadEl.innerHTML='<tr class="eg-grp">'+
       '<th '+sth(0)+' rowspan="2">大区</th>'+
       '<th '+sth(1)+' rowspan="2">区域</th>'+
       '<th '+sth(2,'text-align:center')+' rowspan="2">名称</th>'+
-      '<th '+sth(3)+' rowspan="2">评级得分<br><small style="color:#B3D0E8;font-weight:400">服装+闯红灯+逆行</small></th>'+
-      '<th colspan="3">美团服装 <small>工装≥80% · 工服≥92%</small></th>'+
-      '<th class="eg-g1" colspan="2">'+m1.label+' <small>'+(m1.goodHigh?'目标≥':'目标≤')+m1.target+'%</small></th>'+
+      '<th '+sth(3)+' rowspan="2" title="订单视觉覆盖率 + 新骑手线下培训覆盖率 + 闯红灯率 + 里程逆行率">评级得分<br><small style="color:#B3D0E8;font-weight:400">安全四项</small></th>'+
+      '<th colspan="3" style="min-width:216px" title="扣分项【-5,0】：≥96%不扣分 / [94,96%)-2 / [92,94%)-3 / [90,92%)-4 / <90%-5">订单视觉覆盖率</th>'+
+      '<th colspan="2" style="min-width:150px" title="权重【0,5】：[98%,100%]得2~5分 / <98%得0分">新骑手线下培训覆盖率</th>'+
+      '<th class="eg-g1" colspan="3" style="min-width:240px" title="全国划线 + 月环比改善两者取高；满分线≤'+m1.target+'%">'+m1.label+'</th>'+
       '<th class="eg-g1" colspan="'+(nw+1)+'">'+grpName(m1.label)+'周维度数据</th>'+
       '<th class="eg-g2" colspan="'+(nd+1)+'">'+grpName(m1.label)+'日维度数据</th>'+
-      '<th class="eg-g3" colspan="2">'+m2.label+' <small>'+(m2.goodHigh?'目标≥':'目标≤')+m2.target+'%</small></th>'+
+      '<th class="eg-g3" colspan="3" style="min-width:240px" title="全国划线 + 月环比改善两者取高；满分线≤'+m2.target+'%">'+m2.label+'</th>'+
       '<th class="eg-g3" colspan="'+(nw+1)+'">'+grpName(m2.label)+'周维度数据</th>'+
       '<th class="eg-g4" colspan="'+(nd+1)+'">'+grpName(m2.label)+'日维度数据</th>'+
-      '</tr><tr class="eg-sub">'+subCloth+subRed+subHtml1+subFix2+subHtml2+'</tr>';
+      '</tr><tr class="eg-sub">'+subCloth+subTrain+subRed+subHtml1+subFix2+subHtml2+'</tr>';
   } else if(tab==='clothing'&&theadEl){
-    /* 工装 tab：固定三列改为"美团服装"大格 + 工装检核率/美团工服率/得分 子列（与主表同款两级表头） */
+    /* 工装 tab：订单视觉覆盖率（美团工服率）+ 工装检核率(参考) + 得分 子列（与主表同款两级表头） */
     theadEl.innerHTML='<tr class="eg-grp">'+
       '<th '+sth(0)+' rowspan="2">大区</th>'+
       '<th '+sth(1)+' rowspan="2">区域</th>'+
       '<th '+sth(2,'text-align:center')+' rowspan="2">名称</th>'+
-      '<th class="sticky-col" colspan="3" style="min-width:'+(stickyWidths[base]+stickyWidths[base+1]+stickyWidths[base+2])+'px;left:'+stickyLefts[base]+'px">美团服装 <small>工装≥'+m1.target+'% · 工服≥'+m2.target+'%</small></th>'+
+      '<th class="sticky-col" colspan="3" style="min-width:'+(stickyWidths[base]+stickyWidths[base+1]+stickyWidths[base+2])+'px;left:'+stickyLefts[base]+'px">订单视觉覆盖率 <small>扣分项 ≥'+m2.target+'%不扣分</small></th>'+
       dispDates.map(function(d){return '<th colspan="2">'+d+'</th>';}).join('')+
       '</tr><tr class="eg-sub">'+
       '<th class="sticky-col" style="min-width:'+stickyWidths[base]+'px;left:'+stickyLefts[base]+'px">工装检核率</th>'+
-      '<th class="sticky-col" style="min-width:'+stickyWidths[base+1]+'px;left:'+stickyLefts[base+1]+'px">美团工服率</th>'+
+      '<th class="sticky-col" style="min-width:'+stickyWidths[base+1]+'px;left:'+stickyLefts[base+1]+'px">订单视觉覆盖率</th>'+
       '<th class="sticky-col sticky-last" style="min-width:'+stickyWidths[base+2]+'px;left:'+stickyLefts[base+2]+'px">得分</th>'+
-      dispDates.map(function(d){return '<th title="工装检核率">检核率</th><th title="美团工服率">工服率</th>';}).join('')+
+      dispDates.map(function(d){return '<th title="工装检核率（参考）">检核率</th><th title="订单视觉覆盖率（美团工服率）">覆盖率</th>';}).join('')+
       '</tr>';
   } else if(theadEl)theadEl.innerHTML='<tr>'+
     '<th '+sth(0)+'>大区</th>'+
@@ -1055,30 +1091,42 @@ function renderStation(tab){
       (tab==='clothing'
         ? '<td '+stdc(base,rc(r[m1.key+'_rate'],m1.target,m1.goodHigh,m1.redAt))+'>'+fr(r[m1.key+'_rate'])+'</td>'+
           '<td '+stdc(base+1,rc(r[m2.key+'_rate'],m2.target,m2.goodHigh))+'>'+fr(r[m2.key+'_rate'])+'</td>'+
-          '<td '+stdc(base+2)+'>'+scCell(scoreVisRule(r[m1.key+'_rate'],r[m2.key+'_rate']))+'</td>'
+          '<td '+stdc(base+2)+'>'+scCell(scoreVisRule(r[m2.key+'_rate']))+'</td>'
         : tab==='rating'
         ? (function(){
             var cRow=(r.level==='total')?clothTotal:(clothMap?clothMap[(r.level||'')+'|'+(r.region||'')+'|'+(r.subregion||'')+'|'+(r.name||'')]:null);
-            var cScore=cRow?scoreVisRule(cRow.cloth_rate,cRow.vis_rate):null;
-            var rlScore=scoreRedlight(r[m1.key+'_rate']);
-            var rvScore=scoreReverse(r[m2.key+'_rate']);
-            var totScore=(cScore===null&&rlScore===null&&rvScore===null)?null:((cScore||0)+(rlScore||0)+(rvScore||0));
+            var ex=ratingExtraOf(r)||{};
+            var cScore=cRow?scoreVisRule(cRow.vis_rate):null;
+            var trRate=(ex.trainRate!==undefined)?ex.trainRate:null;
+            var trScore=scoreTrain(trRate);
+            var rlMom=(ex.redlightMom!==undefined)?ex.redlightMom:null;
+            var rvMom=(ex.reverseMom!==undefined)?ex.reverseMom:null;
+            var rlScore=scoreRedlight(r[m1.key+'_rate'],rlMom);
+            var rvScore=scoreReverse(r[m2.key+'_rate'],rvMom);
+            var vals=[cScore,trScore,rlScore,rvScore];
+            var hasAny=vals.some(function(v){return v!==null&&v!==undefined&&!isNaN(v);});
+            var totScore=hasAny?vals.reduce(function(s,v){return s+((v===null||v===undefined||isNaN(v))?0:v);},0):null;
             function totCell(v){
               if(isProt)return '<span style="color:#90a4ae;font-weight:700;">不参与</span>';
               if(v===null||v===undefined||isNaN(v))return '<span class="rn">-</span>';
               return '<span style="font-weight:700;color:'+(v>=0?'#2e7d32':'#c62828')+';">'+v.toFixed(2)+'</span>';
             }
-            var totalCell='<td '+stdc(3)+' title="美团服装得分 + 闯红灯率得分 + 里程逆行率得分">'+totCell(totScore)+'</td>';
+            var totalCell='<td '+stdc(3)+' title="安全四项得分 = 订单视觉覆盖率得分 + 新骑手线下培训覆盖率得分 + 闯红灯率得分 + 里程逆行率得分">'+totCell(totScore)+'</td>';
             var clothCells=
-              '<td class="'+rc(cRow?cRow.cloth_rate:null,80,true)+'">'+fr(cRow?cRow.cloth_rate:null)+'</td>'+
-              '<td class="'+rc(cRow?cRow.vis_rate:null,92,true)+'">'+fr(cRow?cRow.vis_rate:null)+'</td>'+
-              '<td>'+scCell(cRow?scoreVisRule(cRow.cloth_rate,cRow.vis_rate):null)+'</td>';
-            return totalCell+clothCells+
+              '<td class="'+rc(cRow?cRow.cloth_rate:null,80,true)+'" title="工装检核率（参考，不计分）">'+fr(cRow?cRow.cloth_rate:null)+'</td>'+
+              '<td class="'+rc(cRow?cRow.vis_rate:null,96,true)+'">'+fr(cRow?cRow.vis_rate:null)+'</td>'+
+              '<td>'+scCell(cScore)+'</td>';
+            var trainCells=
+              '<td title="'+(ex.trainNum!==undefined?(ex.trainNum+' / '+ex.trainDen+' 人'):'无考培数据')+'">'+fr(trRate)+'</td>'+
+              '<td>'+scCell(trScore)+'</td>';
+            return totalCell+clothCells+trainCells+
               '<td class="'+rc(r[m1.key+'_rate'],m1.target,m1.goodHigh,m1.redAt)+'" style="min-width:90px">'+fr(r[m1.key+'_rate'])+'</td>'+
-              '<td style="min-width:90px">'+scCell(scoreRedlight(r[m1.key+'_rate']))+'</td>'+
+              '<td style="min-width:80px" title="月环比改善率（正=改善）">'+momCellHtml(rlMom)+'</td>'+
+              '<td style="min-width:80px">'+scCell(rlScore)+'</td>'+
               tail1+
               '<td class="'+rc(r[m2.key+'_rate'],m2.target,m2.goodHigh,m2.redAt)+'">'+fr(r[m2.key+'_rate'])+'</td>'+
-              '<td>'+scCell(scoreReverse(r[m2.key+'_rate']))+'</td>'+
+              '<td style="min-width:80px" title="月环比改善率（正=改善）">'+momCellHtml(rvMom)+'</td>'+
+              '<td>'+scCell(rvScore)+'</td>'+
               tail2;
           })()
         : '<td '+stdc(base,rc(r[m1.key+'_rate'],m1.target,m1.goodHigh,m1.redAt))+'>'+fr(r[m1.key+'_rate'])+'</td>'+
@@ -1886,7 +1934,7 @@ function switchClothingView(view){
   if(mainV)mainV.style.display=(currentClothingView==='clothing')?'none':'block';
   if(clothV)clothV.style.display=(currentClothingView==='clothing')?'block':'none';
   var sub=document.querySelector('.header-sub');
-  if(sub)sub.textContent=(currentClothingView==='clothing')?'工装检核率 · 美团工服率（剔除恶劣天气）':'闯红灯率 · 里程逆行率';
+  if(sub)sub.textContent=(currentClothingView==='clothing')?'订单视觉覆盖率（美团工服率 · 剔除恶劣天气）':'闯红灯率 · 里程逆行率 · 订单视觉覆盖率 · 新骑手线下培训覆盖率';
   var dr=document.getElementById('dataRange');
   if(dr){
     if(currentClothingView==='clothing'&&window.ESCORT_DATA&&ESCORT_DATA.dates&&ESCORT_DATA.dates.length){
@@ -2876,28 +2924,37 @@ function exportTableSpeedRider(){
           <td class="sr-name">闯红灯占比</td>
           <td>权重项</td>
           <td>【0, 10】</td>
-          <td class="sr-rule">0%：10分<br>[0%, 15%)：[10, 8] 线性<br>[15%, 25%)：[8, 6] 线性<br>[25%, 35%)：[6, 5] 线性<br>[35%, 45%)：[5, 3] 线性<br>≥45%：0分</td>
-          <td class="sr-left">闯红灯占比=月度站点闯红灯次数/遇到红灯次数</td>
+          <td class="sr-rule">全国划线 + 月环比改善两者取高赋分<br>[0%, 15%]：[10, 8] 或 MoM改善率＞15% 得8分<br>[15%, 25%]：[8, 6] 或 MoM改善率＞10% 得6分<br>[25%, 35%]：[6, 5] 或 MoM改善率＞5% 得5分<br>[35%, 45%]：[5, 3]<br>＞45%：0分</td>
+          <td class="sr-left">闯红灯占比=月度站点闯红灯次数/遇到红灯次数<br>月环比改善率=(上月率-本月率)/上月率（正=改善）</td>
         </tr>
         <tr>
           <td class="sr-name">里程逆行率</td>
           <td>权重项</td>
           <td>【0, 10】</td>
-          <td class="sr-rule">[0%, 2%]：10分<br>[2%, 4%)：[10, 7] 线性<br>[4%, 7%)：[7, 4] 线性<br>[7%, 10%)：[4, 0] 线性<br>[10%, 100%]：0分</td>
-          <td class="sr-left">路段里程逆行率=Σ每日骑手路段逆行里程 / Σ每日骑手路段行驶里程<br>（分子/分母采集骑手口径为"上线或有单状态"）</td>
+          <td class="sr-rule">全国划线 + 月环比改善两者取高赋分<br>[0%, 2%]：10分<br>[2%, 4%]：[10, 7] 或 MoM改善率＞15% 得8分<br>[4%, 7%]：[7, 4] 或 MoM改善率＞10% 得6分<br>[7%, 10%]：[4, 0] 或 MoM改善率＞5% 得5分<br>[10%, 100%]：0分</td>
+          <td class="sr-left">考核里程逆行率=Σ每日骑手路段逆行里程 / Σ每日骑手路段行驶里程<br>（分子/分母采集骑手口径为"上线或有单状态"）</td>
         </tr>
         <tr>
-          <td class="sr-name">美团工服率</td>
+          <td class="sr-name">订单视觉覆盖率</td>
           <td>扣分项</td>
           <td>【-5, 0】</td>
-          <td class="sr-rule">工装检核率&lt;80%：-5分<br>工装检核率≥80%时，按美团工装率赋分：<br>≥92%：0分<br>(90%, 92%]：-2分<br>(88%, 90%]：-3分<br>(85%, 88%]：-4分<br>(0%, 85%]：-5分</td>
-          <td class="sr-left">美团工装率=美团工装图片数 / 工装有效图片数<br>工装检核率=可检核骑手天数 / 有单骑手天数</td>
+          <td class="sr-rule">≥96%：0分<br>[94%, 96%)：-2分<br>[92%, 94%)：-3分<br>[90%, 92%)：-4分<br>＜90%：-5分</td>
+          <td class="sr-left">订单视觉覆盖率=Σ(骑手订单视觉覆盖量)/Σ(所有骑手总完单量)<br>骑手订单视觉覆盖量=骑手工装率×当日跑单量（即看板「美团工服率」vis_rate）<br>恶劣天气与特殊报备周末免抽检；工装检核率仅作参考列，不再参与计分</td>
+        </tr>
+        <tr>
+          <td class="sr-name">新骑手线下培训覆盖率</td>
+          <td>权重项</td>
+          <td>【0, 5】</td>
+          <td class="sr-rule">[98%, 100%]：[2, 5] 线性<br>＜98%：0分</td>
+          <td class="sr-left">新骑手线下培训覆盖率=Σ考核周期内入职新骑手参培考试通过数 / Σ新骑手应参培骑手数<br>数据源：考培-学习明细记录（业务类型=线下培训，项目=新骑手安全专项培训，状态=已通过；入职日期在考核月内）</td>
         </tr>
       </tbody>
     </table>
     <div class="sr-note" style="margin-top:12px;border-top:1px dashed #cfe0ee;padding-top:10px;color:#37474F;">
       <b style="color:#c62828;">保护规则（不参与评价）：</b>当月新接站（以系统首单日期为准）、蓝海拓展站、集约站、兼职站及新疆瑞晨【乌鲁木齐】南郊站不参与评价。<br>
-      <span style="color:#90a4ae;">受保护站点在闯红灯率/逆行率得分、美团工服率得分列显示"不参与"，不计入达标统计。</span>
+      <span style="color:#90a4ae;">受保护站点在闯红灯率/逆行率得分、订单视觉覆盖率得分、新骑手线下培训覆盖率得分列显示"不参与"，不计入达标统计。</span><br>
+      <b>评级得分（安全四项）</b> = 订单视觉覆盖率得分 + 新骑手线下培训覆盖率得分 + 闯红灯占比得分 + 考核里程逆行率得分。<br>
+      <span style="color:#90a4ae;">说明：新骑手线下培训覆盖率目前考培导出仅覆盖华东/中南 11 城 60 站，其余站点显示「-」；月环比改善率取自 monthly_summary.js 上月整月 vs 当月累计。</span>
     </div>
   </div>
 </div>
