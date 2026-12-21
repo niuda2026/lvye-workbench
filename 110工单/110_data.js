@@ -1,31 +1,31 @@
 const EMBEDDED_DATA = {
-  "lastUpdated": "2026-12-21 11:30:52",
+  "lastUpdated": "2026-12-21 13:05:07",
   "sourceUrl": "https://fxgl365.com/110/w/desktop/process/list?activeTab=CURRENT",
   "module": "事件处理",
   "kpi": {
-    "total": 1619,
+    "total": 1621,
     "pending": 5,
-    "processing": 631,
+    "processing": 633,
     "done": 983,
-    "todayNew": 2,
+    "todayNew": 4,
     "cityCount": 31,
     "regionCount": 4,
     "stationCount": 162,
-    "unfinished": 636,
-    "overdue": 619,
-    "overdueMonth": 151,
-    "overdueYear": 546,
+    "unfinished": 638,
+    "overdue": 622,
+    "overdueMonth": 154,
+    "overdueYear": 549,
     "overdueHistory": 73,
-    "urgent": 3,
+    "urgent": 2,
     "soon": 0,
     "noDue": 0,
-    "monthNew": 271,
-    "yearNew": 1146,
+    "monthNew": 273,
+    "yearNew": 1148,
     "history": 473,
     "avgHandleHours": 555.9,
-    "slaOverdueRate": 97.3,
-    "slaOverdueRateMonth": 95.6,
-    "slaOverdueRateYear": 97.0
+    "slaOverdueRate": 97.5,
+    "slaOverdueRateMonth": 96.2,
+    "slaOverdueRateYear": 97.2
   },
   "statusDist": [
     {
@@ -34,7 +34,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "处理中",
-      "value": 631
+      "value": 633
     },
     {
       "name": "待处理",
@@ -85,9 +85,9 @@ const EMBEDDED_DATA = {
     {
       "name": "上海市",
       "full": "上海市",
-      "count": 48,
+      "count": 50,
       "pending": 0,
-      "processing": 22,
+      "processing": 24,
       "done": 26
     },
     {
@@ -294,7 +294,7 @@ const EMBEDDED_DATA = {
   "typeDist": [
     {
       "name": "交通事故",
-      "value": 1258
+      "value": 1260
     },
     {
       "name": "意外事件",
@@ -336,7 +336,7 @@ const EMBEDDED_DATA = {
   "regionDist": [
     {
       "name": "华北大区--加盟",
-      "value": 1348
+      "value": 1347
     },
     {
       "name": "中南大区--加盟",
@@ -344,7 +344,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "华东大区--加盟",
-      "value": 71
+      "value": 75
     },
     {
       "name": "华南大区",
@@ -470,10 +470,34 @@ const EMBEDDED_DATA = {
     },
     {
       "date": "2026-12-21",
-      "count": 2
+      "count": 4
     }
   ],
   "latest": [
+    {
+      "eventNo": "2026122149628",
+      "city": "上海市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-21 12:54:51",
+      "source": "风险线索升级",
+      "region": "华东大区--加盟",
+      "station": "兴必达【上海】新天地站"
+    },
+    {
+      "eventNo": "2026122149618",
+      "city": "上海市",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "reportTime": "2026-12-21 12:50:32",
+      "source": "风险线索升级",
+      "region": "华东大区--加盟",
+      "station": "兴必达【上海】九亭站"
+    },
     {
       "eventNo": "2026122149209",
       "city": "天津市",
@@ -689,30 +713,6 @@ const EMBEDDED_DATA = {
       "source": "风险线索升级",
       "region": "华北大区--加盟",
       "station": "兴必达【秦皇岛】东方明珠城站"
-    },
-    {
-      "eventNo": "2026122047304",
-      "city": "秦皇岛市",
-      "type": "交通事故",
-      "level": "蓝色",
-      "status": "处理完成",
-      "statusRaw": 5,
-      "reportTime": "2026-12-20 17:16:56",
-      "source": "风险线索升级",
-      "region": "华北大区--加盟",
-      "station": "未抓取"
-    },
-    {
-      "eventNo": "2026122046954",
-      "city": "上海市",
-      "type": "交通事故",
-      "level": "黄色",
-      "status": "处理中",
-      "statusRaw": 3,
-      "reportTime": "2026-12-20 15:33:28",
-      "source": "太平洋保险升级",
-      "region": "未抓取",
-      "station": "兴必达【上海】新天地站"
     }
   ],
   "records": [
@@ -731,7 +731,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 01:17:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10923195,
+      "remainSec": -10928850,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -895,7 +895,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 01:23:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10922847,
+      "remainSec": -10928502,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -1054,7 +1054,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-05 10:40:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1385432,
+      "remainSec": -1391087,
       "slaState": "已超时",
       "handleHours": 6098.2,
       "province": "山西省",
@@ -1230,7 +1230,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:02:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -764873,
+      "remainSec": -770528,
       "slaState": "已超时",
       "handleHours": 4512.4,
       "province": "山西省",
@@ -1386,8 +1386,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1797058979000,
-          "delayTime": 1797058979000
+          "delayTime": 1797058979000,
+          "delayTimeLong": 1797058979000
         },
         "related": null
       }
@@ -1407,7 +1407,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:04:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -764800,
+      "remainSec": -770455,
       "slaState": "已超时",
       "handleHours": 5777.4,
       "province": "山西省",
@@ -1586,7 +1586,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:21:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -763771,
+      "remainSec": -769426,
       "slaState": "已超时",
       "handleHours": 5804.0,
       "province": "山西省",
@@ -1745,8 +1745,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1797060081000,
-          "delayTimeLong": 1797060081000
+          "delayTimeLong": 1797060081000,
+          "delayTime": 1797060081000
         },
         "related": null
       }
@@ -1766,7 +1766,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:21:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -763749,
+      "remainSec": -769404,
       "slaState": "已超时",
       "handleHours": 3484.2,
       "province": "山西省",
@@ -1944,7 +1944,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 15:22:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -763724,
+      "remainSec": -769379,
       "slaState": "已超时",
       "handleHours": 2452.4,
       "province": "山西省",
@@ -2104,7 +2104,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-18 03:58:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -286372,
+      "remainSec": -292027,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -2267,7 +2267,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 50.7,
       "province": "山西省",
@@ -2393,8 +2393,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -2414,7 +2414,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1812652,
+      "remainSec": -1818307,
       "slaState": "已超时",
       "handleHours": 17.2,
       "province": "山西省",
@@ -2549,7 +2549,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1812652,
+      "remainSec": -1818307,
       "slaState": "已超时",
       "handleHours": 21.8,
       "province": "山西省",
@@ -2692,8 +2692,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -2713,7 +2713,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1812652,
+      "remainSec": -1818307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -2852,8 +2852,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -2873,7 +2873,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -3021,8 +3021,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -3042,7 +3042,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 22.3,
       "province": "山西省",
@@ -3188,8 +3188,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -3209,7 +3209,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "山西省",
@@ -3364,7 +3364,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -862252,
+      "remainSec": -867907,
       "slaState": "已超时",
       "handleHours": 39.9,
       "province": "北京市",
@@ -3631,8 +3631,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -3652,7 +3652,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1121452,
+      "remainSec": -1127107,
       "slaState": "已超时",
       "handleHours": 77.0,
       "province": "山东省",
@@ -3798,7 +3798,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1812652,
+      "remainSec": -1818307,
       "slaState": "已超时",
       "handleHours": 263.5,
       "province": "河北省",
@@ -3937,8 +3937,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -4066,8 +4066,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -4210,8 +4210,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -4231,7 +4231,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2935852,
+      "remainSec": -2941507,
       "slaState": "已超时",
       "handleHours": 171.9,
       "province": "陕西省",
@@ -4642,8 +4642,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -4832,8 +4832,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -4853,7 +4853,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4836652,
+      "remainSec": -4842307,
       "slaState": "已超时",
       "handleHours": 25.8,
       "province": "陕西省",
@@ -4974,8 +4974,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -4995,7 +4995,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5009452,
+      "remainSec": -5015107,
       "slaState": "已超时",
       "handleHours": 415.4,
       "province": "山西省",
@@ -5260,8 +5260,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -5281,7 +5281,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5268652,
+      "remainSec": -5274307,
       "slaState": "已超时",
       "handleHours": 123.4,
       "province": "陕西省",
@@ -5420,8 +5420,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -5441,7 +5441,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5355052,
+      "remainSec": -5360707,
       "slaState": "已超时",
       "handleHours": 140.3,
       "province": "陕西省",
@@ -5580,7 +5580,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5355052,
+      "remainSec": -5360707,
       "slaState": "已超时",
       "handleHours": 630.7,
       "province": "陕西省",
@@ -5723,7 +5723,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5441452,
+      "remainSec": -5447107,
       "slaState": "已超时",
       "handleHours": 191.5,
       "province": "陕西省",
@@ -5869,7 +5869,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5700652,
+      "remainSec": -5706307,
       "slaState": "已超时",
       "handleHours": 383.6,
       "province": "陕西省",
@@ -5991,8 +5991,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -6012,7 +6012,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -5959852,
+      "remainSec": -5965507,
       "slaState": "已超时",
       "handleHours": 135.9,
       "province": "陕西省",
@@ -6153,7 +6153,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -6219052,
+      "remainSec": -6224707,
       "slaState": "已超时",
       "handleHours": 410.3,
       "province": "陕西省",
@@ -6369,7 +6369,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -6564652,
+      "remainSec": -6570307,
       "slaState": "已超时",
       "handleHours": 61.6,
       "province": "陕西省",
@@ -7108,8 +7108,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -7404,7 +7404,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -8983852,
+      "remainSec": -8989507,
       "slaState": "已超时",
       "handleHours": 113.7,
       "province": "陕西省",
@@ -7538,8 +7538,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -7559,7 +7559,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -9502252,
+      "remainSec": -9507907,
       "slaState": "已超时",
       "handleHours": 108.9,
       "province": "陕西省",
@@ -7861,7 +7861,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -9675052,
+      "remainSec": -9680707,
       "slaState": "已超时",
       "handleHours": 45.7,
       "province": "陕西省",
@@ -8190,7 +8190,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -11403052,
+      "remainSec": -11408707,
       "slaState": "已超时",
       "handleHours": 117.8,
       "province": "陕西省",
@@ -8333,7 +8333,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -11575852,
+      "remainSec": -11581507,
       "slaState": "已超时",
       "handleHours": 73.1,
       "province": "陕西省",
@@ -8468,7 +8468,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -11835052,
+      "remainSec": -11840707,
       "slaState": "已超时",
       "handleHours": 131.3,
       "province": "陕西省",
@@ -8606,8 +8606,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -8921,8 +8921,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -9226,8 +9226,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -9375,8 +9375,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -9755,7 +9755,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -15636652,
+      "remainSec": -15642307,
       "slaState": "已超时",
       "handleHours": 295.6,
       "province": "山西省",
@@ -9920,7 +9920,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -16500652,
+      "remainSec": -16506307,
       "slaState": "已超时",
       "handleHours": 72.0,
       "province": "陕西省",
@@ -10063,7 +10063,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -16587052,
+      "remainSec": -16592707,
       "slaState": "已超时",
       "handleHours": 857.4,
       "province": "山西省",
@@ -10193,8 +10193,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -10214,7 +10214,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -16803052,
+      "remainSec": -16808707,
       "slaState": "已超时",
       "handleHours": 926.4,
       "province": "山西省",
@@ -10537,8 +10537,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -10558,7 +10558,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -17364652,
+      "remainSec": -17370307,
       "slaState": "已超时",
       "handleHours": 43.8,
       "province": "山西省",
@@ -11370,8 +11370,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -11534,8 +11534,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -11882,7 +11882,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -19438252,
+      "remainSec": -19443907,
       "slaState": "已超时",
       "handleHours": 390.8,
       "province": "陕西省",
@@ -12035,8 +12035,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -12056,7 +12056,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -19611052,
+      "remainSec": -19616707,
       "slaState": "已超时",
       "handleHours": 141.6,
       "province": "山西省",
@@ -12711,8 +12711,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -13364,8 +13364,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -13543,8 +13543,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -14021,7 +14021,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -23067052,
+      "remainSec": -23072707,
       "slaState": "已超时",
       "handleHours": 430.4,
       "province": "山西省",
@@ -14503,8 +14503,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -14669,8 +14669,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -14848,8 +14848,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -15029,8 +15029,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -15050,7 +15050,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -25054252,
+      "remainSec": -25059907,
       "slaState": "已超时",
       "handleHours": 1032.5,
       "province": "山西省",
@@ -15179,8 +15179,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -16326,8 +16326,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -16670,8 +16670,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -16834,8 +16834,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -17108,8 +17108,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -17420,8 +17420,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -17620,7 +17620,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -27819052,
+      "remainSec": -27824707,
       "slaState": "已超时",
       "handleHours": 114.3,
       "province": "山西省",
@@ -17734,8 +17734,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -18169,8 +18169,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -18488,8 +18488,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -18653,7 +18653,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -28855852,
+      "remainSec": -28861507,
       "slaState": "已超时",
       "handleHours": 52.7,
       "province": "山西省",
@@ -19126,8 +19126,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -19271,8 +19271,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -19410,8 +19410,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -20084,7 +20084,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -29201452,
+      "remainSec": -29207107,
       "slaState": "已超时",
       "handleHours": 128.7,
       "province": "山西省",
@@ -20530,8 +20530,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -21380,8 +21380,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -21547,7 +21547,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -30151852,
+      "remainSec": -30157507,
       "slaState": "已超时",
       "handleHours": 68.9,
       "province": "陕西省",
@@ -21661,8 +21661,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -21682,7 +21682,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -30151852,
+      "remainSec": -30157507,
       "slaState": "已超时",
       "handleHours": 74.7,
       "province": "山西省",
@@ -21944,8 +21944,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -22121,8 +22121,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -22305,7 +22305,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -31102252,
+      "remainSec": -31107907,
       "slaState": "已超时",
       "handleHours": 52.6,
       "province": "陕西省",
@@ -22601,8 +22601,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -22760,7 +22760,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32052652,
+      "remainSec": -32058307,
       "slaState": "已超时",
       "handleHours": 209.4,
       "province": "山西省",
@@ -22912,7 +22912,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32139052,
+      "remainSec": -32144707,
       "slaState": "已超时",
       "handleHours": 137.3,
       "province": "山西省",
@@ -23532,7 +23532,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32657452,
+      "remainSec": -32663107,
       "slaState": "已超时",
       "handleHours": 100.6,
       "province": "山西省",
@@ -24910,7 +24910,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -33348652,
+      "remainSec": -33354307,
       "slaState": "已超时",
       "handleHours": 44.1,
       "province": "山西省",
@@ -25233,8 +25233,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -25254,7 +25254,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -33521452,
+      "remainSec": -33527107,
       "slaState": "已超时",
       "handleHours": 47.7,
       "province": "山西省",
@@ -26275,8 +26275,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -26296,7 +26296,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34039852,
+      "remainSec": -34045507,
       "slaState": "已超时",
       "handleHours": 162.9,
       "province": "山西省",
@@ -26616,8 +26616,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -26637,7 +26637,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34471852,
+      "remainSec": -34477507,
       "slaState": "已超时",
       "handleHours": 231.6,
       "province": "山西省",
@@ -26774,8 +26774,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -26795,7 +26795,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34471852,
+      "remainSec": -34477507,
       "slaState": "已超时",
       "handleHours": 88.2,
       "province": "陕西省",
@@ -26909,8 +26909,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -26930,7 +26930,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34731052,
+      "remainSec": -34736707,
       "slaState": "已超时",
       "handleHours": 162.7,
       "province": "山西省",
@@ -27067,8 +27067,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -27596,7 +27596,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -34817452,
+      "remainSec": -34823107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "山西省",
@@ -27735,8 +27735,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -27920,7 +27920,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -35249452,
+      "remainSec": -35255107,
       "slaState": "已超时",
       "handleHours": 65.6,
       "province": "陕西省",
@@ -28240,7 +28240,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35551852,
+      "remainSec": -35557507,
       "slaState": "已超时",
       "handleHours": 3171.6,
       "province": "山西省",
@@ -28562,8 +28562,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -28730,8 +28730,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -29281,8 +29281,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -29462,8 +29462,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -29626,8 +29626,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -29647,7 +29647,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -36891052,
+      "remainSec": -36896707,
       "slaState": "已超时",
       "handleHours": 1460.3,
       "province": "山西省",
@@ -29778,8 +29778,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -29956,8 +29956,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -30134,8 +30134,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -30511,7 +30511,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -37927852,
+      "remainSec": -37933507,
       "slaState": "已超时",
       "handleHours": 60.8,
       "province": "陕西省",
@@ -30816,8 +30816,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -31685,7 +31685,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -39655852,
+      "remainSec": -39661507,
       "slaState": "已超时",
       "handleHours": 51.9,
       "province": "陕西省",
@@ -31850,152 +31850,18 @@ const EMBEDDED_DATA = {
       "handlers": [
         "牛艳朝"
       ],
-      "region": "华北大区--加盟",
-      "area": "加盟中西区域",
-      "station": "兴必达【太原】唐槐亭站",
+      "region": "未抓取",
+      "area": "未抓取",
+      "station": "未抓取",
       "stationId": "",
       "orgPath": "",
       "franchisee": "",
-      "riderName": "杨宁",
-      "riderPhone": "181****0202",
-      "riderStation": "兴必达【太原】唐槐亭站",
+      "riderName": "",
+      "riderPhone": "",
+      "riderStation": "",
       "detail": {
-        "eventNo": "2025091202294",
-        "title": "交通事故-交通事故致人伤",
-        "source": "太平洋保险升级",
-        "type": "交通事故",
-        "level": "蓝色",
-        "statusRaw": 5,
-        "status": "处理完成",
-        "occurTime": "2025-09-10 11:04:00",
-        "reportTime": "2025-09-12 17:55:14",
-        "updateTime": "2026-01-05 16:10:10",
-        "endTime": "2026-01-04 15:39:59",
-        "province": "山西省",
-        "city": "太原市",
-        "district": "小店区",
-        "address": "山西省太原市小店区许坦东街",
-        "course": "2025年9月10日11时04分，美团专送骑手杨宁在山西省太原市小店区许坦东街配送过程中因超速行驶与小型车辆发生交通事故，导致骑手轻微伤门诊治疗。骑手未佩戴头盔，事故无第三方伤亡及财产损失，警方未介入。处置人员多次联系骑手未果，9月13日站点确认事故双方已自行和解离场，无平台责任风险，无需进一步协助。事件等级为蓝色，舆情风险等级为B，未引发媒体报道或监管介入。",
-        "region": "华北大区--加盟",
-        "area": "加盟中西区域",
-        "station": "兴必达【太原】唐槐亭站",
-        "stationId": "",
-        "stationType": "",
-        "orgPath": "",
-        "franchisee": "",
-        "cityMerchant": "",
-        "riders": [
-          {
-            "riderId": 64800781,
-            "entryDate": "1757396296",
-            "riderPhone": {
-              "data": null,
-              "token": "jSCOHq~tS0*0202",
-              "dataMask": "181****0202",
-              "unknown": null
-            },
-            "jobStatusDesc": "离职",
-            "orgTypeDesc": "即时配加盟",
-            "riderIdentity": {
-              "data": null,
-              "token": "id_XXXXXAZwI5d533294",
-              "dataMask": "14043**********01X",
-              "unknown": null
-            },
-            "stationName": "兴必达【太原】唐槐亭站",
-            "riderName": "杨宁",
-            "age": "0",
-            "genderDesc": "男",
-            "stationId": "2062961"
-          }
-        ],
-        "tenantCustomInfo": {
-          "4e4425e3": 2,
-          "25": 2,
-          "001026d9": "无",
-          "27f340b6": 0,
-          "6bc2fb6f": 2,
-          "31297c9b": 1,
-          "6f72eaaf": 2,
-          "4263fd60": 2,
-          "da478aa9": 3,
-          "74d46e3f": 1,
-          "0078fe3c": 2,
-          "e60e2199": 3,
-          "9d13ef5b": 2,
-          "1e970e68": 1,
-          "fb22f683": "无",
-          "2967240b": "无",
-          "62429165": 2
-        },
-        "eventTypeInfo": {
-          "33": [
-            1
-          ],
-          "9b6e6c2a": "无",
-          "7a16f69a": 1,
-          "81a8da9f": 1,
-          "19": 3,
-          "874aad49": 2,
-          "2e9772a9": 2,
-          "5452e09e": 1,
-          "ff537655": 2,
-          "9": [
-            3
-          ],
-          "93": 2,
-          "20": "[{\"name\":\"wechat_2025-09-26_154236_429.png\",\"uuid\":\"riskmanager110/wechat_2025-09-26_154236_429_o65c4u.png\"}]",
-          "10": 3,
-          "32": [
-            2,
-            3
-          ],
-          "719caaaf": 4
-        },
-        "attachments": [],
-        "extendInfo": {},
-        "processId": "100449086395",
-        "taskKey": "jspzsks_wait_follow",
-        "checkInfoStatus": "PASS",
-        "checkInfoResult": "",
-        "createAccountId": "jiaocongning",
-        "updateAccountId": "bm_niuyanchao04@BMningboxingdazhisongwangluokejiyouxian",
-        "audit": {
-          "taskKeyTimeDtoList": [
-            {
-              "taskKey": "faqi",
-              "startTime": 1757670914000,
-              "latestTime": 1757670914000,
-              "startTimeLong": 1757670914000,
-              "latestTimeLong": 1757670914000
-            },
-            {
-              "taskKey": "jspzsks_wait_end_response",
-              "startTime": 1757677734000,
-              "latestTime": 1757677758000,
-              "startTimeLong": 1757677734000,
-              "latestTimeLong": 1757677758000
-            },
-            {
-              "taskKey": "jspzsks_wait_response",
-              "startTime": 1757670914000,
-              "latestTime": 1757677734000,
-              "startTimeLong": 1757670914000,
-              "latestTimeLong": 1757677734000
-            },
-            {
-              "taskKey": "jspzsks_wait_follow",
-              "startTime": 1757677758000,
-              "latestTime": 1767512399000,
-              "startTimeLong": 1757677758000,
-              "latestTimeLong": 1767512399000
-            }
-          ],
-          "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
-        },
-        "related": null
+        "_incomplete": true,
+        "eventNo": "2025091202294"
       }
     },
     {
@@ -32286,8 +32152,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -32647,8 +32513,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -32848,7 +32714,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -41211052,
+      "remainSec": -41216707,
       "slaState": "已超时",
       "handleHours": 96.5,
       "province": "山西省",
@@ -32980,8 +32846,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -33178,7 +33044,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -41988652,
+      "remainSec": -41994307,
       "slaState": "已超时",
       "handleHours": 27.7,
       "province": "陕西省",
@@ -33457,8 +33323,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -33478,7 +33344,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -42247852,
+      "remainSec": -42253507,
       "slaState": "已超时",
       "handleHours": 169.7,
       "province": "陕西省",
@@ -33616,7 +33482,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -42334252,
+      "remainSec": -42339907,
       "slaState": "已超时",
       "handleHours": 28.1,
       "province": "陕西省",
@@ -33728,8 +33594,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -33907,8 +33773,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -34230,8 +34096,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -34576,8 +34442,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -34597,7 +34463,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43457452,
+      "remainSec": -43463107,
       "slaState": "已超时",
       "handleHours": 353.0,
       "province": "陕西省",
@@ -34751,7 +34617,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -43630252,
+      "remainSec": -43635907,
       "slaState": "已超时",
       "handleHours": 65.2,
       "province": "陕西省",
@@ -35397,7 +35263,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -44235052,
+      "remainSec": -44240707,
       "slaState": "已超时",
       "handleHours": 501.2,
       "province": "山西省",
@@ -35531,8 +35397,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -35922,8 +35788,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -36096,8 +35962,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -36245,8 +36111,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -36402,8 +36268,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -36576,8 +36442,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -36760,7 +36626,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -45358252,
+      "remainSec": -45363907,
       "slaState": "已超时",
       "handleHours": 817.4,
       "province": "山西省",
@@ -36896,8 +36762,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -37073,8 +36939,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -37237,8 +37103,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -37572,8 +37438,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -37751,8 +37617,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -37933,8 +37799,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -38127,8 +37993,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -38837,8 +38703,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -39527,8 +39393,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -39911,7 +39777,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -47777452,
+      "remainSec": -47783107,
       "slaState": "已超时",
       "handleHours": 1415.0,
       "province": "山西省",
@@ -40060,8 +39926,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -40081,7 +39947,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -47863852,
+      "remainSec": -47869507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "山西省",
@@ -40732,8 +40598,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -41091,8 +40957,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -41112,7 +40978,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -50110252,
+      "remainSec": -50115907,
       "slaState": "已超时",
       "handleHours": 7.7,
       "province": "山西省",
@@ -41416,8 +41282,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -41763,8 +41629,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -41939,8 +41805,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -42809,8 +42675,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -43674,8 +43540,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -45086,8 +44952,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -45262,8 +45128,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -46476,8 +46342,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -46655,8 +46521,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -46832,8 +46698,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -47355,8 +47221,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -47850,8 +47716,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -48021,8 +47887,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -48193,8 +48059,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -48361,8 +48227,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -48865,8 +48731,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -49202,8 +49068,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -49375,8 +49241,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -49701,8 +49567,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -50034,8 +49900,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -50365,8 +50231,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -50706,8 +50572,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -51197,8 +51063,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -51364,8 +51230,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -52045,8 +51911,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -52382,8 +52248,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -52730,8 +52596,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -52905,8 +52771,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -53235,8 +53101,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -53397,8 +53263,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -53752,7 +53618,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -64539052,
+      "remainSec": -64544707,
       "slaState": "已超时",
       "handleHours": 105.6,
       "province": "山西省",
@@ -54052,8 +53918,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -54242,7 +54108,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -65057452,
+      "remainSec": -65063107,
       "slaState": "已超时",
       "handleHours": 19.5,
       "province": "山西省",
@@ -54553,8 +54419,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -55043,8 +54909,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -55206,8 +55072,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -55378,8 +55244,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -55889,8 +55755,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -56228,8 +56094,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -56384,8 +56250,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -56712,8 +56578,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -57041,8 +56907,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -57387,8 +57253,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -57408,7 +57274,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -70241452,
+      "remainSec": -70247107,
       "slaState": "已超时",
       "handleHours": 58.9,
       "province": "山西省",
@@ -57552,8 +57418,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -57573,7 +57439,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-03 09:31:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -46317579,
+      "remainSec": -46323234,
       "slaState": "已超时",
       "handleHours": 34.3,
       "province": "陕西省",
@@ -57744,7 +57610,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-09 08:35:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -45802499,
+      "remainSec": -45808154,
       "slaState": "已超时",
       "handleHours": 13.9,
       "province": "陕西省",
@@ -57905,7 +57771,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-07-21 10:26:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -44759086,
+      "remainSec": -44764741,
       "slaState": "已超时",
       "handleHours": 2149.2,
       "province": "陕西省",
@@ -58053,7 +57919,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-02 10:19:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -43722685,
+      "remainSec": -43728340,
       "slaState": "已超时",
       "handleHours": 14.3,
       "province": "陕西省",
@@ -58194,8 +58060,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1754101167000,
-          "delayTimeLong": 1754101167000
+          "delayTimeLong": 1754101167000,
+          "delayTime": 1754101167000
         },
         "related": null
       }
@@ -58215,7 +58081,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-09 08:34:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -43124167,
+      "remainSec": -43129822,
       "slaState": "已超时",
       "handleHours": 1120.5,
       "province": "陕西省",
@@ -58353,8 +58219,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1754699685000,
-          "delayTime": 1754699685000
+          "delayTime": 1754699685000,
+          "delayTimeLong": 1754699685000
         },
         "related": null
       }
@@ -58374,7 +58240,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-11 17:55:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42917701,
+      "remainSec": -42923356,
       "slaState": "已超时",
       "handleHours": 2158.7,
       "province": "陕西省",
@@ -58507,8 +58373,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1754906151000,
-          "delayTime": 1754906151000
+          "delayTime": 1754906151000,
+          "delayTimeLong": 1754906151000
         },
         "related": null
       }
@@ -58528,7 +58394,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-12 09:11:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42862738,
+      "remainSec": -42868393,
       "slaState": "已超时",
       "handleHours": 1794.7,
       "province": "陕西省",
@@ -58678,7 +58544,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-12 09:12:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42862721,
+      "remainSec": -42868376,
       "slaState": "已超时",
       "handleHours": 2157.2,
       "province": "陕西省",
@@ -58828,7 +58694,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-14 14:34:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42670592,
+      "remainSec": -42676247,
       "slaState": "已超时",
       "handleHours": 358.4,
       "province": "陕西省",
@@ -58983,7 +58849,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-14 14:44:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42669985,
+      "remainSec": -42675640,
       "slaState": "已超时",
       "handleHours": 1437.0,
       "province": "陕西省",
@@ -59154,7 +59020,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-15 00:00:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -42636627,
+      "remainSec": -42642282,
       "slaState": "已超时",
       "handleHours": 18.2,
       "province": "广东省",
@@ -59299,8 +59165,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1755187225000,
-          "delayTimeLong": 1755187225000
+          "delayTimeLong": 1755187225000,
+          "delayTime": 1755187225000
         },
         "related": null
       }
@@ -59320,7 +59186,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-19 19:35:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -42220534,
+      "remainSec": -42226189,
       "slaState": "已超时",
       "handleHours": 727.0,
       "province": "陕西省",
@@ -59469,7 +59335,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-22 09:24:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41997992,
+      "remainSec": -42003647,
       "slaState": "已超时",
       "handleHours": 2179.1,
       "province": "陕西省",
@@ -59607,8 +59473,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1755825860000,
-          "delayTimeLong": 1755825860000
+          "delayTimeLong": 1755825860000,
+          "delayTime": 1755825860000
         },
         "related": null
       }
@@ -59628,7 +59494,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-22 09:24:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41997982,
+      "remainSec": -42003637,
       "slaState": "已超时",
       "handleHours": 1456.5,
       "province": "陕西省",
@@ -59776,8 +59642,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1755825870000,
-          "delayTimeLong": 1755825870000
+          "delayTimeLong": 1755825870000,
+          "delayTime": 1755825870000
         },
         "related": null
       }
@@ -59797,7 +59663,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-27 11:30:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41558432,
+      "remainSec": -41564087,
       "slaState": "已超时",
       "handleHours": 2511.2,
       "province": "陕西省",
@@ -59956,7 +59822,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-08-31 10:19:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -41217101,
+      "remainSec": -41222756,
       "slaState": "已超时",
       "handleHours": 3259.1,
       "province": "陕西省",
@@ -60096,8 +59962,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1756606751000,
-          "delayTimeLong": 1756606751000
+          "delayTimeLong": 1756606751000,
+          "delayTime": 1756606751000
         },
         "related": null
       }
@@ -60117,7 +59983,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-09-04 09:32:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -40874302,
+      "remainSec": -40879957,
       "slaState": "已超时",
       "handleHours": 147.6,
       "province": "陕西省",
@@ -60296,7 +60162,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-10-28 19:55:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -36171298,
+      "remainSec": -36176953,
       "slaState": "已超时",
       "handleHours": 2909.9,
       "province": "陕西省",
@@ -60411,8 +60277,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1761652554000,
-          "delayTime": 1761652554000
+          "delayTime": 1761652554000,
+          "delayTimeLong": 1761652554000
         },
         "related": null
       }
@@ -60432,7 +60298,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2025-11-19 10:07:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -34305802,
+      "remainSec": -34311457,
       "slaState": "已超时",
       "handleHours": 28.7,
       "province": "山西省",
@@ -60595,7 +60461,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-09 23:10:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -22076421,
+      "remainSec": -22082076,
       "slaState": "已超时",
       "handleHours": 579.3,
       "province": "陕西省",
@@ -60765,7 +60631,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-09 23:10:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -22076402,
+      "remainSec": -22082057,
       "slaState": "已超时",
       "handleHours": 2135.5,
       "province": "陕西省",
@@ -60922,8 +60788,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1775747450000,
-          "delayTime": 1775747450000
+          "delayTime": 1775747450000,
+          "delayTimeLong": 1775747450000
         },
         "related": null
       }
@@ -60943,7 +60809,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-17 22:55:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -21386096,
+      "remainSec": -21391751,
       "slaState": "已超时",
       "handleHours": 12.4,
       "province": "陕西省",
@@ -61079,8 +60945,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1776437756000,
-          "delayTimeLong": 1776437756000
+          "delayTimeLong": 1776437756000,
+          "delayTime": 1776437756000
         },
         "related": null
       }
@@ -61100,7 +60966,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-17 22:57:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -21385999,
+      "remainSec": -21391654,
       "slaState": "已超时",
       "handleHours": 6.4,
       "province": "陕西省",
@@ -61257,7 +61123,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-21 20:00:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -21051033,
+      "remainSec": -21056688,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -61386,8 +61252,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1776772819000,
-          "delayTimeLong": 1776772819000
+          "delayTimeLong": 1776772819000,
+          "delayTime": 1776772819000
         },
         "related": null
       }
@@ -61407,7 +61273,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-22 12:51:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20990383,
+      "remainSec": -20996038,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -61555,7 +61421,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-04-27 21:42:48",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20526484,
+      "remainSec": -20532139,
       "slaState": "已超时",
       "handleHours": 107.9,
       "province": "陕西省",
@@ -61724,7 +61590,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-01 20:34:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20184985,
+      "remainSec": -20190640,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -61868,8 +61734,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1777638867000,
-          "delayTimeLong": 1777638867000
+          "delayTimeLong": 1777638867000,
+          "delayTime": 1777638867000
         },
         "related": null
       }
@@ -61889,7 +61755,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-02 13:41:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -20123339,
+      "remainSec": -20128994,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -62049,7 +61915,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-05-09 08:30:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -19537224,
+      "remainSec": -19542879,
       "slaState": "已超时",
       "handleHours": 372.5,
       "province": "陕西省",
@@ -62194,8 +62060,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1778286628000,
-          "delayTime": 1778286628000
+          "delayTime": 1778286628000,
+          "delayTimeLong": 1778286628000
         },
         "related": null
       }
@@ -62215,7 +62081,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-12 17:58:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -16565527,
+      "remainSec": -16571182,
       "slaState": "已超时",
       "handleHours": 20.6,
       "province": "陕西省",
@@ -62375,7 +62241,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-21 21:01:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -15776989,
+      "remainSec": -15782644,
       "slaState": "已超时",
       "handleHours": 20.1,
       "province": "陕西省",
@@ -62533,7 +62399,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-22 22:40:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -15684622,
+      "remainSec": -15690277,
       "slaState": "已超时",
       "handleHours": 10.2,
       "province": "陕西省",
@@ -62688,7 +62554,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-06-29 17:14:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -15099404,
+      "remainSec": -15105059,
       "slaState": "已超时",
       "handleHours": 22.6,
       "province": "陕西省",
@@ -62851,8 +62717,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1782724448000,
-          "delayTimeLong": 1782724448000
+          "delayTimeLong": 1782724448000,
+          "delayTime": 1782724448000
         },
         "related": null
       }
@@ -62872,7 +62738,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-03 23:23:42",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14731630,
+      "remainSec": -14737285,
       "slaState": "已超时",
       "handleHours": 10.0,
       "province": "陕西省",
@@ -62999,8 +62865,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1783092222000,
-          "delayTime": 1783092222000
+          "delayTime": 1783092222000,
+          "delayTimeLong": 1783092222000
         },
         "related": null
       }
@@ -63020,7 +62886,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-04 20:25:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14655914,
+      "remainSec": -14661569,
       "slaState": "已超时",
       "handleHours": 90.7,
       "province": "陕西省",
@@ -63177,7 +63043,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-05 09:06:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14610248,
+      "remainSec": -14615903,
       "slaState": "已超时",
       "handleHours": 360.5,
       "province": "陕西省",
@@ -63328,7 +63194,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-08 22:07:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -14304189,
+      "remainSec": -14309844,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -63481,7 +63347,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-12 16:01:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13980542,
+      "remainSec": -13986197,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -63610,8 +63476,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1783843310000,
-          "delayTime": 1783843310000
+          "delayTime": 1783843310000,
+          "delayTimeLong": 1783843310000
         },
         "related": null
       }
@@ -63631,7 +63497,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-16 17:31:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13629542,
+      "remainSec": -13635197,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -63785,7 +63651,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-22 17:31:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13111153,
+      "remainSec": -13116808,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -63957,7 +63823,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-23 09:57:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13052008,
+      "remainSec": -13057663,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -64088,8 +63954,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1784771844000,
-          "delayTime": 1784771844000
+          "delayTime": 1784771844000,
+          "delayTimeLong": 1784771844000
         },
         "related": null
       }
@@ -64109,7 +63975,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-23 16:42:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -13027701,
+      "remainSec": -13033356,
       "slaState": "已超时",
       "handleHours": 23.8,
       "province": "陕西省",
@@ -64259,7 +64125,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-24 01:04:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12997594,
+      "remainSec": -13003249,
       "slaState": "已超时",
       "handleHours": 10.1,
       "province": "陕西省",
@@ -64393,8 +64259,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1784826258000,
-          "delayTime": 1784826258000
+          "delayTime": 1784826258000,
+          "delayTimeLong": 1784826258000
         },
         "related": null
       }
@@ -64414,7 +64280,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-25 20:58:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -12839544,
+      "remainSec": -12845199,
       "slaState": "已超时",
       "handleHours": 4.3,
       "province": "陕西省",
@@ -64549,8 +64415,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1784984308000,
-          "delayTimeLong": 1784984308000
+          "delayTimeLong": 1784984308000,
+          "delayTime": 1784984308000
         },
         "related": null
       }
@@ -64570,7 +64436,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-27 15:42:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12685716,
+      "remainSec": -12691371,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -64741,7 +64607,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-27 23:39:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12657074,
+      "remainSec": -12662729,
       "slaState": "已超时",
       "handleHours": 4.5,
       "province": "陕西省",
@@ -64875,8 +64741,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1785166778000,
-          "delayTimeLong": 1785166778000
+          "delayTimeLong": 1785166778000,
+          "delayTime": 1785166778000
         },
         "related": null
       }
@@ -64896,7 +64762,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-07-31 09:34:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12362153,
+      "remainSec": -12367808,
       "slaState": "已超时",
       "handleHours": 26.5,
       "province": "陕西省",
@@ -65018,8 +64884,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1785461699000,
-          "delayTime": 1785461699000
+          "delayTime": 1785461699000,
+          "delayTimeLong": 1785461699000
         },
         "related": null
       }
@@ -65039,7 +64905,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-03 20:12:26",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -12064706,
+      "remainSec": -12070361,
       "slaState": "已超时",
       "handleHours": 2.9,
       "province": "陕西省",
@@ -65182,7 +65048,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-03 22:43:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -12055635,
+      "remainSec": -12061290,
       "slaState": "已超时",
       "handleHours": 12.0,
       "province": "陕西省",
@@ -65324,7 +65190,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-06 20:13:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11805460,
+      "remainSec": -11811115,
       "slaState": "已超时",
       "handleHours": 49.9,
       "province": "陕西省",
@@ -65463,8 +65329,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1786018392000,
-          "delayTimeLong": 1786018392000
+          "delayTimeLong": 1786018392000,
+          "delayTime": 1786018392000
         },
         "related": null
       }
@@ -65484,7 +65350,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-06 22:10:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11798419,
+      "remainSec": -11804074,
       "slaState": "已超时",
       "handleHours": 5.9,
       "province": "陕西省",
@@ -65642,7 +65508,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-07 16:21:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11732970,
+      "remainSec": -11738625,
       "slaState": "已超时",
       "handleHours": 2.0,
       "province": "陕西省",
@@ -65780,8 +65646,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1786090882000,
-          "delayTimeLong": 1786090882000
+          "delayTimeLong": 1786090882000,
+          "delayTime": 1786090882000
         },
         "related": null
       }
@@ -65801,7 +65667,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-11 20:37:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -11371982,
+      "remainSec": -11377637,
       "slaState": "已超时",
       "handleHours": 3.4,
       "province": "陕西省",
@@ -65957,7 +65823,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 02:04:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11179558,
+      "remainSec": -11185213,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -66128,7 +65994,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 13:40:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11137825,
+      "remainSec": -11143480,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66299,7 +66165,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 22:22:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11106511,
+      "remainSec": -11112166,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66469,7 +66335,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-14 22:49:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11104871,
+      "remainSec": -11110526,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66617,8 +66483,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1786718981000,
-          "delayTime": 1786718981000
+          "delayTime": 1786718981000,
+          "delayTimeLong": 1786718981000
         },
         "related": null
       }
@@ -66638,7 +66504,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 00:42:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11098131,
+      "remainSec": -11103786,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66809,7 +66675,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 01:37:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11094786,
+      "remainSec": -11100441,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -66988,7 +66854,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 01:39:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11094668,
+      "remainSec": -11100323,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67164,7 +67030,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 15:39:45",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11044267,
+      "remainSec": -11049922,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67336,7 +67202,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-15 16:02:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -11042904,
+      "remainSec": -11048559,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -67487,8 +67353,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1786780948000,
-          "delayTime": 1786780948000
+          "delayTime": 1786780948000,
+          "delayTimeLong": 1786780948000
         },
         "related": null
       }
@@ -67508,7 +67374,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-16 19:55:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -10942497,
+      "remainSec": -10948152,
       "slaState": "已超时",
       "handleHours": 409.2,
       "province": "陕西省",
@@ -67675,7 +67541,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-17 15:36:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10871633,
+      "remainSec": -10877288,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -67846,7 +67712,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 09:18:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10548731,
+      "remainSec": -10554386,
       "slaState": "已超时",
       "handleHours": 15.7,
       "province": "陕西省",
@@ -67978,8 +67844,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1787275121000,
-          "delayTimeLong": 1787275121000
+          "delayTimeLong": 1787275121000,
+          "delayTime": 1787275121000
         },
         "related": null
       }
@@ -67999,7 +67865,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 14:47:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10528983,
+      "remainSec": -10534638,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -68159,7 +68025,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-21 17:46:28",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10518264,
+      "remainSec": -10523919,
       "slaState": "已超时",
       "handleHours": 22.0,
       "province": "陕西省",
@@ -68310,7 +68176,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-22 17:17:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10433586,
+      "remainSec": -10439241,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -68460,7 +68326,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-22 21:55:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10416906,
+      "remainSec": -10422561,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -68615,7 +68481,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 15:24:35",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10267577,
+      "remainSec": -10273232,
       "slaState": "已超时",
       "handleHours": 25.0,
       "province": "陕西省",
@@ -68751,8 +68617,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1787556275000,
-          "delayTimeLong": 1787556275000
+          "delayTimeLong": 1787556275000,
+          "delayTime": 1787556275000
         },
         "related": null
       }
@@ -68772,7 +68638,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 17:25:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10260322,
+      "remainSec": -10265977,
       "slaState": "已超时",
       "handleHours": 42.5,
       "province": "陕西省",
@@ -68900,8 +68766,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1787563530000,
-          "delayTimeLong": 1787563530000
+          "delayTimeLong": 1787563530000,
+          "delayTime": 1787563530000
         },
         "related": null
       }
@@ -68921,7 +68787,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-24 19:10:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10254021,
+      "remainSec": -10259676,
       "slaState": "已超时",
       "handleHours": 22.2,
       "province": "陕西省",
@@ -69092,7 +68958,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-26 23:18:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10066364,
+      "remainSec": -10072019,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -69262,7 +69128,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-26 23:20:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10066195,
+      "remainSec": -10071850,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -69425,7 +69291,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-27 15:46:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -10007075,
+      "remainSec": -10012730,
       "slaState": "已超时",
       "handleHours": 22.1,
       "province": "陕西省",
@@ -69559,8 +69425,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1787816777000,
-          "delayTime": 1787816777000
+          "delayTime": 1787816777000,
+          "delayTimeLong": 1787816777000
         },
         "related": null
       }
@@ -69580,7 +69446,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-27 17:45:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9999923,
+      "remainSec": -10005578,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -69734,7 +69600,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-28 09:44:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9942363,
+      "remainSec": -9948018,
       "slaState": "已超时",
       "handleHours": 1024.7,
       "province": "陕西省",
@@ -69892,8 +69758,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1787881489000,
-          "delayTime": 1787881489000
+          "delayTime": 1787881489000,
+          "delayTimeLong": 1787881489000
         },
         "related": null
       }
@@ -69913,7 +69779,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-29 17:32:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9827893,
+      "remainSec": -9833548,
       "slaState": "已超时",
       "handleHours": 1636.8,
       "province": "陕西省",
@@ -70082,8 +69948,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1787995959000,
-          "delayTime": 1787995959000
+          "delayTime": 1787995959000,
+          "delayTimeLong": 1787995959000
         },
         "related": null
       }
@@ -70103,7 +69969,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-30 15:05:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9750303,
+      "remainSec": -9755958,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70255,8 +70121,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788073549000,
-          "delayTime": 1788073549000
+          "delayTime": 1788073549000,
+          "delayTimeLong": 1788073549000
         },
         "related": null
       }
@@ -70276,7 +70142,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-30 15:37:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9748399,
+      "remainSec": -9754054,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70454,7 +70320,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:00:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9671444,
+      "remainSec": -9677099,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70608,8 +70474,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788152408000,
-          "delayTimeLong": 1788152408000
+          "delayTimeLong": 1788152408000,
+          "delayTime": 1788152408000
         },
         "related": null
       }
@@ -70629,7 +70495,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:06:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9671070,
+      "remainSec": -9676725,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70806,7 +70672,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:08:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9670928,
+      "remainSec": -9676583,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -70985,7 +70851,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:12:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9670691,
+      "remainSec": -9676346,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71142,8 +71008,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788153161000,
-          "delayTime": 1788153161000
+          "delayTime": 1788153161000,
+          "delayTimeLong": 1788153161000
         },
         "related": null
       }
@@ -71163,7 +71029,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:15:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9670523,
+      "remainSec": -9676178,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71342,7 +71208,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:19:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9670259,
+      "remainSec": -9675914,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71513,7 +71379,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:23:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9670053,
+      "remainSec": -9675708,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71671,8 +71537,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788153799000,
-          "delayTime": 1788153799000
+          "delayTime": 1788153799000,
+          "delayTimeLong": 1788153799000
         },
         "related": null
       }
@@ -71692,7 +71558,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:26:35",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9669857,
+      "remainSec": -9675512,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -71864,7 +71730,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:29:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9669680,
+      "remainSec": -9675335,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72018,8 +71884,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788154172000,
-          "delayTimeLong": 1788154172000
+          "delayTimeLong": 1788154172000,
+          "delayTime": 1788154172000
         },
         "related": null
       }
@@ -72039,7 +71905,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:33:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9669453,
+      "remainSec": -9675108,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72197,8 +72063,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788154399000,
-          "delayTimeLong": 1788154399000
+          "delayTimeLong": 1788154399000,
+          "delayTime": 1788154399000
         },
         "related": null
       }
@@ -72218,7 +72084,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:41:05",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9668987,
+      "remainSec": -9674642,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72389,7 +72255,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:43:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9668842,
+      "remainSec": -9674497,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -72566,7 +72432,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:53:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9668221,
+      "remainSec": -9673876,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72742,7 +72608,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 13:57:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9667996,
+      "remainSec": -9673651,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -72921,7 +72787,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 14:00:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9667821,
+      "remainSec": -9673476,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73100,7 +72966,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:07:15",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9663817,
+      "remainSec": -9669472,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73256,8 +73122,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788160035000,
-          "delayTime": 1788160035000
+          "delayTime": 1788160035000,
+          "delayTimeLong": 1788160035000
         },
         "related": null
       }
@@ -73277,7 +73143,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:31:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9662372,
+      "remainSec": -9668027,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73458,7 +73324,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:42:23",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9661709,
+      "remainSec": -9667364,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73635,7 +73501,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 15:48:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9661334,
+      "remainSec": -9666989,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73813,7 +73679,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:17:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9659628,
+      "remainSec": -9665283,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -73984,7 +73850,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:30:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9658849,
+      "remainSec": -9664504,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74161,7 +74027,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:34:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9658612,
+      "remainSec": -9664267,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74334,7 +74200,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 16:49:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9657661,
+      "remainSec": -9663316,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74483,8 +74349,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788166191000,
-          "delayTime": 1788166191000
+          "delayTime": 1788166191000,
+          "delayTimeLong": 1788166191000
         },
         "related": null
       }
@@ -74504,7 +74370,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 18:11:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9652775,
+      "remainSec": -9658430,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -74653,8 +74519,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788171077000,
-          "delayTimeLong": 1788171077000
+          "delayTimeLong": 1788171077000,
+          "delayTime": 1788171077000
         },
         "related": null
       }
@@ -74674,7 +74540,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 19:00:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9649809,
+      "remainSec": -9655464,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "陕西省",
@@ -74817,8 +74683,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788174043000,
-          "delayTimeLong": 1788174043000
+          "delayTimeLong": 1788174043000,
+          "delayTime": 1788174043000
         },
         "related": null
       }
@@ -74838,7 +74704,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-08-31 19:47:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9646977,
+      "remainSec": -9652632,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -75013,7 +74879,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-04 21:39:47",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9294665,
+      "remainSec": -9300320,
       "slaState": "已超时",
       "handleHours": 3.9,
       "province": "陕西省",
@@ -75134,8 +75000,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788529187000,
-          "delayTime": 1788529187000
+          "delayTime": 1788529187000,
+          "delayTimeLong": 1788529187000
         },
         "related": null
       }
@@ -75155,7 +75021,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-05 11:41:27",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -9244165,
+      "remainSec": -9249820,
       "slaState": "已超时",
       "handleHours": 1436.4,
       "province": "陕西省",
@@ -75342,7 +75208,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-07 15:54:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9056162,
+      "remainSec": -9061817,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -75493,8 +75359,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1788767690000,
-          "delayTimeLong": 1788767690000
+          "delayTimeLong": 1788767690000,
+          "delayTime": 1788767690000
         },
         "related": null
       }
@@ -75514,7 +75380,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-07 19:19:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -9043857,
+      "remainSec": -9049512,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "陕西省",
@@ -75678,7 +75544,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:16:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8856886,
+      "remainSec": -8862541,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -75856,7 +75722,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:24:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8856383,
+      "remainSec": -8862038,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -76010,8 +75876,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1788967469000,
-          "delayTime": 1788967469000
+          "delayTime": 1788967469000,
+          "delayTimeLong": 1788967469000
         },
         "related": null
       }
@@ -76031,7 +75897,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-09 23:40:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8855408,
+      "remainSec": -8861063,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -76200,7 +76066,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-11 21:41:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8689776,
+      "remainSec": -8695431,
       "slaState": "已超时",
       "handleHours": 12.6,
       "province": "陕西省",
@@ -76344,8 +76210,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789134076000,
-          "delayTimeLong": 1789134076000
+          "delayTimeLong": 1789134076000,
+          "delayTime": 1789134076000
         },
         "related": null
       }
@@ -76365,7 +76231,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:49:15",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8458897,
+      "remainSec": -8464552,
       "slaState": "已超时",
       "handleHours": 1824.8,
       "province": "陕西省",
@@ -76536,7 +76402,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:49:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8458876,
+      "remainSec": -8464531,
       "slaState": "已超时",
       "handleHours": 1530.8,
       "province": "陕西省",
@@ -76686,8 +76552,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789364976000,
-          "delayTime": 1789364976000
+          "delayTime": 1789364976000,
+          "delayTimeLong": 1789364976000
         },
         "related": null
       }
@@ -76707,7 +76573,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:52:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8458673,
+      "remainSec": -8464328,
       "slaState": "已超时",
       "handleHours": 1530.7,
       "province": "陕西省",
@@ -76882,7 +76748,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-14 13:53:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -8458617,
+      "remainSec": -8464272,
       "slaState": "已超时",
       "handleHours": 1530.3,
       "province": "陕西省",
@@ -77061,7 +76927,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 15:52:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7846673,
+      "remainSec": -7852328,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77219,8 +77085,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789977179000,
-          "delayTime": 1789977179000
+          "delayTime": 1789977179000,
+          "delayTimeLong": 1789977179000
         },
         "related": null
       }
@@ -77240,7 +77106,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 15:57:44",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7846388,
+      "remainSec": -7852043,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77411,7 +77277,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:00:16",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7846236,
+      "remainSec": -7851891,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77563,8 +77429,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789977616000,
-          "delayTimeLong": 1789977616000
+          "delayTimeLong": 1789977616000,
+          "delayTime": 1789977616000
         },
         "related": null
       }
@@ -77584,7 +77450,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:04:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7845980,
+      "remainSec": -7851635,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77755,7 +77621,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:07:58",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7845774,
+      "remainSec": -7851429,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -77931,7 +77797,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:12:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7845494,
+      "remainSec": -7851149,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -78081,8 +77947,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789978358000,
-          "delayTimeLong": 1789978358000
+          "delayTimeLong": 1789978358000,
+          "delayTime": 1789978358000
         },
         "related": null
       }
@@ -78102,7 +77968,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:39:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7843876,
+      "remainSec": -7849531,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78273,7 +78139,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:41:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7843737,
+      "remainSec": -7849392,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78444,7 +78310,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:46:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7843492,
+      "remainSec": -7849147,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78594,8 +78460,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789980360000,
-          "delayTimeLong": 1789980360000
+          "delayTimeLong": 1789980360000,
+          "delayTime": 1789980360000
         },
         "related": null
       }
@@ -78615,7 +78481,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:49:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7843293,
+      "remainSec": -7848948,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78794,7 +78660,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:52:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7843129,
+      "remainSec": -7848784,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -78971,7 +78837,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:54:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7842993,
+      "remainSec": -7848648,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79144,7 +79010,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 16:57:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7842789,
+      "remainSec": -7848444,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79302,8 +79168,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789981063000,
-          "delayTime": 1789981063000
+          "delayTime": 1789981063000,
+          "delayTimeLong": 1789981063000
         },
         "related": null
       }
@@ -79323,7 +79189,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:00:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7842627,
+      "remainSec": -7848282,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79473,8 +79339,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789981225000,
-          "delayTimeLong": 1789981225000
+          "delayTimeLong": 1789981225000,
+          "delayTime": 1789981225000
         },
         "related": null
       }
@@ -79494,7 +79360,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:03:05",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7842467,
+      "remainSec": -7848122,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79635,8 +79501,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789981385000,
-          "delayTime": 1789981385000
+          "delayTime": 1789981385000,
+          "delayTimeLong": 1789981385000
         },
         "related": null
       }
@@ -79656,7 +79522,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:08:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7842140,
+      "remainSec": -7847795,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79799,8 +79665,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789981712000,
-          "delayTime": 1789981712000
+          "delayTime": 1789981712000,
+          "delayTimeLong": 1789981712000
         },
         "related": null
       }
@@ -79820,7 +79686,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:11:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7841968,
+      "remainSec": -7847623,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -79970,8 +79836,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789981884000,
-          "delayTimeLong": 1789981884000
+          "delayTimeLong": 1789981884000,
+          "delayTime": 1789981884000
         },
         "related": null
       }
@@ -79991,7 +79857,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:14:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7841811,
+      "remainSec": -7847466,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80148,8 +80014,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789982041000,
-          "delayTimeLong": 1789982041000
+          "delayTimeLong": 1789982041000,
+          "delayTime": 1789982041000
         },
         "related": null
       }
@@ -80169,7 +80035,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:18:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7841568,
+      "remainSec": -7847223,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80348,7 +80214,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:20:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7841439,
+      "remainSec": -7847094,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80498,8 +80364,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789982413000,
-          "delayTimeLong": 1789982413000
+          "delayTimeLong": 1789982413000,
+          "delayTime": 1789982413000
         },
         "related": null
       }
@@ -80519,7 +80385,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:24:30",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7841182,
+      "remainSec": -7846837,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80690,7 +80556,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:29:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7840872,
+      "remainSec": -7846527,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -80852,7 +80718,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:33:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7840651,
+      "remainSec": -7846306,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81008,7 +80874,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:36:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7840484,
+      "remainSec": -7846139,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81179,7 +81045,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:39:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7840287,
+      "remainSec": -7845942,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81329,8 +81195,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789983565000,
-          "delayTimeLong": 1789983565000
+          "delayTimeLong": 1789983565000,
+          "delayTime": 1789983565000
         },
         "related": null
       }
@@ -81350,7 +81216,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:48:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7839721,
+      "remainSec": -7845376,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -81506,8 +81372,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789984131000,
-          "delayTime": 1789984131000
+          "delayTime": 1789984131000,
+          "delayTimeLong": 1789984131000
         },
         "related": null
       }
@@ -81527,7 +81393,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:51:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7839591,
+      "remainSec": -7845246,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81705,7 +81571,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:57:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7839228,
+      "remainSec": -7844883,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -81884,7 +81750,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 17:59:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7839106,
+      "remainSec": -7844761,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82055,7 +81921,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:01:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7838982,
+      "remainSec": -7844637,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82198,8 +82064,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789984870000,
-          "delayTimeLong": 1789984870000
+          "delayTimeLong": 1789984870000,
+          "delayTime": 1789984870000
         },
         "related": null
       }
@@ -82219,7 +82085,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:08:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7838571,
+      "remainSec": -7844226,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82396,7 +82262,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:12:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7838332,
+      "remainSec": -7843987,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82554,8 +82420,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789985520000,
-          "delayTime": 1789985520000
+          "delayTime": 1789985520000,
+          "delayTimeLong": 1789985520000
         },
         "related": null
       }
@@ -82575,7 +82441,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:13:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7838218,
+      "remainSec": -7843873,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82737,7 +82603,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:19:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7837858,
+      "remainSec": -7843513,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -82893,8 +82759,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1789985994000,
-          "delayTime": 1789985994000
+          "delayTime": 1789985994000,
+          "delayTimeLong": 1789985994000
         },
         "related": null
       }
@@ -82914,7 +82780,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:23:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7837654,
+      "remainSec": -7843309,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83085,7 +82951,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:26:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7837435,
+      "remainSec": -7843090,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83264,7 +83130,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:29:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7837269,
+      "remainSec": -7842924,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83410,8 +83276,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789986583000,
-          "delayTimeLong": 1789986583000
+          "delayTimeLong": 1789986583000,
+          "delayTime": 1789986583000
         },
         "related": null
       }
@@ -83431,7 +83297,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-21 18:32:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7837112,
+      "remainSec": -7842767,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83589,8 +83455,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1789986740000,
-          "delayTimeLong": 1789986740000
+          "delayTimeLong": 1789986740000,
+          "delayTime": 1789986740000
         },
         "related": null
       }
@@ -83610,7 +83476,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 11:15:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7776941,
+      "remainSec": -7782596,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83769,8 +83635,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1790046911000,
-          "delayTimeLong": 1790046911000
+          "delayTimeLong": 1790046911000,
+          "delayTime": 1790046911000
         },
         "related": null
       }
@@ -83790,7 +83656,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 11:33:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7775817,
+      "remainSec": -7781472,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -83961,7 +83827,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-22 18:48:58",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7749714,
+      "remainSec": -7755369,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -84141,7 +84007,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-27 02:40:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7375844,
+      "remainSec": -7381499,
       "slaState": "已超时",
       "handleHours": 36.8,
       "province": "陕西省",
@@ -84293,7 +84159,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-09-29 22:34:19",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -7131393,
+      "remainSec": -7137048,
       "slaState": "已超时",
       "handleHours": 1.8,
       "province": "陕西省",
@@ -84451,7 +84317,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-01 19:56:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6968049,
+      "remainSec": -6973704,
       "slaState": "已超时",
       "handleHours": 17.9,
       "province": "陕西省",
@@ -84587,8 +84453,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1790855803000,
-          "delayTimeLong": 1790855803000
+          "delayTimeLong": 1790855803000,
+          "delayTime": 1790855803000
         },
         "related": null
       }
@@ -84608,7 +84474,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-03 16:28:29",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6807743,
+      "remainSec": -6813398,
       "slaState": "已超时",
       "handleHours": 32.2,
       "province": "陕西省",
@@ -84737,8 +84603,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791016109000,
-          "delayTimeLong": 1791016109000
+          "delayTimeLong": 1791016109000,
+          "delayTime": 1791016109000
         },
         "related": null
       }
@@ -84758,7 +84624,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-06 20:59:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -6532309,
+      "remainSec": -6537964,
       "slaState": "已超时",
       "handleHours": 7.0,
       "province": "陕西省",
@@ -84895,8 +84761,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1791291543000,
-          "delayTime": 1791291543000
+          "delayTime": 1791291543000,
+          "delayTimeLong": 1791291543000
         },
         "related": null
       }
@@ -84916,7 +84782,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:24",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468688,
+      "remainSec": -6474343,
       "slaState": "已超时",
       "handleHours": 2014.9,
       "province": "陕西省",
@@ -85096,7 +84962,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468687,
+      "remainSec": -6474342,
       "slaState": "已超时",
       "handleHours": 2015.2,
       "province": "陕西省",
@@ -85273,7 +85139,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:39:48",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468664,
+      "remainSec": -6474319,
       "slaState": "已超时",
       "handleHours": 2015.4,
       "province": "陕西省",
@@ -85446,8 +85312,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791355188000,
-          "delayTimeLong": 1791355188000
+          "delayTimeLong": 1791355188000,
+          "delayTime": 1791355188000
         },
         "related": null
       }
@@ -85467,7 +85333,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:42:43",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468489,
+      "remainSec": -6474144,
       "slaState": "已超时",
       "handleHours": 1919.3,
       "province": "陕西省",
@@ -85642,7 +85508,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:44:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468402,
+      "remainSec": -6474057,
       "slaState": "已超时",
       "handleHours": 2015.7,
       "province": "陕西省",
@@ -85785,8 +85651,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791355450000,
-          "delayTimeLong": 1791355450000
+          "delayTimeLong": 1791355450000,
+          "delayTime": 1791355450000
         },
         "related": null
       }
@@ -85806,7 +85672,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-07 14:45:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -6468349,
+      "remainSec": -6474004,
       "slaState": "已超时",
       "handleHours": 1082.0,
       "province": "陕西省",
@@ -85981,7 +85847,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-09 21:41:54",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -6270538,
+      "remainSec": -6276193,
       "slaState": "已超时",
       "handleHours": 3.3,
       "province": "陕西省",
@@ -86131,7 +85997,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-11 19:33:25",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -6105447,
+      "remainSec": -6111102,
       "slaState": "已超时",
       "handleHours": 266.5,
       "province": "陕西省",
@@ -86306,7 +86172,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 14:28:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5864552,
+      "remainSec": -5870207,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -86465,8 +86331,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1791959300000,
-          "delayTime": 1791959300000
+          "delayTime": 1791959300000,
+          "delayTimeLong": 1791959300000
         },
         "related": null
       }
@@ -86486,7 +86352,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:04:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5862399,
+      "remainSec": -5868054,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -86662,7 +86528,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:06:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5862235,
+      "remainSec": -5867890,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -86818,8 +86684,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1791961617000,
-          "delayTime": 1791961617000
+          "delayTime": 1791961617000,
+          "delayTimeLong": 1791961617000
         },
         "related": null
       }
@@ -86839,7 +86705,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:15:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5861731,
+      "remainSec": -5867386,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -86992,8 +86858,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791962121000,
-          "delayTimeLong": 1791962121000
+          "delayTimeLong": 1791962121000,
+          "delayTime": 1791962121000
         },
         "related": null
       }
@@ -87013,7 +86879,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:18:33",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5861539,
+      "remainSec": -5867194,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87191,7 +87057,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:21:32",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5861360,
+      "remainSec": -5867015,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87362,7 +87228,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:26:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5861081,
+      "remainSec": -5866736,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87524,7 +87390,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:29:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5860863,
+      "remainSec": -5866518,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87683,8 +87549,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1791962989000,
-          "delayTime": 1791962989000
+          "delayTime": 1791962989000,
+          "delayTimeLong": 1791962989000
         },
         "related": null
       }
@@ -87704,7 +87570,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:38:02",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5860370,
+      "remainSec": -5866025,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -87875,7 +87741,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:44:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5859973,
+      "remainSec": -5865628,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88037,7 +87903,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 15:51:49",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5859543,
+      "remainSec": -5865198,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88178,8 +88044,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791964309000,
-          "delayTimeLong": 1791964309000
+          "delayTimeLong": 1791964309000,
+          "delayTime": 1791964309000
         },
         "related": null
       }
@@ -88199,7 +88065,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:00:10",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5859042,
+      "remainSec": -5864697,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88340,8 +88206,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791964810000,
-          "delayTimeLong": 1791964810000
+          "delayTimeLong": 1791964810000,
+          "delayTime": 1791964810000
         },
         "related": null
       }
@@ -88361,7 +88227,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:09:06",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5858506,
+      "remainSec": -5864161,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88511,8 +88377,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1791965346000,
-          "delayTime": 1791965346000
+          "delayTime": 1791965346000,
+          "delayTimeLong": 1791965346000
         },
         "related": null
       }
@@ -88532,7 +88398,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:12:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5858323,
+      "remainSec": -5863978,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88703,7 +88569,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:14:41",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5858171,
+      "remainSec": -5863826,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -88880,7 +88746,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:18:04",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857968,
+      "remainSec": -5863623,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89060,7 +88926,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:20:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857802,
+      "remainSec": -5863457,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89218,8 +89084,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791966050000,
-          "delayTimeLong": 1791966050000
+          "delayTimeLong": 1791966050000,
+          "delayTime": 1791966050000
         },
         "related": null
       }
@@ -89239,7 +89105,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:23:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857664,
+      "remainSec": -5863319,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89410,7 +89276,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:26:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857483,
+      "remainSec": -5863138,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89569,8 +89435,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791966369000,
-          "delayTimeLong": 1791966369000
+          "delayTimeLong": 1791966369000,
+          "delayTime": 1791966369000
         },
         "related": null
       }
@@ -89590,7 +89456,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:29:21",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857291,
+      "remainSec": -5862946,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89743,8 +89609,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1791966561000,
-          "delayTimeLong": 1791966561000
+          "delayTimeLong": 1791966561000,
+          "delayTime": 1791966561000
         },
         "related": null
       }
@@ -89764,7 +89630,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-14 16:33:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5857016,
+      "remainSec": -5862671,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -89941,7 +89807,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-15 10:38:57",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5791915,
+      "remainSec": -5797570,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -90112,7 +89978,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-15 10:47:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -5791392,
+      "remainSec": -5797047,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -90246,8 +90112,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1792032460000,
-          "delayTimeLong": 1792032460000
+          "delayTimeLong": 1792032460000,
+          "delayTime": 1792032460000
         },
         "related": null
       }
@@ -90267,7 +90133,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-18 14:20:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5519449,
+      "remainSec": -5525104,
       "slaState": "已超时",
       "handleHours": 49.8,
       "province": "陕西省",
@@ -90395,8 +90261,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1792304403000,
-          "delayTimeLong": 1792304403000
+          "delayTimeLong": 1792304403000,
+          "delayTime": 1792304403000
         },
         "related": null
       }
@@ -90416,7 +90282,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-19 16:35:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5424939,
+      "remainSec": -5430594,
       "slaState": "已超时",
       "handleHours": 48.3,
       "province": "陕西省",
@@ -90549,8 +90415,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1792398913000,
-          "delayTime": 1792398913000
+          "delayTime": 1792398913000,
+          "delayTimeLong": 1792398913000
         },
         "related": null
       }
@@ -90570,7 +90436,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-20 17:53:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5333863,
+      "remainSec": -5339518,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "陕西省",
@@ -90729,7 +90595,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-20 20:55:14",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -5322938,
+      "remainSec": -5328593,
       "slaState": "已超时",
       "handleHours": 1.4,
       "province": "陕西省",
@@ -90883,7 +90749,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-26 14:35:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -4827341,
+      "remainSec": -4832996,
       "slaState": "已超时",
       "handleHours": 2.1,
       "province": "陕西省",
@@ -91006,8 +90872,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1792996511000,
-          "delayTimeLong": 1792996511000
+          "delayTimeLong": 1792996511000,
+          "delayTime": 1792996511000
         },
         "related": null
       }
@@ -91027,7 +90893,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-10-30 15:51:55",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4477137,
+      "remainSec": -4482792,
       "slaState": "已超时",
       "handleHours": 50.1,
       "province": "陕西省",
@@ -91162,7 +91028,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-02 15:53:17",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4217855,
+      "remainSec": -4223510,
       "slaState": "已超时",
       "handleHours": 98.1,
       "province": "陕西省",
@@ -91318,7 +91184,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-02 23:34:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4190175,
+      "remainSec": -4195830,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "陕西省",
@@ -91505,7 +91371,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-03 13:50:02",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4138850,
+      "remainSec": -4144505,
       "slaState": "已超时",
       "handleHours": 1347.2,
       "province": "陕西省",
@@ -91679,8 +91545,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1793685002000,
-          "delayTime": 1793685002000
+          "delayTime": 1793685002000,
+          "delayTimeLong": 1793685002000
         },
         "related": null
       }
@@ -91700,7 +91566,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 11:59:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4059081,
+      "remainSec": -4064736,
       "slaState": "已超时",
       "handleHours": 20.5,
       "province": "陕西省",
@@ -91841,7 +91707,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 15:00:03",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4048249,
+      "remainSec": -4053904,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -92006,7 +91872,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-04 15:52:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -4045123,
+      "remainSec": -4050778,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -92180,7 +92046,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-05 16:12:18",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3957514,
+      "remainSec": -3963169,
       "slaState": "已超时",
       "handleHours": 2.4,
       "province": "河北省",
@@ -92312,8 +92178,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1793866338000,
-          "delayTimeLong": 1793866338000
+          "delayTimeLong": 1793866338000,
+          "delayTime": 1793866338000
         },
         "related": null
       }
@@ -92333,7 +92199,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-08 15:21:39",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3701353,
+      "remainSec": -3707008,
       "slaState": "已超时",
       "handleHours": 405.1,
       "province": "北京市",
@@ -92482,7 +92348,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:05:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3543914,
+      "remainSec": -3549569,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "北京市",
@@ -92628,7 +92494,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:38:40",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3541932,
+      "remainSec": -3547587,
       "slaState": "已超时",
       "handleHours": 266.3,
       "province": "北京市",
@@ -92771,7 +92637,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-10 11:49:50",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3541262,
+      "remainSec": -3546917,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "河北省",
@@ -92928,7 +92794,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-11 15:41:08",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -3440984,
+      "remainSec": -3446639,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -93084,8 +92950,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1794382868000,
-          "delayTime": 1794382868000
+          "delayTime": 1794382868000,
+          "delayTimeLong": 1794382868000
         },
         "related": null
       }
@@ -93105,7 +92971,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-18 15:18:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -2837519,
+      "remainSec": -2843174,
       "slaState": "已超时",
       "handleHours": 1033.0,
       "province": "陕西省",
@@ -93268,7 +93134,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-18 15:25:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2837096,
+      "remainSec": -2842751,
       "slaState": "已超时",
       "handleHours": 188.6,
       "province": "辽宁省",
@@ -93436,7 +93302,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-19 10:05:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2769901,
+      "remainSec": -2775556,
       "slaState": "已超时",
       "handleHours": 262.5,
       "province": "河南省",
@@ -93609,7 +93475,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-20 15:28:51",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2664121,
+      "remainSec": -2669776,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -93773,7 +93639,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-20 22:03:47",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": -2640425,
+      "remainSec": -2646080,
       "slaState": "已超时",
       "handleHours": 2002.0,
       "province": "陕西省",
@@ -93914,8 +93780,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1795183427000,
-          "delayTimeLong": 1795183427000
+          "delayTimeLong": 1795183427000,
+          "delayTime": 1795183427000
         },
         "related": null
       }
@@ -93935,7 +93801,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-21 17:25:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2570721,
+      "remainSec": -2576376,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -94113,7 +93979,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 17:44:09",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2310403,
+      "remainSec": -2316058,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -94293,7 +94159,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 17:53:37",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2309835,
+      "remainSec": -2315490,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -94457,7 +94323,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-11-24 18:25:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -2307951,
+      "remainSec": -2313606,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -94609,8 +94475,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1795515901000,
-          "delayTime": 1795515901000
+          "delayTime": 1795515901000,
+          "delayTimeLong": 1795515901000
         },
         "related": null
       }
@@ -94630,7 +94496,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-06 21:19:13",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1260699,
+      "remainSec": -1266354,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "河北省",
@@ -94798,7 +94664,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-08 22:34:12",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -1083400,
+      "remainSec": -1089055,
       "slaState": "已超时",
       "handleHours": 13.8,
       "province": "陕西省",
@@ -94948,7 +94814,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-12 10:00:36",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -783016,
+      "remainSec": -788671,
       "slaState": "已超时",
       "handleHours": 1046.0,
       "province": "河北省",
@@ -95136,7 +95002,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-19 10:47:07",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": -175425,
+      "remainSec": -181080,
       "slaState": "已超时",
       "handleHours": 139.4,
       "province": "河北省",
@@ -95277,8 +95143,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1797648427000,
-          "delayTimeLong": 1797648427000
+          "delayTimeLong": 1797648427000,
+          "delayTime": 1797648427000
         },
         "related": null
       }
@@ -95298,7 +95164,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-21 13:19:46",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 6534,
+      "remainSec": 879,
       "slaState": "紧急",
       "handleHours": 716.2,
       "province": "安徽省",
@@ -95458,7 +95324,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-21 13:19:56",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 6544,
+      "remainSec": 889,
       "slaState": "紧急",
       "handleHours": 716.0,
       "province": "安徽省",
@@ -95619,7 +95485,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-25 20:11:11",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 376819,
+      "remainSec": 371164,
       "slaState": "正常",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -95777,7 +95643,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-26 08:08:22",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 419850,
+      "remainSec": 414195,
       "slaState": "正常",
       "handleHours": 760.5,
       "province": "河南省",
@@ -95949,7 +95815,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-26 09:38:01",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 425229,
+      "remainSec": 419574,
       "slaState": "正常",
       "handleHours": 832.7,
       "province": "安徽省",
@@ -96121,7 +95987,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-27 21:01:31",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 552639,
+      "remainSec": 546984,
       "slaState": "正常",
       "handleHours": 40.9,
       "province": "安徽省",
@@ -96257,8 +96123,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1798376491000,
-          "delayTime": 1798376491000
+          "delayTime": 1798376491000,
+          "delayTimeLong": 1798376491000
         },
         "related": null
       }
@@ -96278,7 +96144,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 08:42:38",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 594706,
+      "remainSec": 589051,
       "slaState": "正常",
       "handleHours": 23.0,
       "province": "陕西省",
@@ -96419,8 +96285,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1798418558000,
-          "delayTime": 1798418558000
+          "delayTime": 1798418558000,
+          "delayTimeLong": 1798418558000
         },
         "related": null
       }
@@ -96440,7 +96306,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 14:06:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 614108,
+      "remainSec": 608453,
       "slaState": "正常",
       "handleHours": 0.0,
       "province": "天津市",
@@ -96607,7 +96473,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-28 21:22:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 640288,
+      "remainSec": 634633,
       "slaState": "正常",
       "handleHours": 81.9,
       "province": "北京市",
@@ -96763,7 +96629,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 17:01:14",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 711022,
+      "remainSec": 705367,
       "slaState": "正常",
       "handleHours": 505.7,
       "province": "陕西省",
@@ -96911,8 +96777,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1798534874000,
-          "delayTime": 1798534874000
+          "delayTime": 1798534874000,
+          "delayTimeLong": 1798534874000
         },
         "related": null
       }
@@ -96932,7 +96798,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 17:02:59",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 711127,
+      "remainSec": 705472,
       "slaState": "正常",
       "handleHours": 175.4,
       "province": "安徽省",
@@ -97072,8 +96938,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1798534979000,
-          "delayTime": 1798534979000
+          "delayTime": 1798534979000,
+          "delayTimeLong": 1798534979000
         },
         "related": null
       }
@@ -97093,7 +96959,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2026-12-29 19:17:20",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 719188,
+      "remainSec": 713533,
       "slaState": "正常",
       "handleHours": 382.4,
       "province": "河南省",
@@ -97221,8 +97087,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": 1798543040000,
-          "delayTimeLong": 1798543040000
+          "delayTimeLong": 1798543040000,
+          "delayTime": 1798543040000
         },
         "related": null
       }
@@ -97242,7 +97108,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2027-01-04 10:09:53",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1204741,
+      "remainSec": 1199086,
       "slaState": "正常",
       "handleHours": 980.2,
       "province": "河南省",
@@ -97401,7 +97267,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2027-01-04 17:03:14",
       "dueSrc": "平台截止时间",
       "slaTargetH": 24,
-      "remainSec": 1229542,
+      "remainSec": 1223887,
       "slaState": "正常",
       "handleHours": 1.1,
       "province": "河北省",
@@ -97542,8 +97408,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1798448622000,
-          "delayTime": 1798448622000
+          "delayTimeLong": 1799053394000,
+          "delayTime": 1799053394000
         },
         "related": null
       }
@@ -97563,7 +97429,7 @@ const EMBEDDED_DATA = {
       "dueTime": "2027-01-05 08:11:00",
       "dueSrc": "平台截止时间",
       "slaTargetH": 12,
-      "remainSec": 1284008,
+      "remainSec": 1278353,
       "slaState": "正常",
       "handleHours": 1099.9,
       "province": "河南省",
@@ -97595,7 +97461,7 @@ const EMBEDDED_DATA = {
         "status": "处理中",
         "occurTime": "2026-11-04 13:33:00",
         "reportTime": "2026-11-05 12:19:52",
-        "updateTime": "2026-12-05 17:21:03",
+        "updateTime": "2026-12-21 08:11:00",
         "endTime": "",
         "province": "河南省",
         "city": "洛阳市",
@@ -97716,8 +97582,334 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1797758463000,
-          "delayTime": 1797758463000
+          "delayTime": 1799107860000,
+          "delayTimeLong": 1799107860000
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026122149628",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-18 23:04:00",
+      "reportTime": "2026-12-21 12:54:51",
+      "updateTime": "2026-12-21 12:55:03",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -3907,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "上海市",
+      "city": "上海市",
+      "district": "黄浦区",
+      "address": "上海市黄埔区广东西路跟广东路交叉口",
+      "summary": "1.城市商名称：兴必达【江苏】网络科技有限公司【上海】\n2.站点名称：兴必达【上海】新天地站\n3.骑手姓名：尹允豪\n4.骑手ID：71574311\n手机号：157****6515\n6身份证:320804200711132334\n7.入职时间：2026-4-1\n8.事故时间：2026年12月18日 23时02分\n事故地点 ：上海市黄埔区广东西路跟广东路交叉口\n9.培训情况:已培训，安全承诺书已签署。\n10.事件详细经过：骑手送餐过程中刹车避让过斑马线行人操作不当导致摔倒车辆撞上行人，骑手膝盖受伤，行人腿部和胸部受伤已送医院就医、双方受伤。无财损\n11.责任预判：骑手全责\n12.预计花费金额：未知",
+      "reporter": "张庆胜",
+      "handler": "张庆胜",
+      "handlers": [
+        "张庆胜"
+      ],
+      "region": "华东大区--加盟",
+      "area": "加盟上海区域",
+      "station": "兴必达【上海】新天地站",
+      "stationId": 2091270,
+      "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟上海区域-加盟上海一分区-上海配送三组-兴必达【上海】新天地站",
+      "franchisee": "兴必达（江苏）网络科技有限公司【上海】",
+      "riderName": "尹允豪",
+      "riderPhone": "157****6515",
+      "riderStation": "兴必达【上海】新天地站",
+      "detail": {
+        "eventNo": "2026122149628",
+        "title": "",
+        "source": "风险线索升级",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 3,
+        "status": "处理中",
+        "occurTime": "2026-12-18 23:04:00",
+        "reportTime": "2026-12-21 12:54:51",
+        "updateTime": "2026-12-21 12:55:03",
+        "endTime": "",
+        "province": "上海市",
+        "city": "上海市",
+        "district": "黄浦区",
+        "address": "上海市黄埔区广东西路跟广东路交叉口",
+        "course": "1.城市商名称：兴必达【江苏】网络科技有限公司【上海】\n2.站点名称：兴必达【上海】新天地站\n3.骑手姓名：尹允豪\n4.骑手ID：71574311\n手机号：157****6515\n6身份证:320804200711132334\n7.入职时间：2026-4-1\n8.事故时间：2026年12月18日 23时02分\n事故地点 ：上海市黄埔区广东西路跟广东路交叉口\n9.培训情况:已培训，安全承诺书已签署。\n10.事件详细经过：骑手送餐过程中刹车避让过斑马线行人操作不当导致摔倒车辆撞上行人，骑手膝盖受伤，行人腿部和胸部受伤已送医院就医、双方受伤。无财损\n11.责任预判：骑手全责\n12.预计花费金额：未知",
+        "region": "华东大区--加盟",
+        "area": "加盟上海区域",
+        "station": "兴必达【上海】新天地站",
+        "stationId": 2091270,
+        "stationType": "即时配加盟",
+        "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟上海区域-加盟上海一分区-上海配送三组-兴必达【上海】新天地站",
+        "franchisee": "兴必达（江苏）网络科技有限公司【上海】",
+        "cityMerchant": "兴必达【江苏】网络科技有限公司【上海】",
+        "riders": [
+          {
+            "riderId": 71574311,
+            "entryDate": "2026-04-01",
+            "riderPhone": {
+              "data": null,
+              "token": "iKKlN2upniN6515",
+              "dataMask": "157****6515",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXwbm2SSB56230",
+              "dataMask": "32080**********334",
+              "unknown": null
+            },
+            "stationName": "兴必达【上海】新天地站",
+            "riderName": "尹允豪",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2091270"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "6f72eaaf": 2,
+          "e6e645c9": 2,
+          "da478aa9": 4,
+          "74d46e3f": 1,
+          "e60e2199": 2,
+          "huyunmeng09": 0,
+          "9d13ef5b": 2,
+          "d1078f9f": 2,
+          "huyunmeng10": 0,
+          "2967240b": "10426129600515250958",
+          "21": 1
+        },
+        "eventTypeInfo": {
+          "33": [
+            5
+          ],
+          "14": 2,
+          "15": 2,
+          "7a16f69a": 1,
+          "19": 1,
+          "be5cd84a": 2,
+          "328d1fe5": 1,
+          "874aad49": 2,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "ff537655": 1,
+          "0224cd2b": [
+            3
+          ],
+          "9": [
+            1
+          ],
+          "9e9238bd": [
+            1
+          ],
+          "93": 2,
+          "10": 2,
+          "32": [
+            3
+          ],
+          "719caaaf": 2
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108989038745",
+        "taskKey": "general",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "bm_zhangqingshe01@BMningboxingdazhisongwangluokejiyouxian",
+        "updateAccountId": "bm_zhangqingshe01@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1797828891000,
+              "latestTime": 1797828891000,
+              "startTimeLong": 1797828891000,
+              "latestTimeLong": 1797828891000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1797828891000,
+              "latestTime": 1797828903000,
+              "startTimeLong": 1797828891000,
+              "latestTimeLong": 1797828903000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTimeLong": null,
+          "delayTime": null
+        },
+        "related": null
+      }
+    },
+    {
+      "id": "2026122149618",
+      "title": "",
+      "business": "履约业务-专送",
+      "source": "风险线索升级",
+      "type": "交通事故",
+      "level": "蓝色",
+      "status": "处理中",
+      "statusRaw": 3,
+      "occurTime": "2026-12-19 18:11:36",
+      "reportTime": "2026-12-21 12:50:32",
+      "updateTime": "2026-12-21 12:50:48",
+      "dueTime": "",
+      "dueSrc": "按时限推算",
+      "slaTargetH": 12,
+      "remainSec": -3907,
+      "slaState": "已超时",
+      "handleHours": 0.0,
+      "province": "上海市",
+      "city": "上海市",
+      "district": "松江区",
+      "address": "上海市松江区九新公路丽景苑小区门口",
+      "summary": "1.城市商名称：兴必达【江苏】网络科技有限公司【上海】\n2.站点名称：兴必达【上海】九亭站\n3.骑手姓名：周品言\n4.骑手ID：166****6514\n手机号：166****6514\n6身份证:520324200706030179\n7.入职时间：2026-10-12\n8.事故时间：2026年12月19日 18:11分左右\n事故地点 ：上海市松江区九新公路丽景苑小区门口\n9.培训情况:已培训，安全承诺书已签署。\n10.事件详细经过：骑手在取餐过程当中，由于下雨路滑自摔，导致右脚跟骨折\n11.责任预判：骑手全责\n12.预计花费金额：未知",
+      "reporter": "张庆胜",
+      "handler": "张庆胜",
+      "handlers": [
+        "张庆胜"
+      ],
+      "region": "华东大区--加盟",
+      "area": "加盟上海区域",
+      "station": "兴必达【上海】九亭站",
+      "stationId": 2017142,
+      "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟上海区域-加盟上海二分区-上海配送五组-兴必达【上海】九亭站",
+      "franchisee": "兴必达（江苏）网络科技有限公司【上海】",
+      "riderName": "周品言",
+      "riderPhone": "166****6514",
+      "riderStation": "兴必达【上海】九亭站",
+      "detail": {
+        "eventNo": "2026122149618",
+        "title": "",
+        "source": "风险线索升级",
+        "type": "交通事故",
+        "level": "蓝色",
+        "statusRaw": 3,
+        "status": "处理中",
+        "occurTime": "2026-12-19 18:11:36",
+        "reportTime": "2026-12-21 12:50:32",
+        "updateTime": "2026-12-21 12:50:48",
+        "endTime": "",
+        "province": "上海市",
+        "city": "上海市",
+        "district": "松江区",
+        "address": "上海市松江区九新公路丽景苑小区门口",
+        "course": "1.城市商名称：兴必达【江苏】网络科技有限公司【上海】\n2.站点名称：兴必达【上海】九亭站\n3.骑手姓名：周品言\n4.骑手ID：166****6514\n手机号：166****6514\n6身份证:520324200706030179\n7.入职时间：2026-10-12\n8.事故时间：2026年12月19日 18:11分左右\n事故地点 ：上海市松江区九新公路丽景苑小区门口\n9.培训情况:已培训，安全承诺书已签署。\n10.事件详细经过：骑手在取餐过程当中，由于下雨路滑自摔，导致右脚跟骨折\n11.责任预判：骑手全责\n12.预计花费金额：未知",
+        "region": "华东大区--加盟",
+        "area": "加盟上海区域",
+        "station": "兴必达【上海】九亭站",
+        "stationId": 2017142,
+        "stationType": "即时配加盟",
+        "orgPath": "配送总部-加盟总部-华东大区--加盟-加盟上海区域-加盟上海二分区-上海配送五组-兴必达【上海】九亭站",
+        "franchisee": "兴必达（江苏）网络科技有限公司【上海】",
+        "cityMerchant": "兴必达【江苏】网络科技有限公司【上海】",
+        "riders": [
+          {
+            "riderId": 78843371,
+            "entryDate": "2026-10-12",
+            "riderPhone": {
+              "data": null,
+              "token": "jn&fcCnrau26514",
+              "dataMask": "166****6514",
+              "unknown": null
+            },
+            "jobStatusDesc": "在职",
+            "orgTypeDesc": "即时配加盟",
+            "riderIdentity": {
+              "data": null,
+              "token": "id_XXXXXACux5L180825",
+              "dataMask": "52032**********179",
+              "unknown": null
+            },
+            "stationName": "兴必达【上海】九亭站",
+            "riderName": "周品言",
+            "age": "0",
+            "genderDesc": "男",
+            "stationId": "2017142"
+          }
+        ],
+        "tenantCustomInfo": {
+          "25": 2,
+          "27f340b6": 0,
+          "6bc2fb6f": 1,
+          "6f72eaaf": 2,
+          "e6e645c9": 2,
+          "da478aa9": 4,
+          "74d46e3f": 1,
+          "e60e2199": 2,
+          "huyunmeng09": 0,
+          "9d13ef5b": 2,
+          "d1078f9f": 2,
+          "huyunmeng10": 0,
+          "2967240b": "PLD920264403Q119R64572",
+          "21": 1
+        },
+        "eventTypeInfo": {
+          "11": 4,
+          "14": 2,
+          "15": 1,
+          "7a16f69a": 1,
+          "19": 1,
+          "be5cd84a": 1,
+          "328d1fe5": 1,
+          "874aad49": 1,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "0224cd2b": [
+            3
+          ],
+          "9": [
+            1
+          ],
+          "93": 2,
+          "d29c4a95": 1,
+          "20": "[]",
+          "10": 3,
+          "32": [
+            1
+          ],
+          "719caaaf": 1
+        },
+        "attachments": [],
+        "extendInfo": {},
+        "processId": "108988971786",
+        "taskKey": "general",
+        "checkInfoStatus": "WAITING",
+        "checkInfoResult": "",
+        "createAccountId": "bm_zhangqingshe01@BMningboxingdazhisongwangluokejiyouxian",
+        "updateAccountId": "bm_zhangqingshe01@BMningboxingdazhisongwangluokejiyouxian",
+        "audit": {
+          "taskKeyTimeDtoList": [
+            {
+              "taskKey": "faqi",
+              "startTime": 1797828632000,
+              "latestTime": 1797828632000,
+              "startTimeLong": 1797828632000,
+              "latestTimeLong": 1797828632000
+            },
+            {
+              "taskKey": "general",
+              "startTime": 1797828632000,
+              "latestTime": 1797828648000,
+              "startTimeLong": 1797828632000,
+              "latestTimeLong": 1797828648000
+            }
+          ],
+          "processType": "NORMAL",
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -97737,7 +97929,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": 44948,
+      "remainSec": 39293,
       "slaState": "正常",
       "handleHours": 0.1,
       "province": "天津市",
@@ -97882,8 +98074,8 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": 1748,
-      "slaState": "紧急",
+      "remainSec": -3907,
+      "slaState": "已超时",
       "handleHours": 0.1,
       "province": "天津市",
       "city": "天津市",
@@ -98004,8 +98196,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -98025,7 +98217,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -98179,7 +98371,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -98306,8 +98498,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -98327,7 +98519,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -98487,7 +98679,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -98806,7 +98998,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -99278,8 +99470,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -99299,7 +99491,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -99428,8 +99620,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -99449,7 +99641,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -99585,8 +99777,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -99760,7 +99952,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 16.9,
       "province": "江苏省",
@@ -99887,8 +100079,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -99936,12 +100128,12 @@ const EMBEDDED_DATA = {
         "source": "风险线索升级",
         "type": "交通事故",
         "level": "蓝色",
-        "statusRaw": 3,
-        "status": "处理中",
+        "statusRaw": 5,
+        "status": "处理完成",
         "occurTime": "2026-12-18 07:45:00",
         "reportTime": "2026-12-20 17:29:51",
-        "updateTime": "2026-12-20 17:30:09",
-        "endTime": "",
+        "updateTime": "2026-12-20 17:34:37",
+        "endTime": "2026-12-20 17:30:41",
         "province": "河北省",
         "city": "秦皇岛市",
         "district": "海港区",
@@ -100027,7 +100219,7 @@ const EMBEDDED_DATA = {
         "extendInfo": {},
         "processId": "108976063911",
         "taskKey": "general",
-        "checkInfoStatus": "WAITING",
+        "checkInfoStatus": "PASS",
         "checkInfoResult": "",
         "createAccountId": "bm_huangkexin06@BMningboxingdazhisongwangluokejiyouxian",
         "updateAccountId": "bm_huangkexin06@BMningboxingdazhisongwangluokejiyouxian",
@@ -100043,14 +100235,14 @@ const EMBEDDED_DATA = {
             {
               "taskKey": "general",
               "startTime": 1797758991000,
-              "latestTime": 1797759009000,
+              "latestTime": 1797759041000,
               "startTimeLong": 1797758991000,
-              "latestTimeLong": 1797759009000
+              "latestTimeLong": 1797759041000
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -100070,7 +100262,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.9,
       "province": "江苏省",
@@ -100098,11 +100290,11 @@ const EMBEDDED_DATA = {
         "source": "太平洋保险升级",
         "type": "交通事故",
         "level": "蓝色",
-        "statusRaw": 2,
-        "status": "待处理",
+        "statusRaw": 3,
+        "status": "处理中",
         "occurTime": "2026-12-19 21:48:18",
         "reportTime": "2026-12-20 17:26:12",
-        "updateTime": "2026-12-20 17:26:13",
+        "updateTime": "2026-12-20 18:23:11",
         "endTime": "",
         "province": "江苏省",
         "city": "南京市",
@@ -100167,7 +100359,7 @@ const EMBEDDED_DATA = {
         "checkInfoStatus": "WAITING",
         "checkInfoResult": "",
         "createAccountId": "yulianda",
-        "updateAccountId": "yulianda",
+        "updateAccountId": "bm_wangjing765@BMningboxingdazhisongwangluokejiyouxian",
         "audit": {
           "taskKeyTimeDtoList": [
             {
@@ -100180,14 +100372,14 @@ const EMBEDDED_DATA = {
             {
               "taskKey": "general",
               "startTime": 1797758772000,
-              "latestTime": 1797758772000,
+              "latestTime": 1797762191000,
               "startTimeLong": 1797758772000,
-              "latestTimeLong": 1797758772000
+              "latestTimeLong": 1797762191000
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": 1797801972000,
-          "delayTime": 1797801972000
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -100239,7 +100431,7 @@ const EMBEDDED_DATA = {
         "status": "处理完成",
         "occurTime": "2026-12-14 17:26:00",
         "reportTime": "2026-12-20 17:25:51",
-        "updateTime": "2026-12-20 17:26:16",
+        "updateTime": "2026-12-20 17:30:37",
         "endTime": "2026-12-20 17:26:14",
         "province": "河北省",
         "city": "秦皇岛市",
@@ -100325,7 +100517,7 @@ const EMBEDDED_DATA = {
         "extendInfo": {},
         "processId": "108976038614",
         "taskKey": "general",
-        "checkInfoStatus": "CHECKING",
+        "checkInfoStatus": "PASS",
         "checkInfoResult": "",
         "createAccountId": "bm_huangkexin06@BMningboxingdazhisongwangluokejiyouxian",
         "updateAccountId": "bm_huangkexin06@BMningboxingdazhisongwangluokejiyouxian",
@@ -100683,7 +100875,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -41452,
+      "remainSec": -47107,
       "slaState": "已超时",
       "handleHours": 4.5,
       "province": "上海市",
@@ -100696,8 +100888,8 @@ const EMBEDDED_DATA = {
       "handlers": [
         "葛凌晨"
       ],
-      "region": "未抓取",
-      "area": "未抓取",
+      "region": "华东大区--加盟",
+      "area": "加盟上海区域",
       "station": "兴必达【上海】新天地站",
       "stationId": "",
       "orgPath": "",
@@ -100711,19 +100903,19 @@ const EMBEDDED_DATA = {
         "source": "太平洋保险升级",
         "type": "交通事故",
         "level": "黄色",
-        "statusRaw": 2,
-        "status": "待处理",
+        "statusRaw": 3,
+        "status": "处理中",
         "occurTime": "2026-12-16 18:32:00",
         "reportTime": "2026-12-20 15:33:28",
-        "updateTime": "2026-12-20 15:33:28",
+        "updateTime": "2026-12-20 20:01:07",
         "endTime": "",
         "province": "上海市",
         "city": "上海市",
         "district": "黄浦区",
         "address": "巨鹿路201弄1号",
         "course": "【事发时间】：2026-12-16 18:32:00\n【事发地址】：上海市-上海市-黄浦区  巨鹿路201弄1号\n【事件经过】：骑手进线反馈送餐途中与其他电动车发生事故，自己没事，对方被公交车压了腿，疑似骨折还在住院，双方车辆 受损未知，报警自己全责，催促保险处理\n【伤情财损】： 骑手人数：无，伤情：无，财损金额：未知\n                       三者人数：1人，伤情：腿部骨折，财损金额：未知\n                       三者/用户年龄：未知\n【是否报警】： 是\n【骑手详细信息】：72688586，蔡国翔150****8347，兴必达【上海】新天地站\n【有无媒体介入】：否\n【是否涉及敏感情况】：否\n【是否有视频音频照片等证据材料】：是\n【涉及关键等级判断】：\n【来电人诉求】：",
-        "region": "",
-        "area": "",
+        "region": "华东大区--加盟",
+        "area": "加盟上海区域",
         "station": "兴必达【上海】新天地站",
         "stationId": "",
         "stationType": "",
@@ -100792,7 +100984,7 @@ const EMBEDDED_DATA = {
         "checkInfoStatus": "WAITING",
         "checkInfoResult": "",
         "createAccountId": "huzihu",
-        "updateAccountId": "huzihu",
+        "updateAccountId": "zhangjingwen04",
         "audit": {
           "taskKeyTimeDtoList": [
             {
@@ -100805,14 +100997,14 @@ const EMBEDDED_DATA = {
             {
               "taskKey": "general",
               "startTime": 1797752008000,
-              "latestTime": 1797752008000,
+              "latestTime": 1797768105000,
               "startTimeLong": 1797752008000,
-              "latestTimeLong": 1797752008000
+              "latestTimeLong": 1797768105000
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": 1797766408000,
-          "delayTime": 1797766408000
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -100832,7 +101024,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -100994,7 +101186,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "北京市",
@@ -101137,8 +101329,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -101158,7 +101350,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "北京市",
@@ -101321,7 +101513,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -101488,7 +101680,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -41452,
+      "remainSec": -47107,
       "slaState": "已超时",
       "handleHours": 23.6,
       "province": "山东省",
@@ -101520,7 +101712,7 @@ const EMBEDDED_DATA = {
         "status": "处理中",
         "occurTime": "2026-12-04 15:30:00",
         "reportTime": "2026-12-20 10:59:23",
-        "updateTime": "2026-12-20 12:23:04",
+        "updateTime": "2026-12-21 10:32:50",
         "endTime": "",
         "province": "山东省",
         "city": "枣庄市",
@@ -101632,7 +101824,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -41452,
+      "remainSec": -47107,
       "slaState": "已超时",
       "handleHours": 1.3,
       "province": "河北省",
@@ -101779,7 +101971,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -101933,7 +102125,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -84652,
+      "remainSec": -90307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -102100,7 +102292,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -127852,
+      "remainSec": -133507,
       "slaState": "已超时",
       "handleHours": 18.0,
       "province": "河南省",
@@ -102132,7 +102324,7 @@ const EMBEDDED_DATA = {
         "status": "处理中",
         "occurTime": "2026-12-17 12:17:00",
         "reportTime": "2026-12-19 22:33:51",
-        "updateTime": "2026-12-19 23:00:48",
+        "updateTime": "2026-12-20 16:31:28",
         "endTime": "",
         "province": "河南省",
         "city": "洛阳市",
@@ -102253,7 +102445,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -171052,
+      "remainSec": -176707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -102394,7 +102586,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -171052,
+      "remainSec": -176707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -102706,7 +102898,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -127852,
+      "remainSec": -133507,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "山东省",
@@ -103005,7 +103197,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -171052,
+      "remainSec": -176707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -103151,7 +103343,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -257452,
+      "remainSec": -263107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -103312,7 +103504,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -214252,
+      "remainSec": -219907,
       "slaState": "已超时",
       "handleHours": 15.9,
       "province": "河北省",
@@ -103440,8 +103632,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -103461,7 +103653,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -257452,
+      "remainSec": -263107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -103577,8 +103769,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -103598,7 +103790,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -257452,
+      "remainSec": -263107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -103737,8 +103929,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -103758,7 +103950,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -257452,
+      "remainSec": -263107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -103899,7 +104091,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -257452,
+      "remainSec": -263107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -104059,7 +104251,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -343852,
+      "remainSec": -349507,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "江苏省",
@@ -104190,8 +104382,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -104211,7 +104403,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -343852,
+      "remainSec": -349507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "吉林省",
@@ -104357,7 +104549,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -300652,
+      "remainSec": -306307,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "上海市",
@@ -104467,27 +104659,7 @@ const EMBEDDED_DATA = {
         "checkInfoResult": "",
         "createAccountId": "fangbohan",
         "updateAccountId": "gelingchen",
-        "audit": {
-          "taskKeyTimeDtoList": [
-            {
-              "taskKey": "faqi",
-              "startTime": 1797493694000,
-              "latestTime": 1797493694000,
-              "startTimeLong": 1797493694000,
-              "latestTimeLong": 1797493694000
-            },
-            {
-              "taskKey": "general",
-              "startTime": 1797493694000,
-              "latestTime": 1797495078000,
-              "startTimeLong": 1797493694000,
-              "latestTimeLong": 1797495078000
-            }
-          ],
-          "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
-        },
+        "audit": null,
         "related": null
       }
     },
@@ -104506,7 +104678,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -343852,
+      "remainSec": -349507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -104662,7 +104834,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -343852,
+      "remainSec": -349507,
       "slaState": "已超时",
       "handleHours": 57.5,
       "province": "山东省",
@@ -105105,8 +105277,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -105154,12 +105326,12 @@ const EMBEDDED_DATA = {
         "source": "系统自动上报",
         "type": "交通事故",
         "level": "蓝色",
-        "statusRaw": 3,
-        "status": "处理中",
+        "statusRaw": 5,
+        "status": "处理完成",
         "occurTime": "2026-12-15 11:05:00",
         "reportTime": "2026-12-16 18:21:49",
-        "updateTime": "2026-12-16 18:22:03",
-        "endTime": "",
+        "updateTime": "2026-12-21 09:54:41",
+        "endTime": "2026-12-21 09:54:39",
         "province": "辽宁省",
         "city": "阜新市",
         "district": "太平区",
@@ -105211,6 +105383,7 @@ const EMBEDDED_DATA = {
           "9d13ef5b": 2,
           "d1078f9f": 2,
           "huyunmeng10": 0,
+          "2967240b": "10426129200413323919",
           "21": 1
         },
         "eventTypeInfo": {
@@ -105267,7 +105440,7 @@ const EMBEDDED_DATA = {
         "extendInfo": {},
         "processId": "108907405086",
         "taskKey": "general",
-        "checkInfoStatus": "WAITING",
+        "checkInfoStatus": "CHECKING",
         "checkInfoResult": "",
         "createAccountId": "bm_baojiaqi03@BMningboxingdazhisongwangluokejiyouxian",
         "updateAccountId": "bm_baojiaqi03@BMningboxingdazhisongwangluokejiyouxian",
@@ -105283,9 +105456,9 @@ const EMBEDDED_DATA = {
             {
               "taskKey": "general",
               "startTime": 1797416509000,
-              "latestTime": 1797416523000,
+              "latestTime": 1797818079000,
               "startTimeLong": 1797416509000,
-              "latestTimeLong": 1797416523000
+              "latestTimeLong": 1797818079000
             }
           ],
           "processType": "NORMAL",
@@ -105310,7 +105483,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -105450,8 +105623,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -105471,7 +105644,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -105630,7 +105803,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -387052,
+      "remainSec": -392707,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "上海市",
@@ -105776,7 +105949,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -105921,7 +106094,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "山东省",
@@ -106209,8 +106382,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -106230,7 +106403,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -106368,8 +106541,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -106708,7 +106881,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -106993,8 +107166,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -107173,7 +107346,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -107323,7 +107496,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 49.3,
       "province": "河南省",
@@ -107480,7 +107653,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -107641,7 +107814,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -430252,
+      "remainSec": -435907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -107946,7 +108119,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -516652,
+      "remainSec": -522307,
       "slaState": "已超时",
       "handleHours": 16.0,
       "province": "陕西省",
@@ -108093,7 +108266,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -516652,
+      "remainSec": -522307,
       "slaState": "已超时",
       "handleHours": 91.9,
       "province": "安徽省",
@@ -108215,8 +108388,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -108236,7 +108409,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -516652,
+      "remainSec": -522307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -108395,7 +108568,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 60.1,
       "province": "安徽省",
@@ -108545,7 +108718,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 47.1,
       "province": "安徽省",
@@ -108692,7 +108865,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -559852,
+      "remainSec": -565507,
       "slaState": "已超时",
       "handleHours": 22.6,
       "province": "天津市",
@@ -108847,7 +109020,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -108996,8 +109169,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -109017,7 +109190,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -109163,8 +109336,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -109184,7 +109357,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -109354,7 +109527,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -109667,8 +109840,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -109688,7 +109861,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -109855,7 +110028,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -110021,7 +110194,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "上海市",
@@ -110167,8 +110340,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -110480,8 +110653,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -110643,8 +110816,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -111274,8 +111447,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -111424,8 +111597,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -111580,8 +111753,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -111736,8 +111909,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -111899,8 +112072,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -112349,8 +112522,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -112505,8 +112678,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -112811,8 +112984,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -112975,8 +113148,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -112996,7 +113169,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -114679,8 +114852,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -114700,7 +114873,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -603052,
+      "remainSec": -608707,
       "slaState": "已超时",
       "handleHours": 16.7,
       "province": "河北省",
@@ -115314,8 +115487,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -115949,8 +116122,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -116450,7 +116623,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -689452,
+      "remainSec": -695107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -116627,7 +116800,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -689452,
+      "remainSec": -695107,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "河北省",
@@ -116769,8 +116942,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -116790,7 +116963,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -689452,
+      "remainSec": -695107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -116957,7 +117130,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -689452,
+      "remainSec": -695107,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "河北省",
@@ -117100,7 +117273,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -775852,
+      "remainSec": -781507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -117402,7 +117575,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -775852,
+      "remainSec": -781507,
       "slaState": "已超时",
       "handleHours": 25.4,
       "province": "河北省",
@@ -117545,7 +117718,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -775852,
+      "remainSec": -781507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -117682,7 +117855,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -732652,
+      "remainSec": -738307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -117808,8 +117981,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -117829,7 +118002,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -862252,
+      "remainSec": -867907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -117969,8 +118142,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -117990,7 +118163,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -862252,
+      "remainSec": -867907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -118316,7 +118489,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -862252,
+      "remainSec": -867907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -118455,8 +118628,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -118476,7 +118649,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -862252,
+      "remainSec": -867907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -118638,7 +118811,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 17.3,
       "province": "北京市",
@@ -118806,7 +118979,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 18.0,
       "province": "北京市",
@@ -118958,7 +119131,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -119100,7 +119273,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -119215,8 +119388,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -119395,8 +119568,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -119567,7 +119740,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -119705,8 +119878,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -119856,8 +120029,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -120042,7 +120215,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -120212,7 +120385,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -120366,7 +120539,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -948652,
+      "remainSec": -954307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -120508,7 +120681,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 170.4,
       "province": "北京市",
@@ -120665,7 +120838,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -991852,
+      "remainSec": -997507,
       "slaState": "已超时",
       "handleHours": 6.2,
       "province": "安徽省",
@@ -120775,8 +120948,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -120796,7 +120969,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 140.2,
       "province": "河北省",
@@ -120924,8 +121097,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -120945,7 +121118,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "天津市",
@@ -121080,8 +121253,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -121404,8 +121577,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -121425,7 +121598,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -121571,8 +121744,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -121592,7 +121765,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "安徽省",
@@ -121725,8 +121898,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -121915,7 +122088,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 23.9,
       "province": "安徽省",
@@ -122209,8 +122382,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -122560,7 +122733,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1035052,
+      "remainSec": -1040707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -122720,7 +122893,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1121452,
+      "remainSec": -1127107,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "安徽省",
@@ -122836,8 +123009,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -122857,7 +123030,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1121452,
+      "remainSec": -1127107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -122969,8 +123142,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -122990,7 +123163,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1121452,
+      "remainSec": -1127107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -123152,7 +123325,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1121452,
+      "remainSec": -1127107,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -123305,8 +123478,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -123490,7 +123663,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1078252,
+      "remainSec": -1083907,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "陕西省",
@@ -123633,7 +123806,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -123795,7 +123968,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -123960,7 +124133,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -124125,7 +124298,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -124616,8 +124789,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -124637,7 +124810,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -124773,8 +124946,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -124794,7 +124967,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -124923,8 +125096,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -124944,7 +125117,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -125064,8 +125237,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -125085,7 +125258,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1164652,
+      "remainSec": -1170307,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -125232,7 +125405,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -125346,8 +125519,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -125367,7 +125540,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1164652,
+      "remainSec": -1170307,
       "slaState": "已超时",
       "handleHours": 71.9,
       "province": "辽宁省",
@@ -125487,8 +125660,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -125673,7 +125846,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 20.3,
       "province": "陕西省",
@@ -125793,8 +125966,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -125814,7 +125987,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -126118,8 +126291,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -126274,8 +126447,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -126771,7 +126944,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1164652,
+      "remainSec": -1170307,
       "slaState": "已超时",
       "handleHours": 268.2,
       "province": "安徽省",
@@ -127061,8 +127234,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -127217,8 +127390,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -127238,7 +127411,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1164652,
+      "remainSec": -1170307,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -127362,8 +127535,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -127383,7 +127556,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -127531,7 +127704,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -127678,7 +127851,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -127821,7 +127994,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1207852,
+      "remainSec": -1213507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -128286,8 +128459,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -128610,8 +128783,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -128631,7 +128804,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1294252,
+      "remainSec": -1299907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -128767,8 +128940,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -128788,7 +128961,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1294252,
+      "remainSec": -1299907,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河南省",
@@ -129996,8 +130169,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -130486,7 +130659,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1294252,
+      "remainSec": -1299907,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "辽宁省",
@@ -130610,8 +130783,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -130787,7 +130960,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1294252,
+      "remainSec": -1299907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -130932,7 +131105,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1380652,
+      "remainSec": -1386307,
       "slaState": "已超时",
       "handleHours": 237.0,
       "province": "陕西省",
@@ -131067,7 +131240,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1380652,
+      "remainSec": -1386307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -131525,8 +131698,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -131723,7 +131896,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1380652,
+      "remainSec": -1386307,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "安徽省",
@@ -131860,7 +132033,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1337452,
+      "remainSec": -1343107,
       "slaState": "已超时",
       "handleHours": 0.7,
       "province": "河北省",
@@ -132009,7 +132182,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1380652,
+      "remainSec": -1386307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -132170,7 +132343,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1380652,
+      "remainSec": -1386307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -132308,8 +132481,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -132329,7 +132502,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -132482,7 +132655,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1423852,
+      "remainSec": -1429507,
       "slaState": "已超时",
       "handleHours": 0.4,
       "province": "陕西省",
@@ -132611,8 +132784,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -132797,7 +132970,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 110.6,
       "province": "安徽省",
@@ -132937,8 +133110,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -132958,7 +133131,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1423852,
+      "remainSec": -1429507,
       "slaState": "已超时",
       "handleHours": 89.3,
       "province": "北京市",
@@ -133105,8 +133278,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -133769,7 +133942,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -133895,8 +134068,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -133916,7 +134089,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -134064,7 +134237,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -134200,8 +134373,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -134221,7 +134394,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1467052,
+      "remainSec": -1472707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -134368,7 +134541,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1553452,
+      "remainSec": -1559107,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "河南省",
@@ -134515,7 +134688,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1553452,
+      "remainSec": -1559107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -134627,8 +134800,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -134648,7 +134821,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1553452,
+      "remainSec": -1559107,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "江苏省",
@@ -134795,7 +134968,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1553452,
+      "remainSec": -1559107,
       "slaState": "已超时",
       "handleHours": 25.6,
       "province": "河北省",
@@ -134920,8 +135093,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -134941,7 +135114,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1553452,
+      "remainSec": -1559107,
       "slaState": "已超时",
       "handleHours": 50.3,
       "province": "陕西省",
@@ -135120,7 +135293,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1510252,
+      "remainSec": -1515907,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "上海市",
@@ -135245,8 +135418,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -135568,8 +135741,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -135589,7 +135762,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -135722,8 +135895,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -136047,8 +136220,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -136068,7 +136241,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 46.3,
       "province": "辽宁省",
@@ -136376,7 +136549,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 24.0,
       "province": "河南省",
@@ -136695,7 +136868,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -137013,7 +137186,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -1596652,
+      "remainSec": -1602307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -137148,8 +137321,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -137169,7 +137342,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -137313,8 +137486,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -137334,7 +137507,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -137495,7 +137668,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -137664,7 +137837,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -137833,7 +138006,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1639852,
+      "remainSec": -1645507,
       "slaState": "已超时",
       "handleHours": 24.9,
       "province": "辽宁省",
@@ -137973,8 +138146,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -138163,7 +138336,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1726252,
+      "remainSec": -1731907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -138313,7 +138486,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1812652,
+      "remainSec": -1818307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -138441,8 +138614,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -138606,8 +138779,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -138767,7 +138940,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -138914,7 +139087,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139061,7 +139234,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139185,8 +139358,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -139206,7 +139379,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139353,7 +139526,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139479,8 +139652,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -139500,7 +139673,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139624,8 +139797,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -139645,7 +139818,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -139793,7 +139966,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -140241,8 +140414,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -140576,7 +140749,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -140720,8 +140893,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -140741,7 +140914,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -140903,7 +141076,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -141039,8 +141212,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -141060,7 +141233,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -141209,8 +141382,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -141230,7 +141403,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -141509,8 +141682,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -141672,8 +141845,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -142135,8 +142308,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -142319,7 +142492,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 287.8,
       "province": "河北省",
@@ -142439,8 +142612,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -142603,8 +142776,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -142918,8 +143091,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -142939,7 +143112,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1899052,
+      "remainSec": -1904707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -143067,8 +143240,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -143719,8 +143892,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -143740,7 +143913,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1985452,
+      "remainSec": -1991107,
       "slaState": "已超时",
       "handleHours": 290.0,
       "province": "天津市",
@@ -144185,8 +144358,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -144206,7 +144379,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -1985452,
+      "remainSec": -1991107,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "河北省",
@@ -144494,8 +144667,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -144515,7 +144688,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -144682,7 +144855,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -144803,8 +144976,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -144824,7 +144997,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -145144,7 +145317,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 3.0,
       "province": "江苏省",
@@ -145296,7 +145469,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 6.0,
       "province": "辽宁省",
@@ -145437,7 +145610,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2071852,
+      "remainSec": -2077507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -145576,8 +145749,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -145597,7 +145770,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 17.4,
       "province": "辽宁省",
@@ -145731,7 +145904,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -145881,7 +146054,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 16.7,
       "province": "河南省",
@@ -146009,7 +146182,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 66.4,
       "province": "河北省",
@@ -146153,7 +146326,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2115052,
+      "remainSec": -2120707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -146279,8 +146452,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -146472,8 +146645,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -146493,7 +146666,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2115052,
+      "remainSec": -2120707,
       "slaState": "已超时",
       "handleHours": 52.5,
       "province": "山东省",
@@ -146619,8 +146792,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -146640,7 +146813,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 22.1,
       "province": "陕西省",
@@ -146762,8 +146935,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -146783,7 +146956,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2158252,
+      "remainSec": -2163907,
       "slaState": "已超时",
       "handleHours": 3.5,
       "province": "江苏省",
@@ -147263,7 +147436,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 373.0,
       "province": "安徽省",
@@ -147445,7 +147618,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 135.5,
       "province": "上海市",
@@ -147727,8 +147900,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -147748,7 +147921,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 455.1,
       "province": "河南省",
@@ -147910,8 +148083,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -147931,7 +148104,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 573.2,
       "province": "河北省",
@@ -148074,7 +148247,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "安徽省",
@@ -148717,7 +148890,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -148856,8 +149029,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -148877,7 +149050,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2244652,
+      "remainSec": -2250307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -149013,8 +149186,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -149034,7 +149207,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2331052,
+      "remainSec": -2336707,
       "slaState": "已超时",
       "handleHours": 20.9,
       "province": "河南省",
@@ -149366,7 +149539,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2287852,
+      "remainSec": -2293507,
       "slaState": "已超时",
       "handleHours": 0.3,
       "province": "河北省",
@@ -149511,7 +149684,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2331052,
+      "remainSec": -2336707,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -149699,8 +149872,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -149859,8 +150032,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -149880,7 +150053,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2331052,
+      "remainSec": -2336707,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "天津市",
@@ -150022,7 +150195,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2331052,
+      "remainSec": -2336707,
       "slaState": "已超时",
       "handleHours": 122.7,
       "province": "河北省",
@@ -150175,7 +150348,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2331052,
+      "remainSec": -2336707,
       "slaState": "已超时",
       "handleHours": 49.4,
       "province": "天津市",
@@ -150474,7 +150647,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2374252,
+      "remainSec": -2379907,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "江苏省",
@@ -150597,8 +150770,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -150618,7 +150791,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2417452,
+      "remainSec": -2423107,
       "slaState": "已超时",
       "handleHours": 46.7,
       "province": "河北省",
@@ -150903,7 +151076,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2417452,
+      "remainSec": -2423107,
       "slaState": "已超时",
       "handleHours": 34.7,
       "province": "天津市",
@@ -151068,7 +151241,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2417452,
+      "remainSec": -2423107,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -151187,8 +151360,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -151208,7 +151381,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2417452,
+      "remainSec": -2423107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -151358,7 +151531,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2417452,
+      "remainSec": -2423107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -151639,8 +151812,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -152108,8 +152281,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -152264,8 +152437,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -153039,8 +153212,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -153514,8 +153687,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -154002,8 +154175,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -154185,7 +154358,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -154511,7 +154684,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -154680,7 +154853,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 450.3,
       "province": "安徽省",
@@ -154840,7 +155013,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -155348,7 +155521,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -155489,8 +155662,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -156307,8 +156480,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -156328,7 +156501,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.9,
       "province": "安徽省",
@@ -156610,8 +156783,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -156631,7 +156804,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 17.4,
       "province": "河北省",
@@ -156769,8 +156942,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -157085,8 +157258,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -157424,7 +157597,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -157719,8 +157892,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -157740,7 +157913,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -158055,8 +158228,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -158076,7 +158249,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2503852,
+      "remainSec": -2509507,
       "slaState": "已超时",
       "handleHours": 478.9,
       "province": "辽宁省",
@@ -158395,8 +158568,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -158561,8 +158734,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -158582,7 +158755,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2590252,
+      "remainSec": -2595907,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "河北省",
@@ -158729,7 +158902,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2590252,
+      "remainSec": -2595907,
       "slaState": "已超时",
       "handleHours": 0.1,
       "province": "上海市",
@@ -158861,8 +159034,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -159236,7 +159409,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2590252,
+      "remainSec": -2595907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -159721,8 +159894,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -160078,7 +160251,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2590252,
+      "remainSec": -2595907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -160225,8 +160398,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -160246,7 +160419,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2590252,
+      "remainSec": -2595907,
       "slaState": "已超时",
       "handleHours": 4.3,
       "province": "河南省",
@@ -160388,8 +160561,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -160943,7 +161116,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2676652,
+      "remainSec": -2682307,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -161255,8 +161428,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -161439,7 +161612,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2719852,
+      "remainSec": -2725507,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "河北省",
@@ -161549,8 +161722,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -161570,7 +161743,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2719852,
+      "remainSec": -2725507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河北省",
@@ -161699,8 +161872,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -161720,7 +161893,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2763052,
+      "remainSec": -2768707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -161862,7 +162035,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2849452,
+      "remainSec": -2855107,
       "slaState": "已超时",
       "handleHours": 63.5,
       "province": "河北省",
@@ -162006,7 +162179,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2806252,
+      "remainSec": -2811907,
       "slaState": "已超时",
       "handleHours": 117.5,
       "province": "河南省",
@@ -162150,7 +162323,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2849452,
+      "remainSec": -2855107,
       "slaState": "已超时",
       "handleHours": 14.5,
       "province": "河南省",
@@ -162309,7 +162482,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2849452,
+      "remainSec": -2855107,
       "slaState": "已超时",
       "handleHours": 1.3,
       "province": "河北省",
@@ -162450,7 +162623,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2849452,
+      "remainSec": -2855107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -162612,7 +162785,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2935852,
+      "remainSec": -2941507,
       "slaState": "已超时",
       "handleHours": 22.0,
       "province": "陕西省",
@@ -162923,7 +163096,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2935852,
+      "remainSec": -2941507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -163239,7 +163412,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2935852,
+      "remainSec": -2941507,
       "slaState": "已超时",
       "handleHours": 215.5,
       "province": "安徽省",
@@ -163524,8 +163697,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -163545,7 +163718,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -2935852,
+      "remainSec": -2941507,
       "slaState": "已超时",
       "handleHours": 24.3,
       "province": "河北省",
@@ -163834,8 +164007,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -164195,7 +164368,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3022252,
+      "remainSec": -3027907,
       "slaState": "已超时",
       "handleHours": 9.8,
       "province": "陕西省",
@@ -164490,8 +164663,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -164511,7 +164684,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3022252,
+      "remainSec": -3027907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -164625,8 +164798,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -164773,8 +164946,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -165554,8 +165727,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -165713,8 +165886,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -165878,8 +166051,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -166174,8 +166347,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -166677,7 +166850,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3022252,
+      "remainSec": -3027907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "上海市",
@@ -166997,7 +167170,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3022252,
+      "remainSec": -3027907,
       "slaState": "已超时",
       "handleHours": 1.8,
       "province": "河南省",
@@ -167119,8 +167292,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -167140,7 +167313,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3022252,
+      "remainSec": -3027907,
       "slaState": "已超时",
       "handleHours": 0.8,
       "province": "河北省",
@@ -167266,8 +167439,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -167287,7 +167460,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -2979052,
+      "remainSec": -2984707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -168543,7 +168716,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3108652,
+      "remainSec": -3114307,
       "slaState": "已超时",
       "handleHours": 45.4,
       "province": "河南省",
@@ -168699,7 +168872,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3108652,
+      "remainSec": -3114307,
       "slaState": "已超时",
       "handleHours": 57.0,
       "province": "上海市",
@@ -168865,8 +169038,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -168886,7 +169059,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3195052,
+      "remainSec": -3200707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -169014,8 +169187,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -169174,8 +169347,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -169195,7 +169368,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3195052,
+      "remainSec": -3200707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -169357,7 +169530,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3195052,
+      "remainSec": -3200707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -169849,7 +170022,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3195052,
+      "remainSec": -3200707,
       "slaState": "已超时",
       "handleHours": 67.3,
       "province": "天津市",
@@ -169981,8 +170154,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -170002,7 +170175,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3195052,
+      "remainSec": -3200707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -170144,8 +170317,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -170944,8 +171117,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -171115,7 +171288,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -3151852,
+      "remainSec": -3157507,
       "slaState": "已超时",
       "handleHours": 10.8,
       "province": "陕西省",
@@ -171243,8 +171416,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -171427,8 +171600,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -171573,8 +171746,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -171594,7 +171767,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3281452,
+      "remainSec": -3287107,
       "slaState": "已超时",
       "handleHours": 151.3,
       "province": "上海市",
@@ -171736,7 +171909,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3281452,
+      "remainSec": -3287107,
       "slaState": "已超时",
       "handleHours": 454.2,
       "province": "安徽省",
@@ -171862,8 +172035,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -171883,7 +172056,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3281452,
+      "remainSec": -3287107,
       "slaState": "已超时",
       "handleHours": 21.9,
       "province": "吉林省",
@@ -172354,7 +172527,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3281452,
+      "remainSec": -3287107,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -172479,8 +172652,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -172500,7 +172673,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "辽宁省",
@@ -172641,8 +172814,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -172817,7 +172990,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -173137,7 +173310,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 711.8,
       "province": "安徽省",
@@ -173440,8 +173613,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -173461,7 +173634,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -173628,7 +173801,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -173953,7 +174126,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -174118,7 +174291,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 306.4,
       "province": "安徽省",
@@ -174260,8 +174433,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -174281,7 +174454,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "江苏省",
@@ -174408,8 +174581,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -174566,8 +174739,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -174753,7 +174926,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -175060,8 +175233,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -175081,7 +175254,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -175219,8 +175392,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -175240,7 +175413,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "安徽省",
@@ -175558,7 +175731,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 307.2,
       "province": "安徽省",
@@ -176342,7 +176515,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -3324652,
+      "remainSec": -3330307,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "河北省",
@@ -176471,8 +176644,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -176492,7 +176665,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -176649,7 +176822,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3367852,
+      "remainSec": -3373507,
       "slaState": "已超时",
       "handleHours": 126.2,
       "province": "河北省",
@@ -176777,8 +176950,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -177877,8 +178050,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -177898,7 +178071,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 281.3,
       "province": "河北省",
@@ -178051,7 +178224,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 23.2,
       "province": "上海市",
@@ -178198,7 +178371,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 430.0,
       "province": "陕西省",
@@ -178343,7 +178516,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -3411052,
+      "remainSec": -3416707,
       "slaState": "已超时",
       "handleHours": 475.7,
       "province": "河南省",
@@ -178467,8 +178640,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -178488,7 +178661,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -178607,8 +178780,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -178628,7 +178801,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 69.4,
       "province": "河北省",
@@ -178783,8 +178956,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -178804,7 +178977,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 217.7,
       "province": "上海市",
@@ -178926,8 +179099,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -179114,7 +179287,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3454252,
+      "remainSec": -3459907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "河南省",
@@ -179257,8 +179430,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -179438,7 +179611,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3540652,
+      "remainSec": -3546307,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "辽宁省",
@@ -179720,8 +179893,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -179886,8 +180059,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -180218,8 +180391,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -180382,8 +180555,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -180889,7 +181062,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3540652,
+      "remainSec": -3546307,
       "slaState": "已超时",
       "handleHours": 47.4,
       "province": "河南省",
@@ -180997,8 +181170,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -181171,7 +181344,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3540652,
+      "remainSec": -3546307,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "陕西省",
@@ -181481,7 +181654,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3627052,
+      "remainSec": -3632707,
       "slaState": "已超时",
       "handleHours": 72.1,
       "province": "上海市",
@@ -181494,8 +181667,8 @@ const EMBEDDED_DATA = {
       "handlers": [
         "张庆胜"
       ],
-      "region": "未抓取",
-      "area": "未抓取",
+      "region": "华东大区--加盟",
+      "area": "加盟上海区域",
       "station": "兴必达【上海】新天地站",
       "stationId": "",
       "orgPath": "",
@@ -181520,8 +181693,8 @@ const EMBEDDED_DATA = {
         "district": "黄浦区",
         "address": "西张南路复兴东路交口",
         "course": "工单号码：2565419093\n事件经过：用户进线反馈在9月18号被美团骑手撞伤了，一直没有处理此事\n我方受伤人数：0\n其他方受伤人数：1\n三者/用户年龄：-\n骑手信息：车鑫锋159****9682\n涉及关键等级判断：-\n是否涉及订单问题需要处理：-\n需要协助处理的订单数量：-\n进线人诉求：赔付\n进线人信息：-",
-        "region": "",
-        "area": "",
+        "region": "华东大区--加盟",
+        "area": "加盟上海区域",
         "station": "兴必达【上海】新天地站",
         "stationId": "",
         "stationType": "",
@@ -181792,8 +181965,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -182649,8 +182822,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -182830,8 +183003,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -183027,7 +183200,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -3627052,
+      "remainSec": -3632707,
       "slaState": "已超时",
       "handleHours": 39.9,
       "province": "上海市",
@@ -183538,8 +183711,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -184072,8 +184245,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -184950,8 +185123,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -185634,8 +185807,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -185806,8 +185979,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -185981,8 +186154,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -187265,8 +187438,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -187617,8 +187790,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -187813,8 +187986,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -188176,8 +188349,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -188550,8 +188723,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -188599,17 +188772,17 @@ const EMBEDDED_DATA = {
         "source": "风险线索升级",
         "type": "交通事故",
         "level": "蓝色",
-        "statusRaw": 3,
-        "status": "处理中",
-        "occurTime": "2026-11-01 14:19:00",
+        "statusRaw": 5,
+        "status": "处理完成",
+        "occurTime": "2026-11-01 14:05:00",
         "reportTime": "2026-11-06 17:07:53",
-        "updateTime": "2026-12-06 13:19:27",
-        "endTime": "",
+        "updateTime": "2026-12-20 21:18:36",
+        "endTime": "2026-12-20 21:14:10",
         "province": "安徽省",
         "city": "马鞍山市",
         "district": "花山区",
-        "address": "安徽省马鞍山市花山区安徽省马鞍山市花山区塘西街道江东大道1956号",
-        "course": "骑手骑电动自行车行驶时，因前方有一辆三轮车，骑手绕过三轮车后急刹车导致车辆摔倒，摔倒后碰到路边一名步行老人",
+        "address": "学知路东方明珠四村路段",
+        "course": "2026年11月01日14时05分，俞磊(男26岁)骑皖E705C8号电动自行车沿学知路自北向南行驶至学知路东方明珠四村路段时，与行人宋培凤自西向东横过学知路时发生碰撞。致宋培凤受伤，俞磊受伤，车辆受损。:俞磊负全部责任，当事人宋培凤无责任。\n",
         "region": "中南大区--加盟",
         "area": "加盟安徽区域",
         "station": "兴必达【马鞍山】鸿泰站",
@@ -188646,27 +188819,41 @@ const EMBEDDED_DATA = {
         "tenantCustomInfo": {
           "25": 2,
           "e60e2199": 2,
+          "huyunmeng09": 0,
+          "27f340b6": 0,
           "6bc2fb6f": 1,
           "6f72eaaf": 2,
           "e6e645c9": 2,
           "d1078f9f": 2,
+          "huyunmeng10": 0,
           "2967240b": "10426119200003217393",
-          "21": 1
+          "21": 1,
+          "74d46e3f": 1
         },
         "eventTypeInfo": {
           "33": [
             1
           ],
-          "14": 1,
+          "11": 1,
+          "14": 2,
           "15": 2,
-          "19": 7,
+          "7a16f69a": 1,
+          "19": 1,
+          "be5cd84a": 2,
+          "328d1fe5": 1,
+          "874aad49": 2,
+          "2e9772a9": 2,
+          "5452e09e": 1,
+          "ff537655": 1,
+          "0224cd2b": [
+            3
+          ],
           "9": [
             1
           ],
           "93": 1,
-          "94": "1",
-          "328d1fe5": 1,
-          "874aad49": 2,
+          "94": "马鞍山市公安局交通管理支队花山大队",
+          "20": "[{\"name\":\"俞磊.jpg\",\"uuid\":\"riskmanager110/俞磊_1qjhsu.jpg\"}]",
           "10": 2,
           "32": [
             3
@@ -188677,7 +188864,7 @@ const EMBEDDED_DATA = {
         "extendInfo": {},
         "processId": "107887186509",
         "taskKey": "zs_wait_follow",
-        "checkInfoStatus": "WAITING",
+        "checkInfoStatus": "PASS",
         "checkInfoResult": "",
         "createAccountId": "bm_zhaofeixiang13@BMningboxingdazhisongwangluokejiyouxian",
         "updateAccountId": "bm_zhaofeixiang13@BMningboxingdazhisongwangluokejiyouxian",
@@ -188693,9 +188880,9 @@ const EMBEDDED_DATA = {
             {
               "taskKey": "zs_wait_follow",
               "startTime": 1793956099000,
-              "latestTime": 1793956099000,
+              "latestTime": 1797772450000,
               "startTimeLong": 1793956099000,
-              "latestTimeLong": 1793956099000
+              "latestTimeLong": 1797772450000
             },
             {
               "taskKey": "zs_wait_end_response",
@@ -188713,8 +188900,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": 1797830367000,
-          "delayTime": 1797830367000
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -188887,8 +189074,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -189427,8 +189614,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -191236,7 +191423,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -4059052,
+      "remainSec": -4064707,
       "slaState": "已超时",
       "handleHours": 15.9,
       "province": "安徽省",
@@ -191747,8 +191934,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -192100,8 +192287,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -192615,7 +192802,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -8119852,
+      "remainSec": -8125507,
       "slaState": "已超时",
       "handleHours": 74.3,
       "province": "陕西省",
@@ -192737,8 +192924,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -192758,7 +192945,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -9329452,
+      "remainSec": -9335107,
       "slaState": "已超时",
       "handleHours": 6.8,
       "province": "陕西省",
@@ -192876,8 +193063,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -193027,7 +193214,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -193203,7 +193390,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 0.2,
       "province": "陕西省",
@@ -193382,7 +193569,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -193539,8 +193726,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -193560,7 +193747,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -193718,8 +193905,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -193739,7 +193926,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 1.0,
       "province": "陕西省",
@@ -193891,8 +194078,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -194083,7 +194270,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -10971052,
+      "remainSec": -10976707,
       "slaState": "已超时",
       "handleHours": 1.2,
       "province": "陕西省",
@@ -194765,8 +194952,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -195122,8 +195309,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -195479,8 +195666,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -196028,8 +196215,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -196370,8 +196557,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -196888,8 +197075,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -197246,8 +197433,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -197596,8 +197783,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -197931,8 +198118,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -198107,8 +198294,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -198799,8 +198986,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -198966,8 +199153,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -199123,8 +199310,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -199643,8 +199830,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -199807,8 +199994,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -200319,8 +200506,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -201025,8 +201212,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -201740,8 +201927,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -202096,8 +202283,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -202433,8 +202620,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -202768,8 +202955,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -202948,8 +203135,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -203297,8 +203484,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -203468,8 +203655,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -203815,8 +204002,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -204492,8 +204679,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -205002,8 +205189,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -205182,8 +205369,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -205703,8 +205890,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -206075,7 +206262,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -17451052,
+      "remainSec": -17456707,
       "slaState": "已超时",
       "handleHours": 889.7,
       "province": "山东省",
@@ -206223,8 +206410,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -206395,8 +206582,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -206751,8 +206938,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -206772,7 +206959,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -17969452,
+      "remainSec": -17975107,
       "slaState": "已超时",
       "handleHours": 42.7,
       "province": "陕西省",
@@ -206897,8 +207084,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -207078,8 +207265,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -207421,8 +207608,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -207597,8 +207784,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -208103,8 +208290,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -208637,8 +208824,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -208987,8 +209174,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -209308,8 +209495,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -209486,8 +209673,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -211091,8 +211278,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -211282,8 +211469,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -211808,8 +211995,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -213574,8 +213761,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -214464,7 +214651,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -22159852,
+      "remainSec": -22165507,
       "slaState": "已超时",
       "handleHours": 243.4,
       "province": "山西省",
@@ -215494,7 +215681,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -22721452,
+      "remainSec": -22727107,
       "slaState": "已超时",
       "handleHours": 295.3,
       "province": "陕西省",
@@ -215627,8 +215814,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -216144,8 +216331,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -216315,8 +216502,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -216495,8 +216682,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -217025,8 +217212,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -217210,7 +217397,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -24060652,
+      "remainSec": -24066307,
       "slaState": "已超时",
       "handleHours": 1201.1,
       "province": "山西省",
@@ -217354,8 +217541,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -217894,8 +218081,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -218245,8 +218432,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -218266,7 +218453,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -25659052,
+      "remainSec": -25664707,
       "slaState": "已超时",
       "handleHours": 94.5,
       "province": "陕西省",
@@ -218559,8 +218746,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -219431,8 +219618,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -219962,8 +220149,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -220141,8 +220328,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -220322,8 +220509,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -220853,8 +221040,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -221032,8 +221219,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -221386,8 +221573,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -221566,8 +221753,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -221946,7 +222133,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -28380652,
+      "remainSec": -28386307,
       "slaState": "已超时",
       "handleHours": 33.1,
       "province": "陕西省",
@@ -222431,8 +222618,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -222777,8 +222964,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -222978,7 +223165,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -29028652,
+      "remainSec": -29034307,
       "slaState": "已超时",
       "handleHours": 119.0,
       "province": "陕西省",
@@ -224489,8 +224676,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -225023,8 +225210,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -225556,8 +225743,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -225752,7 +225939,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -30367852,
+      "remainSec": -30373507,
       "slaState": "已超时",
       "handleHours": 1634.5,
       "province": "山西省",
@@ -226048,8 +226235,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -226397,8 +226584,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -226739,8 +226926,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -226913,8 +227100,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -227785,8 +227972,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -227956,8 +228143,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -228307,8 +228494,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -228826,8 +229013,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -228984,8 +229171,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -229005,7 +229192,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32484652,
+      "remainSec": -32490307,
       "slaState": "已超时",
       "handleHours": 0.5,
       "province": "陕西省",
@@ -229322,8 +229509,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -229673,8 +229860,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -229870,7 +230057,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32484652,
+      "remainSec": -32490307,
       "slaState": "已超时",
       "handleHours": 12.0,
       "province": "陕西省",
@@ -229999,8 +230186,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -230198,7 +230385,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -32830252,
+      "remainSec": -32835907,
       "slaState": "已超时",
       "handleHours": 18.7,
       "province": "陕西省",
@@ -230338,8 +230525,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -230687,8 +230874,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -230863,8 +231050,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -231213,8 +231400,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -232576,8 +232763,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -232747,8 +232934,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -232768,7 +232955,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -33737452,
+      "remainSec": -33743107,
       "slaState": "已超时",
       "handleHours": 676.9,
       "province": "山西省",
@@ -233411,8 +233598,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -233745,8 +233932,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -233916,8 +234103,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -234093,8 +234280,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -235136,7 +235323,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35465452,
+      "remainSec": -35471107,
       "slaState": "已超时",
       "handleHours": 505.1,
       "province": "山西省",
@@ -235266,8 +235453,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -235287,7 +235474,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35465452,
+      "remainSec": -35471107,
       "slaState": "已超时",
       "handleHours": 507.2,
       "province": "陕西省",
@@ -235610,7 +235797,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -35595052,
+      "remainSec": -35600707,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -235757,8 +235944,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -236105,8 +236292,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -236299,7 +236486,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -35638252,
+      "remainSec": -35643907,
       "slaState": "已超时",
       "handleHours": 560.0,
       "province": "陕西省",
@@ -236952,8 +237139,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -237130,8 +237317,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -237641,8 +237828,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -237990,7 +238177,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -37711852,
+      "remainSec": -37717507,
       "slaState": "已超时",
       "handleHours": 1131.4,
       "province": "山西省",
@@ -238463,8 +238650,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -238484,7 +238671,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -37841452,
+      "remainSec": -37847107,
       "slaState": "已超时",
       "handleHours": 12.1,
       "province": "陕西省",
@@ -238622,8 +238809,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -238816,7 +239003,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -38057452,
+      "remainSec": -38063107,
       "slaState": "已超时",
       "handleHours": 1227.5,
       "province": "山西省",
@@ -238961,8 +239148,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -239490,8 +239677,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -239654,8 +239841,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -239675,7 +239862,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -38964652,
+      "remainSec": -38970307,
       "slaState": "已超时",
       "handleHours": 2909.6,
       "province": "山西省",
@@ -239825,8 +240012,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -240001,8 +240188,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -240165,8 +240352,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -240514,8 +240701,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -241019,8 +241206,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -241540,8 +241727,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -242058,8 +242245,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -242925,8 +243112,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -243089,8 +243276,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -243615,8 +243802,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -243807,7 +243994,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -42550252,
+      "remainSec": -42555907,
       "slaState": "已超时",
       "handleHours": 3479.9,
       "province": "陕西省",
@@ -243954,8 +244141,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -244127,8 +244314,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -244468,8 +244655,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -244806,8 +244993,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -245167,7 +245354,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -44321452,
+      "remainSec": -44327107,
       "slaState": "已超时",
       "handleHours": 4255.0,
       "province": "山西省",
@@ -245483,8 +245670,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -246160,8 +246347,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -246181,7 +246368,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -44710252,
+      "remainSec": -44715907,
       "slaState": "已超时",
       "handleHours": 3079.8,
       "province": "山西省",
@@ -246515,8 +246702,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -246536,7 +246723,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -45099052,
+      "remainSec": -45104707,
       "slaState": "已超时",
       "handleHours": 4476.8,
       "province": "陕西省",
@@ -246842,8 +247029,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -247008,8 +247195,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -247185,8 +247372,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -247360,8 +247547,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -248034,8 +248221,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -249095,7 +249282,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -47172652,
+      "remainSec": -47178307,
       "slaState": "已超时",
       "handleHours": 5052.5,
       "province": "山西省",
@@ -249375,8 +249562,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "NORMAL",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -249861,8 +250048,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -250029,8 +250216,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -250193,8 +250380,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -250910,8 +251097,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -251083,8 +251270,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -251609,8 +251796,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -251779,8 +251966,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -252318,7 +252505,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -50412652,
+      "remainSec": -50418307,
       "slaState": "已超时",
       "handleHours": 6954.2,
       "province": "山西省",
@@ -252461,8 +252648,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -253974,8 +254161,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -253995,7 +254182,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 24,
-      "remainSec": -52313452,
+      "remainSec": -52319107,
       "slaState": "已超时",
       "handleHours": 388.1,
       "province": "山西省",
@@ -254278,8 +254465,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -254617,8 +254804,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -254954,8 +255141,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -256182,8 +256369,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -256531,8 +256718,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -256752,8 +256939,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -257099,8 +257286,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -257120,7 +257307,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -54257452,
+      "remainSec": -54263107,
       "slaState": "已超时",
       "handleHours": 10.0,
       "province": "陕西省",
@@ -258252,8 +258439,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -258422,8 +258609,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -258586,8 +258773,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -258921,7 +259108,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -55899052,
+      "remainSec": -55904707,
       "slaState": "已超时",
       "handleHours": 404.8,
       "province": "陕西省",
@@ -259260,7 +259447,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -56244652,
+      "remainSec": -56250307,
       "slaState": "已超时",
       "handleHours": 240.2,
       "province": "陕西省",
@@ -259404,8 +259591,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -259572,8 +259759,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -259742,8 +259929,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -260431,7 +260618,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -56935852,
+      "remainSec": -56941507,
       "slaState": "已超时",
       "handleHours": 808.0,
       "province": "陕西省",
@@ -260753,8 +260940,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -260924,8 +261111,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -261429,8 +261616,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -261920,8 +262107,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -261941,7 +262128,7 @@ const EMBEDDED_DATA = {
       "dueTime": "",
       "dueSrc": "按时限推算",
       "slaTargetH": 12,
-      "remainSec": -57454252,
+      "remainSec": -57459907,
       "slaState": "已超时",
       "handleHours": 0.0,
       "province": "陕西省",
@@ -262247,8 +262434,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -262414,8 +262601,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -262919,8 +263106,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -263090,8 +263277,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -263253,8 +263440,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -263424,8 +263611,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -263910,8 +264097,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTimeLong": null,
-          "delayTime": null
+          "delayTime": null,
+          "delayTimeLong": null
         },
         "related": null
       }
@@ -264541,8 +264728,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -265192,8 +265379,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -266672,8 +266859,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -266823,8 +267010,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -267003,8 +267190,8 @@ const EMBEDDED_DATA = {
             }
           ],
           "processType": "PEISONG_ONLINE",
-          "delayTime": null,
-          "delayTimeLong": null
+          "delayTimeLong": null,
+          "delayTime": null
         },
         "related": null
       }
@@ -267308,7 +267495,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "已超时",
-      "value": 619
+      "value": 622
     },
     {
       "name": "正常",
@@ -267316,7 +267503,7 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "紧急",
-      "value": 3
+      "value": 2
     }
   ],
   "handlerStats": [
@@ -267412,11 +267599,11 @@ const EMBEDDED_DATA = {
     },
     {
       "name": "张庆胜",
-      "total": 43,
+      "total": 45,
       "pending": 0,
-      "processing": 18,
+      "processing": 20,
       "done": 25,
-      "overdue": 18,
+      "overdue": 20,
       "urgent": 0,
       "soon": 0
     },
@@ -267456,8 +267643,8 @@ const EMBEDDED_DATA = {
       "pending": 0,
       "processing": 11,
       "done": 15,
-      "overdue": 10,
-      "urgent": 1,
+      "overdue": 11,
+      "urgent": 0,
       "soon": 0
     },
     {
@@ -267881,7 +268068,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-09-29 21:55:18",
       "dueTime": "",
-      "remainSec": -70241452,
+      "remainSec": -70247107,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -267895,7 +268082,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-11-28 15:52:23",
       "dueTime": "",
-      "remainSec": -65057452,
+      "remainSec": -65063107,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -267909,7 +268096,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2024-12-04 11:38:57",
       "dueTime": "",
-      "remainSec": -64539052,
+      "remainSec": -64544707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -267923,7 +268110,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-02-24 16:03:07",
       "dueTime": "",
-      "remainSec": -57454252,
+      "remainSec": -57459907,
       "slaState": "已超时",
       "handler": "王鹤",
       "dueSrc": "按时限推算"
@@ -267937,7 +268124,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-02 16:58:07",
       "dueTime": "",
-      "remainSec": -56935852,
+      "remainSec": -56941507,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -267951,7 +268138,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-10 14:33:11",
       "dueTime": "",
-      "remainSec": -56244652,
+      "remainSec": -56250307,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -267965,7 +268152,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-03-14 21:45:12",
       "dueTime": "",
-      "remainSec": -55899052,
+      "remainSec": -55904707,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -267979,7 +268166,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-02 11:11:44",
       "dueTime": "",
-      "remainSec": -54257452,
+      "remainSec": -54263107,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -267993,7 +268180,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-24 15:36:38",
       "dueTime": "",
-      "remainSec": -52313452,
+      "remainSec": -52319107,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268007,7 +268194,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-16 15:17:02",
       "dueTime": "",
-      "remainSec": -50412652,
+      "remainSec": -50418307,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -268021,7 +268208,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-20 13:18:05",
       "dueTime": "",
-      "remainSec": -50110252,
+      "remainSec": -50115907,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268035,7 +268222,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-15 14:43:32",
       "dueTime": "",
-      "remainSec": -47863852,
+      "remainSec": -47869507,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268049,7 +268236,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-16 11:04:07",
       "dueTime": "",
-      "remainSec": -47777452,
+      "remainSec": -47783107,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268063,7 +268250,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-23 10:36:15",
       "dueTime": "",
-      "remainSec": -47172652,
+      "remainSec": -47178307,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268077,7 +268264,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-16 23:11:58",
       "dueTime": "2025-07-03 09:31:13",
-      "remainSec": -46317579,
+      "remainSec": -46323234,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268091,7 +268278,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-23 21:12:41",
       "dueTime": "2025-07-09 08:35:53",
-      "remainSec": -45802499,
+      "remainSec": -45808154,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268105,7 +268292,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-14 08:25:00",
       "dueTime": "",
-      "remainSec": -45358252,
+      "remainSec": -45363907,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268119,7 +268306,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-17 10:21:10",
       "dueTime": "",
-      "remainSec": -45099052,
+      "remainSec": -45104707,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268133,7 +268320,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-07 21:14:25",
       "dueTime": "2025-07-21 10:26:06",
-      "remainSec": -44759086,
+      "remainSec": -44764741,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268147,7 +268334,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-21 11:31:24",
       "dueTime": "",
-      "remainSec": -44710252,
+      "remainSec": -44715907,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268161,7 +268348,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-26 16:07:57",
       "dueTime": "",
-      "remainSec": -44321452,
+      "remainSec": -44327107,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268175,7 +268362,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-27 12:30:55",
       "dueTime": "",
-      "remainSec": -44235052,
+      "remainSec": -44240707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268189,7 +268376,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-18 00:44:10",
       "dueTime": "2025-08-02 10:19:27",
-      "remainSec": -43722685,
+      "remainSec": -43728340,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268203,7 +268390,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-03 16:27:03",
       "dueTime": "",
-      "remainSec": -43630252,
+      "remainSec": -43635907,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268217,7 +268404,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-05 17:07:49",
       "dueTime": "",
-      "remainSec": -43457452,
+      "remainSec": -43463107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268231,7 +268418,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-08 16:02:53",
       "dueTime": "2025-08-09 08:34:45",
-      "remainSec": -43124167,
+      "remainSec": -43129822,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268245,7 +268432,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-28 19:12:51",
       "dueTime": "2025-08-11 17:55:51",
-      "remainSec": -42917701,
+      "remainSec": -42923356,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268259,7 +268446,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-14 14:28:23",
       "dueTime": "2025-08-12 09:11:54",
-      "remainSec": -42862738,
+      "remainSec": -42868393,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268273,7 +268460,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-29 11:58:35",
       "dueTime": "2025-08-12 09:12:11",
-      "remainSec": -42862721,
+      "remainSec": -42868376,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268287,7 +268474,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-15 16:09:03",
       "dueTime": "2025-08-14 14:34:20",
-      "remainSec": -42670592,
+      "remainSec": -42676247,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268301,7 +268488,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-31 17:42:08",
       "dueTime": "2025-08-14 14:44:27",
-      "remainSec": -42669985,
+      "remainSec": -42675640,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268315,7 +268502,7 @@ const EMBEDDED_DATA = {
       "status": "待处理",
       "reportTime": "2025-08-14 20:00:25",
       "dueTime": "2025-08-15 00:00:25",
-      "remainSec": -42636627,
+      "remainSec": -42642282,
       "slaState": "已超时",
       "handler": "万飞，段彬",
       "dueSrc": "平台截止时间"
@@ -268329,7 +268516,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-15 14:22:12",
       "dueTime": "",
-      "remainSec": -42550252,
+      "remainSec": -42555907,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268343,7 +268530,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-18 13:30:47",
       "dueTime": "",
-      "remainSec": -42334252,
+      "remainSec": -42339907,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268357,7 +268544,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-19 12:03:16",
       "dueTime": "",
-      "remainSec": -42247852,
+      "remainSec": -42253507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268371,7 +268558,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-07-05 12:36:11",
       "dueTime": "2025-08-19 19:35:18",
-      "remainSec": -42220534,
+      "remainSec": -42226189,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268385,7 +268572,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-05-08 14:18:25",
       "dueTime": "2025-08-22 09:24:20",
-      "remainSec": -41997992,
+      "remainSec": -42003647,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268399,7 +268586,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-06-07 16:52:47",
       "dueTime": "2025-08-22 09:24:30",
-      "remainSec": -41997982,
+      "remainSec": -42003637,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268413,7 +268600,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-22 11:18:40",
       "dueTime": "",
-      "remainSec": -41988652,
+      "remainSec": -41994307,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268427,7 +268614,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-29 20:21:09",
       "dueTime": "2025-08-27 11:30:20",
-      "remainSec": -41558432,
+      "remainSec": -41564087,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268441,7 +268628,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-04-02 15:15:21",
       "dueTime": "2025-08-31 10:19:11",
-      "remainSec": -41217101,
+      "remainSec": -41222756,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268455,7 +268642,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-31 16:32:16",
       "dueTime": "",
-      "remainSec": -41211052,
+      "remainSec": -41216707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268469,7 +268656,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-08-19 14:51:35",
       "dueTime": "2025-09-04 09:32:30",
-      "remainSec": -40874302,
+      "remainSec": -40879957,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -268483,7 +268670,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-09-18 16:04:18",
       "dueTime": "",
-      "remainSec": -39655852,
+      "remainSec": -39661507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268497,7 +268684,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-09-26 14:00:20",
       "dueTime": "",
-      "remainSec": -38964652,
+      "remainSec": -38970307,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268511,7 +268698,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-06 15:50:20",
       "dueTime": "",
-      "remainSec": -38057452,
+      "remainSec": -38063107,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268525,7 +268712,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-08 20:54:36",
       "dueTime": "",
-      "remainSec": -37927852,
+      "remainSec": -37933507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268539,7 +268726,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-09 21:21:12",
       "dueTime": "",
-      "remainSec": -37841452,
+      "remainSec": -37847107,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268553,7 +268740,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-10 15:55:41",
       "dueTime": "",
-      "remainSec": -37711852,
+      "remainSec": -37717507,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -268567,7 +268754,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-10-20 14:21:33",
       "dueTime": "",
-      "remainSec": -36891052,
+      "remainSec": -36896707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268581,7 +268768,7 @@ const EMBEDDED_DATA = {
       "status": "待处理",
       "reportTime": "2025-10-28 15:55:54",
       "dueTime": "2025-10-28 19:55:54",
-      "remainSec": -36171298,
+      "remainSec": -36176953,
       "slaState": "已超时",
       "handler": "陈云晓",
       "dueSrc": "平台截止时间"
@@ -268595,7 +268782,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-03 11:19:39",
       "dueTime": "",
-      "remainSec": -35638252,
+      "remainSec": -35643907,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268609,7 +268796,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 18:12:30",
       "dueTime": "",
-      "remainSec": -35595052,
+      "remainSec": -35600707,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268623,7 +268810,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 10:54:02",
       "dueTime": "",
-      "remainSec": -35551852,
+      "remainSec": -35557507,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268637,7 +268824,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-05 18:15:11",
       "dueTime": "",
-      "remainSec": -35465452,
+      "remainSec": -35471107,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -268651,7 +268838,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-05 16:09:35",
       "dueTime": "",
-      "remainSec": -35465452,
+      "remainSec": -35471107,
       "slaState": "已超时",
       "handler": "张景文",
       "dueSrc": "按时限推算"
@@ -268665,7 +268852,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-08 18:40:07",
       "dueTime": "",
-      "remainSec": -35249452,
+      "remainSec": -35255107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268679,7 +268866,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-13 13:58:38",
       "dueTime": "",
-      "remainSec": -34817452,
+      "remainSec": -34823107,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268693,7 +268880,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-14 15:50:03",
       "dueTime": "",
-      "remainSec": -34731052,
+      "remainSec": -34736707,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268707,7 +268894,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-17 18:02:08",
       "dueTime": "",
-      "remainSec": -34471852,
+      "remainSec": -34477507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268721,7 +268908,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-17 15:57:23",
       "dueTime": "",
-      "remainSec": -34471852,
+      "remainSec": -34477507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268735,7 +268922,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-04 07:07:58",
       "dueTime": "2025-11-19 10:07:30",
-      "remainSec": -34305802,
+      "remainSec": -34311457,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "平台截止时间"
@@ -268749,7 +268936,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-22 14:41:09",
       "dueTime": "",
-      "remainSec": -34039852,
+      "remainSec": -34045507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268763,7 +268950,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-25 11:21:44",
       "dueTime": "",
-      "remainSec": -33737452,
+      "remainSec": -33743107,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -268777,7 +268964,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-28 17:51:46",
       "dueTime": "",
-      "remainSec": -33521452,
+      "remainSec": -33527107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268791,7 +268978,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-11-30 13:27:33",
       "dueTime": "",
-      "remainSec": -33348652,
+      "remainSec": -33354307,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268805,7 +268992,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-06 15:59:19",
       "dueTime": "",
-      "remainSec": -32830252,
+      "remainSec": -32835907,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268819,7 +269006,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-08 10:42:04",
       "dueTime": "",
-      "remainSec": -32657452,
+      "remainSec": -32663107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268833,7 +269020,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-10 21:13:51",
       "dueTime": "",
-      "remainSec": -32484652,
+      "remainSec": -32490307,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268847,7 +269034,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-10 10:14:55",
       "dueTime": "",
-      "remainSec": -32484652,
+      "remainSec": -32490307,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268861,7 +269048,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-14 17:22:44",
       "dueTime": "",
-      "remainSec": -32139052,
+      "remainSec": -32144707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -268875,7 +269062,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-15 17:00:47",
       "dueTime": "",
-      "remainSec": -32052652,
+      "remainSec": -32058307,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268889,7 +269076,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2025-12-26 11:35:46",
       "dueTime": "",
-      "remainSec": -31102252,
+      "remainSec": -31107907,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268903,7 +269090,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-03 14:49:57",
       "dueTime": "",
-      "remainSec": -30367852,
+      "remainSec": -30373507,
       "slaState": "已超时",
       "handler": "任建宇",
       "dueSrc": "按时限推算"
@@ -268917,7 +269104,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-06 20:29:32",
       "dueTime": "",
-      "remainSec": -30151852,
+      "remainSec": -30157507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268931,7 +269118,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-06 14:38:47",
       "dueTime": "",
-      "remainSec": -30151852,
+      "remainSec": -30157507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268945,7 +269132,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-17 09:46:40",
       "dueTime": "",
-      "remainSec": -29201452,
+      "remainSec": -29207107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268959,7 +269146,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-19 14:23:18",
       "dueTime": "",
-      "remainSec": -29028652,
+      "remainSec": -29034307,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -268973,7 +269160,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-21 11:03:07",
       "dueTime": "",
-      "remainSec": -28855852,
+      "remainSec": -28861507,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -268987,7 +269174,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-01-26 11:18:11",
       "dueTime": "",
-      "remainSec": -28380652,
+      "remainSec": -28386307,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -269001,7 +269188,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-02 20:28:37",
       "dueTime": "",
-      "remainSec": -27819052,
+      "remainSec": -27824707,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -269015,7 +269202,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-27 11:36:33",
       "dueTime": "",
-      "remainSec": -25659052,
+      "remainSec": -25664707,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -269029,7 +269216,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-06 11:52:41",
       "dueTime": "",
-      "remainSec": -25054252,
+      "remainSec": -25059907,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -269043,7 +269230,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-17 10:12:20",
       "dueTime": "",
-      "remainSec": -24060652,
+      "remainSec": -24066307,
       "slaState": "已超时",
       "handler": "闫莉",
       "dueSrc": "按时限推算"
@@ -269057,7 +269244,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-29 19:08:52",
       "dueTime": "",
-      "remainSec": -23067052,
+      "remainSec": -23072707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -269071,7 +269258,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 10:43:29",
       "dueTime": "",
-      "remainSec": -22721452,
+      "remainSec": -22727107,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "按时限推算"
@@ -269085,7 +269272,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-08 11:00:00",
       "dueTime": "",
-      "remainSec": -22159852,
+      "remainSec": -22165507,
       "slaState": "已超时",
       "handler": "樊立波",
       "dueSrc": "按时限推算"
@@ -269099,7 +269286,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-03-01 19:51:59",
       "dueTime": "2026-04-09 23:10:31",
-      "remainSec": -22076421,
+      "remainSec": -22082076,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269113,7 +269300,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-02-28 15:12:12",
       "dueTime": "2026-04-09 23:10:50",
-      "remainSec": -22076402,
+      "remainSec": -22082057,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269127,7 +269314,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 10:34:24",
       "dueTime": "2026-04-17 22:55:56",
-      "remainSec": -21386096,
+      "remainSec": -21391751,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269141,7 +269328,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-02 16:33:36",
       "dueTime": "2026-04-17 22:57:33",
-      "remainSec": -21385999,
+      "remainSec": -21391654,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269155,7 +269342,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-20 19:59:48",
       "dueTime": "2026-04-21 20:00:19",
-      "remainSec": -21051033,
+      "remainSec": -21056688,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269169,7 +269356,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-21 12:50:03",
       "dueTime": "2026-04-22 12:51:09",
-      "remainSec": -20990383,
+      "remainSec": -20996038,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269183,7 +269370,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-12 21:41:19",
       "dueTime": "2026-04-27 21:42:48",
-      "remainSec": -20526484,
+      "remainSec": -20532139,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269197,7 +269384,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-15 20:32:17",
       "dueTime": "2026-05-01 20:34:27",
-      "remainSec": -20184985,
+      "remainSec": -20190640,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269211,7 +269398,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-17 13:33:15",
       "dueTime": "2026-05-02 13:41:53",
-      "remainSec": -20123339,
+      "remainSec": -20128994,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269225,7 +269412,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-08 19:30:31",
       "dueTime": "",
-      "remainSec": -19611052,
+      "remainSec": -19616707,
       "slaState": "已超时",
       "handler": "牛艳朝",
       "dueSrc": "按时限推算"
@@ -269239,7 +269426,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-04-08 20:01:54",
       "dueTime": "2026-05-09 08:30:28",
-      "remainSec": -19537224,
+      "remainSec": -19542879,
       "slaState": "已超时",
       "handler": "吕维欢",
       "dueSrc": "平台截止时间"
@@ -269253,7 +269440,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-10 10:33:33",
       "dueTime": "",
-      "remainSec": -19438252,
+      "remainSec": -19443907,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
@@ -269267,7 +269454,7 @@ const EMBEDDED_DATA = {
       "status": "处理中",
       "reportTime": "2026-05-27 19:31:49",
       "dueTime": "",
-      "remainSec": -17969452,
+      "remainSec": -17975107,
       "slaState": "已超时",
       "handler": "system",
       "dueSrc": "按时限推算"
