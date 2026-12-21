@@ -143,6 +143,8 @@ tr.lv-merchant td.cell-bad{background:rgba(198,40,40,.16)!important;color:#c6282
 
 </style>
 <script src="../_libs/html2canvas-1.4.1.min.js"></script>
+<!-- 2026-12-21：带公式导出 .xlsx 用（ExcelJS，浏览器端直接生成公式与缓存值） -->
+<script src="../_libs/exceljs.min.js"></script>
 
 <!-- 2026-11-02：日数据永久库（_daily_digest.py 自动维护，只增不删），用于跨月自然周补齐上月日数据 -->
 <script src="daily_history.js?11-02"></script>
@@ -200,7 +202,7 @@ tr.lv-merchant td.cell-bad{background:rgba(198,40,40,.16)!important;color:#c6282
     <label>站点</label>
     <div class="ms-wrap" id="sf-rating-site"><div class="ms-btn" onclick="toggleMs(&#39;sf-rating-site&#39;)"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="sf-rating-site-drop"><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="【联盟签约】兴必达【郑州】大卫城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 【联盟签约】兴必达【郑州】大卫城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="【联盟签约】兴必达【郑州】德化站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 【联盟签约】兴必达【郑州】德化站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="【联盟签约】兴必达【郑州】龙子湖站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 【联盟签约】兴必达【郑州】龙子湖站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【阜新】开发区站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【阜新】开发区站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【合肥】奥体站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【合肥】奥体站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【青岛】曼哈顿站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【青岛】曼哈顿站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【青岛】中央CBD站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【青岛】中央CBD站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】八佰伴站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】八佰伴站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】江镇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】江镇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】金山北站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】金山北站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】九亭站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】九亭站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】隆昌站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】隆昌站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】莘庄站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】莘庄站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】新桥站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】新桥站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】徐家汇2站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】徐家汇2站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【上海】徐家汇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【上海】徐家汇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【西安】北院门站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【西安】北院门站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【西安】东关站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【西安】东关站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【西安】杜陵邑站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【西安】杜陵邑站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【西安】枫林华府站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【西安】枫林华府站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送-兴必达【郑州】大卫城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送-兴必达【郑州】大卫城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="集约配送—兴必达【上海】都市站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 集约配送—兴必达【上海】都市站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【蚌埠】宝龙广场" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【蚌埠】宝龙广场</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【蚌埠】淮上大道站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【蚌埠】淮上大道站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【蚌埠】明珠站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【蚌埠】明珠站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【北京】果园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【北京】果园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【北京】狼垡站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【北京】狼垡站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【北京】云岗站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【北京】云岗站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【滁州】花博园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【滁州】花博园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【滁州】醉翁亭站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【滁州】醉翁亭站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜新】开发区站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜新】开发区站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜新】细河站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜新】细河站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜新】长虹站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜新】长虹站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】恒大站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】恒大站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】千百意站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】千百意站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】人民路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】人民路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】吾悦站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】吾悦站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】颍泉万达站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】颍泉万达站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【阜阳】颖东站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【阜阳】颖东站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】奥体站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】奥体站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】大摩站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】大摩站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】大唐国际" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】大唐国际</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】港汇广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】港汇广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】和平广场" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】和平广场</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】黄金来站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】黄金来站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】龙居站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】龙居站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】时代天街站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】时代天街站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】四里河站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】四里河站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】天珑广场" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】天珑广场</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【合肥】元一柏庄站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【合肥】元一柏庄站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【黄山】老街站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【黄山】老街站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】笔架山站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】笔架山站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】国际花园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】国际花园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】虎跃站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】虎跃站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】锦绣前程站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】锦绣前程站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】玲珑站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】玲珑站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】凌河站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】凌河站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】凌西站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】凌西站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】曼哈顿站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】曼哈顿站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】千盛站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】千盛站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【锦州】兴隆和太和站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【锦州】兴隆和太和站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【临沂】河东站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【临沂】河东站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【临沂】兰山区站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【临沂】兰山区站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【临沂】联安大厦站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【临沂】联安大厦站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【临沂】吾悦广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【临沂】吾悦广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】百货楼站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】百货楼站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】滨河站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】滨河站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】道北站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】道北站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】关林站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】关林站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】火车南站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】火车南站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】洛浦站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】洛浦站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】洛拖站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】洛拖站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】盛唐站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】盛唐站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】太康路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】太康路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【洛阳】新都汇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【洛阳】新都汇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【马鞍山】鸿泰站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【马鞍山】鸿泰站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【马鞍山】金鹰站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【马鞍山】金鹰站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【马鞍山】市政中心站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【马鞍山】市政中心站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【马鞍山】雨山公园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【马鞍山】雨山公园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【南京】河定桥站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【南京】河定桥站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【南京】江宁万达站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【南京】江宁万达站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【南京】金盛站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【南京】金盛站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【南京】南京南站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【南京】南京南站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【南京】上元大街站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【南京】上元大街站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】北部站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】北部站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】北戴河站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】北戴河站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】大学二站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】大学二站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】大学站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】大学站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】东方明珠城二站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】东方明珠城二站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】东方明珠城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】东方明珠城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】杜庄站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】杜庄站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】环岛二站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】环岛二站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】环岛站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】环岛站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】老龙头站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】老龙头站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】乐购二站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】乐购二站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】乐购站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】乐购站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】孟营站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】孟营站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】山海关站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】山海关站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】在水一方东站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】在水一方东站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【秦皇岛】在水一方站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【秦皇岛】在水一方站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】北江路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】北江路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】城阳国货站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】城阳国货站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】城阳国学公园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】城阳国学公园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】火车站站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】火车站站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】君峰路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】君峰路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】曼哈顿站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】曼哈顿站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】墨河公园站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】墨河公园站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】水悦城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】水悦城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】四方站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】四方站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】正阳路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】正阳路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【青岛】中央CBD站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【青岛】中央CBD站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【商丘】平台站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【商丘】平台站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【商丘】文化路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【商丘】文化路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【商丘】中原车城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【商丘】中原车城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】八佰伴站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】八佰伴站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】北洋泾" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】北洋泾</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】都市站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】都市站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】江杨站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】江杨站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】江镇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】江镇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】金桥站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】金桥站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】金山北站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】金山北站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】九亭站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】九亭站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】隆昌站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】隆昌站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】莘庄站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】莘庄站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】亭林站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】亭林站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】新桥站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】新桥站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】新天地站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】新天地站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【上海】徐家汇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【上海】徐家汇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【太原】服装城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【太原】服装城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】八方站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】八方站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】十九各庄一站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】十九各庄一站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】万达站点" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】万达站点</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】信息大厦一站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】信息大厦一站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】银丰站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】银丰站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【唐山】银泰城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【唐山】银泰城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】汊沽港站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】汊沽港站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】东丽湖站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】东丽湖站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】海光寺站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】海光寺站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】洪湖里站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】洪湖里站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】昆仑站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】昆仑站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】青光站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】青光站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】圣光站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】圣光站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【天津】张家窝站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【天津】张家窝站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【通辽】东城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【通辽】东城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【通辽】通达一站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【通辽】通达一站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【通辽】西城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【通辽】西城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【铜陵】财富广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【铜陵】财富广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【铜陵】汇金广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【铜陵】汇金广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】八府庄站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】八府庄站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】北院门站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】北院门站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】等驾坡站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】等驾坡站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】东关二站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】东关二站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】东关站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】东关站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】杜陵邑站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】杜陵邑站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】枫林华府站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】枫林华府站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】汉城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】汉城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】河址西站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】河址西站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】南稍门站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】南稍门站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】庆安站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】庆安站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】田园都市站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】田园都市站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【西安】鱼化寨站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【西安】鱼化寨站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【信阳】大信站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【信阳】大信站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【信阳】和美站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【信阳】和美站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【运城】世纪广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【运城】世纪广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【枣庄】光明广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【枣庄】光明广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【枣庄】美铭广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【枣庄】美铭广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【枣庄】山亭站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【枣庄】山亭站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【枣庄】站前广场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【枣庄】站前广场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【张家口】百盛站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【张家口】百盛站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【张家口】金鼎站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【张家口】金鼎站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【张家口】宣化东站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【张家口】宣化东站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【张家口】宣化站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【张家口】宣化站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【张家口】银座站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【张家口】银座站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【长春】安庆路站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【长春】安庆路站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【长春】巴黎春天站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【长春】巴黎春天站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【长春】活力汇站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【长春】活力汇站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【长春】开运站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【长春】开运站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【长春】欧亚卖场站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【长春】欧亚卖场站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【郑州】大卫城站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【郑州】大卫城站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【郑州】德化站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【郑州】德化站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="兴必达【郑州】龙子湖站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> 兴必达【郑州】龙子湖站</label><label class="ms-item" onclick="event.stopPropagation()"><input type="checkbox" value="V兴必达【洛阳】洛拖站" onchange="onSfChange(&#39;rating&#39;,&#39;site&#39;,this)"> V兴必达【洛阳】洛拖站</label></div></div>
     <button class="btn btn-secondary" onclick="clearFilter(&#39;rating&#39;)">清除筛选</button>
-    <button class="btn btn-export" onclick="exportTable(&#39;rating&#39;)">⬇ 导出Excel</button>
+    <button class="btn btn-export" onclick="exportTable(&#39;rating&#39;)" title="导出 .xlsx：得分/月环比/覆盖率均为 Excel 公式，改原始计数自动重算">⬇ 导出Excel（带公式）</button>
     <button class="btn btn-export" onclick="captureScreenshot('rating')" style="margin-left:6px;">📷 一键截图</button>
     <span id="filter-count-rating" style="color:#4F6E87;font-size:12px;margin-left:4px">共 221 行（站点 182 个）</span>
   </div>
@@ -235,7 +237,7 @@ tr.lv-merchant td.cell-bad{background:rgba(198,40,40,.16)!important;color:#c6282
     <label>站点</label>
     <div class="ms-wrap" id="sf-clothing-site"><div class="ms-btn" onclick="toggleMs(&#39;sf-clothing-site&#39;)"><span class="ms-label">全部</span><span class="ms-arrow">▾</span></div><div class="ms-drop" id="sf-clothing-site-drop"></div></div>
     <button class="btn btn-secondary" onclick="clearFilter(&#39;clothing&#39;)">清除筛选</button>
-    <button class="btn btn-export" onclick="exportTable(&#39;clothing&#39;)">⬇ 导出Excel</button>
+    <button class="btn btn-export" onclick="exportTable(&#39;clothing&#39;)" title="导出 .xlsx：覆盖率/得分为 Excel 公式，改原始计数自动重算">⬇ 导出Excel（带公式）</button>
     <button class="btn btn-export" onclick="captureScreenshot(&#39;clothing&#39;)" style="margin-left:6px;">📷 一键截图</button>
     <span id="filter-count-clothing" style="color:#4F6E87;font-size:12px;margin-left:4px"></span>
   </div>
@@ -1330,10 +1332,551 @@ function exportTableWYSIWYG(table,sheetName,fileName){
 }
 
 var EXPORT_LABEL_MAP={equity:'安全权益看板',rating:'站长安全评级看板',clothing:'工装检核率美团工服率看板'};
+
+// ══════════════════════════════════════════════════════════
+// 带公式导出（2026-12-21）：站长安全评级 / 订单视觉覆盖率 → .xlsx（ExcelJS）
+//   输入列：原始计数（分子/分母） + 月环比基期（上月/当月月结率）＝ 数值
+//   公式列：覆盖率、月环比、各项得分、评级得分 = Excel 公式（改输入自动重算）
+//   公式缓存 result 同步写入（未重算环境也能直接看到正确数值）
+// ══════════════════════════════════════════════════════════
+var _EXP={
+  FILL:{org:'FF33556F',head:'FF0B4F8A',blue:'FF0B4F8A',rl:'FF8C2449',rv:'FF75400C',train:'FF1B5E20',
+        base:'FF5B6B7C',base2:'FF455A64',
+        total:'FFDBEAFE',subregion:'FFF0F6FC',merchant:'FFF8FAFE',white:'FFFFFFFF',
+        rg:'FFE8F5E9',ry:'FFFFF3E0',rr:'FFFFEBEE',baseCell:'FFF4F7FA'},
+  TEXT:{white:'FFFFFFFF',text:'FF1F2D3D',rg:'FF2E7D32',ry:'FFE65100',rr:'FFC62828',muted:'FF607D8B',head:'FF0B4F8A'},
+  BORDER:{top:{style:'thin',color:{argb:'FFC9D8E8'}},left:{style:'thin',color:{argb:'FFC9D8E8'}},
+          bottom:{style:'thin',color:{argb:'FFC9D8E8'}},right:{style:'thin',color:{argb:'FFC9D8E8'}}},
+  FMT_RATE:'0.00"%"',
+  FMT_SCORE:'0.00',
+  FMT_MOM:'+0.0"%";-0.0"%";0.0"%"',
+  FMT_INT:'0'
+};
+function _expCol(n){var s='';while(n>0){var m=(n-1)%26;s=String.fromCharCode(65+m)+s;n=Math.floor((n-1)/26);}return s;}
+function _expNv(v){return (v===null||v===undefined||v==='')?null:v;}
+function _expScoreColor(v,soft){
+  if(v===''||v===null||v===undefined||isNaN(v))return _EXP.TEXT.text;
+  if(v>=0)return _EXP.TEXT.rg;
+  if(soft&&v>=-0.5)return _EXP.TEXT.ry;
+  return _EXP.TEXT.rr;
+}
+function _expStyle(cell,st){
+  st=st||{};
+  cell.border=_EXP.BORDER;
+  cell.fill={type:'pattern',pattern:'solid',fgColor:{argb:st.fill||_EXP.FILL.white}};
+  cell.font={name:'Microsoft YaHei',size:st.size||10,bold:!!st.bold,color:{argb:st.color||_EXP.TEXT.text}};
+  cell.alignment={vertical:'middle',horizontal:st.align||'center',wrapText:!!st.wrap,indent:st.indent||0};
+  if(st.numFmt)cell.numFmt=st.numFmt;
+  return cell;
+}
+function _expCell(ws,r,c,v,st){
+  var cell=ws.getCell(r,c);
+  if(v!==undefined&&v!==null)cell.value=v;
+  return _expStyle(cell,st);
+}
+function _expFormula(ws,r,c,formula,result,st){
+  var cell=ws.getCell(r,c);
+  cell.value={formula:String(formula).replace(/^=/,''),result:(result===undefined?0:result)};
+  return _expStyle(cell,st);
+}
+function _expAddTitle(ws,text,lastCol){
+  ws.mergeCells(1,1,1,lastCol);
+  var c=ws.getCell(1,1);
+  c.value=text;
+  c.font={name:'Microsoft YaHei',size:13,bold:true,color:{argb:'FF0B4F8A'}};
+  c.alignment={vertical:'middle',horizontal:'left'};
+}
+function _expHdr(ws,r1,c1,r2,c2,text,fill,size){
+  if(r1!==r2||c1!==c2)ws.mergeCells(r1,c1,r2,c2);
+  for(var rr=r1;rr<=r2;rr++){
+    for(var cc=c1;cc<=c2;cc++){
+      var cell=ws.getCell(rr,cc);
+      cell.border=_EXP.BORDER;
+      cell.fill={type:'pattern',pattern:'solid',fgColor:{argb:fill}};
+      cell.font={name:'Microsoft YaHei',size:size||10,bold:true,color:{argb:'FFFFFFFF'}};
+      cell.alignment={vertical:'middle',horizontal:'center',wrapText:true};
+    }
+  }
+  ws.getCell(r1,c1).value=text;
+}
+function _expH3(ws,r,c,text,fill){
+  var cell=ws.getCell(r,c);
+  cell.value=text;
+  cell.border=_EXP.BORDER;
+  cell.fill={type:'pattern',pattern:'solid',fgColor:{argb:fill}};
+  cell.font={name:'Microsoft YaHei',size:9,bold:true,color:{argb:'FFFFFFFF'}};
+  cell.alignment={vertical:'middle',horizontal:'center',wrapText:true};
+  return cell;
+}
+function _expSortedRows(tab){
+  var cfg=METRIC_CFG[tab];
+  var rows=getFilteredRows(tab);
+  if((tab==='equity'||tab==='rating')&&cfg&&cfg.m1&&cfg.m2){
+    rows.forEach(function(r){ mergeHistForRow(r,[cfg.m1.key,cfg.m2.key]); });
+  }
+  var rank={}; REGION_ORDER.forEach(function(reg,i){rank[reg]=i;});
+  rows.sort(function(a,b){
+    if(a.level==='total')return -1;
+    if(b.level==='total')return 1;
+    var ra=rank[a.region]!==undefined?rank[a.region]:99;
+    var rb=rank[b.region]!==undefined?rank[b.region]:99;
+    return ra-rb;
+  });
+  return rows;
+}
+function _expWaitDesc(a,b){return b>a?1:b<a?-1:0;}
+
+/* ── 站长安全评级（安全四项）── */
+function _expBuildRatingSheet(wb){
+  var tab='rating', cfg=METRIC_CFG[tab], m1=cfg.m1, m2=cfg.m2;
+  var rows=_expSortedRows(tab);
+  var selDate=(stationFilter[tab]||{}).date||[];
+  var allDates=DATES.filter(function(d){return d&&d.length===5;}).concat(histDatesForFirstWeek())
+    .filter(function(d,i,a){return a.indexOf(d)===i;}).sort(_expWaitDesc);
+  var dispDates=(selDate&&selDate.length)?selDate.slice().sort(_expWaitDesc):allDates;
+  var ascAll=dispDates.slice().sort(function(a,b){return a>b?1:a<b?-1:0;});
+  var egWeeks=buildMonthWeeks(ascAll);
+  var defaultDays=(histDatesForFirstWeek().length&&egWeeks.length)?egWeeks[0].days:ascAll.slice(-7);
+  var egDays=((selDate&&selDate.length)?ascAll:defaultDays).slice();
+  var nw=Math.max(egWeeks.length,1), nd=Math.max(egDays.length,1);
+
+  var cA=1,cB=2,cC=3,cTot=4,cCloth=5,cVis=6,cVisS=7,cTrRate=8,cTrS=9,cRl=10,cRlMom=11,cRlS=12;
+  var cRlW=13,cRlD=cRlW+nw;
+  var cRv=cRlD+nd,cRvMom=cRv+1,cRvS=cRv+2,cRvW=cRvS+1,cRvD=cRvW+nw;
+  var cBase=cRvD+nd;
+  var cCN=cBase,cCD=cBase+1,cVN=cBase+2,cVD=cBase+3,cTN=cBase+4,cTD=cBase+5,
+      cPrevRl=cBase+6,cPrevRv=cBase+7,cCurRl=cBase+8,cCurRv=cBase+9;
+  var lastCol=cCurRv;
+
+  var ws=wb.addWorksheet('站长安全评级',{views:[{state:'frozen',xSplit:3,ySplit:3,topLeftCell:'D4',activePane:'bottomRight'}]});
+  var rng=function(r,c){return _expCol(c)+r;};
+  var tm=window.RATING_EXTRA||{};
+  var metaMon=(tm.prev&&tm.month)?(' · 月环比 '+tm.prev+' → '+tm.month):'';
+  _expAddTitle(ws,'站长安全评级 · 安全四项（数据截至 '+(window.LATEST_DATE||'')+metaMon+'）',lastCol);
+  ws.getRow(1).height=26;
+
+  ws.getColumn(cA).width=10; ws.getColumn(cB).width=12; ws.getColumn(cC).width=38;
+  ws.getColumn(cTot).width=11;
+  ws.getColumn(cCloth).width=11; ws.getColumn(cVis).width=11; ws.getColumn(cVisS).width=8;
+  ws.getColumn(cTrRate).width=10; ws.getColumn(cTrS).width=8;
+  ws.getColumn(cRl).width=10; ws.getColumn(cRlMom).width=9; ws.getColumn(cRlS).width=8;
+  ws.getColumn(cRv).width=10; ws.getColumn(cRvMom).width=9; ws.getColumn(cRvS).width=8;
+  var wi;
+  for(wi=0;wi<nw;wi++){ws.getColumn(cRlW+wi).width=8;ws.getColumn(cRvW+wi).width=8;}
+  for(wi=0;wi<nd;wi++){ws.getColumn(cRlD+wi).width=7;ws.getColumn(cRvD+wi).width=7;}
+  for(wi=cBase;wi<=lastCol;wi++)ws.getColumn(wi).width=10;
+
+  // 第2行：分组；第3行：列名（筛选行，无合并）
+  _expHdr(ws,2,cA,2,cC,'组织',_EXP.FILL.org,10);
+  _expHdr(ws,2,cTot,2,cTot,'评级得分',_EXP.FILL.head,10);
+  _expHdr(ws,2,cCloth,2,cVisS,'订单视觉覆盖率',_EXP.FILL.blue,10);
+  _expHdr(ws,2,cTrRate,2,cTrS,'新骑手线下培训覆盖率',_EXP.FILL.train,10);
+  _expHdr(ws,2,cRl,2,cRv-1,m1.label+'（全国划线 + 月环比改善取高）',_EXP.FILL.rl,10);
+  _expHdr(ws,2,cRv,2,cRvD+nd-1,m2.label+'（全国划线 + 月环比改善取高）',_EXP.FILL.rv,10);
+  _expHdr(ws,2,cBase,2,cBase+5,'原始计数（分子/分母）',_EXP.FILL.base,10);
+  _expHdr(ws,2,cBase+6,2,cCurRv,'月环比基期（月结口径）',_EXP.FILL.base2,10);
+  _expH3(ws,3,cA,'大区',_EXP.FILL.org); _expH3(ws,3,cB,'区域',_EXP.FILL.org); _expH3(ws,3,cC,'名称',_EXP.FILL.org);
+  _expH3(ws,3,cTot,'评级得分\n(安全四项)',_EXP.FILL.head);
+  _expH3(ws,3,cCloth,'工装检核率\n(参考)',_EXP.FILL.blue); _expH3(ws,3,cVis,'订单视觉覆盖率',_EXP.FILL.blue); _expH3(ws,3,cVisS,'得分',_EXP.FILL.blue);
+  _expH3(ws,3,cTrRate,'覆盖率',_EXP.FILL.train); _expH3(ws,3,cTrS,'得分',_EXP.FILL.train);
+  _expH3(ws,3,cRl,'闯红灯率\n(当月累计)',_EXP.FILL.rl); _expH3(ws,3,cRlMom,'月环比',_EXP.FILL.rl); _expH3(ws,3,cRlS,'得分',_EXP.FILL.rl);
+  _expH3(ws,3,cRv,'里程逆行率\n(当月累计)',_EXP.FILL.rv); _expH3(ws,3,cRvMom,'月环比',_EXP.FILL.rv); _expH3(ws,3,cRvS,'得分',_EXP.FILL.rv);
+  if(egWeeks.length){
+    egWeeks.forEach(function(w,i){ _expH3(ws,3,cRlW+i,w.label+'\n'+w.range,_EXP.FILL.rl); _expH3(ws,3,cRvW+i,w.label+'\n'+w.range,_EXP.FILL.rv); });
+  }else{
+    _expH3(ws,3,cRlW,'-',_EXP.FILL.rl); _expH3(ws,3,cRvW,'-',_EXP.FILL.rv);
+  }
+  if(egDays.length){
+    egDays.forEach(function(d,i){ _expH3(ws,3,cRlD+i,d,_EXP.FILL.rl); _expH3(ws,3,cRvD+i,d,_EXP.FILL.rv); });
+  }else{
+    _expH3(ws,3,cRlD,'-',_EXP.FILL.rl); _expH3(ws,3,cRvD,'-',_EXP.FILL.rv);
+  }
+  _expH3(ws,3,cCN,'可检核骑手数',_EXP.FILL.base); _expH3(ws,3,cCD,'有完成单骑手数',_EXP.FILL.base);
+  _expH3(ws,3,cVN,'订单视觉覆盖量',_EXP.FILL.base); _expH3(ws,3,cVD,'配送完成运单量',_EXP.FILL.base);
+  _expH3(ws,3,cTN,'线下培训通过数',_EXP.FILL.base); _expH3(ws,3,cTD,'应参培新骑手数',_EXP.FILL.base);
+  _expH3(ws,3,cPrevRl,'上月\n闯红灯率',_EXP.FILL.base2); _expH3(ws,3,cPrevRv,'上月\n逆行率',_EXP.FILL.base2);
+  _expH3(ws,3,cCurRl,'当月\n闯红灯率(月结)',_EXP.FILL.base2); _expH3(ws,3,cCurRv,'当月\n逆行率(月结)',_EXP.FILL.base2);
+  ws.getRow(2).height=22; ws.getRow(3).height=44;
+
+  var clothMap=null,clothTotal=null;
+  if(window.TAB_CLOTHING_ROWS){
+    clothMap={};
+    TAB_CLOTHING_ROWS.forEach(function(c){
+      if(!c)return;
+      if(c.level==='total'){clothTotal=c;return;}
+      clothMap[c.level+'|'+(c.region||'')+'|'+(c.subregion||'')+'|'+(c.name||'')]=c;
+    });
+  }
+
+  rows.forEach(function(r,idx){
+    var ri=4+idx;
+    var lv=r.level||'site';
+    var rowFill=(lv==='total')?_EXP.FILL.total:(lv==='subregion')?_EXP.FILL.subregion:(lv==='merchant')?_EXP.FILL.merchant:_EXP.FILL.white;
+    var bold=(lv==='total'||lv==='subregion');
+    var isProt=(lv==='site'&&isProtectedSite(r.name));
+    var textSt={fill:rowFill,bold:bold,size:9};
+    _expCell(ws,ri,cA,r.region||'',textSt);
+    _expCell(ws,ri,cB,r.subregion||'',textSt);
+    _expCell(ws,ri,cC,r.name||'',{fill:rowFill,bold:bold,size:9,align:'left',indent:(lv==='merchant'?1:(lv==='site'?2:0))});
+
+    var cRow=(lv==='total')?clothTotal:(clothMap?clothMap[(lv||'')+'|'+(r.region||'')+'|'+(r.subregion||'')+'|'+(r.name||'')]:null);
+    var cn=_expNv(cRow?cRow.cloth_num:null), cd=_expNv(cRow?cRow.cloth_den:null);
+    var vn=_expNv(cRow?cRow.vis_num:null), vd=_expNv(cRow?cRow.vis_den:null);
+    var ex=ratingExtraOf(r)||{};
+    var tn=_expNv(ex.trainNum), td=_expNv(ex.trainDen);
+    var prevRl=_expNv(ex.prevRedlightRate), prevRv=_expNv(ex.prevReverseRate);
+    var curRl=_expNv(ex.curRedlightRate), curRv=_expNv(ex.curReverseRate);
+
+    // 原始计数 + 月环比基期（灰底小字，可编辑）
+    var bst={fill:_EXP.FILL.baseCell,color:_EXP.TEXT.muted,size:9,numFmt:_EXP.FMT_INT};
+    _expCell(ws,ri,cCN,cn,bst); _expCell(ws,ri,cCD,cd,bst); _expCell(ws,ri,cVN,vn,bst);
+    _expCell(ws,ri,cVD,vd,bst); _expCell(ws,ri,cTN,tn,bst); _expCell(ws,ri,cTD,td,bst);
+    var bstRate={fill:_EXP.FILL.baseCell,color:_EXP.TEXT.muted,size:9,numFmt:_EXP.FMT_RATE};
+    _expCell(ws,ri,cPrevRl,prevRl,bstRate); _expCell(ws,ri,cPrevRv,prevRv,bstRate);
+    _expCell(ws,ri,cCurRl,curRl,bstRate); _expCell(ws,ri,cCurRv,curRv,bstRate);
+
+    // 期望值（=看板口径，同时作为公式缓存 result）
+    var eE=(cn!==null&&cd!==null&&cd>0)?Math.round(cn/cd*10000)/100:'';
+    var eF=(vn!==null&&vd!==null&&vd>0)?Math.round(vn/vd*10000)/100:'';
+    var eG=(eF==='')?'':scoreVisRule(eF);
+    var trRate=(ex.trainRate!==undefined)?ex.trainRate:null;
+    var eH=(trRate===null||trRate===undefined)?'':trRate;
+    var eI=(trRate===null||trRate===undefined)?null:scoreTrain(trRate);
+    var rateRl=_expNv(r[m1.key+'_rate']), rateRv=_expNv(r[m2.key+'_rate']);
+    var eL=isProt?'不参与':(rateRl===null?null:scoreRedlight(rateRl,ex.redlightMom));
+    var eRv=isProt?'不参与':(rateRv===null?null:scoreReverse(rateRv,ex.reverseMom));
+    function eMom(prev,cur){
+      if(prev===null||cur===null||prev<=0)return '';
+      return Math.round(((prev-cur)/prev*100)*100)/100;
+    }
+    var eK=eMom(prevRl,curRl), eK2=eMom(prevRv,curRv);
+    var eD='';
+    if(isProt){eD='不参与';}
+    else{
+      var dvals=[eG===''?null:eG, eI, eL, eRv];
+      var hasAny=dvals.some(function(v){return v!==null&&v!==undefined&&!isNaN(v);});
+      if(hasAny){
+        var sum=0; dvals.forEach(function(v){ if(v!==null&&v!==undefined&&!isNaN(v))sum+=v; });
+        eD=Math.round(sum*100)/100;
+      }
+    }
+
+    // 评级得分 D（安全四项合计）
+    if(isProt){
+      _expCell(ws,ri,cTot,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      _expFormula(ws,ri,cTot,
+        '=IF(COUNT('+rng(ri,cVisS)+','+rng(ri,cTrS)+','+rng(ri,cRlS)+','+rng(ri,cRvS)+')=0,"",SUM('+rng(ri,cVisS)+','+rng(ri,cTrS)+','+rng(ri,cRlS)+','+rng(ri,cRvS)+'))',
+        eD,{fill:rowFill,bold:true,size:10,color:_expScoreColor(eD),numFmt:_EXP.FMT_SCORE});
+    }
+
+    // 工装检核率 E = 可检核骑手数/有完成单骑手数
+    var eEcls=eE===''?'':rc(eE,80,true);
+    _expFormula(ws,ri,cCloth,
+      '=IF(OR('+rng(ri,cCN)+'="",'+rng(ri,cCD)+'="",'+rng(ri,cCD)+'=0),"",ROUND('+rng(ri,cCN)+'/'+rng(ri,cCD)+'*100,2))',
+      eE,{fill:eEcls?_EXP.FILL[eEcls]:rowFill,color:eEcls?_EXP.TEXT[eEcls]:_EXP.TEXT.text,bold:!!eEcls||bold,size:9,numFmt:_EXP.FMT_RATE});
+
+    // 订单视觉覆盖率 F = 订单视觉覆盖量/配送完成运单量
+    var eFcls=eF===''?'':rc(eF,96,true);
+    _expFormula(ws,ri,cVis,
+      '=IF(OR('+rng(ri,cVN)+'="",'+rng(ri,cVD)+'="",'+rng(ri,cVD)+'=0),"",ROUND('+rng(ri,cVN)+'/'+rng(ri,cVD)+'*100,2))',
+      eF,{fill:eFcls?_EXP.FILL[eFcls]:rowFill,color:eFcls?_EXP.TEXT[eFcls]:_EXP.TEXT.text,bold:!!eFcls||bold,size:9,numFmt:_EXP.FMT_RATE});
+
+    // 订单视觉覆盖率得分 G
+    if(isProt){
+      _expCell(ws,ri,cVisS,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      _expFormula(ws,ri,cVisS,
+        '=IF('+rng(ri,cVis)+'="","",IF('+rng(ri,cVis)+'>=96,0,IF('+rng(ri,cVis)+'>=94,-2,IF('+rng(ri,cVis)+'>=92,-3,IF('+rng(ri,cVis)+'>=90,-4,-5)))))',
+        eG,{fill:rowFill,bold:true,size:9,numFmt:_EXP.FMT_SCORE,color:_expScoreColor(eG,true)});
+    }
+
+    // 新骑手线下培训覆盖率 H = 线下培训通过数/应参培新骑手数
+    _expFormula(ws,ri,cTrRate,
+      '=IF(OR('+rng(ri,cTN)+'="",'+rng(ri,cTD)+'="",'+rng(ri,cTD)+'=0),"",ROUND('+rng(ri,cTN)+'/'+rng(ri,cTD)+'*100,2))',
+      eH,{fill:rowFill,bold:bold,size:9,numFmt:_EXP.FMT_RATE});
+
+    // 培训得分 I
+    if(isProt){
+      _expCell(ws,ri,cTrS,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      var eIres=(eI===null?'':eI);
+      _expFormula(ws,ri,cTrS,
+        '=IF('+rng(ri,cTrRate)+'="","",IF('+rng(ri,cTrRate)+'<98,0,ROUND(2+(MIN('+rng(ri,cTrRate)+',100)-98)/2*3,2)))',
+        eIres,{fill:rowFill,bold:true,size:9,numFmt:_EXP.FMT_SCORE,color:_expScoreColor(eIres,true)});
+    }
+
+    // 闯红灯率 J（数值）+ 月环比 K（公式）+ 得分 L（公式）
+    var rlCls=rc(rateRl,m1.target,m1.goodHigh,m1.redAt);
+    _expCell(ws,ri,cRl,rateRl,{fill:rlCls?_EXP.FILL[rlCls]:rowFill,color:rlCls?_EXP.TEXT[rlCls]:_EXP.TEXT.text,bold:!!rlCls||bold,size:9,numFmt:_EXP.FMT_RATE});
+    _expFormula(ws,ri,cRlMom,
+      '=IF(OR('+rng(ri,cPrevRl)+'="",'+rng(ri,cPrevRl)+'<=0,'+rng(ri,cCurRl)+'=""),"",ROUND(('+rng(ri,cPrevRl)+'-'+rng(ri,cCurRl)+')/'+rng(ri,cPrevRl)+'*100,2))',
+      eK,{fill:rowFill,bold:!!(eK!==''),size:9,numFmt:_EXP.FMT_MOM,
+          color:(typeof eK==='number'?(eK>0?_EXP.TEXT.rg:(eK<0?_EXP.TEXT.rr:_EXP.TEXT.text)):_EXP.TEXT.text)});
+    if(isProt){
+      _expCell(ws,ri,cRlS,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      var eLres=(eL===null?'':eL);
+      _expFormula(ws,ri,cRlS,
+        '=IF('+rng(ri,cRl)+'="","",MAX(ROUND(IF('+rng(ri,cRl)+'<=15,10-'+rng(ri,cRl)+'/15*2,IF('+rng(ri,cRl)+'<=25,8-('+rng(ri,cRl)+'-15)/10*2,IF('+rng(ri,cRl)+'<=35,6-('+rng(ri,cRl)+'-25)/10,IF('+rng(ri,cRl)+'<=45,5-('+rng(ri,cRl)+'-35)/10*2,0)))),2),IF('+rng(ri,cRlMom)+'="",0,IF('+rng(ri,cRlMom)+'>15,8,IF('+rng(ri,cRlMom)+'>10,6,IF('+rng(ri,cRlMom)+'>5,5,0))))))',
+        eLres,{fill:rowFill,bold:true,size:9,numFmt:_EXP.FMT_SCORE,color:_expScoreColor(eLres,false)});
+    }
+    if(egWeeks.length){
+      egWeeks.forEach(function(w,i){
+        var v=weekAvgOf(r,m1.key,w);
+        var cls=v===null?'':rc(v,m1.target,m1.goodHigh,m1.redAt);
+        _expCell(ws,ri,cRlW+i,v,{fill:cls?_EXP.FILL[cls]:rowFill,color:cls?_EXP.TEXT[cls]:_EXP.TEXT.muted,bold:!!cls,size:9,numFmt:_EXP.FMT_RATE});
+      });
+    }else{_expCell(ws,ri,cRlW,null,{fill:rowFill});}
+    if(egDays.length){
+      egDays.forEach(function(d,i){
+        var v=(r[m1.key+'_daily']&&r[m1.key+'_daily'][d]!==undefined)?r[m1.key+'_daily'][d]:null;
+        var cls=v===null?'':rc(v,m1.target,m1.goodHigh,m1.redAt);
+        _expCell(ws,ri,cRlD+i,v,{fill:cls?_EXP.FILL[cls]:rowFill,color:cls?_EXP.TEXT[cls]:_EXP.TEXT.muted,bold:!!cls,size:9,numFmt:_EXP.FMT_RATE});
+      });
+    }else{_expCell(ws,ri,cRlD,null,{fill:rowFill});}
+
+    // 里程逆行率：数值率 + 月环比 + 得分 + 周/日
+    var rvCls=rc(rateRv,m2.target,m2.goodHigh,m2.redAt);
+    _expCell(ws,ri,cRv,rateRv,{fill:rvCls?_EXP.FILL[rvCls]:rowFill,color:rvCls?_EXP.TEXT[rvCls]:_EXP.TEXT.text,bold:!!rvCls||bold,size:9,numFmt:_EXP.FMT_RATE});
+    _expFormula(ws,ri,cRvMom,
+      '=IF(OR('+rng(ri,cPrevRv)+'="",'+rng(ri,cPrevRv)+'<=0,'+rng(ri,cCurRv)+'=""),"",ROUND(('+rng(ri,cPrevRv)+'-'+rng(ri,cCurRv)+')/'+rng(ri,cPrevRv)+'*100,2))',
+      eK2,{fill:rowFill,bold:!!(eK2!==''),size:9,numFmt:_EXP.FMT_MOM,
+          color:(typeof eK2==='number'?(eK2>0?_EXP.TEXT.rg:(eK2<0?_EXP.TEXT.rr:_EXP.TEXT.text)):_EXP.TEXT.text)});
+    if(isProt){
+      _expCell(ws,ri,cRvS,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      var eRvres=(eRv===null?'':eRv);
+      _expFormula(ws,ri,cRvS,
+        '=IF('+rng(ri,cRv)+'="","",MAX(ROUND(IF('+rng(ri,cRv)+'<=2,10,IF('+rng(ri,cRv)+'<=4,10-('+rng(ri,cRv)+'-2)/2*3,IF('+rng(ri,cRv)+'<=7,7-('+rng(ri,cRv)+'-4)/3*3,IF('+rng(ri,cRv)+'<=10,4-('+rng(ri,cRv)+'-7)/3*4,0)))),2),IF('+rng(ri,cRvMom)+'="",0,IF('+rng(ri,cRvMom)+'>15,8,IF('+rng(ri,cRvMom)+'>10,6,IF('+rng(ri,cRvMom)+'>5,5,0))))))',
+        eRvres,{fill:rowFill,bold:true,size:9,numFmt:_EXP.FMT_SCORE,color:_expScoreColor(eRvres,false)});
+    }
+    if(egWeeks.length){
+      egWeeks.forEach(function(w,i){
+        var v=weekAvgOf(r,m2.key,w);
+        var cls=v===null?'':rc(v,m2.target,m2.goodHigh,m2.redAt);
+        _expCell(ws,ri,cRvW+i,v,{fill:cls?_EXP.FILL[cls]:rowFill,color:cls?_EXP.TEXT[cls]:_EXP.TEXT.muted,bold:!!cls,size:9,numFmt:_EXP.FMT_RATE});
+      });
+    }else{_expCell(ws,ri,cRvW,null,{fill:rowFill});}
+    if(egDays.length){
+      egDays.forEach(function(d,i){
+        var v=(r[m2.key+'_daily']&&r[m2.key+'_daily'][d]!==undefined)?r[m2.key+'_daily'][d]:null;
+        var cls=v===null?'':rc(v,m2.target,m2.goodHigh,m2.redAt);
+        _expCell(ws,ri,cRvD+i,v,{fill:cls?_EXP.FILL[cls]:rowFill,color:cls?_EXP.TEXT[cls]:_EXP.TEXT.muted,bold:!!cls,size:9,numFmt:_EXP.FMT_RATE});
+      });
+    }else{_expCell(ws,ri,cRvD,null,{fill:rowFill});}
+  });
+
+  ws.autoFilter={from:{row:3,column:1},to:{row:3+rows.length,column:lastCol}};
+  return {ws:ws,cols:{cTot:cTot,cCloth:cCloth,cVis:cVis,cVisS:cVisS,cTrRate:cTrRate,cTrS:cTrS,
+    cRl:cRl,cRlMom:cRlMom,cRlS:cRlS,cRv:cRv,cRvMom:cRvMom,cRvS:cRvS,cBase:cBase,lastCol:lastCol}};
+}
+
+/* ── 订单视觉覆盖率（工装 tab）── */
+function _expBuildClothingSheet(wb){
+  var tab='clothing', cfg=METRIC_CFG[tab], m1=cfg.m1, m2=cfg.m2;
+  var rows=_expSortedRows(tab);
+  var selDate=(stationFilter[tab]||{}).date||[];
+  var allDates=((window.ESCORT_DATA&&ESCORT_DATA.dates)?ESCORT_DATA.dates.slice():[]).sort(_expWaitDesc);
+  var dispDates=(selDate&&selDate.length)?selDate.slice().sort(_expWaitDesc):allDates;
+  var nD=dispDates.length;
+  var cA=1,cB=2,cC=3,cCloth=4,cVis=5,cVisS=6,cD0=7;
+  var cBase=cD0+nD*2;
+  var cCN=cBase,cCD=cBase+1,cVN=cBase+2,cVD=cBase+3,lastCol=cVD;
+  var ws=wb.addWorksheet('订单视觉覆盖率',{views:[{state:'frozen',xSplit:3,ySplit:3,topLeftCell:'D4',activePane:'bottomRight'}]});
+  var rng=function(r,c){return _expCol(c)+r;};
+  var dLatest=allDates[0]||window.LATEST_DATE||'';
+  _expAddTitle(ws,'订单视觉覆盖率（美团工服率）· 工装检核率（参考）（数据截至 '+dLatest+'）',lastCol);
+  ws.getRow(1).height=26;
+  ws.getColumn(cA).width=10; ws.getColumn(cB).width=12; ws.getColumn(cC).width=38;
+  ws.getColumn(cCloth).width=11; ws.getColumn(cVis).width=11; ws.getColumn(cVisS).width=8;
+  dispDates.forEach(function(d,i){ws.getColumn(cD0+2*i).width=8;ws.getColumn(cD0+2*i+1).width=9;});
+  ws.getColumn(cCN).width=11; ws.getColumn(cCD).width=12; ws.getColumn(cVN).width=11; ws.getColumn(cVD).width=12;
+  _expHdr(ws,2,cA,2,cC,'组织',_EXP.FILL.org,10);
+  _expHdr(ws,2,cCloth,2,cVisS,'订单视觉覆盖率',_EXP.FILL.blue,10);
+  dispDates.forEach(function(d,i){_expHdr(ws,2,cD0+2*i,2,cD0+2*i+1,d,_EXP.FILL.blue,10);});
+  _expHdr(ws,2,cBase,2,cVD,'原始计数（分子/分母）',_EXP.FILL.base,10);
+  _expH3(ws,3,cA,'大区',_EXP.FILL.org); _expH3(ws,3,cB,'区域',_EXP.FILL.org); _expH3(ws,3,cC,'名称',_EXP.FILL.org);
+  _expH3(ws,3,cCloth,'工装检核率\n(参考)',_EXP.FILL.blue); _expH3(ws,3,cVis,'订单视觉覆盖率',_EXP.FILL.blue); _expH3(ws,3,cVisS,'得分',_EXP.FILL.blue);
+  dispDates.forEach(function(d,i){_expH3(ws,3,cD0+2*i,'检核率',_EXP.FILL.blue);_expH3(ws,3,cD0+2*i+1,'覆盖率',_EXP.FILL.blue);});
+  _expH3(ws,3,cCN,'可检核骑手数',_EXP.FILL.base); _expH3(ws,3,cCD,'有完成单骑手数',_EXP.FILL.base);
+  _expH3(ws,3,cVN,'订单视觉覆盖量',_EXP.FILL.base); _expH3(ws,3,cVD,'配送完成运单量',_EXP.FILL.base);
+  ws.getRow(2).height=22; ws.getRow(3).height=36;
+
+  rows.forEach(function(r,idx){
+    var ri=4+idx;
+    var lv=r.level||'site';
+    var rowFill=(lv==='total')?_EXP.FILL.total:(lv==='subregion')?_EXP.FILL.subregion:(lv==='merchant')?_EXP.FILL.merchant:_EXP.FILL.white;
+    var bold=(lv==='total'||lv==='subregion');
+    var isProt=(lv==='site'&&isProtectedSite(r.name));
+    var textSt={fill:rowFill,bold:bold,size:9};
+    _expCell(ws,ri,cA,r.region||'',textSt);
+    _expCell(ws,ri,cB,r.subregion||'',textSt);
+    _expCell(ws,ri,cC,r.name||'',{fill:rowFill,bold:bold,size:9,align:'left',indent:(lv==='merchant'?1:(lv==='site'?2:0))});
+    var cn=_expNv(r.cloth_num), cd=_expNv(r.cloth_den), vn=_expNv(r.vis_num), vd=_expNv(r.vis_den);
+    var bst={fill:_EXP.FILL.baseCell,color:_EXP.TEXT.muted,size:9,numFmt:_EXP.FMT_INT};
+    _expCell(ws,ri,cCN,cn,bst); _expCell(ws,ri,cCD,cd,bst); _expCell(ws,ri,cVN,vn,bst); _expCell(ws,ri,cVD,vd,bst);
+    var eCloth=(cn!==null&&cd!==null&&cd>0)?Math.round(cn/cd*10000)/100:'';
+    var eVis=(vn!==null&&vd!==null&&vd>0)?Math.round(vn/vd*10000)/100:'';
+    var eScore=isProt?'不参与':(eVis===''?'':scoreVisRule(eVis));
+    var cls1=eCloth===''?'':rc(eCloth,m1.target,m1.goodHigh,m1.redAt);
+    _expFormula(ws,ri,cCloth,
+      '=IF(OR('+rng(ri,cCN)+'="",'+rng(ri,cCD)+'="",'+rng(ri,cCD)+'=0),"",ROUND('+rng(ri,cCN)+'/'+rng(ri,cCD)+'*100,2))',
+      eCloth,{fill:cls1?_EXP.FILL[cls1]:rowFill,color:cls1?_EXP.TEXT[cls1]:_EXP.TEXT.text,bold:!!cls1||bold,size:9,numFmt:_EXP.FMT_RATE});
+    var cls2=eVis===''?'':rc(eVis,m2.target,m2.goodHigh,m2.redAt);
+    _expFormula(ws,ri,cVis,
+      '=IF(OR('+rng(ri,cVN)+'="",'+rng(ri,cVD)+'="",'+rng(ri,cVD)+'=0),"",ROUND('+rng(ri,cVN)+'/'+rng(ri,cVD)+'*100,2))',
+      eVis,{fill:cls2?_EXP.FILL[cls2]:rowFill,color:cls2?_EXP.TEXT[cls2]:_EXP.TEXT.text,bold:!!cls2||bold,size:9,numFmt:_EXP.FMT_RATE});
+    if(isProt){
+      _expCell(ws,ri,cVisS,'不参与',{fill:rowFill,color:_EXP.TEXT.muted,bold:true,size:9});
+    }else{
+      _expFormula(ws,ri,cVisS,
+        '=IF('+rng(ri,cVis)+'="","",IF('+rng(ri,cVis)+'>=96,0,IF('+rng(ri,cVis)+'>=94,-2,IF('+rng(ri,cVis)+'>=92,-3,IF('+rng(ri,cVis)+'>=90,-4,-5)))))',
+        eScore,{fill:rowFill,bold:true,size:9,numFmt:_EXP.FMT_SCORE,color:_expScoreColor(eScore,true)});
+    }
+    dispDates.forEach(function(d,i){
+      var dd=r.daily&&r.daily[d];
+      var v1,v2;
+      if(dd&&dd.excl){v1='剔除';v2='剔除';}
+      else{v1=(dd&&dd.cloth!==undefined)?dd.cloth:null;v2=(dd&&dd.vis!==undefined)?dd.vis:null;}
+      function put(c,v,cls){
+        if(v==='剔除'){_expCell(ws,ri,c,'剔除',{fill:rowFill,color:_EXP.TEXT.muted,size:9});}
+        else{_expCell(ws,ri,c,v,{fill:cls?_EXP.FILL[cls]:rowFill,color:cls?_EXP.TEXT[cls]:_EXP.TEXT.muted,bold:!!cls,size:9,numFmt:_EXP.FMT_RATE});}
+      }
+      put(cD0+2*i,v1,v1==='剔除'?'':rc(v1,m1.target,m1.goodHigh,m1.redAt));
+      put(cD0+2*i+1,v2,v2==='剔除'?'':rc(v2,m2.target,m2.goodHigh,m2.redAt));
+    });
+  });
+  ws.autoFilter={from:{row:3,column:1},to:{row:3+rows.length,column:lastCol}};
+  return {ws:ws,cols:{cCloth:cCloth,cVis:cVis,cVisS:cVisS,cBase:cBase,lastCol:lastCol}};
+}
+
+/* ── 公式说明 sheet ── */
+function _expAddNotes(wb,tab,ws,cols){
+  var ns=wb.addWorksheet('公式说明');
+  ns.getColumn(1).width=20; ns.getColumn(2).width=16; ns.getColumn(3).width=130;
+  var R=1;
+  function line(text,bold,size,color){
+    var cell=ns.getCell(R,1);
+    cell.value=text;
+    cell.font={name:'Microsoft YaHei',size:size||10,bold:!!bold,color:{argb:color||_EXP.TEXT.text}};
+    cell.alignment={vertical:'middle',horizontal:'left'};
+    R++;
+  }
+  function thead(a,b,c){
+    [[1,a],[2,b],[3,c]].forEach(function(x){
+      var cell=ns.getCell(R,x[0]); cell.value=x[1];
+      cell.font={name:'Microsoft YaHei',size:10,bold:true,color:{argb:'FFFFFFFF'}};
+      cell.fill={type:'pattern',pattern:'solid',fgColor:{argb:_EXP.FILL.head}};
+      cell.alignment={vertical:'middle',horizontal:'left',wrapText:true};
+      cell.border=_EXP.BORDER;
+    });
+    R++;
+  }
+  function trow(a,b,c){
+    [[1,a],[2,b],[3,c]].forEach(function(x){
+      var cell=ns.getCell(R,x[0]); cell.value=x[1];
+      cell.font={name:'Microsoft YaHei',size:9,bold:(x[0]===1),color:{argb:_EXP.TEXT.text}};
+      cell.alignment={vertical:'top',horizontal:'left',wrapText:(x[0]===3)};
+      cell.border=_EXP.BORDER;
+    });
+    R++;
+  }
+  function fEx(c){
+    var v=ws.getCell(4,c).value;
+    return (v&&v.formula)?('='+v.formula):'（数值）';
+  }
+  function colL(c){return _expCol(c);}
+  var tm=window.RATING_EXTRA||{};
+  var now=new Date();
+  function p2(n){return (n<10?'0':'')+n;}
+  var stamp=now.getFullYear()+'-'+p2(now.getMonth()+1)+'-'+p2(now.getDate())+' '+p2(now.getHours())+':'+p2(now.getMinutes());
+  line((tab==='rating'?'站长安全评级看板':'订单视觉覆盖率看板')+' · 带公式导出说明',true,14,'FF0B4F8A');
+  line('导出时间：'+stamp+'　数据截至：'+(tab==='rating'?(window.LATEST_DATE||''):((window.ESCORT_DATA&&ESCORT_DATA.dates||[]).slice().sort().pop()||window.LATEST_DATE||''))+'　月环比：'+((tm.prev&&tm.month)?(tm.prev+' → '+tm.month):'-'));
+  line('考培数据源：'+((tm.train&&tm.train.src)?tm.train.src:'-')+((tm.train&&tm.train.riders!=null)?('（当月入职新骑手 '+tm.train.riders+' 人，线下培训通过 '+tm.train.passed+' 人）'):''));
+  R++;
+  line('一、计算列公式（以第 4 行＝第一行数据为例，整列同构）',true,12,'FF0B4F8A');
+  thead('列','列名','公式 / 口径');
+  if(tab==='rating'){
+    trow(colL(cols.cCloth),'工装检核率(参考)',fEx(cols.cCloth)+'　＝可检核骑手数 / 有完成单骑手数 × 100（仅作参考，不计分）');
+    trow(colL(cols.cVis),'订单视觉覆盖率',fEx(cols.cVis)+'　＝订单视觉覆盖量 / 配送完成运单量 × 100');
+    trow(colL(cols.cVisS),'订单视觉覆盖率得分',fEx(cols.cVisS)+'　规则：≥96%→0；[94,96%)→-2；[92,94%)→-3；[90,92%)→-4；<90%→-5');
+    trow(colL(cols.cTrRate),'新骑手线下培训覆盖率',fEx(cols.cTrRate)+'　＝线下培训通过数 / 应参培新骑手数 × 100');
+    trow(colL(cols.cTrS),'培训覆盖率得分',fEx(cols.cTrS)+'　规则：<98%→0；[98,100]→2+(MIN(率,100)-98)/2×3（线性 2~5 分）');
+    trow(colL(cols.cRl),'闯红灯率(当月累计)','（数值）当月累计闯红灯次数 / 遇到红灯次数 × 100');
+    trow(colL(cols.cRlMom),'闯红灯月环比',fEx(cols.cRlMom)+'　＝(上月率 - 当月率(月结)) / 上月率 × 100，正数=改善；基期缺失或≤0 留空');
+    trow(colL(cols.cRlS),'闯红灯率得分',fEx(cols.cRlS)+'　规则：MAX(全国划线得分, 月环比改善得分)。划线：≤15%→10-r/15×2；≤25%→8-(r-15)/10×2；≤35%→6-(r-25)/10；≤45%→5-(r-35)/10×2；>45%→0。月环比改善：>15%→8；>10%→6；>5%→5；其余 0');
+    trow(colL(cols.cRv),'里程逆行率(当月累计)','（数值）考核逆行里程 / 行驶里程 × 100');
+    trow(colL(cols.cRvMom),'里程逆行率月环比',fEx(cols.cRvMom)+'　同闯红灯月环比公式（换用逆行基期列）');
+    trow(colL(cols.cRvS),'里程逆行率得分',fEx(cols.cRvS)+'　规则：MAX(划线, 月环比)。划线：≤2%→10；≤4%→10-(r-2)/2×3；≤7%→7-(r-4)/3×3；≤10%→4-(r-7)/3×4；>10%→0；月环比改善同闯红灯');
+    trow(colL(cols.cTot),'评级得分(安全四项)',fEx(cols.cTot)+'　＝订单视觉得分 + 培训得分 + 闯红灯得分 + 逆行得分（COUNT 判断：四项全空才留空）');
+  }else{
+    trow(colL(cols.cCloth),'工装检核率(参考)',fEx(cols.cCloth)+'　＝可检核骑手数 / 有完成单骑手数 × 100（仅作参考，不计分）');
+    trow(colL(cols.cVis),'订单视觉覆盖率',fEx(cols.cVis)+'　＝订单视觉覆盖量 / 配送完成运单量 × 100');
+    trow(colL(cols.cVisS),'订单视觉覆盖率得分',fEx(cols.cVisS)+'　规则：≥96%→0；[94,96%)→-2；[92,94%)→-3；[90,92%)→-4；<90%→-5');
+  }
+  R++;
+  line('二、使用说明',true,12,'FF0B4F8A');
+  var notes=tab==='rating'?[
+    '1. 计算列全部为 Excel 公式；修改「原始计数（分子/分母）」或「月环比基期（月结口径）」列后自动重算。打开若未重算，按 F9 或开启「自动重算」。',
+    '2. 率列均为百分数数值（如 18.20 表示 18.20%），公式直接按百分数计算；手工输入不要带 % 号。',
+    '3. 月环比用「月结口径」的上月率/当月率（monthly_summary.js，与看板月环比完全一致）；「达成率(当月累计)」取看板 data.js 的当月累计率，两者取数时点/精度略有差异（通常 ±0.05 内），看板本身也是各自独立取数。',
+    '4. 保护站点（集约站/蓝海拓展站/兼职站/新疆瑞晨南郊站/当月新接站）：得分列显示「不参与」，不写公式、不计入合计；覆盖率列仍照常计算。',
+    '5. 无考培数据（当月无新骑手或未匹配）的站点：培训覆盖率、培训得分留空，评级得分按 0 计。',
+    '6. 周维度列 = 该自然周 Σ分子 / Σ分母（已算好的数值，与看板同口径）；日维度列 = 当日率值。',
+    '7. 导出内容为看板当前筛选/层级开关下的行（行集合、行序与看板一致）；数据随时间更新，请以导出时点为准。'
+  ]:[
+    '1. 计算列全部为 Excel 公式；修改「原始计数（分子/分母）」列后自动重算。打开若未重算，按 F9 或开启「自动重算」。',
+    '2. 率列均为百分数数值（如 94.86 表示 94.86%），公式直接按百分数计算；手工输入不要带 % 号。',
+    '3. 订单视觉覆盖率 = 订单视觉覆盖量 / 配送完成运单量；工装检核率 = 可检核骑手数 / 有完成单骑手数，仅作参考不计分。',
+    '4. 保护站点：得分列显示「不参与」，不写公式；覆盖率列仍照常计算。',
+    '5. 日维度列：当日数据被恶劣天气整段剔除的显示「剔除」（文本），其余为当日率值。',
+    '6. 导出内容为看板当前筛选/层级开关下的行（行集合、行序与看板一致）。'
+  ];
+  notes.forEach(function(t){ line(t,false,10); });
+}
+
+function _expBuildBook(tab){
+  var wb=new ExcelJS.Workbook();
+  wb.creator='兴达履约工作台';
+  wb.created=new Date();
+  try{wb.calcProperties.fullCalcOnLoad=true;}catch(e){}
+  function pad(n){return (n<10?'0':'')+n;}
+  var d=new Date();
+  var ymd=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  var label=(tab==='rating')?'站长安全评级':'订单视觉覆盖率';
+  var res=(tab==='rating')?_expBuildRatingSheet(wb):_expBuildClothingSheet(wb);
+  _expAddNotes(wb,tab,res.ws,res.cols);
+  return {wb:wb,fileName:label+'(带公式)_'+ymd+'.xlsx'};
+}
+
+function exportFormulaWorkbook(tab){
+  if(!window.ExcelJS)return Promise.reject(new Error('ExcelJS 未加载'));
+  var res=_expBuildBook(tab);
+  return res.wb.xlsx.writeBuffer().then(function(buf){
+    var blob=new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download=res.fileName;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){try{URL.revokeObjectURL(a.href);if(a.parentNode)a.parentNode.removeChild(a);}catch(e){}},3000);
+    return res;
+  });
+}
+
 function exportTable(tab){
   var label=(EXPORT_LABEL_MAP[tab]||tab);
   var table=document.getElementById(tab+'-table');
   if(!table){alert('未找到可导出的表格');return;}
+  if((tab==='rating'||tab==='clothing')&&window.ExcelJS){
+    exportFormulaWorkbook(tab).then(function(){},function(e){
+      console.error('带公式导出失败，降级为普通导出',e);
+      alert('带公式导出失败，已降级为普通导出：'+((e&&e.message)||e));
+      exportTableWYSIWYG(table,label,label+'_'+new Date().toLocaleDateString('zh-CN').replace(/\//g,'-')+'.xls');
+    });
+    return;
+  }
   exportTableWYSIWYG(table,label,label+'_'+new Date().toLocaleDateString('zh-CN').replace(/\//g,'-')+'.xls');
 }
 
