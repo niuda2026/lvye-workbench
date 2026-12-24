@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-25 07:13:33",
+  "updated_at": "2026-12-25 07:14:53",
   "action_summary": {
     "total": 22,
     "ok": 20,
@@ -315,7 +315,7 @@ window.DATA_CENTER = {
             "latest": "daily_refresh_log.txt",
             "mtime": "2026-12-25 07:10:57",
             "max_age_hours": 13,
-            "age_hours": 0.0,
+            "age_hours": 0.1,
             "ok": true,
             "note": "解析最后一次刷新日志：抓取失败即告警（文件新≠数据新）",
             "fail_hits": [],
@@ -1957,7 +1957,7 @@ window.DATA_CENTER = {
             "latest": "insurance_data.js",
             "mtime": "2026-12-24 07:53:37",
             "max_age_hours": 72,
-            "age_hours": 23.3,
+            "age_hours": 23.4,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2131,7 +2131,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-25 07:13:32",
+        "data_mtime": "2026-12-25 07:14:49",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2142,7 +2142,7 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-25 07:13:32",
+            "mtime": "2026-12-25 07:14:49",
             "max_age_hours": 26,
             "age_hours": 0.0,
             "ok": true,
