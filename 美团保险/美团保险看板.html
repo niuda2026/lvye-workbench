@@ -137,7 +137,7 @@ tr:hover td.sticky-col { background:#f0f2f7; }
             <th>骑手姓名</th>
             <th>联系电话</th>
             <th style="min-width:240px; white-space:nowrap;" class="sticky-col">保单号 / 保险公司</th>
-            <th style="min-width:200px; white-space:nowrap;">出险时间 / 报案时间</th>
+            <th style="min-width:200px; white-space:nowrap;" title="按报案（上报）时间倒序排列，最新上报靠前">出险时间 / 报案时间 ↓</th>
             <th style="min-width:180px;">是否超时</th>
             <th>出险地点 / 原因描述</th>
             <th>理赔状态 / 报案来源</th>
@@ -182,6 +182,7 @@ function subregionOf(city){ return (CITY_REGION_MAP[city] && CITY_REGION_MAP[cit
 
 let allCases = [];
 D.cities.forEach(c => c.cases.forEach(x => { x.city = c.city; x.region = regionOf(c.city); x.subregion = subregionOf(c.city); allCases.push(x); }));
+allCases.sort((a,b) => String(b.reportTime||"").localeCompare(String(a.reportTime||"")) || String(b.gmtCreated||"").localeCompare(String(a.gmtCreated||"")));
 
 const fmtMoney = c => c ? (c/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}) : '-';
 const fmtDate = s => s ? String(s).slice(0,10) : '-';
