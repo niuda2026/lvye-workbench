@@ -187,8 +187,8 @@ const fmtMoney = c => c ? (c/100).toLocaleString('zh-CN',{minimumFractionDigits:
 const fmtDate = s => s ? String(s).slice(0,10) : '-';
 const fmtTime = s => s ? String(s).slice(11,16) : '';
 
-// 超时阈值：出险后超过24小时报案记为超时
-const TIMEOUT_MS = 24 * 3600 * 1000;
+// 超时阈值：《保险超时报案申诉剔除机制》——报案与出险间隔超过48小时记为超时
+const TIMEOUT_MS = 48 * 3600 * 1000;
 function timeoutInfo(c){
   const a = new Date(c.accidentTime || '').getTime();
   const r = new Date(c.reportTime || '').getTime();
