@@ -207,6 +207,8 @@
   .daqu-chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
   .daqu-chip.active b{color:#dbeafe}
   .scope-note{font-size:11.5px;color:var(--muted);background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin-bottom:14px;line-height:1.6}
+  .insight{font-size:12.5px;color:#1e3a8a;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:8px 12px;margin:-6px 0 14px;line-height:1.7}
+  .insight b{color:#1d4ed8}
   .data-table tr.row-active td{background:#eff6ff;font-weight:600}
   .data-table tr.row-total td{background:#f8fafc;font-weight:700;cursor:default}
   .data-table tr.row-total:hover td{background:#f8fafc}
@@ -284,6 +286,7 @@
       <div class="daqu-chips" id="daquChips"></div>
     </div>
     <div class="scope-note">口径说明：时间按<b>上报时间</b>；大区 / 区域采用<b>公司内部口径</b>（华北一区、华北二区、华北三区、华东大区、中南大区），由平台区域名映射（如「加盟中西区域」→ 中西区域 → 华北三区），未抓取到区域的行按城市补齐；平台原始口径保留在工单明细与详情弹窗中。切换上方时间或大区，下面所有指标、图表、明细表同步联动。</div>
+    <div class="insight" id="insightBar"></div>
 
     <section class="kpis" id="kpis"></section>
 
@@ -310,13 +313,13 @@
         <table class="data-table" id="daquTable">
           <thead><tr>
             <th>公司大区</th><th class="num">工单数</th><th class="num">占比</th><th class="num">未完成</th>
-            <th class="num">待处理</th><th class="num">处理中</th><th class="num">已超时</th><th class="num">超时率</th>
+            <th class="num">待处理</th><th class="num">处理中</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th>
             <th class="num">完成</th><th class="num">完成率</th><th class="num">平均处理时长</th><th class="num">覆盖区域</th>
           </tr></thead>
           <tbody id="daquBody"></tbody>
         </table>
       </div>
-      <div class="note">点击任意大区行可切换上方大区口径（再点一次取消）。超时率 = 已超时 / 未完成；完成率 = 处理完成 / 工单数；平均处理时长按已完成单（上报→最后更新）计算。</div>
+      <div class="note">点击任意大区行可切换上方大区口径（再点一次取消）。已超时 / 未完成 / 完成均为全量口径；超时率(当年) = 本年上报且已超时 / 本年上报未完成（剔除历史存量，避免旧单把超时率拉高到失真）；完成率 = 处理完成 / 工单数；平均处理时长按已完成单（上报→最后更新）计算。</div>
     </section>
 
     <!-- 区域分析（公司内部区域） -->
@@ -336,7 +339,7 @@
         <table class="data-table" id="areaTable">
           <thead><tr>
             <th>公司大区</th><th>区域</th><th class="num">工单数</th><th class="num">未完成</th>
-            <th class="num">待处理</th><th class="num">已超时</th><th class="num">超时率</th><th class="num">完成率</th>
+            <th class="num">待处理</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th><th class="num">完成率</th>
             <th class="num">平均处理时长</th><th>主要事件类型</th>
           </tr></thead>
           <tbody id="areaBody"></tbody>
@@ -651,7 +654,7 @@ function bindTabs(){
       document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('active'));
       t.classList.add('active');
       document.getElementById('panel-'+t.dataset.tab).classList.add('active');
-      if(t.dataset.tab==='chart' && !charts.city) renderCharts();
+      if(t.dataset.tab==='chart') renderCharts();
     };
   });
 }
@@ -709,18 +712,20 @@ function calcStats(recs){
 /* 大区 / 区域聚合 */
 function daquStatsOf(recs){
   const m = {};
+  const curYear = dayStr(new Date()).slice(0, 4);
   DAQU_ORDER.concat(['未分区']).forEach(function(k){
-    m[k] = {name: k, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0, areas: {}};
+    m[k] = {name: k, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, unfinishedCur: 0, overdueCur: 0, hoursSum: 0, hoursN: 0, areas: {}};
   });
   recs.forEach(function(r){
     const k = r.daqu || '未分区';
-    const o = m[k] || (m[k] = {name: k, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0, areas: {}});
+    const o = m[k] || (m[k] = {name: k, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, unfinishedCur: 0, overdueCur: 0, hoursSum: 0, hoursN: 0, areas: {}});
+    const isCur = (r.reportTime || '').slice(0, 4) === curYear;
     o.total++;
     if (r.status === '待处理') o.pending++;
     else if (r.status === '处理中') o.processing++;
     else if (r.status === '处理完成') o.done++;
-    if (r.status !== '处理完成') o.unfinished++;
-    if (r.slaState === '已超时') o.overdue++;
+    if (r.status !== '处理完成'){ o.unfinished++; if (isCur) o.unfinishedCur++; }
+    if (r.slaState === '已超时'){ o.overdue++; if (isCur) o.overdueCur++; }
     if (r.status === '处理完成' && typeof r.handleHours === 'number'){ o.hoursSum += r.handleHours; o.hoursN++; }
     if (r.subarea && r.subarea !== '未分区') o.areas[r.subarea] = 1;
   });
@@ -730,17 +735,19 @@ function daquStatsOf(recs){
 }
 function areaStatsOf(recs){
   const m = {};
+  const curYear = dayStr(new Date()).slice(0, 4);
   recs.forEach(function(r){
     const daqu = r.daqu || '未分区';
     const area = r.subarea || '未分区';
     const key = daqu + '|' + area;
-    const o = m[key] || (m[key] = {daqu: daqu, area: area, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0, types: {}});
+    const o = m[key] || (m[key] = {daqu: daqu, area: area, total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, unfinishedCur: 0, overdueCur: 0, hoursSum: 0, hoursN: 0, types: {}});
+    const isCur = (r.reportTime || '').slice(0, 4) === curYear;
     o.total++;
     if (r.status === '待处理') o.pending++;
     else if (r.status === '处理中') o.processing++;
     else if (r.status === '处理完成') o.done++;
-    if (r.status !== '处理完成') o.unfinished++;
-    if (r.slaState === '已超时') o.overdue++;
+    if (r.status !== '处理完成'){ o.unfinished++; if (isCur) o.unfinishedCur++; }
+    if (r.slaState === '已超时'){ o.overdue++; if (isCur) o.overdueCur++; }
     if (r.status === '处理完成' && typeof r.handleHours === 'number'){ o.hoursSum += r.handleHours; o.hoursN++; }
     if (r.type) o.types[r.type] = (o.types[r.type] || 0) + 1;
   });
@@ -965,7 +972,7 @@ function renderCharts(){
   const areaAgg = {};
   areas.forEach(function(a){ areaAgg[a.area] = (areaAgg[a.area] || 0) + a.total; });
   const alist = Object.keys(areaAgg).map(function(k){ return {name:k, value:areaAgg[k]}; })
-    .sort(function(a,b){ return b.value - a.value; }).slice(0, 14).reverse();
+    .sort(function(a,b){ return b.value - a.value; }).slice(0, 14);
   document.getElementById('areaChartSub').textContent = '共 ' + Object.keys(areaAgg).filter(function(k){ return k !== '未分区'; }).length + ' 个区域';
   charts.area = new Chart(document.getElementById('areaChart'), {
     type: 'bar',
@@ -977,7 +984,7 @@ function renderCharts(){
   const tmap = {};
   recs.forEach(function(r){ const k = r.type || '未知'; tmap[k] = (tmap[k] || 0) + 1; });
   const td = Object.keys(tmap).map(function(k){ return {name:k, value:tmap[k]}; })
-    .sort(function(a,b){ return b.value - a.value; }).slice(0, 10).reverse();
+    .sort(function(a,b){ return b.value - a.value; }).slice(0, 10);
   charts.type = new Chart(document.getElementById('typeChart'), {
     type: 'bar',
     data: { labels: td.map(function(t){ return t.name; }), datasets: [{label:'工单量', data: td.map(function(t){ return t.value; }), backgroundColor:'#7c3aed', borderRadius:5}] },
@@ -1005,7 +1012,7 @@ function renderCharts(){
 
   // 6) 城市 TOP10
   const cityRows = cityStatsOf(recs);
-  const cities = cityRows.slice(0, 10).reverse().map(function(x){ return {name:x.name, count:x.count}; });
+  const cities = cityRows.slice(0, 10).map(function(x){ return {name:x.name, count:x.count}; });
   charts.city = new Chart(document.getElementById('cityChart'), {
     type: 'bar',
     data: { labels: cities.map(function(c){ return c.name; }),
@@ -1039,10 +1046,12 @@ function renderDaquTable(){
   const total = recs.length;
   const ds = daquStatsOf(recs);
   const rows = ds.keys.map(function(k){ return ds.map[k]; });
-  const sum = {total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0, areaSet: {}};
+  const sum = {total: 0, pending: 0, processing: 0, done: 0, unfinished: 0, overdue: 0, unfinishedCur: 0, overdueCur: 0, hoursSum: 0, hoursN: 0, areaSet: {}};
   rows.forEach(function(o){
     sum.total += o.total; sum.pending += o.pending; sum.processing += o.processing; sum.done += o.done;
-    sum.unfinished += o.unfinished; sum.overdue += o.overdue; sum.hoursSum += o.hoursSum; sum.hoursN += o.hoursN;
+    sum.unfinished += o.unfinished; sum.overdue += o.overdue;
+    sum.unfinishedCur += o.unfinishedCur; sum.overdueCur += o.overdueCur;
+    sum.hoursSum += o.hoursSum; sum.hoursN += o.hoursN;
     Object.keys(o.areas).forEach(function(a){ sum.areaSet[a] = 1; });
   });
   const rowHtml = function(o, isTotal){
@@ -1057,7 +1066,7 @@ function renderDaquTable(){
       + '<td class="num mono">' + fmt(o.pending || 0) + '</td>'
       + '<td class="num mono">' + fmt(o.processing || 0) + '</td>'
       + '<td class="num mono ' + ((o.overdue || 0) ? 'pct-red' : 'num-muted') + '">' + fmt(o.overdue || 0) + '</td>'
-      + '<td class="num mono ' + rateCls('over', o.overdue || 0, o.unfinished || 0) + '">' + (isTotal ? fmtPct(o.overdue, o.unfinished) : fmtPct(o.overdue, o.unfinished)) + '</td>'
+      + '<td class="num mono ' + rateCls('over', o.overdueCur || 0, o.unfinishedCur || 0) + '" title="本年上报且已超时 ' + fmt(o.overdueCur || 0) + ' / 本年上报未完成 ' + fmt(o.unfinishedCur || 0) + '">' + fmtPct(o.overdueCur || 0, o.unfinishedCur || 0) + '</td>'
       + '<td class="num mono">' + fmt(o.done || 0) + '</td>'
       + '<td class="num mono ' + rateCls('done', o.done || 0, o.total) + '">' + fmtPct(o.done || 0, o.total) + '</td>'
       + '<td class="num mono">' + (avg === null ? '<span class="num-muted">—</span>' : fmtHours(avg)) + '</td>'
@@ -1084,7 +1093,7 @@ function renderAreaTable(){
       + '<td class="num mono">' + fmt(o.unfinished) + '</td>'
       + '<td class="num mono">' + fmt(o.pending) + '</td>'
       + '<td class="num mono ' + (o.overdue ? 'pct-red' : 'num-muted') + '">' + fmt(o.overdue) + '</td>'
-      + '<td class="num mono ' + rateCls('over', o.overdue, o.unfinished) + '">' + fmtPct(o.overdue, o.unfinished) + '</td>'
+      + '<td class="num mono ' + rateCls('over', o.overdueCur, o.unfinishedCur) + '" title="本年上报且已超时 ' + fmt(o.overdueCur) + ' / 本年上报未完成 ' + fmt(o.unfinishedCur) + '">' + fmtPct(o.overdueCur, o.unfinishedCur) + '</td>'
       + '<td class="num mono ' + rateCls('done', o.done, o.total) + '">' + fmtPct(o.done, o.total) + '</td>'
       + '<td class="num mono">' + (avg === null ? '<span class="num-muted">—</span>' : fmtHours(avg)) + '</td>'
       + '<td>' + (topType === '—' ? '—' : esc(topType) + ' <span class="num-muted">(' + topN + ')</span>') + '</td>'
@@ -1135,9 +1144,33 @@ function renderLatest(){
   }).join('') || '<li class="empty">当前口径暂无数据</li>';
 }
 
+/* ===== 自动分析摘要：一眼看清当前口径的重点 ===== */
+function renderInsight(){
+  const el = document.getElementById('insightBar');
+  if (!el) return;
+  const recs = scopeRecs();
+  if (!recs.length){ el.innerHTML = '当前口径暂无工单数据'; return; }
+  const s = calcStats(recs);
+  const ds = daquStatsOf(recs);
+  const top = ds.keys.map(function(k){ return ds.map[k]; }).sort(function(a, b){ return b.total - a.total; })[0];
+  const areas = areaStatsOf(recs);
+  const topArea = areas[0];
+  const openTop = ds.keys.map(function(k){ return ds.map[k]; }).filter(function(o){ return o.unfinished > 0; })
+    .sort(function(a, b){ return b.unfinished - a.unfinished; })[0];
+  let txt = '当前口径 <b>' + fmt(s.total) + '</b> 单：未完成 <b>' + fmt(s.unfinished) + '</b> 单（待处理 ' + fmt(s.pending)
+    + ' / 处理中 ' + fmt(s.processing) + '），其中已超时 <b>' + fmt(s.overdue) + '</b> 单；完成率 <b>' + fmtPct(s.done, s.total)
+    + '</b>，平均处理时长 <b>' + (s.avgHours === null ? '—' : s.avgHours.toFixed(1) + ' 小时') + '</b>。';
+  if (top) txt += ' 工单量最大：<b>' + esc(top.name) + '</b>（' + fmt(top.total) + ' 单，占 ' + fmtPct(top.total, s.total) + '）';
+  if (topArea) txt += '，区域 <b>' + esc(topArea.area) + '</b>（' + fmt(topArea.total) + ' 单）';
+  if (openTop) txt += '；积压最多：<b>' + esc(openTop.name) + '</b>（未完成 ' + fmt(openTop.unfinished) + ' 单）';
+  txt += '。';
+  el.innerHTML = txt;
+}
+
 /* ===== 图表分析整体刷新（时间 / 大区切换时联动） ===== */
 function renderAnalysis(){
   renderScopeInfo();
+  renderInsight();
   renderDaquChips();
   renderKPI();
   renderSla();
