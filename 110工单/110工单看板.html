@@ -1091,10 +1091,14 @@ function checkFreshness(){
   const ref = rawData.lastChecked || rawData.lastUpdated;
   const up = new Date(ref.replace(/-/g, '/')).getTime();
   const mins = Math.floor((Date.now() - up) / 60000);
+  const h = new Date().getHours();
+  const silent = (h < 7 || h >= 23);
   if (mins >= 25){
-    bar.className = 'stale show';
-    bar.textContent = '⚠ 数据已 ' + (mins >= 60 ? Math.floor(mins / 60) + ' 小时 ' + (mins % 60) + ' 分钟' : mins + ' 分钟')
-      + ' 未校验（最近校验 ' + ref + '，数据更新 ' + rawData.lastUpdated + '）。请确认本机 8795 准实时同步服务与 Edge 9333 登录态。';
+    bar.className = 'stale' + (silent ? '' : ' show');
+    bar.textContent = (silent ? '夜间静默时段（07:00–23:00 每 10 分钟增量同步）· ' : '⚠ ')
+      + '数据已 ' + (mins >= 60 ? Math.floor(mins / 60) + ' 小时 ' + (mins % 60) + ' 分钟' : mins + ' 分钟')
+      + ' 未校验（最近校验 ' + ref + '，数据更新 ' + rawData.lastUpdated + '）。'
+      + (silent ? '' : '请确认本机 8795 准实时同步服务与 Edge 9333 登录态。');
   } else {
     bar.className = 'stale';
     bar.textContent = '';
