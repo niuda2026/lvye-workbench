@@ -341,6 +341,9 @@
             <th data-k="city">城市</th>
             <th data-k="station">站点</th>
             <th data-k="type">类型</th>
+            <th data-k="clueCount">线索字段</th>
+            <th data-k="attachmentCount">附件</th>
+            <th data-k="insuranceNo">关联保险单号</th>
             <th data-k="source">来源</th>
             <th data-k="level">等级</th>
             <th data-k="status">状态</th>
@@ -786,7 +789,10 @@ function renderDetailTable(){
   filteredRecords = getFilteredRecords();
   const total = filteredRecords.length;
   filteredRecords.sort((a,b)=>{
-    let av = a[detailSort.k]||'', bv = b[detailSort.k]||'';
+    let av = a[detailSort.k], bv = b[detailSort.k];
+    if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * detailSort.dir;
+    av = av === null || av === undefined ? '' : av;
+    bv = bv === null || bv === undefined ? '' : bv;
     if(detailSort.k==='id'){ av=String(av); bv=String(bv); }
     return (av>=bv?1:-1)*detailSort.dir;
   });
@@ -802,6 +808,9 @@ function renderDetailTable(){
       <td>${esc(o.city)}</td>
       <td>${esc(o.station)}</td>
       <td>${esc(o.type)}</td>
+      <td class="num" title="平台表单解码出的字段数">${o.clueCount ? o.clueCount + ' 项' : '<span style="color:var(--muted)">—</span>'}</td>
+      <td class="num">${o.attachmentCount ? o.attachmentCount + ' 份' : '<span style="color:var(--muted)">—</span>'}</td>
+      <td class="mono">${esc(o.insuranceNo || '-')}</td>
       <td>${esc(o.source||'-')}</td>
       <td>${levelBadge(o.level)}</td>
       <td>${statusBadge(o.status)}${o.status!=='处理完成' ? ' ' + slaBadge(o.slaState) : ''}</td>
@@ -809,7 +818,7 @@ function renderDetailTable(){
       <td>${fmtRemain(o.remainSec, o.status === '处理完成')}</td>
       <td>${fmtHours(o.handleHours)}</td>
       <td>${esc((o.handlers||[]).map(hName).join('，') || '-')}</td>
-    </tr>`).join('') || '<tr><td colspan="13" class="empty">无匹配记录</td></tr>';
+    </tr>`).join('') || '<tr><td colspan="16" class="empty">无匹配记录</td></tr>';
   renderPager(total, maxPage);
 }
 
@@ -1046,7 +1055,6 @@ async function openAttachment(btn, idx){
   }
 }
 window.openAttachment = openAttachment;
-}
 window.openDetail = openDetail;
 
 function closeModal(){ document.getElementById('modalOverlay').classList.remove('show'); }
