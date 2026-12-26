@@ -159,9 +159,41 @@
   .hr-cell{white-space:nowrap;color:var(--muted);font-size:12px}
   .row-over{background:#fff7f7}
 
+  /* ===== 2026-12-26 新增：准实时同步 / 明细线索解码 / 附件 ===== */
+  .sync-box{display:flex;align-items:center;gap:7px}
+  .sync-dot{width:8px;height:8px;border-radius:50%;background:#cbd5e1;display:inline-block;flex:none}
+  .sync-dot.ok{background:var(--green)} .sync-dot.warn{background:var(--amber)} .sync-dot.err{background:var(--red)}
+  .sync-btn{padding:4px 11px;border:1px solid #bfdbfe;border-radius:8px;background:#fff;color:var(--primary);font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+  .sync-btn:hover{background:var(--primary-soft)}
+  .sync-btn:disabled{opacity:.5;cursor:not-allowed}
+  .clue-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+  .clue-cards .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);border-left:4px solid #0ea5e9}
+  .clue-cards .card .lb{font-size:12px;color:var(--muted);margin-bottom:4px}
+  .clue-cards .card .vv{font-size:22px;font-weight:700;line-height:1.15;color:#0ea5e9}
+  .clue-cards .card .sm{font-size:11px;color:var(--muted);margin-top:3px}
+  .clue-group{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;background:#fbfcff}
+  .clue-group h5{font-size:13px;font-weight:700;margin-bottom:9px;display:flex;align-items:center;gap:6px}
+  .clue-group h5 span{font-size:11px;font-weight:400;color:var(--muted);background:#eef2ff;padding:1px 8px;border-radius:10px}
+  .clue-group .kv-grid{gap:8px 16px}
+  .kv.wide{grid-column:1/-1}
+  .attach-list{display:flex;flex-wrap:wrap;gap:8px}
+  .attach-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #bfdbfe;border-radius:8px;background:#eff6ff;font-size:12.5px;color:#1d4ed8;cursor:pointer;font-weight:600}
+  .attach-btn:hover{background:#dbeafe} .attach-btn:disabled{opacity:.6;cursor:wait}
+  .attach-btn small{font-weight:400;color:var(--muted);font-size:11px}
+  .people-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px;font-size:12.5px}
+  .people-row .pk{color:var(--muted);min-width:62px;flex:none;padding-top:2px}
+  .people-chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{display:inline-block;padding:2px 10px;border-radius:14px;background:#eef2ff;color:#3730a3;font-size:12px;font-weight:600}
+  .chip.gray{background:#f1f5f9;color:#475569}
+  .prog-list{list-style:none;display:flex;flex-direction:column;gap:7px}
+  .prog-list li{display:flex;gap:12px;font-size:12.5px;align-items:baseline}
+  .prog-list .t{color:var(--muted);min-width:148px;font-family:"SF Mono",Consolas,monospace}
+  .prog-list .s{font-weight:600}
+  .prog-list .k{color:var(--muted);font-size:11px}
+  .sec-note{font-size:11px;color:var(--muted);margin-top:6px}
 
-  @media(max-width:1100px){.sla{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.kv-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:760px){.sla{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.filter-bar{flex-direction:column;align-items:stretch}.kv-grid{grid-template-columns:1fr}}
+  @media(max-width:1100px){.sla{grid-template-columns:repeat(3,1fr)}.clue-cards{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.kv-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:760px){.sla{grid-template-columns:repeat(2,1fr)}.clue-cards{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.filter-bar{flex-direction:column;align-items:stretch}.kv-grid{grid-template-columns:1fr}}
 </style>
 <!-- XD_AREA_GUARD_INJECTED -->
 <script src="../_libs/area_guard.js"></script>
@@ -174,9 +206,9 @@
       <span class="src">数据源：<b>fxgl365.com</b> 公司风险管理系统 · 事件处理</span>
     </div>
     <div class="hstatus">
-      <div><span class="pulse"></span>实时监控</div>
+      <div class="sync-box"><span class="sync-dot" id="syncDot"></span><span id="syncState">准实时同步</span><button class="sync-btn" id="btnRefresh" onclick="manualRefresh()">立即刷新</button></div>
       <div class="clock mono" id="clock">--:--:--</div>
-      <div class="updated">数据更新于 <b id="updated">--</b> <span id="age"></span></div>
+      <div class="updated">数据更新于 <b id="updated">--</b> <span id="age"></span> · 最近校验 <b id="checked">--</b></div>
     </div>
   </header>
 
@@ -200,6 +232,9 @@
 
     <!-- 时效监控（2026-11-30 新增）：超时 / 紧急 / 临近 一眼可见 -->
     <section class="sla" id="slaCards"></section>
+
+    <!-- 明细线索解析（2026-12-26 新增）：表单解码 / 附件 / 保险 / 进展 -->
+    <section class="clue-cards" id="clueCards"></section>
 
     <section class="panel" style="margin-bottom:16px">
       <h3><span class="dot"></span>待办优先级（未完成单，按剩余时间升序）<span class="sub" id="todoSub"></span></h3>
@@ -436,9 +471,27 @@ function bindTabs(){
 /* ---------- Chart Tab ---------- */
 function renderHeader(){
   document.getElementById('updated').textContent = rawData.lastUpdated || '--';
+  document.getElementById('checked').textContent = (rawData.lastChecked || rawData.lastUpdated || '--').slice(11) || '--';
   const note = rawData.meta && rawData.meta.statusNote ? rawData.meta.statusNote : '';
   const dnote = rawData.meta && rawData.meta.detailNote ? rawData.meta.detailNote : '';
-  document.getElementById('dataNote').textContent = '说明：' + note + ' ' + dnote + ' ｜ 数据由 fetch_110_cdp.py 经 CDP 在登录态页面内抓取，运行「一键刷新110工单数据.bat」可更新。';
+  document.getElementById('dataNote').textContent = '说明：' + note + ' ｜ ' + dnote + ' ｜ 数据由本机 8795 准实时服务每 10 分钟增量抓取（登录态页面内 fetch，低请求量）；右上角「立即刷新」可手动触发。';
+}
+
+/* ===== 明细线索解析卡片（2026-12-26 新增） ===== */
+function renderClue(){
+  const k = rawData.kpi || {};
+  const total = k.total || (rawData.records || []).length || 1;
+  const rate = Math.round((k.withClue || 0) * 100 / total);
+  const cards = [
+    { lb: '明细线索已解析', vv: fmt(k.withClue || 0), sm: '覆盖率 ' + rate + '% · 表单字段已转中文' },
+    { lb: '含附件 / 照片工单', vv: fmt(k.withAttach || 0), sm: '附件共 ' + fmt(k.attachTotal || 0) + ' 份（按需签发下载）' },
+    { lb: '已关联保险单', vv: fmt(k.withInsurance || 0), sm: '占总量 ' + ((k.withInsurance || 0) * 100 / total).toFixed(1) + '%' },
+    { lb: '有处理进展 / 通知人', vv: fmt(k.withProgress || 0), sm: '通知人齐全 ' + fmt(k.withNotifier || 0) + ' 条' },
+  ];
+  const el = document.getElementById('clueCards');
+  if (!el) return;
+  el.innerHTML = cards.map(c =>
+    `<div class="card"><div class="lb">${c.lb}</div><div class="vv mono">${c.vv}</div><div class="sm">${c.sm}</div></div>`).join('');
 }
 
 function renderKPI(){
@@ -722,7 +775,7 @@ function getFilteredRecords(){
     if(df && (o.reportTime||'')<df+' 00:00:00') return false;
     if(dt && (o.reportTime||'')>dt+' 23:59:59') return false;
     if(kw){
-      const s = (o.id+' '+(o.region||'')+' '+(o.area||'')+' '+(o.city||'')+' '+(o.station||'')+' '+(o.type||'')+' '+(o.handler||'')+' '+(o.summary||'')).toLowerCase();
+      const s = (o.id+' '+(o.title||'')+' '+(o.region||'')+' '+(o.area||'')+' '+(o.city||'')+' '+(o.station||'')+' '+(o.type||'')+' '+(o.handler||'')+' '+(o.summary||'')+' '+(o.clueText||'')+' '+(o.insuranceNo||'')).toLowerCase();
       if(!s.includes(kw)) return false;
     }
     return true;
@@ -810,11 +863,12 @@ function exportDetailCsv(){
     return;
   }
   const cols = [
-    ['编号','id'],['大区','region'],['区域','area'],['城市','city'],['站点','station'],
+    ['编号','id'],['标题','title'],['大区','region'],['区域','area'],['城市','city'],['站点','station'],
     ['类型','type'],['来源','source'],['等级','level'],['状态','status'],
     ['上报时间','reportTime'],['截止时间','dueTime'],['截止时间来源','dueSrc'],
     ['剩余秒(负=超时)','remainSec'],['时效状态','slaState'],['处理时长(小时)','handleHours'],
-    ['处理人','handler'],['上报人','reporter'],['事件经过','summary']
+    ['处理人','handler'],['上报人','reporter'],['事件经过','summary'],
+    ['附件数','attachmentCount'],['关联保险单号','insuranceNo'],['线索摘要','clueText']
   ];
   const lines = [cols.map(function(c){ return csvCell(c[0]); }).join(',')];
   filteredRecords.forEach(function(r){
@@ -846,8 +900,9 @@ function openDetail(eventNo){
 
   const kv = (label, val, cls='')=>`<div class="kv"><span class="k">${esc(label)}</span><span class="v ${cls}">${esc(val)}</span></div>`;
 
+  window.__curRec = rec;
   let html = '';
-  // 时效信息（新增）
+  // 时效信息
   if (rec.status !== '处理完成' || rec.dueTime){
     html += `<div class="detail-section"><h4>时效信息</h4><div class="kv-grid">
       ${kv('截止时间', rec.dueTime || '系统未返回')}
@@ -864,91 +919,133 @@ function openDetail(eventNo){
   }
   // 基本信息
   html += `<div class="detail-section"><h4>基本信息</h4><div class="kv-grid">
-    ${kv('事件编号', d.eventNo||rec.id, 'mono')}
-    ${kv('标题', d.title||rec.title||'-')}
-    ${kv('事件类型', d.type||rec.type)}
-    ${kv('事件等级', d.level||rec.level)}
-    ${kv('当前状态', d.status||rec.status)}
-    ${kv('来源系统', d.source||rec.source)}
-    ${kv('事发时间', d.occurTime||rec.occurTime)}
-    ${kv('上报时间', d.reportTime||rec.reportTime)}
-    ${kv('更新时间', d.updateTime||rec.updateTime)}
-    ${kv('关单时间', d.endTime||'-')}
-    ${kv('processId', d.processId||'-', 'mono')}
-    ${kv('taskKey', d.taskKey||'-', 'mono')}
+    ${kv('事件编号', d.eventNo || rec.id, 'mono')}
+    ${kv('表单模板', rec.formTitle || d.formTitle || '-')}
+    ${kv('标题', d.title || rec.title || '-')}
+    ${kv('事件类型', d.type || rec.type)}
+    ${kv('事件等级', d.level || rec.level)}
+    ${kv('当前状态', d.status || rec.status)}
+    ${kv('来源系统', d.source || rec.source)}
+    ${kv('事发时间', d.occurTime || rec.occurTime)}
+    ${kv('上报时间', d.reportTime || rec.reportTime)}
+    ${kv('更新时间', d.updateTime || rec.updateTime)}
+    ${kv('关单时间', d.endTime || '-')}
+    ${kv('processId', d.processId || '-', 'mono')}
   </div></div>`;
+
+  // ===== 工单线索明细（平台表单模板解码：中文标签 + 选项文本）=====
+  const groups = rec.clueGroups || [];
+  html += `<div class="detail-section"><h4>工单线索明细（平台表单解码）</h4>`;
+  if (groups.length){
+    groups.forEach(g=>{
+      const fs = g.fields || [];
+      html += `<div class="clue-group"><h5>${esc(g.name || '字段')}<span>${fs.length} 项</span></h5><div class="kv-grid">`
+        + fs.map(f=>`<div class="kv${f.wide ? ' wide' : ''}"><span class="k">${esc(f.k)}</span><span class="v">${esc(f.v)}</span></div>`).join('')
+        + '</div></div>';
+    });
+    html += `<div class="sec-note">字段标题与选项值按平台表单模板（getFormDetailWithEventTask）解码；未填写字段不展示。</div>`;
+  } else {
+    html += `<div class="empty" style="padding:14px">该工单暂无可解析的线索字段</div>`;
+  }
+  html += `</div>`;
+
+  // ===== 附件 / 照片 =====
+  const atts = rec.attachments || [];
+  if (atts.length){
+    html += `<div class="detail-section"><h4>附件 / 照片（${atts.length}）</h4><div class="attach-list">`;
+    atts.forEach((a, idx)=>{
+      html += `<button class="attach-btn" onclick="openAttachment(this, ${idx})" title="${escAttr(a.uuid)}">`
+        + `<span>${esc(a.name || '附件')}</span><small>${esc(a.field || '')} · 点击下载</small></button>`;
+    });
+    html += `</div><div class="sec-note">平台下载地址有时效，点击时通过本机 8795 服务实时换取最新链接（需本机同步服务在运行）。</div></div>`;
+  }
 
   // 组织信息
   html += `<div class="detail-section"><h4>组织信息</h4><div class="kv-grid">
-    ${kv('履约大区', d.region||rec.region)}
-    ${kv('履约区域', d.area||rec.area)}
-    ${kv('配送城市', d.city||rec.city)}
-    ${kv('站点', d.station||rec.station)}
-    ${kv('站点类型', d.stationType||'-')}
-    ${kv('站点ID', d.stationId||'-', 'mono')}
-    ${kv('城市商名称', d.cityMerchant||'-')}
-    ${kv('加盟商名称', d.franchisee||rec.franchisee||'-')}
-  </div><div style="margin-top:8px"><span class="k">组织路径</span><div class="v">${esc(d.orgPath||rec.orgPath||'-')}</div></div></div>`;
+    ${kv('履约大区', d.region || rec.region)}
+    ${kv('履约区域', d.area || rec.area)}
+    ${kv('配送城市', d.city || rec.city)}
+    ${kv('站点', d.station || rec.station)}
+    ${kv('站点类型', d.stationType || '-')}
+    ${kv('站点ID', d.stationId || '-', 'mono')}
+    ${kv('城市商名称', d.cityMerchant || '-')}
+    ${kv('加盟商名称', d.franchisee || rec.franchisee || '-')}
+  </div><div style="margin-top:8px"><span class="k">组织路径</span><div class="v">${esc(d.orgPath || rec.orgPath || '-')}</div></div></div>`;
 
   // 事件信息
   html += `<div class="detail-section"><h4>事件信息</h4><div class="kv-grid">
-    ${kv('事发省份', d.province||rec.province)}
-    ${kv('事发城市', d.city||rec.city)}
-    ${kv('事发区县', d.district||rec.district)}
-    ${kv('事发地点', d.address||rec.address)}
-    ${kv('核实状态', d.checkInfoStatus||'-')}
-    ${kv('核实结果', d.checkInfoResult||'-')}
-  </div><div style="margin-top:8px"><span class="k">事件经过</span><div class="v">${esc(d.course||rec.summary||'-')}</div></div></div>`;
+    ${kv('事发省份', d.province || rec.province)}
+    ${kv('事发城市', d.city || rec.city)}
+    ${kv('事发区县', d.district || rec.district)}
+    ${kv('事发地点', d.address || rec.address)}
+    ${kv('核实状态', d.checkInfoStatus || '-')}
+    ${kv('核实结果', d.checkInfoResult || '-')}
+  </div><div style="margin-top:8px"><span class="k">事件经过</span><div class="v">${esc(d.course || rec.summary || '-')}</div></div></div>`;
 
   // 骑手信息
   const riders = d.riders || [];
-  if(riders.length){
+  if (riders.length){
     html += `<div class="detail-section"><h4>骑手信息（${riders.length}人）</h4>`;
     riders.forEach(r=>{
-      html += `<div class="rider-card"><h5>${esc(r.riderName||'-')} ${r.riderPhone?'<span class="mono">'+esc(r.riderPhone)+'</span>':''}</h5>
+      html += `<div class="rider-card"><h5>${esc(r.riderName || '-')} ${r.riderPhone ? '<span class="mono">' + esc(r.riderPhone) + '</span>' : ''}</h5>
         <div class="kv-grid">
-          ${kv('骑手ID', r.riderId||'-', 'mono')}
-          ${kv('所属站点', r.stationName||'-')}
-          ${kv('在职状态', r.jobStatusDesc||'-')}
-          ${kv('组织类型', r.orgTypeDesc||'-')}
-          ${kv('性别', r.genderDesc||'-')}
-          ${kv('年龄', r.age||'-')}
+          ${kv('骑手ID', r.riderId || '-', 'mono')}
+          ${kv('所属站点', r.stationName || '-')}
+          ${kv('在职状态', r.jobStatusDesc || '-')}
+          ${kv('组织类型', r.orgTypeDesc || '-')}
+          ${kv('性别', r.genderDesc || '-')}
+          ${kv('年龄', r.age || '-')}
         </div></div>`;
     });
     html += '</div>';
   }
 
-  // 处理人员
-  html += `<div class="detail-section"><h4>人员信息</h4><div class="kv-grid">
-    ${kv('上报人账号', d.createAccountId||rec.reporter||'-', 'mono')}
-    ${kv('更新人账号', d.updateAccountId||'-', 'mono')}
-    ${kv('处理人', rec.handler||'-')}
-  </div></div>`;
+  // 人员信息（getEventSituation：上报人 / 处理人 / 通知人 中文名）
+  const pp = rec.people || {};
+  const chips = (arr, gray) => (arr && arr.length)
+    ? arr.map(x=>`<span class="chip${gray ? ' gray' : ''}">${esc(x)}</span>`).join('')
+    : '<span class="muted" style="font-size:12px;color:var(--muted)">—</span>';
+  html += `<div class="detail-section"><h4>人员信息</h4>
+    <div class="people-row"><span class="pk">上报人</span><div class="people-chips">${chips(pp.reporter ? [pp.reporter] : [], false)}</div></div>
+    <div class="people-row"><span class="pk">处理人</span><div class="people-chips">${chips(pp.handlers, false)}</div></div>
+    <div class="people-row"><span class="pk">通知人</span><div class="people-chips">${chips(pp.notifiers, true)}</div></div>
+  </div>`;
 
-  // 扩展字段
-  if(Object.keys(d.tenantCustomInfo||{}).length){
-    html += `<div class="detail-section"><h4>租户自定义字段</h4><div class="kv-grid">`
-      + Object.entries(d.tenantCustomInfo).map(([k,v])=>kv(k, Array.isArray(v)?v.join('、'):v)).join('')
-      + '</div></div>';
-  }
-  if(Object.keys(d.eventTypeInfo||{}).length){
-    html += `<div class="detail-section"><h4>事件类型字段</h4><div class="kv-grid">`
-      + Object.entries(d.eventTypeInfo).map(([k,v])=>kv(k, Array.isArray(v)?v.join('、'):v)).join('')
-      + '</div></div>';
-  }
-
-  // 附件
-  if(d.attachments && d.attachments.length){
-    html += `<div class="detail-section"><h4>附件（${d.attachments.length}）</h4>`;
-    d.attachments.forEach(a=>{
-      const url = a.url || a.attachmentUrl || '#';
-      const name = a.name || a.fileName || '附件';
-      html += `<a class="attachment" href="${esc(url)}" target="_blank" title="${esc(url)}">${esc(name)}</a>`;
-    });
-    html += '</div>';
+  // 进展信息（审核时间轴）
+  const prog = rec.progress || [];
+  if (prog.length){
+    html += `<div class="detail-section"><h4>进展信息（${prog.length}）</h4><ul class="prog-list">`
+      + prog.map(x=>`<li><span class="t">${esc(x.start || x.time || '-')}</span><span class="s">${esc(x.step || '-')}</span>${x.key && x.key !== x.step ? '<span class="k mono">' + esc(x.key) + '</span>' : ''}</li>`).join('')
+      + '</ul></div>';
   }
 
   document.getElementById('modalBody').innerHTML = html;
+}
+
+/* 附件下载：按需向本机 8795 服务换取最新签名链接（同步打开窗口，避免被拦截） */
+async function openAttachment(btn, idx){
+  const rec = window.__curRec; if (!rec) return;
+  const a = (rec.attachments || [])[idx]; if (!a) return;
+  const old = btn.innerHTML;
+  let w = null;
+  try { w = window.open('about:blank', '_blank'); } catch(e) {}
+  btn.disabled = true; btn.innerHTML = '正在换取最新链接…';
+  try{
+    const r = await fetch('http://127.0.0.1:8795/attachment?uuid=' + encodeURIComponent(a.uuid) + '&name=' + encodeURIComponent(a.name || 'file'), {cache:'no-store'});
+    const j = await r.json();
+    if (j && j.ok && j.url){
+      if (w) w.location.href = j.url; else window.open(j.url, '_blank');
+    } else {
+      throw new Error((j && (j.error || j.message)) || '获取下载链接失败');
+    }
+  }catch(e){
+    if (w) { try { w.close(); } catch(_){} }
+    alert('附件下载链接获取失败：' + e.message + '\n请确认本机 8795 准实时同步服务在运行后重试。');
+  }finally{
+    btn.disabled = false; btn.innerHTML = old;
+  }
+}
+window.openAttachment = openAttachment;
 }
 window.openDetail = openDetail;
 
@@ -974,25 +1071,103 @@ function tickClock(){
 }
 
 function renderAll(){
-  renderHeader(); renderKPI(); renderSla(); renderTodo(); renderHandler();
+  renderHeader(); renderKPI(); renderSla(); renderClue(); renderTodo(); renderHandler();
   renderCharts(); renderCity(); renderLatest();
   initDetailFilters(); renderDetailTable();
 }
 
-/* 数据新鲜度：超过 30 分钟未更新就显式告警，避免“绿点实时”但数据停了 */
+/* 数据新鲜度：超过 25 分钟未校验就显式告警（准实时服务每 10 分钟一轮） */
 function checkFreshness(){
   const bar = document.getElementById('staleBar');
   if (!bar || !rawData || !rawData.lastUpdated) return;
-  const up = new Date(rawData.lastUpdated.replace(/-/g, '/')).getTime();
+  const ref = rawData.lastChecked || rawData.lastUpdated;
+  const up = new Date(ref.replace(/-/g, '/')).getTime();
   const mins = Math.floor((Date.now() - up) / 60000);
-  if (mins >= 30){
+  if (mins >= 25){
     bar.className = 'stale show';
-    bar.textContent = '⚠ 数据已 ' + (mins >= 60 ? Math.floor(mins / 60) + ' 小时 ' + (mins % 60) + ' 分钟'
-      : mins + ' 分钟') + ' 未更新（最后更新 ' + rawData.lastUpdated + '）。请运行「一键刷新110工单数据.bat」，当前页面数字可能不是最新。';
+    bar.textContent = '⚠ 数据已 ' + (mins >= 60 ? Math.floor(mins / 60) + ' 小时 ' + (mins % 60) + ' 分钟' : mins + ' 分钟')
+      + ' 未校验（最近校验 ' + ref + '，数据更新 ' + rawData.lastUpdated + '）。请确认本机 8795 准实时同步服务与 Edge 9333 登录态。';
   } else {
     bar.className = 'stale';
     bar.textContent = '';
   }
+}
+
+/* ===== 准实时同步状态（本机 8795 服务） ===== */
+const SYNC_API = 'http://127.0.0.1:8795';
+function localSyncAvailable(){ return location.protocol !== 'https:'; }
+function setSync(dotCls, text, tip){
+  const dot = document.getElementById('syncDot'), st = document.getElementById('syncState');
+  if (dot) dot.className = 'sync-dot' + (dotCls ? ' ' + dotCls : '');
+  if (st){ st.textContent = text; st.title = tip || ''; }
+}
+async function pollSync(){
+  if (!localSyncAvailable()){
+    setSync('', '公网只读', '公网版本仅展示已发布数据');
+    const b = document.getElementById('btnRefresh'); if (b) b.style.display = 'none';
+    return;
+  }
+  try{
+    const r = await fetch(SYNC_API + '/status', {cache: 'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    const btn = document.getElementById('btnRefresh');
+    if (j.running){
+      setSync('warn', '正在刷新…', '后台正在增量抓取');
+      if (btn) btn.disabled = true;
+    } else {
+      if (btn && btn.textContent !== '刷新中…') btn.disabled = false;
+      if (j.last_error){
+        setSync('err', '同步异常：' + String(j.last_error).slice(0, 26), String(j.last_error));
+      } else if (j.last_run){
+        setSync('ok', '准实时同步 · 上次 ' + String(j.last_run).slice(11, 16),
+          '每 ' + j.interval_min + ' 分钟自动增量同步；最近校验 ' + (j.last_check || j.last_run));
+      } else {
+        setSync('', '准实时同步 · 待首次运行', '');
+      }
+    }
+  }catch(e){
+    setSync('err', '本地 8795 同步服务未运行', '后台服务离线，页面展示为上次落盘数据');
+    const b = document.getElementById('btnRefresh'); if (b) b.disabled = false;
+  }
+}
+async function manualRefresh(){
+  if (!localSyncAvailable()){ alert('公网只读模式，请在本地打开看板触发刷新'); return; }
+  const btn = document.getElementById('btnRefresh');
+  try{
+    const r = await fetch(SYNC_API + '/refresh', {method: 'POST'});
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.message || '触发失败');
+    btn.disabled = true; btn.textContent = '刷新中…';
+    setSync('warn', '正在刷新…', '已触发后台增量抓取');
+    const t0 = Date.now();
+    const timer = setInterval(async ()=>{
+      await pollSync();
+      const st = document.getElementById('syncState').textContent;
+      const done = st.indexOf('正在刷新') < 0 || Date.now() - t0 > 180000;
+      if (done){
+        clearInterval(timer);
+        btn.textContent = '立即刷新'; btn.disabled = false;
+        await reloadData(true);
+      }
+    }, 2500);
+  }catch(e){
+    alert('触发刷新失败：' + e.message + '\n请确认本机 8795 准实时同步服务在运行。');
+  }
+}
+window.manualRefresh = manualRefresh;
+async function reloadData(force){
+  try{
+    const r = await fetch('110_data.js?t=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) return;
+    const txt = await r.text();
+    const m = txt.match(/const EMBEDDED_DATA\s*=\s*(\{[\s\S]*\});/);
+    if (!m) return;
+    const nd = JSON.parse(m[1]);
+    if (force || nd.lastUpdated !== rawData.lastUpdated || nd.lastChecked !== rawData.lastChecked){
+      rawData = nd; renderAll();
+    }
+  }catch(e){}
 }
 
 function bindRangeTabs(){
@@ -1021,19 +1196,8 @@ function bindRangeTabs(){
   checkFreshness();
   tickClock(); setInterval(tickClock,1000);
   setInterval(checkFreshness, 60000);
-  setInterval(async ()=>{
-    try{
-      const r = await fetch('110_data.js?t='+Date.now(),{cache:'no-store'});
-      if(!r.ok) return;
-      const txt = await r.text();
-      const m = txt.match(/const EMBEDDED_DATA\s*=\s*(\{[\s\S]*\});/);
-      if(!m) return;
-      const nd = JSON.parse(m[1]);
-      if(nd.lastUpdated!==rawData.lastUpdated){
-        rawData = nd; renderAll();
-      }
-    }catch(e){}
-  },60000);
+  pollSync(); setInterval(pollSync, 15000);
+  setInterval(function(){ reloadData(false); }, 60000);
 })();
 </script>
 </body>
