@@ -8,139 +8,168 @@
 <script src="110_data.js"></script>
 <style>
   :root{
-    --bg:#f4f6fb; --panel:#ffffff; --ink:#1f2937; --muted:#6b7280;
-    --line:#e5e7eb; --primary:#2563eb; --primary-soft:#eff4ff;
-    --red:#ef4444; --amber:#f59e0b; --green:#10b981; --purple:#7c3aed;
-    --shadow:0 1px 3px rgba(16,24,40,.08),0 1px 2px rgba(16,24,40,.04);
+    --bg:#f2f4f8; --panel:#ffffff; --ink:#111827; --muted:#6b7280;
+    --line:#e5e9f0; --primary:#2563eb; --primary-soft:#eff6ff;
+    --red:#dc2626; --amber:#d97706; --green:#059669; --purple:#7c3aed;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 4px 14px rgba(16,24,40,.04);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
-    background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+    background:var(--bg);color:var(--ink);font-size:13.5px;line-height:1.5;-webkit-font-smoothing:antialiased}
   .mono{font-family:"SF Mono",Consolas,"Roboto Mono",monospace;font-variant-numeric:tabular-nums}
-  .wrap{max-width:1600px;margin:0 auto;padding:18px 22px 60px}
+  .wrap{max-width:1520px;margin:0 auto;padding:16px 22px 48px}
 
-  /* Header */
-  header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:18px}
-  .brand{display:flex;align-items:baseline;gap:12px}
-  .brand h1{font-size:22px;font-weight:700;letter-spacing:.5px}
-  .brand .src{font-size:12px;color:var(--muted)}
-  .brand .src b{color:var(--primary)}
-  .hstatus{display:flex;align-items:center;gap:18px;font-size:13px;color:var(--muted)}
-  .hstatus .clock{font-size:18px;font-weight:600;color:var(--ink)}
-  .hstatus .updated b{color:var(--ink)}
-  .pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:6px;
-    box-shadow:0 0 0 0 rgba(16,185,129,.5);animation:pulse 2s infinite}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}70%{box-shadow:0 0 0 8px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+  /* ===== 顶部 ===== */
+  header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;letter-spacing:.5px;
+    box-shadow:0 4px 12px rgba(37,99,235,.26)}
+  .brand h1{font-size:19px;font-weight:750;letter-spacing:.2px;line-height:1.25}
+  .brand .src{font-size:11.5px;color:var(--muted);margin-top:2px}
+  .brand .src b{color:var(--primary);font-weight:600}
+  .hstatus{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .hmeta{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);white-space:nowrap}
+  .hmeta b{color:var(--ink);font-weight:600}
+  .hmeta .sep{color:#cbd5e1}
+  .hmeta .clock{font-size:13px;color:var(--ink);font-weight:600;min-width:60px;text-align:right}
 
-  /* Top tabs */
-  .top-tabs{display:flex;gap:8px;margin-bottom:18px;border-bottom:1px solid var(--line)}
-  .top-tabs .tab{padding:10px 22px;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;transition:.15s}
-  .top-tabs .tab:hover{color:var(--primary)}
-  .top-tabs .tab.active{color:var(--primary);border-bottom-color:var(--primary);background:#fff}
+  .sync-box{display:flex;align-items:center;gap:6px;padding:4px 6px 4px 10px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;font-size:12px;color:var(--ink);box-shadow:var(--shadow)}
+  .sync-dot{width:7px;height:7px;border-radius:50%;background:#cbd5e1;display:inline-block;flex:none}
+  .sync-dot.ok{background:var(--green)} .sync-dot.warn{background:var(--amber)} .sync-dot.err{background:var(--red)}
+  .sync-btn{padding:4px 11px;border:1px solid #bfdbfe;border-radius:999px;background:#fff;color:var(--primary);
+    font-size:11.5px;font-weight:600;cursor:pointer;white-space:nowrap;font-family:inherit}
+  .sync-btn:hover{background:var(--primary-soft)}
+  .sync-btn:disabled{opacity:.5;cursor:not-allowed}
+
+  .stale{background:#fef3c7;border:1px solid #fbbf24;color:#92400e;padding:7px 12px;border-radius:9px;font-size:12px;margin-bottom:12px;display:none}
+  .stale.show{display:block}
+
+  /* ===== 一级视图切换 ===== */
+  .top-tabs{display:flex;gap:6px;margin-bottom:12px}
+  .top-tabs .tab{padding:7px 18px;font-size:13.5px;font-weight:600;color:var(--muted);cursor:pointer;
+    border-radius:9px;border:1px solid transparent;transition:.15s;user-select:none}
+  .top-tabs .tab:hover{color:var(--primary);background:#fff}
+  .top-tabs .tab.active{color:var(--primary);background:#fff;border-color:var(--line);box-shadow:var(--shadow)}
   .tab-panel{display:none}
   .tab-panel.active{display:block}
 
-  /* KPI */
-  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
-  .kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
-  .kpi .label{font-size:12px;color:var(--muted);margin-bottom:6px}
-  .kpi .val{font-size:24px;font-weight:700;line-height:1}
-  .kpi .bar{position:absolute;left:0;top:0;height:3px;width:100%}
-  .kpi.k-total .bar{background:var(--primary)} .kpi.k-total .val{color:var(--primary)}
-  .kpi.k-pend .bar{background:var(--red)} .kpi.k-pend .val{color:var(--red)}
-  .kpi.k-proc .bar{background:var(--amber)} .kpi.k-proc .val{color:var(--amber)}
-  .kpi.k-done .bar{background:var(--green)} .kpi.k-done .val{color:var(--green)}
-  .kpi.k-new .bar{background:var(--purple)} .kpi.k-new .val{color:var(--purple)}
-  .kpi.k-city .bar{background:#0ea5e9} .kpi.k-city .val{color:#0ea5e9}
-  .kpi.k-region .bar{background:#6366f1} .kpi.k-region .val{color:#6366f1}
-  .kpi.k-station .bar{background:#ec4899} .kpi.k-station .val{color:#ec4899}
+  /* ===== 口径控制条 ===== */
+  .control-card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:11px 16px;margin-bottom:12px}
+  .control-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .control-row + .control-row{margin-top:9px;padding-top:9px;border-top:1px dashed #e9eef6}
+  .range-tabs{display:inline-flex;gap:3px;background:#eef1f7;border-radius:9px;padding:3px}
+  .range-tabs .rt{padding:4px 13px;font-size:12px;color:var(--muted);cursor:pointer;border-radius:7px;transition:.15s;user-select:none}
+  .range-tabs .rt:hover{color:var(--ink)}
+  .range-tabs .rt.active{background:#fff;color:var(--primary);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+  .control-div{width:1px;height:18px;background:#e5e9f0}
+  .daqu-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+  .daqu-lb{font-size:11.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+  .daqu-chips{display:flex;gap:6px;flex-wrap:wrap}
+  .daqu-chip{padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:12px;
+    color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.15s;user-select:none}
+  .daqu-chip b{font-family:"SF Mono",Consolas,monospace;font-weight:600;color:var(--muted);font-size:11.5px}
+  .daqu-chip:hover{border-color:#bfdbfe;color:var(--primary)}
+  .daqu-chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+  .daqu-chip.active b{color:#dbeafe}
+  .scope-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+  .scope-info{font-size:12px;color:var(--muted)}
+  .scope-info b{color:var(--ink);font-weight:600}
+  .helper{margin-left:auto;font-size:11.5px;color:var(--muted);position:relative}
+  .helper summary{cursor:pointer;color:var(--primary);list-style:none;user-select:none;white-space:nowrap}
+  .helper summary::-webkit-details-marker{display:none}
+  .helper summary::after{content:" ▾";font-size:10px}
+  .helper[open] summary::after{content:" ▴"}
+  .helper-body{position:absolute;right:0;top:22px;width:min(760px,86vw);z-index:40;background:#fff;border:1px solid var(--line);
+    border-radius:10px;box-shadow:0 14px 36px rgba(15,23,42,.14);padding:12px 14px;line-height:1.75;color:#475569;font-size:11.5px}
+  .helper-body b{color:var(--ink)}
 
-  /* Layout grid */
-  .grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin-bottom:16px}
-  .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:16px 18px}
-  .panel h3{font-size:14px;font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-  .panel h3 .dot{width:6px;height:6px;border-radius:50%;background:var(--primary)}
-  .panel h3 .sub{font-size:11px;color:var(--muted);font-weight:400;margin-left:auto}
-  .chart-box{position:relative;height:300px}
-  .chart-box.sm{height:240px}
+  /* ===== 二级子页签 ===== */
+  .subtabs{display:inline-flex;gap:3px;padding:3px;background:#e8ecf4;border-radius:10px;margin-bottom:12px;max-width:100%;flex-wrap:wrap}
+  .subtab{border:none;background:transparent;padding:6px 15px;border-radius:8px;font-size:12.5px;font-weight:600;
+    color:#64748b;cursor:pointer;font-family:inherit;white-space:nowrap;transition:.15s}
+  .subtab:hover{color:var(--ink)}
+  .subtab.active{background:#fff;color:var(--primary);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+  .subpanel{display:none}
+  .subpanel.active{display:block}
 
-  /* City table */
-  .city-table,.data-table{width:100%;border-collapse:collapse;font-size:13px}
-  .city-table th,.city-table td,.data-table th,.data-table td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
-  .city-table th,.data-table th{font-size:12px;color:var(--muted);font-weight:600;cursor:pointer;user-select:none;position:sticky;top:0;background:#fff;z-index:1}
+  /* ===== 自动解读 ===== */
+  .insight{font-size:12.5px;color:#334155;background:#f6f9ff;
+    border:1px solid #dbe6fb;border-radius:10px;padding:9px 12px;margin-bottom:12px;line-height:1.75}
+  .insight-tag{display:inline-block;font-size:11px;font-weight:700;color:#1d4ed8;background:#dbeafe;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
+  .insight b{color:#1d4ed8;font-weight:700}
+
+  /* ===== 核心指标 ===== */
+  .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:10px}
+  .kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--c,#2563eb);border-radius:12px;
+    padding:12px 14px 11px;box-shadow:var(--shadow);min-width:0}
+  .kpi .label{font-size:11.5px;color:var(--muted);font-weight:600;margin-bottom:5px;display:flex;align-items:center;gap:6px}
+  .kpi .label i{width:6px;height:6px;border-radius:50%;background:var(--c);display:inline-block}
+  .kpi .val{font-size:25px;font-weight:750;line-height:1.1;color:var(--ink);letter-spacing:.2px}
+  .kpi .subtxt{font-size:11px;color:var(--muted);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .kpi .kbar{height:4px;border-radius:4px;background:#eef2f7;margin-top:8px;overflow:hidden;display:flex;gap:1px}
+  .kpi .kbar span{display:block;height:100%}
+  .kpi.k-total{--c:#2563eb} .kpi.k-pend{--c:#ef4444} .kpi.k-over{--c:#dc2626} .kpi.k-done{--c:#10b981} .kpi.k-high{--c:#f59e0b}
+  .kpi.k-over .val{color:#dc2626}
+
+  /* ===== 风险速览条 ===== */
+  .risk-strip{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .risk-item{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
+    border-radius:9px;padding:6px 12px;font-size:12px;color:var(--muted)}
+  .risk-item .dot{width:6px;height:6px;border-radius:50%;background:#cbd5e1;display:inline-block}
+  .risk-item b{font-size:13px;color:var(--ink);font-weight:700}
+  .risk-item.hot{border-color:#fecaca;background:#fef2f2}.risk-item.hot .dot{background:#ef4444}.risk-item.hot b{color:#dc2626}
+  .risk-item.warn{border-color:#fde68a;background:#fffbeb}.risk-item.warn .dot{background:#f59e0b}.risk-item.warn b{color:#b45309}
+  .risk-item.wide{background:#fff}
+
+  /* ===== 布局 / 面板 ===== */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .grid.g-32{grid-template-columns:1.3fr 1fr}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:14px 16px 12px;min-width:0}
+  .panel.mb{margin-bottom:14px}
+  .panel h3{font-size:13.5px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:7px;color:#111827}
+  .panel h3 .dot{width:6px;height:6px;border-radius:50%;background:var(--primary);flex:none}
+  .panel h3 .sub{font-size:11px;color:var(--muted);font-weight:400;margin-left:auto;padding-left:10px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .chart-box{position:relative;height:250px}
+  .chart-box.sm{height:220px}
+  #sub-region .chart-box{height:300px}
+  #sub-level .chart-box{height:330px}
+
+  /* ===== 表格 ===== */
+  .city-table,.data-table{width:100%;border-collapse:collapse;font-size:12.5px}
+  .city-table th,.city-table td,.data-table th,.data-table td{padding:8px 10px;text-align:left;border-bottom:1px solid #eef2f7;white-space:nowrap}
+  .city-table th,.data-table th{font-size:11.5px;color:#64748b;font-weight:600;cursor:pointer;user-select:none;
+    position:sticky;top:0;background:#f8fafc;z-index:1;border-bottom:1px solid var(--line)}
   .city-table th:hover,.data-table th:hover{color:var(--primary)}
-  .city-table td.num,.data-table td.num{text-align:right;font-family:"SF Mono",Consolas,monospace}
-  .city-table th.num,.data-table th.num{text-align:right}
-  .city-table tbody tr:hover,.data-table tbody tr:hover{background:var(--primary-soft);cursor:pointer}
-  .rank{display:inline-flex;width:22px;height:22px;border-radius:6px;background:#eef2ff;color:var(--primary);font-size:12px;font-weight:700;align-items:center;justify-content:center}
+  td.num,th.num{text-align:right;font-family:"SF Mono",Consolas,monospace}
+  .city-table tbody tr:hover,.data-table tbody tr:hover{background:var(--primary-soft)}
+  .data-table tbody tr{cursor:pointer}
+  .data-table tr.row-active td{background:#eff6ff;font-weight:600}
+  .data-table tr.row-total td{background:#f8fafc;font-weight:700;cursor:default}
+  .data-table tr.row-total:hover td{background:#f8fafc}
+  .data-table tr.row-over td{background:#fff7f7}
+  .tbl-wrap{overflow:auto;max-height:420px;border:1px solid #eef2f7;border-radius:9px}
+  .rank{display:inline-flex;width:21px;height:21px;border-radius:6px;background:#eef2ff;color:var(--primary);font-size:11.5px;font-weight:700;align-items:center;justify-content:center}
   .rank.top{background:var(--primary);color:#fff}
-  .pctbar{position:relative;height:8px;background:#eef2f7;border-radius:5px;width:90px;display:inline-block;vertical-align:middle;overflow:hidden}
-  .pctbar>span{position:absolute;left:0;top:0;height:100%;border-radius:5px;background:linear-gradient(90deg,#60a5fa,#2563eb)}
+  .pctbar{position:relative;height:6px;background:#eef2f7;border-radius:4px;width:80px;display:inline-block;vertical-align:middle;overflow:hidden}
+  .pctbar>span{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:linear-gradient(90deg,#60a5fa,#2563eb)}
+  .sub-chip{display:inline-block;padding:1px 8px;border-radius:10px;background:#eef2ff;color:#3730a3;font-size:11.5px;font-weight:600}
+  .hr-cell{white-space:nowrap;color:var(--muted);font-size:12px}
+  .num-muted{color:#94a3b8}
+  .pct-red{color:var(--red);font-weight:600}
+  .pct-amber{color:#c2410c;font-weight:600}
+  .pct-green{color:var(--green);font-weight:600}
+  .hint{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.6}
+  .note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5}
+  .empty{padding:26px;text-align:center;color:var(--muted)}
 
-  /* badge */
-  .badge{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:600;line-height:1.6}
+  /* ===== 徽章 ===== */
+  .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:600;line-height:1.65}
   .b-pend{background:#fee2e2;color:#b91c1c} .b-proc{background:#fef3c7;color:#b45309} .b-done{background:#d1fae5;color:#047857}
   .b-red{background:#fee2e2;color:#b91c1c} .b-orange{background:#ffedd5;color:#c2410c}
   .b-yellow{background:#fef9c3;color:#a16207} .b-blue{background:#dbeafe;color:#1d4ed8}
-
-  /* Latest */
-  .latest{list-style:none;max-height:300px;overflow:auto}
-  .latest li{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
-  .latest li:last-child{border-bottom:none}
-  .latest .ln{display:flex;justify-content:space-between;gap:10px}
-  .latest .city{font-weight:600} .latest .t{color:var(--muted);font-size:12px}
-  .latest .meta{color:var(--muted);font-size:12px;margin-top:3px;display:flex;gap:10px;flex-wrap:wrap}
-
-  /* Detail filters */
-  .filter-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;padding:12px;background:#f8fafc;border:1px solid var(--line);border-radius:10px}
-  .filter-bar label{font-size:12px;color:var(--muted);margin-right:-4px}
-  .filter-bar input,.filter-bar select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;font-size:13px;outline:none;background:#fff}
-  .filter-bar input:focus,.filter-bar select:focus{border-color:var(--primary)}
-  .filter-bar .grow{flex:1;min-width:180px}
-  .filter-bar button{padding:7px 16px;border:none;border-radius:8px;background:var(--primary);color:#fff;font-size:13px;cursor:pointer}
-  .filter-bar button:hover{background:#1d4ed8}
-  .filter-bar button.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
-  .filter-bar button.secondary:hover{background:#f3f4f6}
-
-  /* Pagination */
-  .pager{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:12px;font-size:13px;color:var(--muted)}
-  .pager button{padding:5px 12px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer}
-  .pager button:disabled{opacity:.5;cursor:not-allowed}
-  .pager input{width:46px;text-align:center;padding:5px;border:1px solid var(--line);border-radius:6px}
-
-  /* Modal */
-  .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
-  .modal-overlay.show{display:flex}
-  .modal{background:#fff;border-radius:14px;width:min(960px,100%);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.2)}
-  .modal-header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
-  .modal-header h2{font-size:17px;font-weight:700}
-  .modal-header .close{width:32px;height:32px;border-radius:8px;border:none;background:#f3f4f6;cursor:pointer;font-size:18px;line-height:1}
-  .modal-body{padding:18px 20px;overflow:auto;max-height:70vh}
-  .detail-section{margin-bottom:18px}
-  .detail-section h4{font-size:13px;color:var(--muted);font-weight:600;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid #eef2f7}
-  .kv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 16px}
-  .kv-grid.wide{grid-template-columns:repeat(2,1fr)}
-  .kv{display:flex;flex-direction:column;gap:2px}
-  .kv .k{font-size:12px;color:var(--muted)}
-  .kv .v{font-size:13px;color:var(--ink);word-break:break-all;white-space:pre-wrap}
-  .kv .v.mono{font-family:"SF Mono",Consolas,monospace}
-  .rider-card{border:1px solid var(--line);border-radius:10px;padding:12px;background:#f8fafc;margin-bottom:10px}
-  .rider-card h5{font-size:13px;font-weight:600;margin-bottom:8px}
-  .attachment{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#f8fafc;margin:0 8px 8px 0;font-size:12px;color:var(--primary);cursor:pointer;text-decoration:none}
-
-  .note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5}
-  .empty{padding:30px;text-align:center;color:var(--muted)}
-  /* ===== 2026-11-30 新增：时效监控 / 处理人 / 导出 / 联动 ===== */
-  .sla{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
-  .sla .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);border-left:4px solid var(--line)}
-  .sla .card .lb{font-size:12px;color:var(--muted);margin-bottom:4px}
-  .sla .card .vv{font-size:22px;font-weight:700;line-height:1.15}
-  .sla .card .sm{font-size:11px;color:var(--muted);margin-top:3px}
-  .sla .c-over{border-left-color:var(--red)} .sla .c-over .vv{color:var(--red)}
-  .sla .c-urg{border-left-color:#f97316} .sla .c-urg .vv{color:#f97316}
-  .sla .c-soon{border-left-color:var(--amber)} .sla .c-soon .vv{color:var(--amber)}
-  .sla .c-norm{border-left-color:var(--green)} .sla .c-norm .vv{color:var(--green)}
-  .sla .c-mix{border-left-color:#6366f1} .sla .c-mix .vv{color:#6366f1}
   .badge.b-over{background:#fee2e2;color:#b91c1c}
   .badge.b-urg{background:#ffedd5;color:#c2410c}
   .badge.b-soon{background:#fef9c3;color:#a16207}
@@ -150,100 +179,123 @@
   .remain.over{color:var(--red);font-weight:600}
   .remain.urg{color:#f97316;font-weight:600}
   .remain.soon{color:#a16207;font-weight:600}
-  .stale{background:#fef3c7;border:1px solid #fbbf24;color:#92400e;padding:6px 12px;border-radius:8px;font-size:12px;margin-bottom:12px;display:none}
-  .stale.show{display:block}
-  .range-tabs{display:inline-flex;gap:4px;background:#f1f5f9;border-radius:8px;padding:3px;margin-bottom:14px}
-  .range-tabs .rt{padding:5px 14px;font-size:12.5px;color:var(--muted);cursor:pointer;border-radius:6px;transition:.15s}
-  .range-tabs .rt.active{background:#fff;color:var(--primary);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
-  .tbl-wrap{overflow:auto;max-height:380px}
-  .hr-cell{white-space:nowrap;color:var(--muted);font-size:12px}
-  .row-over{background:#fff7f7}
 
-  /* ===== 2026-12-26 新增：准实时同步 / 明细线索解码 / 附件 ===== */
-  .sync-box{display:flex;align-items:center;gap:7px}
-  .sync-dot{width:8px;height:8px;border-radius:50%;background:#cbd5e1;display:inline-block;flex:none}
-  .sync-dot.ok{background:var(--green)} .sync-dot.warn{background:var(--amber)} .sync-dot.err{background:var(--red)}
-  .sync-btn{padding:4px 11px;border:1px solid #bfdbfe;border-radius:8px;background:#fff;color:var(--primary);font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
-  .sync-btn:hover{background:var(--primary-soft)}
-  .sync-btn:disabled{opacity:.5;cursor:not-allowed}
-  .clue-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-  .clue-cards .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);border-left:4px solid #0ea5e9}
-  .clue-cards .card .lb{font-size:12px;color:var(--muted);margin-bottom:4px}
-  .clue-cards .card .vv{font-size:22px;font-weight:700;line-height:1.15;color:#0ea5e9}
-  .clue-cards .card .sm{font-size:11px;color:var(--muted);margin-top:3px}
-  .clue-group{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;background:#fbfcff}
-  .clue-group h5{font-size:13px;font-weight:700;margin-bottom:9px;display:flex;align-items:center;gap:6px}
-  .clue-group h5 span{font-size:11px;font-weight:400;color:var(--muted);background:#eef2ff;padding:1px 8px;border-radius:10px}
-  .clue-group .kv-grid{gap:8px 16px}
+  /* ===== 最新工单 ===== */
+  .latest{list-style:none;max-height:318px;overflow:auto}
+  .latest li{padding:8px 0;border-bottom:1px solid #eef2f7;font-size:12.5px}
+  .latest li:last-child{border-bottom:none}
+  .latest li:hover{background:#fafcff}
+  .latest .ln{display:flex;justify-content:space-between;gap:10px;align-items:center}
+  .latest .city{font-weight:600}
+  .latest .t{color:var(--muted);font-size:11.5px}
+  .latest .meta{color:var(--muted);font-size:11.5px;margin-top:3px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+  /* ===== 线索解析（紧凑列表） ===== */
+  .clue-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .clue-item{background:#f8fafc;border:1px solid #eef2f7;border-radius:10px;padding:10px 12px;min-width:0}
+  .clue-item .lb{font-size:11.5px;color:var(--muted);margin-bottom:3px}
+  .clue-item .vv{font-size:20px;font-weight:750;color:#1d4ed8;line-height:1.15}
+  .clue-item .sm{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.45}
+
+  /* ===== 工单明细筛选 ===== */
+  .filter-bar{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px 12px;align-items:end;margin-bottom:12px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+  .filter-bar .fg{display:flex;flex-direction:column;gap:4px;min-width:0}
+  .filter-bar label{font-size:11px;color:var(--muted);white-space:nowrap}
+  .filter-bar input,.filter-bar select{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;font-size:12.5px;outline:none;background:#fff;font-family:inherit;min-width:0}
+  .filter-bar input:focus,.filter-bar select:focus{border-color:var(--primary)}
+  .filter-bar .fg.search{grid-column:span 3}
+  .filter-bar .fg.dates{grid-column:span 2}
+  .filter-bar .fg.actions{grid-column:span 2;flex-direction:row;gap:8px;align-items:center}
+  .date-range{display:flex;gap:5px;align-items:center;min-width:0}
+  .date-range span{font-size:11px;color:var(--muted);flex:none}
+  .filter-bar button{padding:6px 12px;border:none;border-radius:8px;background:var(--primary);color:#fff;font-size:12.5px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .filter-bar button:hover{background:#1d4ed8}
+  .filter-bar button.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .filter-bar button.secondary:hover{background:#f3f4f6}
+  .pager{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:10px;padding:0 4px 6px;font-size:12.5px;color:var(--muted)}
+  .pager button{padding:4px 11px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer}
+  .pager button:disabled{opacity:.5;cursor:not-allowed}
+  .pager input{width:44px;text-align:center;padding:4px;border:1px solid var(--line);border-radius:6px}
+
+  /* ===== 详情弹窗 ===== */
+  .modal-overlay{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+  .modal-overlay.show{display:flex}
+  .modal{background:#fff;border-radius:14px;width:min(960px,100%);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+  .modal-header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line)}
+  .modal-header h2{font-size:16px;font-weight:700}
+  .modal-header .close{width:30px;height:30px;border-radius:8px;border:none;background:#f3f4f6;cursor:pointer;font-size:17px;line-height:1}
+  .modal-body{padding:16px 20px;overflow:auto;max-height:70vh}
+  .detail-section{margin-bottom:16px}
+  .detail-section h4{font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:9px;padding-bottom:6px;border-bottom:1px solid #eef2f7}
+  .kv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 16px}
+  .kv-grid.wide{grid-template-columns:repeat(2,1fr)}
+  .kv{display:flex;flex-direction:column;gap:2px}
+  .kv .k{font-size:11.5px;color:var(--muted)}
+  .kv .v{font-size:12.5px;color:var(--ink);word-break:break-all;white-space:pre-wrap}
+  .kv .v.mono{font-family:"SF Mono",Consolas,monospace}
   .kv.wide{grid-column:1/-1}
+  .rider-card{border:1px solid var(--line);border-radius:10px;padding:11px;background:#f8fafc;margin-bottom:9px}
+  .rider-card h5{font-size:12.5px;font-weight:600;margin-bottom:7px}
+  .attachment{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--line);border-radius:6px;background:#f8fafc;margin:0 8px 8px 0;font-size:12px;color:var(--primary);cursor:pointer;text-decoration:none}
+  .clue-group{border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin-bottom:9px;background:#fbfcff}
+  .clue-group h5{font-size:12.5px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+  .clue-group h5 span{font-size:11px;font-weight:400;color:var(--muted);background:#eef2ff;padding:0 8px;border-radius:10px}
+  .clue-group .kv-grid{gap:8px 16px}
   .attach-list{display:flex;flex-wrap:wrap;gap:8px}
-  .attach-btn{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #bfdbfe;border-radius:8px;background:#eff6ff;font-size:12.5px;color:#1d4ed8;cursor:pointer;font-weight:600}
+  .attach-btn{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid #bfdbfe;border-radius:8px;background:#eff6ff;font-size:12px;color:#1d4ed8;cursor:pointer;font-weight:600}
   .attach-btn:hover{background:#dbeafe} .attach-btn:disabled{opacity:.6;cursor:wait}
   .attach-btn small{font-weight:400;color:var(--muted);font-size:11px}
-  .people-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px;font-size:12.5px}
+  .people-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:8px;font-size:12px}
   .people-row .pk{color:var(--muted);min-width:62px;flex:none;padding-top:2px}
   .people-chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chip{display:inline-block;padding:2px 10px;border-radius:14px;background:#eef2ff;color:#3730a3;font-size:12px;font-weight:600}
+  .chip{display:inline-block;padding:1px 9px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11.5px;font-weight:600}
   .chip.gray{background:#f1f5f9;color:#475569}
-  .prog-list{list-style:none;display:flex;flex-direction:column;gap:7px}
-  .prog-list li{display:flex;gap:12px;font-size:12.5px;align-items:baseline}
-  .prog-list .t{color:var(--muted);min-width:148px;font-family:"SF Mono",Consolas,monospace}
+  .prog-list{list-style:none;display:flex;flex-direction:column;gap:6px}
+  .prog-list li{display:flex;gap:12px;font-size:12px;align-items:baseline}
+  .prog-list .t{color:var(--muted);min-width:146px;font-family:"SF Mono",Consolas,monospace}
   .prog-list .s{font-weight:600}
   .prog-list .k{color:var(--muted);font-size:11px}
   .sec-note{font-size:11px;color:var(--muted);margin-top:6px}
 
-  /* ===== 2026-12-26 v2：口径工具条 / 大区筛选 / 附件预览 ===== */
-  .scope-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:10px}
-  .scope-bar .range-tabs{margin-bottom:0}
-  .scope-info{font-size:12px;color:var(--muted)}
-  .scope-info b{color:var(--ink)}
-  .daqu-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-  .daqu-bar .daqu-lb{font-size:12px;color:var(--muted);font-weight:600}
-  .daqu-chips{display:flex;gap:8px;flex-wrap:wrap}
-  .daqu-chip{padding:5px 12px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:12.5px;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s;user-select:none}
-  .daqu-chip b{font-family:"SF Mono",Consolas,monospace;font-weight:600;color:var(--muted)}
-  .daqu-chip:hover{border-color:#bfdbfe;color:var(--primary)}
-  .daqu-chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
-  .daqu-chip.active b{color:#dbeafe}
-  .scope-note{font-size:11.5px;color:var(--muted);background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin-bottom:14px;line-height:1.6}
-  .insight{font-size:12.5px;color:#1e3a8a;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:8px 12px;margin:-6px 0 14px;line-height:1.7}
-  .insight b{color:#1d4ed8}
-  .data-table tr.row-active td{background:#eff6ff;font-weight:600}
-  .data-table tr.row-total td{background:#f8fafc;font-weight:700;cursor:default}
-  .data-table tr.row-total:hover td{background:#f8fafc}
-  .sub-chip{display:inline-block;padding:1px 8px;border-radius:10px;background:#eef2ff;color:#3730a3;font-size:12px;font-weight:600}
-  .num-muted{color:var(--muted)}
-  .pct-red{color:var(--red);font-weight:600}
-  .pct-amber{color:#c2410c;font-weight:600}
-  .pct-green{color:var(--green);font-weight:600}
-
-  /* 附件预览灯箱 */
+  /* ===== 附件预览灯箱 ===== */
   .att-lightbox{position:fixed;inset:0;background:rgba(15,23,42,.78);z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
   .att-lightbox.show{display:flex}
   .att-dialog{position:relative;background:#0f172a;border-radius:14px;width:min(1180px,100%);max-height:94vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.45)}
-  .att-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 16px;background:#111c33;color:#e2e8f0}
+  .att-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 16px;background:#111c33;color:#e2e8f0}
   .att-bar .att-title{display:flex;align-items:baseline;gap:10px;min-width:0}
-  .att-bar .att-title b{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:640px}
-  .att-bar .att-title span{font-size:12px;color:#94a3b8;white-space:nowrap}
+  .att-bar .att-title b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:620px}
+  .att-bar .att-title span{font-size:11.5px;color:#94a3b8;white-space:nowrap}
   .att-bar .att-actions{display:flex;gap:8px;flex:none}
-  .att-bar button{border:1px solid rgba(148,163,184,.35);background:rgba(30,41,59,.9);color:#e2e8f0;border-radius:8px;padding:6px 12px;font-size:12.5px;cursor:pointer}
+  .att-bar button{border:1px solid rgba(148,163,184,.35);background:rgba(30,41,59,.9);color:#e2e8f0;border-radius:8px;padding:5px 11px;font-size:12px;cursor:pointer}
   .att-bar button:hover{background:#1e293b;border-color:#60a5fa;color:#fff}
   .att-stage{flex:1;min-height:240px;overflow:auto;display:flex;align-items:center;justify-content:center;padding:14px;background:#0b1220}
   .att-stage img{max-width:100%;max-height:calc(94vh - 130px);object-fit:contain;border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.4);background:#fff}
   .att-stage video{max-width:100%;max-height:calc(94vh - 130px);border-radius:6px;background:#000}
   .att-stage iframe{width:100%;height:calc(94vh - 150px);border:none;border-radius:6px;background:#fff}
-  .att-stage .att-msg{color:#cbd5e1;font-size:13px;text-align:center;line-height:1.8;padding:30px}
-  .att-stage .att-msg button{margin-top:8px;border:1px solid #60a5fa;background:#1e3a8a;color:#fff;border-radius:8px;padding:6px 14px;font-size:12.5px;cursor:pointer}
-  .att-nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(30,41,59,.85);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:none}
+  .att-stage .att-msg{color:#cbd5e1;font-size:12.5px;text-align:center;line-height:1.8;padding:30px}
+  .att-stage .att-msg button{margin-top:8px;border:1px solid #60a5fa;background:#1e3a8a;color:#fff;border-radius:8px;padding:5px 13px;font-size:12px;cursor:pointer}
+  .att-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:none;background:rgba(30,41,59,.85);color:#fff;font-size:20px;line-height:1;cursor:pointer;display:none}
   .att-nav.show{display:block}
   .att-nav:hover{background:var(--primary)}
   .att-nav.prev{left:12px} .att-nav.next{right:12px}
   .att-tag{display:inline-block;font-size:10.5px;font-weight:600;padding:0 6px;border-radius:8px;background:#e0e7ff;color:#3730a3;margin-left:6px;vertical-align:1px}
   .att-tag.vid{background:#dcfce7;color:#166534} .att-tag.pdf{background:#fee2e2;color:#b91c1c}
 
-  @media(max-width:1100px){.sla{grid-template-columns:repeat(3,1fr)}.clue-cards{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1fr}.kv-grid{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:760px){.sla{grid-template-columns:repeat(2,1fr)}.clue-cards{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.filter-bar{flex-direction:column;align-items:stretch}.kv-grid{grid-template-columns:1fr}}
+  @media(max-width:1180px){
+    .kpis{grid-template-columns:repeat(3,1fr)}
+    .grid,.grid.g-32{grid-template-columns:1fr}
+    .kv-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(max-width:760px){
+    .wrap{padding:12px 12px 36px}
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .clue-list{grid-template-columns:1fr}
+    .filter-bar{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .filter-bar .fg.search,.filter-bar .fg.dates,.filter-bar .fg.actions{grid-column:span 2}
+    .kv-grid{grid-template-columns:1fr}
+    .hmeta{display:none}
+  }
+
 </style>
 <!-- XD_AREA_GUARD_INJECTED -->
 <script src="../_libs/area_guard.js"></script>
@@ -252,219 +304,245 @@
 <div class="wrap">
   <header class="top">
     <div class="brand">
-      <h1>110 工单实时监控中心</h1>
-      <span class="src">数据源：<b>fxgl365.com</b> 公司风险管理系统 · 事件处理</span>
+      <span class="logo">110</span>
+      <div>
+        <h1>110 工单实时监控</h1>
+        <div class="src">履约安全 · 风险事件处理 · 数据源 <b>fxgl365.com</b> 公司风险管理系统</div>
+      </div>
     </div>
     <div class="hstatus">
       <div class="sync-box"><span class="sync-dot" id="syncDot"></span><span id="syncState">准实时同步</span><button class="sync-btn" id="btnRefresh" onclick="manualRefresh()">立即刷新</button></div>
-      <div class="clock mono" id="clock">--:--:--</div>
-      <div class="updated">数据更新于 <b id="updated">--</b> <span id="age"></span> · 最近校验 <b id="checked">--</b></div>
+      <div class="hmeta">数据更新 <b id="updated">--</b><span id="age"></span><span class="sep">·</span>校验 <b id="checked">--</b><span class="sep">·</span><span class="clock mono" id="clock">--:--:--</span></div>
     </div>
   </header>
 
   <div class="stale" id="staleBar"></div>
 
   <div class="top-tabs">
-    <div class="tab active" data-tab="chart">图表分析</div>
+    <div class="tab active" data-tab="chart">分析总览</div>
     <div class="tab" data-tab="detail">工单明细</div>
   </div>
 
-  <!-- 图表分析 Tab -->
+  <!-- ===== 分析总览 ===== -->
   <div class="tab-panel active" id="panel-chart">
-    <div class="scope-bar">
-      <div class="range-tabs" id="rangeTabs">
-        <div class="rt active" data-range="all">全部</div>
-        <div class="rt" data-range="month">本月</div>
-        <div class="rt" data-range="year">本年</div>
-        <div class="rt" data-range="30d">近30天</div>
-        <div class="rt" data-range="7d">近7天</div>
+    <div class="control-card">
+      <div class="control-row">
+        <div class="range-tabs" id="rangeTabs">
+          <div class="rt active" data-range="all">全部</div>
+          <div class="rt" data-range="month">本月</div>
+          <div class="rt" data-range="year">本年</div>
+          <div class="rt" data-range="30d">近30天</div>
+          <div class="rt" data-range="7d">近7天</div>
+        </div>
+        <span class="control-div"></span>
+        <div class="daqu-bar">
+          <span class="daqu-lb">公司大区</span>
+          <div class="daqu-chips" id="daquChips"></div>
+        </div>
       </div>
-      <div class="scope-info" id="scopeInfo"></div>
+      <div class="control-row">
+        <div class="scope-line"><span class="scope-info" id="scopeInfo"></span></div>
+        <details class="helper">
+          <summary>口径说明</summary>
+          <div class="helper-body">时间按<b>上报时间</b>筛选；大区 / 区域采用<b>公司内部口径</b>（华北一区、华北二区、华北三区、华东大区、中南大区、华南大区），由平台区域名映射（如「加盟中西区域」→ 中西区域 → 华北三区），未抓取到区域的行按城市补齐；平台原始口径保留在工单明细与详情弹窗中。切换上方时间或大区，当前子页内的指标、图表、明细表同步联动。</div>
+        </details>
+      </div>
     </div>
-    <div class="daqu-bar">
-      <span class="daqu-lb">公司大区口径</span>
-      <div class="daqu-chips" id="daquChips"></div>
+
+    <div class="subtabs" id="subTabs">
+      <button class="subtab active" data-sub="overview">全景</button>
+      <button class="subtab" data-sub="region">大区 · 区域</button>
+      <button class="subtab" data-sub="level">事件等级</button>
+      <button class="subtab" data-sub="city">城市 · 责任人</button>
     </div>
-    <div class="scope-note">口径说明：时间按<b>上报时间</b>；大区 / 区域采用<b>公司内部口径</b>（华北一区、华北二区、华北三区、华东大区、中南大区），由平台区域名映射（如「加盟中西区域」→ 中西区域 → 华北三区），未抓取到区域的行按城市补齐；平台原始口径保留在工单明细与详情弹窗中。切换上方时间或大区，下面所有指标、图表、明细表同步联动。</div>
+
     <div class="insight" id="insightBar"></div>
 
-    <section class="kpis" id="kpis"></section>
+    <!-- 全景 -->
+    <div class="subpanel active" id="sub-overview">
+      <section class="kpis" id="kpis"></section>
+      <section class="risk-strip" id="slaCards"></section>
 
-    <!-- 时效监控：超时 / 紧急 / 临近 -->
-    <section class="sla" id="slaCards"></section>
+      <section class="grid">
+        <div class="panel">
+          <h3><span class="dot"></span>大区工单分布<span class="sub" id="daquChartSub"></span></h3>
+          <div class="chart-box"><canvas id="daquChart"></canvas></div>
+        </div>
+        <div class="panel">
+          <h3><span class="dot"></span>大区状态构成<span class="sub">待处理 / 处理中 / 处理完成</span></h3>
+          <div class="chart-box"><canvas id="daquStatusChart"></canvas></div>
+        </div>
+      </section>
 
-    <!-- 明细线索解析：表单解码 / 附件 / 保险 / 进展 -->
-    <section class="clue-cards" id="clueCards"></section>
-
-    <!-- 大区总览（公司内部口径） -->
-    <section class="grid">
-      <div class="panel">
-        <h3><span class="dot"></span>大区工单分布<span class="sub" id="daquChartSub"></span></h3>
-        <div class="chart-box sm"><canvas id="daquChart"></canvas></div>
-      </div>
-      <div class="panel">
-        <h3><span class="dot"></span>大区状态构成<span class="sub">待处理 / 处理中 / 处理完成</span></h3>
-        <div class="chart-box sm"><canvas id="daquStatusChart"></canvas></div>
-      </div>
-    </section>
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>大区分析表<span class="sub" id="daquSub"></span></h3>
-      <div style="overflow:auto">
-        <table class="data-table" id="daquTable">
-          <thead><tr>
-            <th>公司大区</th><th class="num">工单数</th><th class="num">占比</th><th class="num">未完成</th>
-            <th class="num">待处理</th><th class="num">处理中</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th>
-            <th class="num">完成</th><th class="num">完成率</th><th class="num">平均处理时长</th><th class="num">覆盖区域</th>
-          </tr></thead>
-          <tbody id="daquBody"></tbody>
-        </table>
-      </div>
-      <div class="note">点击任意大区行可切换上方大区口径（再点一次取消）。已超时 / 未完成 / 完成均为全量口径；超时率(当年) = 本年上报且已超时 / 本年上报未完成（剔除历史存量，避免旧单把超时率拉高到失真）；完成率 = 处理完成 / 工单数；平均处理时长按已完成单（上报→最后更新）计算。</div>
-    </section>
-
-    <!-- 区域分析（公司内部区域） -->
-    <section class="grid">
-      <div class="panel">
-        <h3><span class="dot"></span>区域工单分布<span class="sub" id="areaChartSub"></span></h3>
-        <div class="chart-box"><canvas id="areaChart"></canvas></div>
-      </div>
-      <div class="panel">
-        <h3><span class="dot"></span>事件类型 TOP10<span class="sub">按工单量</span></h3>
-        <div class="chart-box"><canvas id="typeChart"></canvas></div>
-      </div>
-    </section>
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>区域分析表<span class="sub" id="areaTableSub"></span></h3>
-      <div style="overflow:auto;max-height:420px">
-        <table class="data-table" id="areaTable">
-          <thead><tr>
-            <th>公司大区</th><th>区域</th><th class="num">工单数</th><th class="num">未完成</th>
-            <th class="num">待处理</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th><th class="num">完成率</th>
-            <th class="num">平均处理时长</th><th>主要事件类型</th>
-          </tr></thead>
-          <tbody id="areaBody"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 区域等级分析（公司内部区域 × 事件等级） -->
-    <section class="grid">
-      <div class="panel">
-        <h3><span class="dot"></span>区域等级构成<span class="sub" id="areaLevelChartSub"></span></h3>
-        <div class="chart-box"><canvas id="areaLevelChart"></canvas></div>
-      </div>
-      <div class="panel">
-        <h3><span class="dot"></span>事件等级分布<span class="sub" id="levelDistSub"></span></h3>
-        <div class="chart-box"><canvas id="levelDistChart"></canvas></div>
-      </div>
-    </section>
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>区域等级分析表<span class="sub" id="areaLevelTableSub"></span></h3>
-      <div style="overflow:auto;max-height:520px">
-        <table class="data-table" id="areaLevelTable">
-          <thead><tr>
-            <th>公司大区</th><th>区域</th><th class="num">工单数</th>
-            <th class="num">红色</th><th class="num">橙色</th><th class="num">黄色</th><th class="num">蓝色</th>
-            <th class="num">黄及以上</th><th class="num" title="（红色 + 橙色 + 黄色）/ 工单数">高等级占比</th>
-            <th class="num">未完成</th><th class="num">已超时</th><th class="num">平均处理时长</th>
-          </tr></thead>
-          <tbody id="areaLevelBody"></tbody>
-        </table>
-      </div>
-      <div class="note">等级取平台「事件等级」：红色 &gt; 橙色 &gt; 黄色 &gt; 蓝色；高等级 = 黄色及以上（红 + 橙 + 黄）。按高等级单量降序；随上方时间 / 公司大区口径联动。</div>
-    </section>
-
-    <!-- 趋势 + 最新工单 -->
-    <section class="grid">
-      <div class="panel">
+      <section class="panel mb">
         <h3><span class="dot"></span>上报趋势<span class="sub" id="trendSub">按上报日期</span></h3>
         <div class="chart-box sm"><canvas id="trendChart"></canvas></div>
-      </div>
-      <div class="panel">
-        <h3><span class="dot"></span>最新工单<span class="sub">最近 20 条（点击查看详情）</span></h3>
-        <ul class="latest" id="latestList"></ul>
-      </div>
-    </section>
+      </section>
 
-    <!-- 城市 + 时效分布 -->
-    <section class="grid">
-      <div class="panel">
-        <h3><span class="dot"></span>城市工单 TOP10<span class="sub">按工单总量</span></h3>
-        <div class="chart-box"><canvas id="cityChart"></canvas></div>
-      </div>
-      <div class="panel">
-        <h3><span class="dot"></span>时效状态分布<span class="sub">按当前口径</span></h3>
-        <div class="chart-box"><canvas id="slaChart"></canvas></div>
-      </div>
-    </section>
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>城市实时监控表<span class="sub" id="citySub"></span></h3>
-      <div style="overflow:auto;max-height:420px">
-        <table class="city-table" id="cityTable">
-          <thead><tr>
-            <th data-k="rank">#</th><th data-k="daqu">公司大区</th><th data-k="name">城市</th>
-            <th data-k="count" class="num">工单总数</th>
-            <th data-k="pending" class="num">待处理</th>
-            <th data-k="processing" class="num">处理中</th>
-            <th data-k="done" class="num">完成</th>
-            <th data-k="overdue" class="num">已超时</th>
-            <th data-k="count">占比</th>
-          </tr></thead>
-          <tbody id="cityBody"></tbody>
-        </table>
-      </div>
-    </section>
+      <section class="grid g-32">
+        <div class="panel">
+          <h3><span class="dot"></span>最新工单<span class="sub">最近 20 条 · 点击查看详情</span></h3>
+          <ul class="latest" id="latestList"></ul>
+        </div>
+        <div class="panel">
+          <h3><span class="dot"></span>明细线索解析<span class="sub">表单解码 / 附件 / 保险 / 进展</span></h3>
+          <div class="clue-list" id="clueCards"></div>
+          <div class="hint">详情弹窗内可查看解码后的表单字段、关联保险单、处理进展与附件（点击页内直接预览）。</div>
+        </div>
+      </section>
+    </div>
 
-    <!-- 处理人负载 -->
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>处理人负载（按超时数排序）<span class="sub" id="handlerSub"></span></h3>
-      <div class="tbl-wrap" style="max-height:420px">
-        <table class="data-table" id="handlerTable">
-          <thead><tr>
-            <th>处理人</th><th class="num">在办</th><th class="num">待处理</th><th class="num">处理中</th>
-            <th class="num">已超时</th><th class="num">临近</th><th class="num">完成</th><th class="num">完成率</th>
-          </tr></thead>
-          <tbody id="handlerBody"></tbody>
-        </table>
-      </div>
-    </section>
+    <!-- 大区 · 区域 -->
+    <div class="subpanel" id="sub-region">
+      <section class="panel mb">
+        <h3><span class="dot"></span>大区分析表<span class="sub" id="daquSub"></span></h3>
+        <div class="tbl-wrap" style="max-height:none">
+          <table class="data-table" id="daquTable">
+            <thead><tr>
+              <th>公司大区</th><th class="num">工单数</th><th class="num">占比</th><th class="num">未完成</th>
+              <th class="num">待处理</th><th class="num">处理中</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th>
+              <th class="num">完成</th><th class="num">完成率</th><th class="num">平均处理时长</th><th class="num">覆盖区域</th>
+            </tr></thead>
+            <tbody id="daquBody"></tbody>
+          </table>
+        </div>
+        <div class="hint">点击任意大区行可切换上方大区口径（再点一次取消）。超时率(当年) = 本年上报且已超时 / 本年上报未完成，剔除历史存量避免失真；平均处理时长按已完成单（上报→最后更新）计算。</div>
+      </section>
 
-    <!-- 待办优先级 -->
-    <section class="panel" style="margin-bottom:16px">
-      <h3><span class="dot"></span>待办优先级（未完成单，按剩余时间升序）<span class="sub" id="todoSub"></span></h3>
-      <div class="tbl-wrap">
-        <table class="data-table" id="todoTable">
-          <thead><tr>
-            <th>编号</th><th>公司大区</th><th>城市</th><th>站点</th><th>类型</th><th>等级</th>
-            <th>状态</th><th>上报时间</th><th>截止时间</th><th>剩余/超时</th><th>处理人</th>
-          </tr></thead>
-          <tbody id="todoBody"></tbody>
-        </table>
-      </div>
-      <div class="note">截止时间取系统列表的「端处理截止时间」(delayTime)；系统未给出时按等级时限兜底并在明细里标注来源。</div>
-    </section>
+      <section class="grid">
+        <div class="panel">
+          <h3><span class="dot"></span>区域工单分布<span class="sub" id="areaChartSub"></span></h3>
+          <div class="chart-box"><canvas id="areaChart"></canvas></div>
+        </div>
+        <div class="panel">
+          <h3><span class="dot"></span>事件类型 TOP10<span class="sub">按工单量</span></h3>
+          <div class="chart-box"><canvas id="typeChart"></canvas></div>
+        </div>
+      </section>
+
+      <section class="panel mb">
+        <h3><span class="dot"></span>区域分析表<span class="sub" id="areaTableSub"></span></h3>
+        <div class="tbl-wrap" style="max-height:none">
+          <table class="data-table" id="areaTable">
+            <thead><tr>
+              <th>公司大区</th><th>区域</th><th class="num">工单数</th><th class="num">未完成</th>
+              <th class="num">待处理</th><th class="num">已超时</th><th class="num" title="本年上报且已超时 / 本年上报未完成（剔除历史存量）">超时率(当年)</th><th class="num">完成率</th>
+              <th class="num">平均处理时长</th><th>主要事件类型</th>
+            </tr></thead>
+            <tbody id="areaBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- 事件等级 -->
+    <div class="subpanel" id="sub-level">
+      <section class="grid">
+        <div class="panel">
+          <h3><span class="dot"></span>区域等级构成<span class="sub" id="areaLevelChartSub"></span></h3>
+          <div class="chart-box"><canvas id="areaLevelChart"></canvas></div>
+        </div>
+        <div class="panel">
+          <h3><span class="dot"></span>事件等级分布<span class="sub" id="levelDistSub"></span></h3>
+          <div class="chart-box"><canvas id="levelDistChart"></canvas></div>
+        </div>
+      </section>
+      <section class="panel mb">
+        <h3><span class="dot"></span>区域等级分析表<span class="sub" id="areaLevelTableSub"></span></h3>
+        <div class="tbl-wrap" style="max-height:none">
+          <table class="data-table" id="areaLevelTable">
+            <thead><tr>
+              <th>公司大区</th><th>区域</th><th class="num">工单数</th>
+              <th class="num">红色</th><th class="num">橙色</th><th class="num">黄色</th><th class="num">蓝色</th>
+              <th class="num">黄及以上</th><th class="num" title="（红色 + 橙色 + 黄色）/ 工单数">高等级占比</th>
+              <th class="num">未完成</th><th class="num">已超时</th><th class="num">平均处理时长</th>
+            </tr></thead>
+            <tbody id="areaLevelBody"></tbody>
+          </table>
+        </div>
+        <div class="hint">等级取平台「事件等级」：红色 &gt; 橙色 &gt; 黄色 &gt; 蓝色；高等级 = 黄色及以上（红 + 橙 + 黄）。按高等级单量降序，随上方时间 / 大区口径联动。</div>
+      </section>
+    </div>
+
+    <!-- 城市 · 责任人 -->
+    <div class="subpanel" id="sub-city">
+      <section class="grid">
+        <div class="panel">
+          <h3><span class="dot"></span>城市工单 TOP10<span class="sub">按工单总量</span></h3>
+          <div class="chart-box sm"><canvas id="cityChart"></canvas></div>
+        </div>
+        <div class="panel">
+          <h3><span class="dot"></span>时效状态分布<span class="sub">按当前口径</span></h3>
+          <div class="chart-box sm"><canvas id="slaChart"></canvas></div>
+        </div>
+      </section>
+
+      <section class="panel mb">
+        <h3><span class="dot"></span>城市实时监控表<span class="sub" id="citySub"></span></h3>
+        <div class="tbl-wrap">
+          <table class="city-table" id="cityTable">
+            <thead><tr>
+              <th data-k="rank">#</th><th data-k="daqu">公司大区</th><th data-k="name">城市</th>
+              <th data-k="count" class="num">工单总数</th>
+              <th data-k="pending" class="num">待处理</th>
+              <th data-k="processing" class="num">处理中</th>
+              <th data-k="done" class="num">完成</th>
+              <th data-k="overdue" class="num">已超时</th>
+              <th data-k="count">占比</th>
+            </tr></thead>
+            <tbody id="cityBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel mb">
+        <h3><span class="dot"></span>处理人负载<span class="sub" id="handlerSub"></span></h3>
+        <div class="tbl-wrap" style="max-height:360px">
+          <table class="data-table" id="handlerTable">
+            <thead><tr>
+              <th>处理人</th><th class="num">在办</th><th class="num">待处理</th><th class="num">处理中</th>
+              <th class="num">已超时</th><th class="num">临近</th><th class="num">完成</th><th class="num">完成率</th>
+            </tr></thead>
+            <tbody id="handlerBody"></tbody>
+          </table>
+        </div>
+        <div class="hint">按已超时数降序，最多展示前 20 人；在办 = 待处理 + 处理中。</div>
+      </section>
+
+      <section class="panel mb">
+        <h3><span class="dot"></span>待办优先级<span class="sub" id="todoSub">未完成单，按剩余时间升序</span></h3>
+        <div class="tbl-wrap" style="max-height:380px">
+          <table class="data-table" id="todoTable">
+            <thead><tr>
+              <th>编号</th><th>公司大区</th><th>城市</th><th>站点</th><th>类型</th><th>等级</th>
+              <th>状态</th><th>上报时间</th><th>截止时间</th><th>剩余/超时</th><th>处理人</th>
+            </tr></thead>
+            <tbody id="todoBody"></tbody>
+          </table>
+        </div>
+        <div class="hint">截止时间取系统列表的「端处理截止时间」(delayTime)；系统未给出时按等级时限兜底，并在工单详情中标注来源。</div>
+      </section>
+    </div>
   </div>
 
-  <!-- 工单明细 Tab -->
+  <!-- ===== 工单明细 ===== -->
   <div class="tab-panel" id="panel-detail">
     <div class="filter-bar">
-      <label>公司大区</label><select id="fltRegion"><option value="">全部大区</option></select>
-      <label>区域</label><select id="fltArea"><option value="">全部区域</option></select>
-      <label>城市</label><select id="fltCity"><option value="">全部城市</option></select>
-      <label>站点</label><select id="fltStation"><option value="">全部站点</option></select>
-      <label>来源</label><select id="fltSource"><option value="">全部来源</option></select>
-      <label>处理人</label><select id="fltHandler"><option value="">全部处理人</option></select>
-      <label>时效</label><select id="fltSla"><option value="">全部时效</option><option>已超时</option><option>紧急</option><option>临近</option><option>正常</option><option>已完成</option></select>
-      <label>状态</label><select id="fltStatus"><option value="">全部状态</option><option>待处理</option><option>处理中</option><option>处理完成</option><option>其他</option></select>
-      <label>等级</label><select id="fltLevel"><option value="">全部等级</option><option>红色</option><option>橙色</option><option>黄色</option><option>蓝色</option></select>
-      <input type="date" id="fltDateFrom" title="上报时间从">
-      <input type="date" id="fltDateTo" title="上报时间到">
-      <input class="grow" id="fltSearch" placeholder="搜索 编号 / 城市 / 站点 / 类型 / 处理人 / 事件经过">
-      <button onclick="resetFilters()">重置</button>
-      <button class="secondary" onclick="exportDetailCsv()">导出当前结果 CSV</button>
+      <div class="fg"><label>公司大区</label><select id="fltRegion"><option value="">全部大区</option></select></div>
+      <div class="fg"><label>区域</label><select id="fltArea"><option value="">全部区域</option></select></div>
+      <div class="fg"><label>城市</label><select id="fltCity"><option value="">全部城市</option></select></div>
+      <div class="fg"><label>站点</label><select id="fltStation"><option value="">全部站点</option></select></div>
+      <div class="fg"><label>来源</label><select id="fltSource"><option value="">全部来源</option></select></div>
+      <div class="fg"><label>处理人</label><select id="fltHandler"><option value="">全部处理人</option></select></div>
+      <div class="fg"><label>时效</label><select id="fltSla"><option value="">全部时效</option><option>已超时</option><option>紧急</option><option>临近</option><option>正常</option><option>已完成</option></select></div>
+      <div class="fg"><label>状态</label><select id="fltStatus"><option value="">全部状态</option><option>待处理</option><option>处理中</option><option>处理完成</option><option>其他</option></select></div>
+      <div class="fg"><label>等级</label><select id="fltLevel"><option value="">全部等级</option><option>红色</option><option>橙色</option><option>黄色</option><option>蓝色</option></select></div>
+      <div class="fg dates"><label>上报日期</label><div class="date-range"><input type="date" id="fltDateFrom" title="上报时间从"><span>至</span><input type="date" id="fltDateTo" title="上报时间到"></div></div>
+      <div class="fg search"><label>关键词</label><input id="fltSearch" placeholder="搜索 编号 / 城市 / 站点 / 类型 / 处理人 / 事件经过"></div>
+      <div class="fg actions"><button onclick="resetFilters()">重置</button><button class="secondary" onclick="exportDetailCsv()">导出当前结果 CSV</button></div>
     </div>
     <div class="panel" style="padding:0;overflow:hidden">
-      <div style="overflow:auto;max-height:calc(100vh - 290px)">
+      <div style="overflow:auto;max-height:calc(100vh - 250px)">
         <table class="data-table" id="detailTable">
           <thead><tr>
             <th data-k="id">编号</th>
@@ -529,6 +607,7 @@ let detailPage = 1;
 const DETAIL_PAGE_SIZE = 50;
 let filteredRecords = [];
 let chartRange = 'all';        // 图表口径：all / month / year / 30d / 7d
+let activeSubTab = 'overview';  // 子页签：overview / region / level / city
 let slaChartInst = null;
 
 function fmt(n){ return (n||0).toLocaleString('zh-CN'); }
@@ -875,20 +954,49 @@ function renderClue(){
     if (r.progress && r.progress.length) withProg++;
     if (r.people && r.people.notifiers && r.people.notifiers.length) withNoti++;
   });
-  const cards = [
-    { lb: '明细线索已解析', vv: fmt(withClue), sm: '覆盖率 ' + fmtPct(withClue, total) + ' · 表单字段已转中文' },
-    { lb: '含附件 / 照片工单', vv: fmt(withAttach), sm: '附件共 ' + fmt(attachTotal) + ' 份（点击页内查看）' },
-    { lb: '已关联保险单', vv: fmt(withIns), sm: '占当前口径 ' + fmtPct(withIns, total) },
-    { lb: '有处理进展 / 通知人', vv: fmt(withProg), sm: '通知人齐全 ' + fmt(withNoti) + ' 条' },
+  const items = [
+    { lb:'已解析明细线索', vv:fmt(withClue), sm:'覆盖率 ' + fmtPct(withClue, total) + ' · 表单字段已转中文' },
+    { lb:'含附件 / 照片工单', vv:fmt(withAttach), sm:'共 ' + fmt(attachTotal) + ' 份附件，详情内页直看' },
+    { lb:'已关联保险单', vv:fmt(withIns), sm:'占当前口径 ' + fmtPct(withIns, total) },
+    { lb:'有处理进展 / 通知人', vv:fmt(withProg), sm:'通知人齐全 ' + fmt(withNoti) + ' 条' }
   ];
   const el = document.getElementById('clueCards');
   if (!el) return;
-  el.innerHTML = cards.map(function(c){
-    return '<div class="card"><div class="lb">' + c.lb + '</div><div class="vv mono">' + c.vv + '</div><div class="sm">' + c.sm + '</div></div>';
+  el.innerHTML = items.map(function(c){
+    return '<div class="clue-item"><div class="lb">' + c.lb + '</div><div class="vv mono">' + c.vv + '</div><div class="sm">' + c.sm + '</div></div>';
   }).join('');
 }
 
 function renderKPI(){
+  const recs = scopeRecs();
+  const s = calcStats(recs);
+  const lv = {};
+  recs.forEach(function(r){ const k = levelKey(r.level); lv[k] = (lv[k] || 0) + 1; });
+  const high = (lv['红色']||0) + (lv['橙色']||0) + (lv['黄色']||0);
+  const pendPct = s.unfinished ? (s.pending * 100 / s.unfinished) : 0;
+  const procPct = s.unfinished ? (s.processing * 100 / s.unfinished) : 0;
+  const cards = [
+    { c:'k-total', label:'工单总量', val:fmt(s.total), sub:'今日新增 ' + fmt(s.todayNew) + ' · 历史存量 ' + fmt(s.history),
+      bar: s.total ? '<span style="width:' + ((s.done * 100 / s.total).toFixed(1)) + '%;background:#93c5fd"></span><span style="flex:1;background:#e2e8f0"></span>' : '' },
+    { c:'k-pend', label:'未完成', val:fmt(s.unfinished), sub:'待处理 ' + fmt(s.pending) + ' · 处理中 ' + fmt(s.processing),
+      bar: s.unfinished ? '<span style="width:' + pendPct.toFixed(1) + '%;background:#ef4444"></span><span style="width:' + procPct.toFixed(1) + '%;background:#f59e0b"></span>' : '' },
+    { c:'k-over', label:'已超时', val:fmt(s.overdue), sub:'占未完成 ' + fmtPct(s.overdue, s.unfinished) + ' · 历史 ' + fmt(s.overdueHistory),
+      bar: s.unfinished ? '<span style="width:' + Math.min(100, s.overdue * 100 / s.unfinished).toFixed(1) + '%;background:#ef4444"></span><span style="flex:1;background:#fee2e2"></span>' : '' },
+    { c:'k-done', label:'处理完成', val:fmt(s.done), sub:'完成率 ' + fmtPct(s.done, s.total) + ' · 均时 ' + (s.avgHours === null ? '—' : s.avgHours.toFixed(1) + ' 小时'),
+      bar: s.total ? '<span style="width:' + ((s.done * 100 / s.total).toFixed(1)) + '%;background:#10b981"></span>' : '' },
+    { c:'k-high', label:'高等级 · 黄及以上', val:fmt(high), sub:'红 ' + (lv['红色']||0) + ' · 橙 ' + (lv['橙色']||0) + ' · 黄 ' + (lv['黄色']||0),
+      bar: s.total ? ['红色','橙色','黄色','蓝色'].map(function(k){ return '<span style="width:' + (((lv[k]||0) * 100 / s.total).toFixed(1)) + '%;background:' + (LEVEL_COLORS[k]||'#cbd5e1') + '"></span>'; }).join('') : '' }
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(function(c){
+    return '<div class="kpi ' + c.c + '"><div class="label"><i></i>' + c.label + '</div>'
+      + '<div class="val mono">' + c.val + '</div>'
+      + '<div class="subtxt">' + c.sub + '</div>'
+      + (c.bar ? '<div class="kbar">' + c.bar + '</div>' : '') + '</div>';
+  }).join('');
+}
+
+/* ===== 时效预警区 ===== */
+function renderSla(){
   const recs = scopeRecs();
   const s = calcStats(recs);
   const daqus = {}, areas = {}, cities = {};
@@ -897,37 +1005,14 @@ function renderKPI(){
     if (r.subarea && r.subarea !== '未分区') areas[r.subarea] = 1;
     if (r.city && r.city !== '未知') cities[r.city] = 1;
   });
-  const cards = [
-    {c:'k-total', label:'工单总量', val:fmt(s.total), tip: s.history ? '含历史存量 ' + fmt(s.history) + ' 单' : '当前口径全部工单'},
-    {c:'k-pend', label:'待处理', val:fmt(s.pending), tip:'占当前口径 ' + fmtPct(s.pending, s.total)},
-    {c:'k-proc', label:'处理中', val:fmt(s.processing), tip:'占当前口径 ' + fmtPct(s.processing, s.total)},
-    {c:'k-done', label:'处理完成', val:fmt(s.done), tip:'完成率 ' + fmtPct(s.done, s.total)},
-    {c:'k-new', label:'今日新增', val:fmt(s.todayNew), tip:'当前口径内今日上报'},
-    {c:'k-region', label:'覆盖大区', val:fmt(Object.keys(daqus).length), tip:'公司内部大区口径'},
-    {c:'k-city', label:'覆盖区域', val:fmt(Object.keys(areas).length), tip:'公司内部区域口径'},
-    {c:'k-station', label:'覆盖城市', val:fmt(Object.keys(cities).length), tip:'去重城市数'},
+  const items = [
+    { lb:'2 小时内到期', v:fmt(s.urgent), cls:(s.urgent ? ' hot' : '') },
+    { lb:'8 小时内到期', v:fmt(s.soon), cls:(s.soon ? ' warn' : '') },
+    { lb:'历史存量', v:fmt(s.history) + ' 单', cls:'' },
+    { lb:'覆盖', v:Object.keys(daqus).length + ' 大区 · ' + Object.keys(areas).length + ' 区域 · ' + Object.keys(cities).length + ' 城市', cls:' wide' }
   ];
-  document.getElementById('kpis').innerHTML = cards.map(function(c){
-    return '<div class="kpi ' + c.c + '"><div class="bar"></div><div class="label">' + c.label + '</div>'
-      + '<div class="val mono">' + c.val + '</div>'
-      + (c.tip ? '<div style="font-size:11px;color:var(--muted);margin-top:3px">' + c.tip + '</div>' : '') + '</div>';
-  }).join('');
-}
-
-/* ===== 时效预警区 ===== */
-function renderSla(){
-  const recs = scopeRecs();
-  const s = calcStats(recs);
-  const cards = [
-    {c:'c-over', lb:'未完成单', vv:fmt(s.unfinished), sm:'占当前口径 ' + fmtPct(s.unfinished, s.total)},
-    {c:'c-over', lb:'已超时', vv:fmt(s.overdue), sm:'其中历史存量 ' + fmt(s.overdueHistory) + ' 单'},
-    {c:'c-urg',  lb:'2 小时内到期', vv:fmt(s.urgent), sm:'需当天处理'},
-    {c:'c-soon', lb:'8 小时内到期', vv:fmt(s.soon), sm:'今天内需跟进'},
-    {c:'c-mix',  lb:'历史存量单', vv:fmt(s.history), sm:'非本年上报，占 ' + fmtPct(s.history, s.total)},
-  ];
-  document.getElementById('slaCards').innerHTML = cards.map(function(c){
-    return '<div class="card ' + c.c + '"><div class="lb">' + c.lb + '</div><div class="vv mono">' + c.vv + '</div>'
-      + '<div class="sm">' + c.sm + '</div></div>';
+  document.getElementById('slaCards').innerHTML = items.map(function(c){
+    return '<div class="risk-item' + c.cls + '"><span class="dot"></span>' + c.lb + ' <b class="mono">' + c.v + '</b></div>';
   }).join('');
 }
 
@@ -1003,113 +1088,88 @@ function renderCharts(){
       scales:{x:{ticks:{precision:0},grid:{color:'#f1f5f9'}}, y:{grid:{display:false}, ticks:{font:{weight:600}}}}}, extra || {});
   };
 
-  // 1) 大区工单分布（内部口径，固定顺序）
-  const ds = daquStatsOf(recs);
-  document.getElementById('daquChartSub').textContent = '共 ' + ds.keys.length + ' 个大区 · ' + fmt(s.total) + ' 单';
-  charts.daqu = new Chart(document.getElementById('daquChart'), {
-    type: 'bar',
-    data: { labels: ds.keys, datasets: [{label:'工单量', data: ds.keys.map(function(k){ return ds.map[k].total; }), backgroundColor:'#2563eb', borderRadius:5}] },
-    options: barOpts({plugins:{legend:{display:false}, tooltip:{callbacks:{label:function(c){
-      const o = ds.map[ds.keys[c.dataIndex]];
-      return '工单 ' + o.total + ' · 未完成 ' + (o.total - o.done) + ' · 已超时 ' + o.overdue;
-    }}}}})
-  });
+  if (activeSubTab === 'overview'){
+    // 大区工单分布
+    const ds = daquStatsOf(recs);
+    document.getElementById('daquChartSub').textContent = '共 ' + ds.keys.length + ' 个大区 · ' + fmt(s.total) + ' 单';
+    charts.daqu = new Chart(document.getElementById('daquChart'), {
+      type: 'bar',
+      data: { labels: ds.keys, datasets: [{label:'工单量', data: ds.keys.map(function(k){ return ds.map[k].total; }), backgroundColor:'#2563eb', borderRadius:5}] },
+      options: barOpts({plugins:{legend:{display:false}, tooltip:{callbacks:{label:function(c){
+        const o = ds.map[ds.keys[c.dataIndex]];
+        return '工单 ' + o.total + ' · 未完成 ' + (o.total - o.done) + ' · 已超时 ' + o.overdue;
+      }}}}})
+    });
 
-  // 2) 大区状态构成（堆叠条）
-  charts.daquStatus = new Chart(document.getElementById('daquStatusChart'), {
-    type: 'bar',
-    data: { labels: ds.keys, datasets: [
-      {label:'待处理', data: ds.keys.map(function(k){ return ds.map[k].pending; }), backgroundColor:'#ef4444', borderRadius:3},
-      {label:'处理中', data: ds.keys.map(function(k){ return ds.map[k].processing; }), backgroundColor:'#f59e0b', borderRadius:3},
-      {label:'处理完成', data: ds.keys.map(function(k){ return ds.map[k].done; }), backgroundColor:'#10b981', borderRadius:3}
-    ]},
-    options: {indexAxis:'y', responsive:true, maintainAspectRatio:false,
-      plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}},
-      scales:{x:{stacked:true, ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{stacked:true, grid:{display:false}, ticks:{font:{weight:600}}}}}
-  });
+    // 大区状态构成
+    charts.daquStatus = new Chart(document.getElementById('daquStatusChart'), {
+      type: 'bar',
+      data: { labels: ds.keys, datasets: [
+        {label:'待处理', data: ds.keys.map(function(k){ return ds.map[k].pending; }), backgroundColor:'#ef4444', borderRadius:3},
+        {label:'处理中', data: ds.keys.map(function(k){ return ds.map[k].processing; }), backgroundColor:'#f59e0b', borderRadius:3},
+        {label:'处理完成', data: ds.keys.map(function(k){ return ds.map[k].done; }), backgroundColor:'#10b981', borderRadius:3}
+      ]},
+      options: {indexAxis:'y', responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}},
+        scales:{x:{stacked:true, ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{stacked:true, grid:{display:false}, ticks:{font:{weight:600}}}}}
+    });
 
-  // 3) 区域工单分布（内部区域）
-  const areas = areaStatsOf(recs);
-  const areaAgg = {};
-  areas.forEach(function(a){ areaAgg[a.area] = (areaAgg[a.area] || 0) + a.total; });
-  const alist = Object.keys(areaAgg).map(function(k){ return {name:k, value:areaAgg[k]}; })
-    .sort(function(a,b){ return b.value - a.value; }).slice(0, 14);
-  document.getElementById('areaChartSub').textContent = '共 ' + Object.keys(areaAgg).filter(function(k){ return k !== '未分区'; }).length + ' 个区域';
-  charts.area = new Chart(document.getElementById('areaChart'), {
-    type: 'bar',
-    data: { labels: alist.map(function(x){ return x.name; }), datasets: [{label:'工单量', data: alist.map(function(x){ return x.value; }), backgroundColor:'#0ea5e9', borderRadius:5}] },
-    options: barOpts()
-  });
-
-  // 4) 事件类型 TOP10
-  const tmap = {};
-  recs.forEach(function(r){ const k = r.type || '未知'; tmap[k] = (tmap[k] || 0) + 1; });
-  const td = Object.keys(tmap).map(function(k){ return {name:k, value:tmap[k]}; })
-    .sort(function(a,b){ return b.value - a.value; }).slice(0, 10);
-  charts.type = new Chart(document.getElementById('typeChart'), {
-    type: 'bar',
-    data: { labels: td.map(function(t){ return t.name; }), datasets: [{label:'工单量', data: td.map(function(t){ return t.value; }), backgroundColor:'#7c3aed', borderRadius:5}] },
-    options: barOpts()
-  });
-
-  // 5) 上报趋势（随时间口径）
-  const trmap = {};
-  recs.forEach(function(r){
-    const d = (r.reportTime || '').slice(0, 10);
-    if (d.length === 10) trmap[d] = (trmap[d] || 0) + 1;
-  });
-  const trAll = Object.keys(trmap).sort().map(function(k){ return {date:k, count:trmap[k]}; });
-  const tr = chartRange === 'all' ? trAll.slice(-30) : trAll;
-  document.getElementById('trendSub').textContent = '按上报日期 · ' + scopeLabel() + (chartRange === 'all' ? '（近 30 天）' : '');
-  charts.trend = new Chart(document.getElementById('trendChart'), {
-    type: 'line',
-    data: { labels: tr.map(function(t){ return t.date.slice(5); }),
-      datasets: [{label:'上报量', data: tr.map(function(t){ return t.count; }),
-        borderColor:'#2563eb', backgroundColor:'rgba(37,99,235,.12)', fill:true, tension:.3, pointRadius:2, borderWidth:2}]},
-    options: {responsive:true, maintainAspectRatio:false,
-      plugins:{legend:{display:false}},
-      scales:{x:{ticks:{maxTicksLimit:12}, grid:{display:false}}, y:{ticks:{precision:0}, grid:{color:'#f1f5f9'}}}}
-  });
-
-  // 6) 城市 TOP10
-  const cityRows = cityStatsOf(recs);
-  const cities = cityRows.slice(0, 10).map(function(x){ return {name:x.name, count:x.count}; });
-  charts.city = new Chart(document.getElementById('cityChart'), {
-    type: 'bar',
-    data: { labels: cities.map(function(c){ return c.name; }),
-      datasets: [{label:'工单量', data: cities.map(function(c){ return c.count; }), backgroundColor:'#2563eb', borderRadius:5}] },
-    options: barOpts()
-  });
-
-  // 7) 时效状态分布
-  const slamap = {};
-  recs.forEach(function(r){ const k = r.slaState || '其他'; slamap[k] = (slamap[k] || 0) + 1; });
-  const order = ['已超时','紧急','临近','正常','已完成','无时限'];
-  const colorSla = {'已超时':'#ef4444','紧急':'#f97316','临近':'#f59e0b','正常':'#10b981','已完成':'#94a3b8','无时限':'#cbd5e1'};
-  const sdSorted = order.filter(function(n){ return slamap[n]; })
-    .map(function(n){ return {name: n, value: slamap[n]}; });
-  Object.keys(slamap).forEach(function(n){ if (order.indexOf(n) < 0) sdSorted.push({name:n, value:slamap[n]}); });
-  if (document.getElementById('slaChart')){
-    charts.sla = new Chart(document.getElementById('slaChart'), {
-      type: 'doughnut',
-      data: { labels: sdSorted.map(function(x){ return x.name + ' ' + x.value; }),
-        datasets: [{data: sdSorted.map(function(x){ return x.value; }),
-          backgroundColor: sdSorted.map(function(x){ return colorSla[x.name] || '#cbd5e1'; }), borderWidth:2, borderColor:'#fff'}]},
-      options: {responsive:true, maintainAspectRatio:false, cutout:'58%',
-        plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
+    // 上报趋势
+    const trmap = {};
+    recs.forEach(function(r){
+      const d = (r.reportTime || '').slice(0, 10);
+      if (d.length === 10) trmap[d] = (trmap[d] || 0) + 1;
+    });
+    const trAll = Object.keys(trmap).sort().map(function(k){ return {date:k, count:trmap[k]}; });
+    const tr = chartRange === 'all' ? trAll.slice(-30) : trAll;
+    document.getElementById('trendSub').textContent = '按上报日期 · ' + scopeLabel() + (chartRange === 'all' ? '（近 30 天）' : '');
+    charts.trend = new Chart(document.getElementById('trendChart'), {
+      type: 'line',
+      data: { labels: tr.map(function(t){ return t.date.slice(5); }),
+        datasets: [{label:'上报量', data: tr.map(function(t){ return t.count; }),
+          borderColor:'#2563eb', backgroundColor:'rgba(37,99,235,.10)', fill:true, tension:.3, pointRadius:2, borderWidth:2}]},
+      options: {responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{display:false}},
+        scales:{x:{ticks:{maxTicksLimit:12}, grid:{display:false}}, y:{ticks:{precision:0}, grid:{color:'#f1f5f9'}}}}
     });
   }
 
-  // 8) 区域等级构成（堆叠横向条：区域 × 事件等级）
-  const alv = areaLevelStatsOf(recs);
-  const areaNames = alv.map(function(x){ return x.area; });
-  const lvKeys = LEVEL_ORDER.slice();
-  Object.keys(alv.reduce(function(acc, x){ Object.keys(x.levels).forEach(function(k){ acc[k] = 1; }); return acc; }, {})).forEach(function(k){
-    if (lvKeys.indexOf(k) < 0) lvKeys.push(k);
-  });
-  const lvUsed = lvKeys.filter(function(k){ return alv.some(function(x){ return (x.levels[k] || 0) > 0; }); });
-  document.getElementById('areaLevelChartSub').textContent = '共 ' + alv.length + ' 个区域 · 高等级（黄及以上）' + fmt(alv.reduce(function(a, x){ return a + x.high; }, 0)) + ' 单';
-  if (document.getElementById('areaLevelChart')){
+  if (activeSubTab === 'region'){
+    // 区域工单分布
+    const areas = areaStatsOf(recs);
+    const areaAgg = {};
+    areas.forEach(function(a){ areaAgg[a.area] = (areaAgg[a.area] || 0) + a.total; });
+    const alist = Object.keys(areaAgg).map(function(k){ return {name:k, value:areaAgg[k]}; })
+      .sort(function(a,b){ return b.value - a.value; }).slice(0, 14);
+    document.getElementById('areaChartSub').textContent = '共 ' + Object.keys(areaAgg).filter(function(k){ return k !== '未分区'; }).length + ' 个区域';
+    charts.area = new Chart(document.getElementById('areaChart'), {
+      type: 'bar',
+      data: { labels: alist.map(function(x){ return x.name; }), datasets: [{label:'工单量', data: alist.map(function(x){ return x.value; }), backgroundColor:'#0ea5e9', borderRadius:5}] },
+      options: barOpts()
+    });
+
+    // 事件类型 TOP10
+    const tmap = {};
+    recs.forEach(function(r){ const k = r.type || '未知'; tmap[k] = (tmap[k] || 0) + 1; });
+    const td = Object.keys(tmap).map(function(k){ return {name:k, value:tmap[k]}; })
+      .sort(function(a,b){ return b.value - a.value; }).slice(0, 10);
+    charts.type = new Chart(document.getElementById('typeChart'), {
+      type: 'bar',
+      data: { labels: td.map(function(t){ return t.name; }), datasets: [{label:'工单量', data: td.map(function(t){ return t.value; }), backgroundColor:'#7c3aed', borderRadius:5}] },
+      options: barOpts()
+    });
+  }
+
+  if (activeSubTab === 'level'){
+    // 区域等级构成
+    const alv = areaLevelStatsOf(recs);
+    const areaNames = alv.map(function(x){ return x.area; });
+    const lvKeys = LEVEL_ORDER.slice();
+    Object.keys(alv.reduce(function(acc, x){ Object.keys(x.levels).forEach(function(k){ acc[k] = 1; }); return acc; }, {})).forEach(function(k){
+      if (lvKeys.indexOf(k) < 0) lvKeys.push(k);
+    });
+    const lvUsed = lvKeys.filter(function(k){ return alv.some(function(x){ return (x.levels[k] || 0) > 0; }); });
+    document.getElementById('areaLevelChartSub').textContent = '共 ' + alv.length + ' 个区域 · 黄及以上 ' + fmt(alv.reduce(function(a, x){ return a + x.high; }, 0)) + ' 单';
     charts.areaLevel = new Chart(document.getElementById('areaLevelChart'), {
       type: 'bar',
       data: { labels: areaNames, datasets: lvUsed.map(function(k){
@@ -1120,21 +1180,48 @@ function renderCharts(){
           tooltip:{callbacks:{label:function(c){ return c.dataset.label + ' ' + c.raw + ' 单'; }}}},
         scales:{x:{stacked:true, ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{stacked:true, grid:{display:false}, ticks:{font:{weight:600}}}}}
     });
-  }
 
-  // 9) 事件等级分布（整体）
-  const lvAll = {};
-  recs.forEach(function(r){ const k = levelKey(r.level); lvAll[k] = (lvAll[k] || 0) + 1; });
-  const lvAllKeys = LEVEL_ORDER.slice();
-  Object.keys(lvAll).forEach(function(k){ if (lvAllKeys.indexOf(k) < 0) lvAllKeys.push(k); });
-  const lvAllList = lvAllKeys.filter(function(k){ return lvAll[k]; }).map(function(k){ return {name:k, value:lvAll[k]}; });
-  document.getElementById('levelDistSub').textContent = '黄及以上 ' + fmt(lvAllList.filter(function(x){ return x.name === '红色' || x.name === '橙色' || x.name === '黄色'; }).reduce(function(a, x){ return a + x.value; }, 0)) + ' 单';
-  if (document.getElementById('levelDistChart')){
+    // 事件等级分布
+    const lvAll = {};
+    recs.forEach(function(r){ const k = levelKey(r.level); lvAll[k] = (lvAll[k] || 0) + 1; });
+    const lvAllKeys = LEVEL_ORDER.slice();
+    Object.keys(lvAll).forEach(function(k){ if (lvAllKeys.indexOf(k) < 0) lvAllKeys.push(k); });
+    const lvAllList = lvAllKeys.filter(function(k){ return lvAll[k]; }).map(function(k){ return {name:k, value:lvAll[k]}; });
+    document.getElementById('levelDistSub').textContent = '黄及以上 ' + fmt(lvAllList.filter(function(x){ return x.name === '红色' || x.name === '橙色' || x.name === '黄色'; }).reduce(function(a, x){ return a + x.value; }, 0)) + ' 单';
     charts.levelDist = new Chart(document.getElementById('levelDistChart'), {
       type: 'doughnut',
       data: { labels: lvAllList.map(function(x){ return x.name + ' ' + x.value; }),
         datasets: [{data: lvAllList.map(function(x){ return x.value; }),
           backgroundColor: lvAllList.map(function(x){ return LEVEL_COLORS[x.name] || LEVEL_OTHER_COLOR; }), borderWidth:2, borderColor:'#fff'}]},
+      options: {responsive:true, maintainAspectRatio:false, cutout:'58%',
+        plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
+    });
+  }
+
+  if (activeSubTab === 'city'){
+    // 城市 TOP10
+    const cityRows = cityStatsOf(recs);
+    const cities = cityRows.slice(0, 10).map(function(x){ return {name:x.name, count:x.count}; });
+    charts.city = new Chart(document.getElementById('cityChart'), {
+      type: 'bar',
+      data: { labels: cities.map(function(c){ return c.name; }),
+        datasets: [{label:'工单量', data: cities.map(function(c){ return c.count; }), backgroundColor:'#2563eb', borderRadius:5}] },
+      options: barOpts()
+    });
+
+    // 时效状态分布
+    const slamap = {};
+    recs.forEach(function(r){ const k = r.slaState || '其他'; slamap[k] = (slamap[k] || 0) + 1; });
+    const order = ['已超时','紧急','临近','正常','已完成','无时限'];
+    const colorSla = {'已超时':'#ef4444','紧急':'#f97316','临近':'#f59e0b','正常':'#10b981','已完成':'#94a3b8','无时限':'#cbd5e1'};
+    const sdSorted = order.filter(function(n){ return slamap[n]; })
+      .map(function(n){ return {name: n, value: slamap[n]}; });
+    Object.keys(slamap).forEach(function(n){ if (order.indexOf(n) < 0) sdSorted.push({name:n, value:slamap[n]}); });
+    charts.sla = new Chart(document.getElementById('slaChart'), {
+      type: 'doughnut',
+      data: { labels: sdSorted.map(function(x){ return x.name + ' ' + x.value; }),
+        datasets: [{data: sdSorted.map(function(x){ return x.value; }),
+          backgroundColor: sdSorted.map(function(x){ return colorSla[x.name] || '#cbd5e1'; }), borderWidth:2, borderColor:'#fff'}]},
       options: {responsive:true, maintainAspectRatio:false, cutout:'58%',
         plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
     });
@@ -1292,7 +1379,7 @@ function renderInsight(){
   const el = document.getElementById('insightBar');
   if (!el) return;
   const recs = scopeRecs();
-  if (!recs.length){ el.innerHTML = '当前口径暂无工单数据'; return; }
+  if (!recs.length){ el.innerHTML = '<span class="insight-tag">自动解读</span>当前口径暂无工单数据'; return; }
   const s = calcStats(recs);
   const ds = daquStatsOf(recs);
   const top = ds.keys.map(function(k){ return ds.map[k]; }).sort(function(a, b){ return b.total - a.total; })[0];
@@ -1311,7 +1398,7 @@ function renderInsight(){
   txt += '。高等级（黄及以上）<b>' + fmt(highAll) + '</b> 单，占 <b>' + fmtPct(highAll, s.total) + '</b>';
   if (alv.length && alv[0].high > 0) txt += '，主要集中在 <b>' + esc(alv[0].area) + '</b>（' + fmt(alv[0].high) + ' 单，占该区域 ' + fmtPct(alv[0].high, alv[0].total) + '）';
   txt += '。';
-  el.innerHTML = txt;
+  el.innerHTML = '<span class="insight-tag">自动解读</span>' + txt;
 }
 
 /* ===== 图表分析整体刷新（时间 / 大区切换时联动） ===== */
@@ -1918,6 +2005,17 @@ function bindRangeTabs(){
   });
 }
 
+function bindSubTabs(){
+  document.querySelectorAll('#subTabs .subtab').forEach(function(b){
+    b.onclick = function(){
+      activeSubTab = b.dataset.sub;
+      document.querySelectorAll('#subTabs .subtab').forEach(function(x){ x.classList.toggle('active', x === b); });
+      document.querySelectorAll('.subpanel').forEach(function(p){ p.classList.toggle('active', p.id === 'sub-' + activeSubTab); });
+      renderCharts();
+    };
+  });
+}
+
 (async function init(){
   if(typeof EMBEDDED_DATA==='undefined'){
     document.getElementById('kpis').innerHTML='<div class="empty">未能加载 110_data.js，请确认文件在同目录</div>';
@@ -1927,6 +2025,7 @@ function bindRangeTabs(){
   bindTabs();
   bindUI();
   bindRangeTabs();
+  bindSubTabs();
   bindDetailFilters();
   renderAll();
   // 附件预览灯箱快捷键：Esc 关闭，←/→ 切换
