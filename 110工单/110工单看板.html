@@ -347,6 +347,33 @@
       </div>
     </section>
 
+    <!-- 区域等级分析（公司内部区域 × 事件等级） -->
+    <section class="grid">
+      <div class="panel">
+        <h3><span class="dot"></span>区域等级构成<span class="sub" id="areaLevelChartSub"></span></h3>
+        <div class="chart-box"><canvas id="areaLevelChart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3><span class="dot"></span>事件等级分布<span class="sub" id="levelDistSub"></span></h3>
+        <div class="chart-box"><canvas id="levelDistChart"></canvas></div>
+      </div>
+    </section>
+    <section class="panel" style="margin-bottom:16px">
+      <h3><span class="dot"></span>区域等级分析表<span class="sub" id="areaLevelTableSub"></span></h3>
+      <div style="overflow:auto;max-height:520px">
+        <table class="data-table" id="areaLevelTable">
+          <thead><tr>
+            <th>公司大区</th><th>区域</th><th class="num">工单数</th>
+            <th class="num">红色</th><th class="num">橙色</th><th class="num">黄色</th><th class="num">蓝色</th>
+            <th class="num">黄及以上</th><th class="num" title="（红色 + 橙色 + 黄色）/ 工单数">高等级占比</th>
+            <th class="num">未完成</th><th class="num">已超时</th><th class="num">平均处理时长</th>
+          </tr></thead>
+          <tbody id="areaLevelBody"></tbody>
+        </table>
+      </div>
+      <div class="note">等级取平台「事件等级」：红色 &gt; 橙色 &gt; 黄色 &gt; 蓝色；高等级 = 黄色及以上（红 + 橙 + 黄）。按高等级单量降序；随上方时间 / 公司大区口径联动。</div>
+    </section>
+
     <!-- 趋势 + 最新工单 -->
     <section class="grid">
       <div class="panel">
@@ -759,6 +786,40 @@ function areaStatsOf(recs){
   });
   return list;
 }
+/* ===== 2026-12-27：事件等级口径（区域等级分析） ===== */
+const LEVEL_ORDER = ['红色','橙色','黄色','蓝色'];
+const LEVEL_COLORS = {'红色':'#dc2626','橙色':'#f97316','黄色':'#eab308','蓝色':'#3b82f6'};
+const LEVEL_OTHER_COLOR = '#94a3b8';
+function levelKey(l){
+  const k = String(l == null ? '' : l).trim();
+  return LEVEL_ORDER.indexOf(k) >= 0 ? k : (k || '未知');
+}
+/* 区域 × 等级 聚合：按高等级（黄及以上）单量降序 */
+function areaLevelStatsOf(recs){
+  const m = {};
+  const curYear = dayStr(new Date()).slice(0, 4);
+  recs.forEach(function(r){
+    const daqu = r.daqu || '未分区';
+    const area = r.subarea || '未分区';
+    const key = daqu + '|' + area;
+    const o = m[key] || (m[key] = {daqu: daqu, area: area, total: 0, high: 0, levels: {}, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0});
+    const lk = levelKey(r.level);
+    o.total++;
+    o.levels[lk] = (o.levels[lk] || 0) + 1;
+    if (lk === '红色' || lk === '橙色' || lk === '黄色') o.high++;
+    if (r.status !== '处理完成') o.unfinished++;
+    if (r.slaState === '已超时') o.overdue++;
+    if (r.status === '处理完成' && typeof r.handleHours === 'number'){ o.hoursSum += r.handleHours; o.hoursN++; }
+  });
+  const list = Object.keys(m).map(function(k){ return m[k]; });
+  list.sort(function(a, b){
+    return b.high - a.high || b.total - a.total
+      || DAQU_ORDER.indexOf(a.daqu) - DAQU_ORDER.indexOf(b.daqu)
+      || a.area.localeCompare(b.area, 'zh');
+  });
+  return list;
+}
+
 function cityStatsOf(recs){
   const m = {};
   recs.forEach(function(r){
@@ -1038,6 +1099,46 @@ function renderCharts(){
         plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
     });
   }
+
+  // 8) 区域等级构成（堆叠横向条：区域 × 事件等级）
+  const alv = areaLevelStatsOf(recs);
+  const areaNames = alv.map(function(x){ return x.area; });
+  const lvKeys = LEVEL_ORDER.slice();
+  Object.keys(alv.reduce(function(acc, x){ Object.keys(x.levels).forEach(function(k){ acc[k] = 1; }); return acc; }, {})).forEach(function(k){
+    if (lvKeys.indexOf(k) < 0) lvKeys.push(k);
+  });
+  const lvUsed = lvKeys.filter(function(k){ return alv.some(function(x){ return (x.levels[k] || 0) > 0; }); });
+  document.getElementById('areaLevelChartSub').textContent = '共 ' + alv.length + ' 个区域 · 高等级（黄及以上）' + fmt(alv.reduce(function(a, x){ return a + x.high; }, 0)) + ' 单';
+  if (document.getElementById('areaLevelChart')){
+    charts.areaLevel = new Chart(document.getElementById('areaLevelChart'), {
+      type: 'bar',
+      data: { labels: areaNames, datasets: lvUsed.map(function(k){
+        return {label: k, data: alv.map(function(x){ return x.levels[k] || 0; }), backgroundColor: LEVEL_COLORS[k] || LEVEL_OTHER_COLOR, borderRadius:2};
+      }) },
+      options: {indexAxis:'y', responsive:true, maintainAspectRatio:false,
+        plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:10}},
+          tooltip:{callbacks:{label:function(c){ return c.dataset.label + ' ' + c.raw + ' 单'; }}}},
+        scales:{x:{stacked:true, ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{stacked:true, grid:{display:false}, ticks:{font:{weight:600}}}}}
+    });
+  }
+
+  // 9) 事件等级分布（整体）
+  const lvAll = {};
+  recs.forEach(function(r){ const k = levelKey(r.level); lvAll[k] = (lvAll[k] || 0) + 1; });
+  const lvAllKeys = LEVEL_ORDER.slice();
+  Object.keys(lvAll).forEach(function(k){ if (lvAllKeys.indexOf(k) < 0) lvAllKeys.push(k); });
+  const lvAllList = lvAllKeys.filter(function(k){ return lvAll[k]; }).map(function(k){ return {name:k, value:lvAll[k]}; });
+  document.getElementById('levelDistSub').textContent = '黄及以上 ' + fmt(lvAllList.filter(function(x){ return x.name === '红色' || x.name === '橙色' || x.name === '黄色'; }).reduce(function(a, x){ return a + x.value; }, 0)) + ' 单';
+  if (document.getElementById('levelDistChart')){
+    charts.levelDist = new Chart(document.getElementById('levelDistChart'), {
+      type: 'doughnut',
+      data: { labels: lvAllList.map(function(x){ return x.name + ' ' + x.value; }),
+        datasets: [{data: lvAllList.map(function(x){ return x.value; }),
+          backgroundColor: lvAllList.map(function(x){ return LEVEL_COLORS[x.name] || LEVEL_OTHER_COLOR; }), borderWidth:2, borderColor:'#fff'}]},
+      options: {responsive:true, maintainAspectRatio:false, cutout:'58%',
+        plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
+    });
+  }
 }
 
 /* ===== 大区分析表 ===== */
@@ -1102,6 +1203,48 @@ function renderAreaTable(){
   document.getElementById('areaTableSub').textContent = '共 ' + list.length + ' 个区域 · ' + fmt(recs.length) + ' 单';
 }
 
+/* ===== 区域等级分析表 ===== */
+function renderAreaLevelTable(){
+  const recs = scopeRecs();
+  const list = areaLevelStatsOf(recs);
+  const sum = {total: 0, high: 0, levels: {}, unfinished: 0, overdue: 0, hoursSum: 0, hoursN: 0};
+  list.forEach(function(o){
+    sum.total += o.total; sum.high += o.high; sum.unfinished += o.unfinished; sum.overdue += o.overdue;
+    sum.hoursSum += o.hoursSum; sum.hoursN += o.hoursN;
+    Object.keys(o.levels).forEach(function(k){ sum.levels[k] = (sum.levels[k] || 0) + o.levels[k]; });
+  });
+  const lvCell = function(o, k){
+    const n = o.levels[k] || 0;
+    const col = n ? (LEVEL_COLORS[k] || 'var(--muted)') : 'var(--muted)';
+    return '<td class="num mono" style="color:' + col + ';' + (n ? 'font-weight:' + (o === sum ? 600 : 700) : '') + '">' + fmt(n) + '</td>';
+  };
+  const highCls = function(h, t){
+    if (!t) return 'num-muted';
+    const r = h * 100 / t;
+    return r >= 20 ? 'pct-red' : (r >= 5 ? 'pct-amber' : (h > 0 ? '' : 'pct-green'));
+  };
+  const rowHtml = function(o, isTotal){
+    const avg = o.hoursN ? o.hoursSum / o.hoursN : null;
+    const pct = o.total ? (o.high * 100 / o.total).toFixed(1) + '%' : '—';
+    return '<tr' + (isTotal ? ' class="row-total"' : '') + '>'
+      + '<td>' + (isTotal ? '合计' : '<span class="sub-chip">' + esc(o.daqu) + '</span>') + '</td>'
+      + '<td' + (isTotal ? '' : ' style="font-weight:600"') + '>' + (isTotal ? '全部区域' : esc(o.area)) + '</td>'
+      + '<td class="num mono">' + fmt(o.total) + '</td>'
+      + LEVEL_ORDER.map(function(k){ return lvCell(o, k); }).join('')
+      + '<td class="num mono" style="color:' + ((o.high || 0) ? 'var(--red)' : 'var(--muted)') + ';font-weight:' + ((o.high || 0) ? 700 : 400) + '">' + fmt(o.high || 0) + '</td>'
+      + '<td class="num mono ' + highCls(o.high || 0, o.total) + '">' + pct + '</td>'
+      + '<td class="num mono">' + fmt(o.unfinished || 0) + '</td>'
+      + '<td class="num mono ' + ((o.overdue || 0) ? 'pct-red' : 'num-muted') + '">' + fmt(o.overdue || 0) + '</td>'
+      + '<td class="num mono">' + (avg === null ? '<span class="num-muted">—</span>' : fmtHours(avg)) + '</td>'
+      + '</tr>';
+  };
+  document.getElementById('areaLevelBody').innerHTML = (list.length
+    ? list.map(function(o){ return rowHtml(o, false); }).join('') + rowHtml(sum, true)
+    : '<tr><td colspan="12" class="empty">当前口径暂无区域等级数据</td></tr>');
+  document.getElementById('areaLevelTableSub').textContent = '共 ' + list.length + ' 个区域 · 高等级（黄及以上）'
+    + fmt(sum.high) + ' 单，占 ' + fmtPct(sum.high, sum.total) + ' · ' + scopeLabel();
+}
+
 /* ===== 城市实时监控表（当前口径动态计算） ===== */
 function renderCity(){
   const recs = scopeRecs();
@@ -1163,6 +1306,10 @@ function renderInsight(){
   if (top) txt += ' 工单量最大：<b>' + esc(top.name) + '</b>（' + fmt(top.total) + ' 单，占 ' + fmtPct(top.total, s.total) + '）';
   if (topArea) txt += '，区域 <b>' + esc(topArea.area) + '</b>（' + fmt(topArea.total) + ' 单）';
   if (openTop) txt += '；积压最多：<b>' + esc(openTop.name) + '</b>（未完成 ' + fmt(openTop.unfinished) + ' 单）';
+  const alv = areaLevelStatsOf(recs);
+  const highAll = alv.reduce(function(a, x){ return a + x.high; }, 0);
+  txt += '。高等级（黄及以上）<b>' + fmt(highAll) + '</b> 单，占 <b>' + fmtPct(highAll, s.total) + '</b>';
+  if (alv.length && alv[0].high > 0) txt += '，主要集中在 <b>' + esc(alv[0].area) + '</b>（' + fmt(alv[0].high) + ' 单，占该区域 ' + fmtPct(alv[0].high, alv[0].total) + '）';
   txt += '。';
   el.innerHTML = txt;
 }
@@ -1178,6 +1325,7 @@ function renderAnalysis(){
   renderCharts();
   renderDaquTable();
   renderAreaTable();
+  renderAreaLevelTable();
   renderCity();
   renderHandler();
   renderTodo();
