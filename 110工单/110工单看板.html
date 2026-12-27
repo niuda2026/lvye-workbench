@@ -173,6 +173,22 @@
   .badge.b-over{background:#fee2e2;color:#b91c1c}
   .badge.b-urg{background:#ffedd5;color:#c2410c}
   .badge.b-soon{background:#fef9c3;color:#a16207}
+
+  /* ===== 2026-12-27 风险线索（线索核实） ===== */
+  .ctag{display:inline-block;padding:1px 6px;border-radius:6px;font-size:10.5px;font-weight:600;background:#eef2ff;color:#3730a3;line-height:1.6}
+  .ctag.wait{background:#fef3c7;color:#b45309} .ctag.hist{background:#dcfce7;color:#15803d} .ctag.noti{background:#dbeafe;color:#1d4ed8}
+  .ct-cnt{font-family:"SF Mono",Consolas,monospace;font-size:11px;color:var(--muted);margin-left:2px;font-weight:500}
+  .badge.b-clue-un{background:#fef3c7;color:#b45309} .badge.b-clue-pass{background:#d1fae5;color:#047857} .badge.b-clue-rej{background:#fee2e2;color:#b91c1c}
+  .kpi.k-clue-un{--c:#f59e0b} .kpi.k-clue-od{--c:#dc2626} .kpi.k-clue-pass{--c:#10b981} .kpi.k-clue-dur{--c:#2563eb}
+  .kpi.k-clue-od .val{color:#dc2626}
+  .clue-alert{display:block;background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;border-radius:10px;padding:8px 12px;font-size:12.5px;margin-bottom:12px;line-height:1.7}
+  .clue-alert b{font-weight:700}
+  .clue-tbl th,.clue-tbl td{padding:8px 8px}
+  .clue-tbl td.c-clue{max-width:230px}
+  .clue-tbl td.c-clue .ell{display:block;max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .clue-tbl td.c-ell{max-width:120px;overflow:hidden;text-overflow:ellipsis}
+  .insight .t-red{color:#dc2626;font-weight:700}
+  .clue-full{font-size:12.5px;line-height:1.8;color:#334155;background:#f8fafc;border:1px solid var(--line);border-radius:9px;padding:10px 12px;white-space:pre-wrap;word-break:break-word}
   .badge.b-norm{background:#d1fae5;color:#047857}
   .badge.b-done2{background:#f1f5f9;color:#64748b}
   .badge.b-nodue{background:#f1f5f9;color:#64748b}
@@ -320,6 +336,7 @@
 
   <div class="top-tabs">
     <div class="tab active" data-tab="chart">分析总览</div>
+    <div class="tab" data-tab="clue">风险线索</div>
     <div class="tab" data-tab="detail">工单明细</div>
   </div>
 
@@ -525,6 +542,82 @@
     </div>
   </div>
 
+  <!-- ===== 风险线索（线索核实） ===== -->
+  <div class="tab-panel" id="panel-clue">
+    <div class="control-card">
+      <div class="control-row">
+        <div class="subtabs" id="clueTabChips" style="margin-bottom:0">
+          <button class="subtab active" data-ctab="">全部 <span class="ct-cnt" id="ctCntAll">0</span></button>
+          <button class="subtab" data-ctab="wait">待我核实 <span class="ct-cnt" id="ctCntWait">0</span></button>
+          <button class="subtab" data-ctab="hist">核实历史 <span class="ct-cnt" id="ctCntHist">0</span></button>
+          <button class="subtab" data-ctab="noti">通知我的 <span class="ct-cnt" id="ctCntNoti">0</span></button>
+        </div>
+        <span class="scope-info" id="clueSyncInfo" style="margin-left:auto"></span>
+      </div>
+    </div>
+
+    <div class="insight" id="clueInsight"></div>
+    <section class="kpis" id="clueKpis"></section>
+    <div id="clueAlertBox"></div>
+
+    <section class="grid">
+      <div class="panel">
+        <h3><span class="dot"></span>线索类型分布<span class="sub" id="clueTypeSub"></span></h3>
+        <div class="chart-box"><canvas id="clueTypeChart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3><span class="dot"></span>线索来源系统分布<span class="sub" id="clueSrcSub"></span></h3>
+        <div class="chart-box"><canvas id="clueSourceChart"></canvas></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h3><span class="dot"></span>线索城市 TOP10<span class="sub">按核实状态堆叠</span></h3>
+        <div class="chart-box"><canvas id="clueCityChart"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3><span class="dot"></span>线索来源趋势<span class="sub" id="clueTrendSub">按来源日期 · 近 30 个有数据日</span></h3>
+        <div class="chart-box"><canvas id="clueTrendChart"></canvas></div>
+      </div>
+    </section>
+
+    <div class="filter-bar clue-filter">
+      <div class="fg"><label>线索类型</label><select id="clueType"><option value="">全部类型</option></select></div>
+      <div class="fg"><label>线索状态</label><select id="clueStatus"><option value="">全部状态</option><option>未审核</option><option>通过</option><option>不通过</option></select></div>
+      <div class="fg"><label>来源系统</label><select id="clueSource"><option value="">全部来源</option></select></div>
+      <div class="fg"><label>线索城市</label><select id="clueCity"><option value="">全部城市</option></select></div>
+      <div class="fg dates"><label>线索日期</label><div class="date-range"><input type="date" id="clueDateFrom"><span>至</span><input type="date" id="clueDateTo"></div></div>
+      <div class="fg search"><label>关键词</label><input id="clueSearch" placeholder="搜索 线索编号 / 城市 / 内容 / 来源人 / 核实人"></div>
+      <div class="fg actions"><button onclick="resetClueFilters()">重置</button><button class="secondary" onclick="exportClueCsv()">导出当前结果 CSV</button></div>
+    </div>
+
+    <div class="panel" style="padding:0;overflow:hidden">
+      <div style="overflow:auto;max-height:calc(100vh - 250px)">
+        <table class="data-table clue-tbl" id="clueTable">
+          <thead><tr>
+            <th data-ck="no">线索编号</th>
+            <th>页签</th>
+            <th data-ck="type">类型</th>
+            <th data-ck="statusName">状态</th>
+            <th data-ck="city">城市</th>
+            <th>线索内容</th>
+            <th data-ck="occurTime">线索日期</th>
+            <th data-ck="sourceTime">来源日期</th>
+            <th data-ck="sourceName">来源系统</th>
+            <th>来源人</th>
+            <th>核实人</th>
+            <th data-ck="auditTime">核实时间</th>
+            <th>等待 / 核实时长</th>
+          </tr></thead>
+          <tbody id="clueBody"></tbody>
+        </table>
+      </div>
+      <div class="pager" id="cluePager"></div>
+    </div>
+    <div class="note" id="clueNote"></div>
+  </div>
+
   <!-- ===== 工单明细 ===== -->
   <div class="tab-panel" id="panel-detail">
     <div class="filter-bar">
@@ -575,7 +668,7 @@
 <div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this) closeModal()">
   <div class="modal">
     <div class="modal-header">
-      <h2>工单详情 <span class="mono" id="mdEventNo" style="color:var(--muted);font-size:14px"></span></h2>
+      <h2><span id="modalTitleText">工单详情</span> <span class="mono" id="mdEventNo" style="color:var(--muted);font-size:14px"></span></h2>
       <button class="close" onclick="closeModal()">&times;</button>
     </div>
     <div class="modal-body" id="modalBody"></div>
@@ -759,8 +852,10 @@ function bindTabs(){
       document.querySelectorAll('.top-tabs .tab').forEach(x=>x.classList.remove('active'));
       document.querySelectorAll('.tab-panel').forEach(x=>x.classList.remove('active'));
       t.classList.add('active');
-      document.getElementById('panel-'+t.dataset.tab).classList.add('active');
-      if(t.dataset.tab==='chart') renderCharts();
+      const tab = t.dataset.tab;
+      document.getElementById('panel-'+tab).classList.add('active');
+      if(tab==='chart') renderCharts();
+      if(tab==='clue') renderCluePanel();
     };
   });
 }
@@ -1401,6 +1496,458 @@ function renderInsight(){
   el.innerHTML = '<span class="insight-tag">自动解读</span>' + txt;
 }
 
+/* ===== 2026-12-27 风险线索（平台「风险线索 → 线索核实」三类页签） ===== */
+const CLUE_STATUS_CLS = {'未审核':'b-clue-un', '通过':'b-clue-pass', '不通过':'b-clue-rej'};
+const CLUE_TAB_TXT = {wait:'待我核实', hist:'核实历史', noti:'通知我的'};
+const CLUE_TYPE_COLORS = {'保险接入':'#2563eb', '骑手涉稳':'#f59e0b', '冲突预警':'#ef4444', '火情线索':'#f97316', '骑手报险':'#0ea5e9', '罢送预警':'#7c3aed'};
+const CLUE_SRC_COLORS = {'保险系统接入':'#2563eb', 'RMS系统':'#7c3aed', '烽火台':'#f59e0b', '理赔系统':'#0ea5e9', '线索端提交':'#10b981'};
+let clueTab = '';           // '' 全部 / wait / hist / noti
+let cluePage = 1;
+const CLUE_PAGE_SIZE = 50;
+let clueSort = {k:'sourceTime', dir:-1};
+let filteredClues = [];
+let clueCharts = {};
+
+function clueRecords(){ return (rawData && rawData.clues && rawData.clues.records) || []; }
+function clueMeta(){ return (rawData && rawData.clues && rawData.clues.meta) || {}; }
+function clueOverdueHours(){ return clueMeta().overdueHours || 24; }
+function parseTimeStr(s){
+  if (!s) return 0;
+  const t = new Date(String(s).replace(/-/g, '/')).getTime();
+  return isNaN(t) ? 0 : t;
+}
+function clueOverdue(r){
+  if (r.status !== 'UN_AUDIT') return false;
+  const t = parseTimeStr(r.createTime);
+  return t ? (Date.now() - t) > clueOverdueHours() * 3600000 : false;
+}
+function clueElapsed(r){
+  const c = parseTimeStr(r.createTime);
+  if (!c) return null;
+  const end = r.status === 'UN_AUDIT' ? Date.now() : (parseTimeStr(r.auditTime) || Date.now());
+  return Math.max(0, end - c);
+}
+function fmtDurMs(ms){
+  if (ms === null || ms === undefined) return '—';
+  const h = ms / 3600000;
+  if (h < 1) return Math.max(1, Math.round(h * 60)) + ' 分钟';
+  if (h < 48) return h.toFixed(1) + ' 小时';
+  return (h / 24).toFixed(1) + ' 天';
+}
+function clueTabTags(r){
+  return (r.tabs || []).map(function(t){ return '<span class="ctag ' + t + '">' + (CLUE_TAB_TXT[t] || t) + '</span>'; }).join(' ');
+}
+function clueStatusBadge(r){
+  return '<span class="badge ' + (CLUE_STATUS_CLS[r.statusName] || 'b-blue') + '">' + esc(r.statusName || r.status) + '</span>';
+}
+
+function ensureClueFilterOptions(){
+  const f = (rawData && rawData.clues && rawData.clues.filters) || {};
+  const fill = function(id, arr, lb){
+    const sel = document.getElementById(id);
+    if (!sel || sel.dataset.filled === '1') return;
+    sel.innerHTML = '<option value="">' + lb + '</option>'
+      + (arr || []).map(function(v){ return '<option value="' + escAttr(v) + '">' + esc(v) + '</option>'; }).join('');
+    sel.dataset.filled = '1';
+  };
+  fill('clueType', f.types, '全部类型');
+  fill('clueSource', f.sources, '全部来源');
+  fill('clueCity', f.cities, '全部城市');
+}
+
+function getFilteredClues(){
+  const ty = document.getElementById('clueType').value;
+  const st = document.getElementById('clueStatus').value;
+  const sc = document.getElementById('clueSource').value;
+  const ci = document.getElementById('clueCity').value;
+  const df = document.getElementById('clueDateFrom').value;
+  const dt = document.getElementById('clueDateTo').value;
+  const kw = (document.getElementById('clueSearch').value || '').trim().toLowerCase();
+  return clueRecords().filter(function(r){
+    if (clueTab && (r.tabs || []).indexOf(clueTab) < 0) return false;
+    if (ty && r.type !== ty) return false;
+    if (st && r.statusName !== st) return false;
+    if (sc && r.sourceName !== sc) return false;
+    if (ci && r.city !== ci) return false;
+    const d = (r.occurTime || '').slice(0, 10);
+    if (df && (!d || d < df)) return false;
+    if (dt && (!d || d > dt)) return false;
+    if (kw){
+      const hay = [r.no, r.type, r.statusName, r.province, r.city, r.district, r.address, r.content,
+        r.sourceName, r.srcPerson, (r.auditors || []).join(' '), r.tenant].join(' ').toLowerCase();
+      if (hay.indexOf(kw) < 0) return false;
+    }
+    return true;
+  });
+}
+
+function renderClueCounts(){
+  const all = clueRecords();
+  let w = 0, h = 0, n = 0;
+  all.forEach(function(r){
+    const t = r.tabs || [];
+    if (t.indexOf('wait') >= 0) w++;
+    if (t.indexOf('hist') >= 0) h++;
+    if (t.indexOf('noti') >= 0) n++;
+  });
+  const set = function(id, v){ const el = document.getElementById(id); if (el) el.textContent = fmt(v); };
+  set('ctCntAll', all.length); set('ctCntWait', w); set('ctCntHist', h); set('ctCntNoti', n);
+  const info = document.getElementById('clueSyncInfo');
+  if (info){
+    const ls = (rawData.clues && rawData.clues.lastSync) || '';
+    info.innerHTML = ls ? '线索同步 <b>' + esc(ls) + '</b> · 每 30 分钟全量 · ' + fmt(all.length) + ' 条' : '风险线索尚未同步';
+  }
+}
+
+function renderClueInsight(recs){
+  const el = document.getElementById('clueInsight'); if (!el) return;
+  const total = recs.length;
+  if (!total){ el.innerHTML = '<span class="insight-tag">自动解读</span>当前筛选条件下没有风险线索。'; return; }
+  const un = recs.filter(function(r){ return r.status === 'UN_AUDIT'; });
+  const od = un.filter(clueOverdue);
+  const pass = recs.filter(function(r){ return r.status === 'PASS'; }).length;
+  const rej = recs.filter(function(r){ return r.status === 'REJECT'; }).length;
+  const audited = pass + rej;
+  const typeMap = {}, cityMap = {};
+  recs.forEach(function(r){
+    typeMap[r.type] = (typeMap[r.type] || 0) + 1;
+    const k = r.city || '未知';
+    cityMap[k] = (cityMap[k] || 0) + 1;
+  });
+  const topType = Object.keys(typeMap).sort(function(a, b){ return typeMap[b] - typeMap[a]; })[0];
+  const topCity = Object.keys(cityMap).sort(function(a, b){ return cityMap[b] - cityMap[a]; })[0];
+  const oldest = od.slice().sort(function(a, b){ return parseTimeStr(a.createTime) - parseTimeStr(b.createTime); })[0];
+  let txt = '当前口径 <b>' + fmt(total) + '</b> 条线索';
+  if (un.length){
+    txt += '，<b>未审核 ' + fmt(un.length) + '</b> 条';
+    txt += od.length
+      ? '（其中 <span class="t-red">' + fmt(od.length) + '</span> <b>条已超 24 小时未核实</b>' + (oldest ? '，最早已等待 <b>' + fmtDurMs(clueElapsed(oldest)) + '</b>' : '') + '）'
+      : '，均在 24 小时时限内';
+  }
+  if (audited) txt += '；已核实 ' + fmt(audited) + ' 条，通过率 <b>' + fmtPct(pass, audited) + '</b>';
+  if (topType) txt += '；类型以「<b>' + esc(topType) + '</b>」为主（' + fmt(typeMap[topType]) + ' 条，' + fmtPct(typeMap[topType], total) + '）';
+  if (topCity) txt += '，城市集中在 <b>' + esc(topCity) + '</b>（' + fmt(cityMap[topCity]) + ' 条）';
+  txt += '。';
+  el.innerHTML = '<span class="insight-tag">自动解读</span>' + txt;
+}
+
+function renderClueKpis(recs){
+  const el = document.getElementById('clueKpis'); if (!el) return;
+  const total = recs.length;
+  const un = recs.filter(function(r){ return r.status === 'UN_AUDIT'; });
+  const od = un.filter(clueOverdue);
+  const pass = recs.filter(function(r){ return r.status === 'PASS'; }).length;
+  const rej = recs.filter(function(r){ return r.status === 'REJECT'; }).length;
+  const audited = pass + rej;
+  const today = dayStr(new Date());
+  const todayNew = recs.filter(function(r){ return (r.sourceTime || '').slice(0, 10) === today; }).length;
+  const durs = recs.filter(function(r){ return r.status !== 'UN_AUDIT' && parseTimeStr(r.auditTime) && parseTimeStr(r.createTime); }).map(clueElapsed);
+  const avg = durs.length ? durs.reduce(function(a, b){ return a + b; }, 0) / durs.length : null;
+  const waitPct = un.length ? (od.length * 100 / un.length) : 0;
+  const cards = [
+    { c:'k-total', label:'线索总量', val:fmt(total), sub:'今日新增 ' + fmt(todayNew) + ' · 待核实 ' + fmt(un.length) + ' · 已核实 ' + fmt(audited),
+      bar: total ? '<span style="width:' + ((pass * 100 / total).toFixed(1)) + '%;background:#10b981"></span>'
+        + '<span style="width:' + ((rej * 100 / total).toFixed(1)) + '%;background:#ef4444"></span>'
+        + '<span style="width:' + ((un.length * 100 / total).toFixed(1)) + '%;background:#f59e0b"></span>' : '' },
+    { c:'k-clue-un', label:'未审核 · 待核实', val:fmt(un.length), sub:'占全部 ' + fmtPct(un.length, total) + ' · 待我核实页签 ' + fmt((rawData.clues && rawData.clues.records || []).filter(function(r){ return (r.tabs||[]).indexOf('wait') >= 0; }).length) + ' 条',
+      bar: total ? '<span style="width:' + ((un.length * 100 / total).toFixed(1)) + '%;background:#f59e0b"></span><span style="flex:1;background:#e2e8f0"></span>' : '' },
+    { c:'k-clue-od', label:'超期未核实 · >24h', val:fmt(od.length), sub:(un.length ? '占未审核 ' + waitPct.toFixed(1) + '%' : '当前无未审核线索'),
+      bar: un.length ? '<span style="width:' + waitPct.toFixed(1) + '%;background:#ef4444"></span><span style="flex:1;background:#fee2e2"></span>' : '' },
+    { c:'k-clue-pass', label:'核实通过率', val:audited ? fmtPct(pass, audited) : '—', sub:'通过 ' + fmt(pass) + ' · 不通过 ' + fmt(rej),
+      bar: audited ? '<span style="width:' + (pass * 100 / audited).toFixed(1) + '%;background:#10b981"></span><span style="width:' + (rej * 100 / audited).toFixed(1) + '%;background:#ef4444"></span>' : '' },
+    { c:'k-clue-dur', label:'平均核实时长', val:avg === null ? '—' : fmtDurMs(avg), sub:'已核实 ' + fmt(durs.length) + ' 条（创建→审核）', bar:'' }
+  ];
+  el.innerHTML = cards.map(function(c){
+    return '<div class="kpi ' + c.c + '"><div class="label"><i></i>' + c.label + '</div>'
+      + '<div class="val mono">' + c.val + '</div><div class="subtxt">' + c.sub + '</div>'
+      + (c.bar ? '<div class="kbar">' + c.bar + '</div>' : '') + '</div>';
+  }).join('');
+}
+
+function renderClueAlerts(recs){
+  const el = document.getElementById('clueAlertBox'); if (!el) return;
+  const total = recs.length;
+  const un = recs.filter(function(r){ return r.status === 'UN_AUDIT'; });
+  const od = un.filter(clueOverdue);
+  let html = '';
+  if (od.length){
+    const oldest = od.slice().sort(function(a, b){ return parseTimeStr(a.createTime) - parseTimeStr(b.createTime); })[0];
+    html += '<div class="clue-alert">⚠ 当前有 <b>' + fmt(od.length) + '</b> 条线索超过 24 小时未核实'
+      + (oldest ? '，最早一条创建于 <b>' + esc((oldest.createTime || '').slice(0, 16)) + '</b>（' + esc(oldest.city || '未知城市') + ' · ' + esc(oldest.type) + '）' : '')
+      + '，请尽快在平台「线索核实 → 待我核实」处理。</div>';
+  }
+  const today = dayStr(new Date());
+  const todayNew = recs.filter(function(r){ return (r.sourceTime || '').slice(0, 10) === today; }).length;
+  const ins = recs.filter(function(r){ return r.type === '保险接入'; }).length;
+  const conflict = recs.filter(function(r){ return r.type === '冲突预警'; }).length;
+  const items = [
+    { lb:'今日新增线索', v:fmt(todayNew), cls:todayNew ? '' : '' },
+    { lb:'保险接入占比', v:fmtPct(ins, total), cls:'' },
+    { lb:'冲突预警', v:fmt(conflict), cls:conflict ? ' warn' : '' },
+    { lb:'待我核实页签', v:fmt(clueRecords().filter(function(r){ return (r.tabs || []).indexOf('wait') >= 0; }).length), cls:un.length ? ' hot' : '' }
+  ];
+  html += '<div class="risk-strip">' + items.map(function(x){
+    return '<div class="risk-item ' + x.cls + '"><span class="dot"></span>' + x.lb + ' <b>' + x.v + '</b></div>';
+  }).join('') + '</div>';
+  el.innerHTML = html;
+}
+
+function destroyClueCharts(){
+  for (const k in clueCharts){ if (clueCharts[k]){ try{ clueCharts[k].destroy(); }catch(e){} } }
+  clueCharts = {};
+}
+
+function renderClueCharts(recs){
+  destroyClueCharts();
+  if (typeof Chart === 'undefined') return;
+  // 1) 类型分布
+  const tmap = {};
+  recs.forEach(function(r){ const k = r.type || '其他'; tmap[k] = (tmap[k] || 0) + 1; });
+  const tlist = Object.keys(tmap).map(function(k){ return {name:k, value:tmap[k]}; }).sort(function(a, b){ return b.value - a.value; });
+  const tsub = document.getElementById('clueTypeSub');
+  if (tsub) tsub.textContent = '共 ' + tlist.length + ' 类 · ' + fmt(recs.length) + ' 条';
+  clueCharts.type = new Chart(document.getElementById('clueTypeChart'), {
+    type: 'doughnut',
+    data: { labels: tlist.map(function(x){ return x.name + ' ' + x.value; }),
+      datasets: [{data: tlist.map(function(x){ return x.value; }),
+        backgroundColor: tlist.map(function(x){ return CLUE_TYPE_COLORS[x.name] || '#94a3b8'; }), borderWidth:2, borderColor:'#fff'}] },
+    options: {responsive:true, maintainAspectRatio:false, cutout:'58%',
+      plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}}}
+  });
+
+  // 2) 来源系统分布
+  const smap = {};
+  recs.forEach(function(r){ const k = r.sourceName || '未知'; smap[k] = (smap[k] || 0) + 1; });
+  const slist = Object.keys(smap).map(function(k){ return {name:k, value:smap[k]}; }).sort(function(a, b){ return b.value - a.value; });
+  const ssub = document.getElementById('clueSrcSub');
+  if (ssub) ssub.textContent = '共 ' + slist.length + ' 个来源系统';
+  clueCharts.source = new Chart(document.getElementById('clueSourceChart'), {
+    type: 'bar',
+    data: { labels: slist.map(function(x){ return x.name; }),
+      datasets: [{label:'线索量', data: slist.map(function(x){ return x.value; }),
+        backgroundColor: slist.map(function(x){ return CLUE_SRC_COLORS[x.name] || '#6366f1'; }), borderRadius:5}] },
+    options: {indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{legend:{display:false}, tooltip:{callbacks:{label:function(c){ return '线索 ' + c.raw + ' 条 · 占 ' + fmtPct(c.raw, recs.length); }}}},
+      scales:{x:{ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{grid:{display:false}, ticks:{font:{weight:600}}}}}
+  });
+
+  // 3) 城市 TOP10（按状态堆叠）
+  const cmap = {};
+  recs.forEach(function(r){
+    const k = r.city || '未知';
+    const o = cmap[k] || (cmap[k] = {un:0, pass:0, rej:0, total:0});
+    o.total++;
+    if (r.status === 'UN_AUDIT') o.un++;
+    else if (r.status === 'PASS') o.pass++;
+    else if (r.status === 'REJECT') o.rej++;
+  });
+  const clist = Object.keys(cmap).map(function(k){ const o = cmap[k]; return {name:k, un:o.un, pass:o.pass, rej:o.rej, total:o.total}; })
+    .sort(function(a, b){ return b.total - a.total; }).slice(0, 10);
+  clueCharts.city = new Chart(document.getElementById('clueCityChart'), {
+    type: 'bar',
+    data: { labels: clist.map(function(x){ return x.name; }),
+      datasets: [
+        {label:'未审核', data: clist.map(function(x){ return x.un; }), backgroundColor:'#f59e0b', borderRadius:2},
+        {label:'通过', data: clist.map(function(x){ return x.pass; }), backgroundColor:'#10b981', borderRadius:2},
+        {label:'不通过', data: clist.map(function(x){ return x.rej; }), backgroundColor:'#ef4444', borderRadius:2}
+      ] },
+    options: {indexAxis:'y', responsive:true, maintainAspectRatio:false,
+      plugins:{legend:{position:'bottom', labels:{boxWidth:12, padding:12}}},
+      scales:{x:{stacked:true, ticks:{precision:0}, grid:{color:'#f1f5f9'}}, y:{stacked:true, grid:{display:false}, ticks:{font:{weight:600}}}}}
+  });
+
+  // 4) 来源趋势（按来源日期）
+  const trmap = {};
+  recs.forEach(function(r){
+    const d = (r.sourceTime || '').slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d)) trmap[d] = (trmap[d] || 0) + 1;
+  });
+  const trAll = Object.keys(trmap).sort().map(function(k){ return {date:k, count:trmap[k]}; });
+  const tr = trAll.slice(-30);
+  const trsub = document.getElementById('clueTrendSub');
+  if (trsub) trsub.textContent = '按来源日期 · ' + (tr.length ? tr[0].date.slice(5) + ' ~ ' + tr[tr.length - 1].date.slice(5) : '无数据');
+  clueCharts.trend = new Chart(document.getElementById('clueTrendChart'), {
+    type: 'line',
+    data: { labels: tr.map(function(t){ return t.date.slice(5); }),
+      datasets: [{label:'线索量', data: tr.map(function(t){ return t.count; }),
+        borderColor:'#2563eb', backgroundColor:'rgba(37,99,235,.10)', fill:true, tension:.3, pointRadius:2, borderWidth:2}] },
+    options: {responsive:true, maintainAspectRatio:false,
+      plugins:{legend:{display:false}},
+      scales:{x:{ticks:{maxTicksLimit:12}, grid:{display:false}}, y:{ticks:{precision:0}, grid:{color:'#f1f5f9'}}}}
+  });
+}
+
+function renderClueTable(){
+  filteredClues.sort(function(a, b){
+    let av = a[clueSort.k], bv = b[clueSort.k];
+    av = av === null || av === undefined ? '' : av;
+    bv = bv === null || bv === undefined ? '' : bv;
+    return (av >= bv ? 1 : -1) * clueSort.dir;
+  });
+  const total = filteredClues.length;
+  const maxPage = Math.max(1, Math.ceil(total / CLUE_PAGE_SIZE));
+  cluePage = Math.min(Math.max(1, cluePage), maxPage);
+  const start = (cluePage - 1) * CLUE_PAGE_SIZE;
+  const rows = filteredClues.slice(start, start + CLUE_PAGE_SIZE);
+  document.getElementById('clueBody').innerHTML = rows.map(function(r){
+    const dur = clueElapsed(r);
+    const od = clueOverdue(r);
+    return '<tr class="' + (od ? 'row-over' : '') + '" onclick="openClueDetail(\'' + escAttr(r.no) + '\')">'
+      + '<td class="mono">' + esc(r.no) + '</td>'
+      + '<td>' + clueTabTags(r) + '</td>'
+      + '<td>' + esc(r.type) + '</td>'
+      + '<td>' + clueStatusBadge(r) + (od ? ' <span class="badge b-over">超期</span>' : '') + '</td>'
+      + '<td>' + esc((r.city || '—') + (r.district ? ' · ' + r.district : '')) + '</td>'
+      + '<td class="c-clue" title="' + escAttr(r.content) + '"><span class="ell">' + esc(r.content) + '</span></td>'
+      + '<td class="mono" title="' + escAttr(r.occurTime || '') + '">' + esc((r.occurTime || '').slice(0, 10) || '—') + '</td>'
+      + '<td class="mono" title="' + escAttr(r.sourceTime || '') + '">' + esc((r.sourceTime || '').slice(0, 10) || '—') + '</td>'
+      + '<td>' + esc(r.sourceName || '—') + '</td>'
+      + '<td class="c-ell" title="' + escAttr(r.srcPerson || '') + '">' + esc(r.srcPerson || '—') + '</td>'
+      + '<td class="c-ell" title="' + escAttr((r.auditors || []).join('，')) + '">' + esc((r.auditors || []).join('，') || '—') + '</td>'
+      + '<td class="mono" title="' + escAttr(r.auditTime || '') + '">' + esc((r.auditTime || '').slice(0, 10) || '—') + '</td>'
+      + '<td>' + (r.status === 'UN_AUDIT'
+          ? '<span class="' + (od ? 'pct-red' : 'hr-cell') + '">等待 ' + fmtDurMs(dur) + '</span>'
+          : '<span class="hr-cell">' + fmtDurMs(dur) + '</span>') + '</td>'
+      + '</tr>';
+  }).join('') || '<tr><td colspan="13" class="empty">无匹配线索</td></tr>';
+  document.getElementById('cluePager').innerHTML =
+    '<span>共 ' + fmt(total) + ' 条，每页 ' + CLUE_PAGE_SIZE + ' 条，第 ' + cluePage + '/' + maxPage + ' 页</span>'
+    + '<button ' + (cluePage <= 1 ? 'disabled' : '') + ' onclick="goCluePage(' + (cluePage - 1) + ')">上一页</button>'
+    + '<input type="number" min="1" max="' + maxPage + '" value="' + cluePage + '" onchange="goCluePage(Number(this.value))">'
+    + '<button ' + (cluePage >= maxPage ? 'disabled' : '') + ' onclick="goCluePage(' + (cluePage + 1) + ')">下一页</button>';
+}
+window.goCluePage = function(p){ cluePage = p; renderClueTable(); };
+
+function renderCluePanel(){
+  if (!document.getElementById('panel-clue')) return;
+  ensureClueFilterOptions();
+  const recs = getFilteredClues();
+  filteredClues = recs.slice();
+  renderClueCounts();
+  renderClueInsight(recs);
+  renderClueKpis(recs);
+  renderClueAlerts(recs);
+  renderClueTable();
+  if (document.getElementById('panel-clue').classList.contains('active')) renderClueCharts(recs);
+  const note = document.getElementById('clueNote');
+  if (note){
+    const m = clueMeta();
+    note.textContent = '说明：' + (m.tabNote || '数据来源：平台风险线索 → 线索核实') + '；' + (m.overdueNote || '未审核超过 24 小时记超期未核实') + '。线索列表数据仅含线索编号/类型/状态/内容/城市/来源等，不含工单详情里的附件与表单字段。';
+  }
+}
+
+function resetClueFilters(){
+  clueTab = ''; cluePage = 1;
+  document.querySelectorAll('#clueTabChips .subtab').forEach(function(x){ x.classList.toggle('active', x.dataset.ctab === ''); });
+  ['clueType','clueStatus','clueSource','clueCity','clueDateFrom','clueDateTo','clueSearch'].forEach(function(id){
+    const el = document.getElementById(id); if (el) el.value = '';
+  });
+  renderCluePanel();
+}
+window.resetClueFilters = resetClueFilters;
+
+function bindClueUI(){
+  document.querySelectorAll('#clueTabChips .subtab').forEach(function(b){
+    b.onclick = function(){
+      clueTab = b.dataset.ctab || '';
+      cluePage = 1;
+      document.querySelectorAll('#clueTabChips .subtab').forEach(function(x){ x.classList.toggle('active', x === b); });
+      renderCluePanel();
+    };
+  });
+  ['clueType','clueStatus','clueSource','clueCity','clueDateFrom','clueDateTo','clueSearch'].forEach(function(id){
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('input', function(){ cluePage = 1; renderCluePanel(); });
+    el.addEventListener('change', function(){ cluePage = 1; renderCluePanel(); });
+  });
+  document.querySelectorAll('#clueTable th[data-ck]').forEach(function(th){
+    th.onclick = function(){
+      const k = th.dataset.ck;
+      if (clueSort.k === k) clueSort.dir *= -1; else { clueSort.k = k; clueSort.dir = -1; }
+      renderClueTable();
+    };
+  });
+}
+
+function csvCellClue(v){
+  const t = (v === null || v === undefined) ? '' : String(v);
+  return '"' + t.replace(/"/g, '""') + '"';
+}
+function exportClueCsv(){
+  if (!filteredClues.length){ alert('当前筛选结果为空，无需导出'); return; }
+  const cols = [
+    ['线索编号','no'], ['页签','_tabs'], ['线索类型','type'], ['线索状态','statusName'],
+    ['省份','province'], ['城市','city'], ['区县','district'], ['详细地址','address'],
+    ['线索日期','occurTime'], ['来源日期','sourceTime'], ['创建时间','createTime'], ['核实时间','auditTime'],
+    ['来源系统','sourceName'], ['来源人','srcPerson'], ['所属业务','tenant'], ['核实人','_auditors'],
+    ['是否超期未核实','_overdue'], ['等待/核实时长(小时)','_durH'], ['线索内容','content']
+  ];
+  const lines = [cols.map(function(c){ return csvCellClue(c[0]); }).join(',')];
+  filteredClues.forEach(function(r){
+    const dur = clueElapsed(r);
+    lines.push(cols.map(function(c){
+      let v = r[c[1]];
+      if (c[1] === '_tabs') v = (r.tabs || []).map(function(t){ return CLUE_TAB_TXT[t] || t; }).join('、');
+      if (c[1] === '_auditors') v = (r.auditors || []).join('、');
+      if (c[1] === '_overdue') v = clueOverdue(r) ? '是' : '否';
+      if (c[1] === '_durH') v = dur === null ? '' : (dur / 3600000).toFixed(1);
+      return csvCellClue(v);
+    }).join(','));
+  });
+  const blob = new Blob(['\ufeff' + lines.join('\r\n')], {type: 'text/csv;charset=utf-8;'});
+  const a = document.createElement('a');
+  const ts = dayStr(new Date()).replace(/-/g, '') + '_' + pad2(new Date().getHours()) + pad2(new Date().getMinutes());
+  a.href = URL.createObjectURL(blob);
+  a.download = '110风险线索_' + ts + '_' + filteredClues.length + '条.csv';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+}
+window.exportClueCsv = exportClueCsv;
+
+/* 线索详情弹窗（复用 #modalOverlay） */
+function openClueDetail(clueNo){
+  const r = clueRecords().find(function(x){ return x.no === clueNo; });
+  if (!r) return;
+  window.__curClue = r;
+  const mt = document.getElementById('modalTitleText'); if (mt) mt.textContent = '风险线索详情';
+  const mn = document.getElementById('mdEventNo'); if (mn) mn.textContent = clueNo;
+  document.getElementById('modalOverlay').classList.add('show');
+  const kv = function(label, valHtml, cls){
+    return '<div class="kv"><span class="k">' + esc(label) + '</span><span class="v ' + (cls || '') + '">' + (valHtml || '—') + '</span></div>';
+  };
+  const dur = clueElapsed(r);
+  const od = clueOverdue(r);
+  let html = '';
+  html += '<div class="detail-section"><h4>线索信息</h4><div class="kv-grid">'
+    + kv('线索编号', esc(r.no), 'mono')
+    + kv('所属页签', clueTabTags(r))
+    + kv('线索类型', esc(r.type))
+    + kv('核实状态', clueStatusBadge(r) + (od ? ' <span class="badge b-over">超期未核实</span>' : ''))
+    + kv('所属业务', esc(r.tenant || '—'))
+    + kv('来源系统', esc(r.sourceName || '—'))
+    + kv('来源人', esc(r.srcPerson || '—') + (r.srcType === 'SYSTEM' ? '（系统）' : ''))
+    + kv('线索城市', esc([r.province, r.city, r.district].filter(Boolean).join(' / ') || '—'))
+    + kv('详细地址', esc(r.address || '—'))
+    + kv('线索日期', esc(r.occurTime || '—'), 'mono')
+    + kv('来源日期', esc(r.sourceTime || '—'), 'mono')
+    + kv('创建时间', esc(r.createTime || '—'), 'mono')
+    + kv('更新时间', esc(r.updateTime || '—'), 'mono')
+    + kv('核实时间', esc(r.auditTime || '—'), 'mono')
+    + kv(r.status === 'UN_AUDIT' ? '已等待' : '核实时长', fmtDurMs(dur))
+    + kv('核实人', esc((r.auditors || []).join('，') || '—'))
+    + '</div></div>';
+  html += '<div class="detail-section"><h4>线索内容</h4><div class="clue-full">' + esc(r.content || '（内容为空）') + '</div></div>';
+  if (r.status === 'UN_AUDIT'){
+    html += '<div class="detail-section"><h4>处理提示</h4><div class="note" style="font-size:12px">'
+      + (od ? '<span style="color:#dc2626;font-weight:600">该线索已超过 24 小时未核实，请尽快到平台「线索核实 → 待我核实」完成审核。</span>'
+            : '该线索仍在 24 小时核实时限内。')
+      + ' 线索编号 <span class="mono">' + esc(r.no) + '</span> 可在平台「风险线索 → 线索核实」直接检索。</div></div>';
+  }
+  document.getElementById('modalBody').innerHTML = html;
+}
+window.openClueDetail = openClueDetail;
+
 /* ===== 图表分析整体刷新（时间 / 大区切换时联动） ===== */
 function renderAnalysis(){
   renderScopeInfo();
@@ -1633,7 +2180,8 @@ function openDetail(eventNo){
   const rec = (rawData.records||[]).find(r=>r.id===eventNo);
   if(!rec) return;
   const d = rec.detail || {};
-  document.getElementById('mdEventNo').textContent = eventNo;
+  const _mt0 = document.getElementById('modalTitleText'); if (_mt0) _mt0.textContent = '工单详情';
+  const _mn0 = document.getElementById('mdEventNo'); if (_mn0) _mn0.textContent = eventNo;
   document.getElementById('modalOverlay').classList.add('show');
 
   const kv = (label, val, cls='')=>`<div class="kv"><span class="k">${esc(label)}</span><span class="v ${cls}">${esc(val)}</span></div>`;
@@ -1894,6 +2442,7 @@ function renderAll(){
   renderHeader();
   renderAnalysis();
   initDetailFilters(); renderDetailTable();
+  renderCluePanel();
 }
 
 /* 数据新鲜度：超过 25 分钟未校验就显式告警（准实时服务每 10 分钟一轮） */
@@ -2027,6 +2576,7 @@ function bindSubTabs(){
   bindRangeTabs();
   bindSubTabs();
   bindDetailFilters();
+  bindClueUI();
   renderAll();
   // 附件预览灯箱快捷键：Esc 关闭，←/→ 切换
   document.addEventListener('keydown', function(e){
