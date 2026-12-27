@@ -484,10 +484,10 @@ body.light #themeBtn:hover,body.light #shotBtn:hover,body.light #themeBtn2:hover
         <!-- 右列：充换电血压（上报持续性 + 审核质量） / 数据治理 -->
         <div class="col">
           <div class="panel" style="flex:1.24">
-            <h3>充换电血压 · 上报趋势与审核质量<span class="sub" id="cbpSub"></span></h3>
+            <h3>充换电血压 · 上报与审核<span class="sub" id="cbpSub"></span></h3>
             <div class="s4-cap">近 14 日每日上报（左轴 血压 / 右轴 换电）</div>
             <div class="chart" id="c2_cbp_trend" style="flex:1.12"></div>
-            <div class="s4-cap" style="margin-top:4px">审核状态构成（按上报条数占比）</div>
+            <div class="s4-cap" style="margin-top:4px">审核状态构成（换电不通过 <span id="auSRej"></span> · 血压待审 <span id="auBPend"></span>）</div>
             <div class="chart" id="c2_cbp_audit" style="flex:.88"></div>
           </div>
           <div class="panel" style="flex:.76">
@@ -1055,8 +1055,8 @@ var _bloodCov = CB.roster ? ((CB.bloodRoster||0) / CB.roster * 100) : null;
 var _swapCov = CB.roster ? ((CB.swapRoster||0) / CB.roster * 100) : null;
 var _bloodMiss = Math.max(0, (CB.roster||0) - (CB.bloodRoster||0));
 var _swapMiss = Math.max(0, (CB.roster||0) - (CB.swapRoster||0));
-var _zeroDays = 0;
-for (var _zi = (CB.daily||[]).length - 1; _zi >= 0; _zi--) { if (((CB.daily[_zi]||{}).swap||0) === 0) _zeroDays++; else break; }
+var _zeroDays = 0, _zeroStart = '';
+for (var _zi = (CB.daily||[]).length - 1; _zi >= 0; _zi--) { if (((CB.daily[_zi]||{}).swap||0) === 0) { _zeroDays++; _zeroStart = String((CB.daily[_zi]||{}).date||'').slice(5); } else break; }
 var _c110DoneRate = C1.total ? (C1.done / C1.total * 100) : null;
 var _c110OverRate = C1.unfinished ? (C1.overdue / C1.unfinished * 100) : (C1.slaOverdueRate != null ? C1.slaOverdueRate : null);
 var _topType = (C1.typeDist||[])[0] || {};
@@ -1088,7 +1088,7 @@ paintKpis('kpis4', [
   {c:'p', k:'数据源同步缺口', v:fmt(_syncMiss), u:'份',
    s:'异常 ' + _syncBad.length + ' 项（' + _syncBadNames + '）｜ 考核库索引 ' + fmt(CK.indexed) + '/' + fmt(CK.total)}
 ]);
-sub('sec4Desc', '健康证风险 ' + fmt(_hcRisk) + ' 人（' + pctTxt(_hcRiskRate) + '）｜ 换电覆盖 ' + pctTxt(_swapCov) + '、12-21 起 0 条 ｜ 110 未完成 ' + fmt(C1.unfinished||0) + ' 单（超时 ' + pctTxt(_c110OverRate) + '）｜ 源同步缺口 ' + fmt(_syncMiss) + ' 份');
+sub('sec4Desc', '健康证风险 ' + fmt(_hcRisk) + ' 人（' + pctTxt(_hcRiskRate) + '）｜ 换电覆盖 ' + pctTxt(_swapCov) + (_zeroDays ? '、' + (_zeroStart||'') + ' 起 ' + _zeroDays + ' 天 0 条' : '') + ' ｜ 110 未完成 ' + fmt(C1.unfinished||0) + ' 单（超时 ' + pctTxt(_c110OverRate) + '）｜ 源同步缺口 ' + fmt(_syncMiss) + ' 份');
 
 /* ---------- 0. 环形图小工具（中心主/副两行 + 明细图例） ---------- */
 function _s4Donut(id, parts, mainTxt, subTxt, legendFmt, radius){
@@ -1144,7 +1144,7 @@ if (_hcRegChart) {
       return x.name + '<br/>风险 <b>' + fmt(x.risk) + '</b> 人 / 在册 ' + fmt(x.total) + ' 人<br/>风险率 <b>' + pctTxt(x.rate) + '</b>'; } } });
 }
 /* 城市风险人数 TOP10（标签带风险人数；tooltip 附风险率） */
-var _hcCity = (H.byCity||[]).slice(0, 10);
+var _hcCity = (H.byCity||[]).filter(function(x){ return (x.risk||0) > 0; }).slice(0, 10);
 hbar('c2_hc_city', _hcCity, 'city', 'risk', '#ff6b6b', ' 人', {right:44, splitNumber:2,
   labelFmt:function(v){ return fmt(v) + ' 人'; },
   tip:function(ps){ var x = _hcCity[_hcCity.length - 1 - ps[0].dataIndex]; if (!x) return '';
@@ -1172,7 +1172,7 @@ _s4Donut('c2_110_status', _c110Parts, _c110DoneRate != null ? _c110DoneRate.toFi
         return x.name + '：合计 <b>' + fmt(x.count) + '</b> 单 ｜ 未完成 ' + fmt(unf) + '（' + (x.count ? (unf / x.count * 100).toFixed(1) : '-') + '%）<br/>' +
           ps.map(function(p){ return p.marker + p.seriesName + ' ' + fmt(p.value); }).join(' ｜ '); }},
     legend:{top:0, right:0, itemWidth:10, itemHeight:8, textStyle:{color:C.axis,fontSize:11}},
-    grid:{left:4, right:30, top:24, bottom:2, containLabel:true},
+    grid:{left:4, right:36, top:24, bottom:2, containLabel:true},
     xAxis:{type:'value', splitLine:{lineStyle:{color:C.split}}, axisLine:{show:false}, axisLabel:{color:C.axis,fontSize:10}},
     yAxis:{type:'category', inverse:true, data:names, axisLine:{lineStyle:{color:C.line}}, axisTick:{show:false}, axisLabel:{color:C.axis,fontSize:11}},
     series:[
@@ -1182,7 +1182,7 @@ _s4Donut('c2_110_status', _c110Parts, _c110DoneRate != null ? _c110DoneRate.toFi
           formatter:function(p){ return p.value >= 20 ? fmt(p.value) : ''; }}},
       {name:'待处理', type:'bar', stack:'a', barMaxWidth:14, itemStyle:{color:'#ff5b5b'}, data:rows.map(function(x){ return x.pending||0; }),
         label:{show:true, position:'right', color:'#ff8a6b', fontSize:10, fontWeight:700,
-          formatter:function(p){ return p.value > 0 ? fmt(p.value) : ''; }}}
+          formatter:function(p){ return p.value > 0 ? '待' + fmt(p.value) : ''; }}}
     ]
   });
 }());
@@ -1197,8 +1197,6 @@ _s4Donut('c2_110_status', _c110Parts, _c110DoneRate != null ? _c110DoneRate.toFi
   var avg = vals.reduce(function(a,b){ return a+b; }, 0) / vals.length;
   var pts = [{coord:[mi,mx], value:mx, itemStyle:{color:'#ff5b5b'}, symbolSize:6,
     label:{show:true, position:'top', distance:4, color:'#ff8a8a', fontSize:10.5, fontWeight:700, formatter:'峰值 ' + fmt(mx)}}];
-  if (li !== mi) pts.push({coord:[li,lv], value:lv, itemStyle:{color:'#00d2ff'}, symbolSize:6,
-    label:{show:true, position:'top', distance:4, color:'#00d2ff', fontSize:10.5, fontWeight:700, formatter:'最新 ' + fmt(lv)}});
   mk('c2_110_trend', {
     tooltip:{trigger:'axis', backgroundColor:C.tipBg, borderColor:'rgba(64,158,255,.4)', textStyle:{color:C.tipTx},
       formatter:function(ps){ var x = tr[ps[0].dataIndex]; return (x ? x.date : '') + '<br/>新增工单 <b>' + fmt(ps[0].value) + '</b> 单'; }},
@@ -1212,7 +1210,7 @@ _s4Donut('c2_110_status', _c110Parts, _c110DoneRate != null ? _c110DoneRate.toFi
       markPoint:{symbol:'circle', data:pts},
       markLine:{silent:true, symbol:'none', data:[{yAxis: Math.round(avg*10)/10}],
         lineStyle:{color:'#ffb020', type:'dashed', width:1},
-        label:{formatter:'日均 ' + avg.toFixed(1), color:'#ffb020', fontSize:10, position:'insideEndTop'}}
+        label:{formatter:'日均 ' + avg.toFixed(1), color:'#ffb020', fontSize:10, position:'insideStartTop', backgroundColor:C.tipBg, padding:[1,2], borderRadius:2}}
     }]
   });
 }());
@@ -1225,7 +1223,7 @@ hbar('c2_110_type', _types, 'name', 'value', '#5b6bff', ' 单', {hideX:true, rig
     return x.name + '：<b>' + fmt(x.value) + '</b> 单（占 ' + (C1.total ? (x.value / C1.total * 100).toFixed(1) : '-') + '%）'; }});
 
 /* ---------- 7. 充换电与血压 · 近 14 日每日上报趋势（断面：换电断报） ---------- */
-sub('cbpSub', '换电 12-21 起 ' + _zeroDays + ' 天 0 条 · 审核不通过 ' + pctTxt(_auSRej));
+sub('cbpSub', (_zeroDays ? '换电 ' + (_zeroStart||'') + ' 起 ' + _zeroDays + ' 天 0 条' : '换电正常上报'));
 (function(){
   var all = CB.daily || [];
   if (!all.length) return;
@@ -1262,6 +1260,8 @@ sub('cbpSub', '换电 12-21 起 ' + _zeroDays + ' 天 0 条 · 审核不通过 '
 
 /* ---------- 8. 充换电与血压 · 审核状态构成（血压 / 换电 对比） ---------- */
 (function(){
+  var _eS = document.getElementById('auSRej'); if (_eS) _eS.textContent = pctTxt(_auSRej);
+  var _eB = document.getElementById('auBPend'); if (_eB) _eB.textContent = pctTxt(_auBPend);
   var rows = [
     {name:'血压', o:_auB, tot:_auBAll},
     {name:'换电', o:_auS, tot:_auSAll}
@@ -1319,6 +1319,74 @@ sub('ckSub', '索引 ' + fmt(CK.indexed) + '/' + fmt(CK.total) + '（' + (CK.tot
   box.innerHTML = h;
 }());
 }());
+
+/* ===== 章节 03 履约项目 · 渲染（2026-12-27 恢复：改版04时误删，从 .bak_20261227_sec4 取回） ===== */
+/* ---- 3. 早会审核（按期提交率 = 应交且已交站次 ÷ 应交站次；缺交 = 未提交 + 今日应交未交） ---- */
+var rShort = function(n){ return String(n||'').replace('大区','').replace(/区$/,''); };
+sub('mrSub', '应交 ' + fmt(MR.expected) + ' · 已交 ' + fmt(MR.submitted) + ' · 缺交 ' + fmt((MR.missing||0)+(MR.due||0)));
+vbar('c2_mr_region', (MR.byRegion||[]).map(function(x){return rShort(x.name);}),
+  [{name:'按期提交率', type:'bar', data:(MR.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:26,
+    itemStyle:{color:function(p){ return (p.value!=null && p.value>=100) ? '#00d68f' : '#ff5b5b'; }, borderRadius:[3,3,0,0]}}],
+  {legend:false, max:100, splitNumber:5, top:26, xFontSize:10, labelPos:'inside', labelColor:'#04122a', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return v>=99.95?'100%':Number(v).toFixed(1)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return Number(v).toFixed(2)+'%';}});
+var _mrTop = (MR.top||[]).filter(function(x){return x.miss>0;});
+hbar('c2_mr_top', _mrTop, 'short', 'miss', '#ff9500', ' 站次', {right:54, splitNumber:2,
+  tip:function(ps){ var x=_mrTop[_mrTop.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.site+'<br/>未交 <b>'+x.miss+'</b> 站次（未提交 '+x.missing+' + 今日应交未交 '+x.due+'）<br/>应交 '+x.expected+' ｜ 已交 '+x.submitted+' ｜ 额外提交 '+x.extra; }});
+
+/* ---- 5. 餐箱消毒（合格率 92% 达标绿/未达标红；TOP10 按不合格率，剔 <20 箱小样本） ---- */
+sub('boxSub', '未出结果：待审 ' + fmt(BX.pending) + ' / 驳回 ' + fmt(BX.rejected));
+vbar('c2_box_region', (BX.byRegion||[]).map(function(x){return rShort(x.name);}),
+  [{name:'合格率', type:'bar', data:(BX.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:26,
+    itemStyle:{color:function(p){ return (p.value!=null && p.value>=92) ? '#00d68f' : '#ff5b5b'; }, borderRadius:[3,3,0,0]},
+    markLine:{silent:true, symbol:'none', label:{show:false}, lineStyle:{color:'#ffb020',type:'dashed'}, data:[{yAxis:92}]}}],
+  {legend:false, max:106, top:20, xFontSize:10, labelPos:'inside', labelColor:'#04122a', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(1)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return Number(v).toFixed(2)+'%';}});
+var _boxTop = (BX.top||[]).filter(function(x){return x.badRate>0;});
+hbar('c2_box_top', _boxTop, 'short', 'badRate', '#ff5b5b', '%', {right:50, splitNumber:2,
+  labelFmt:function(v){ return v==null?'-':Number(v).toFixed(1)+'%'; }, xFormatter:'{value}%',
+  tip:function(ps){ var x=_boxTop[_boxTop.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.site+'<br/>不合格率 <b>'+Number(x.badRate).toFixed(1)+'%</b><br/>不合格 '+x.bad+' / 应消毒 '+x.den+' 箱'; }});
+
+/* ---- 6. 带刀巡检（主指标覆盖率 ≥50% 达标绿/未达标红；TOP10 按不合格率，剔 <20 人次小样本） ---- */
+sub('knifeSub', '已检 ' + fmt(KN.checked) + ' / ' + fmt(KN.roster) + ' ｜ 合格率 ' + pctTxt(KN.rate));
+vbar('c2_knife_region', (KN.byRegion||[]).map(function(x){return rShort(x.name);}),
+  [{name:'覆盖率', type:'bar', data:(KN.byRegion||[]).map(function(x){return x.cover;}), barMaxWidth:26,
+    itemStyle:{color:function(p){ return (p.value!=null && p.value>=50) ? '#00d68f' : '#ff5b5b'; }, borderRadius:[3,3,0,0]},
+    markLine:{silent:true, symbol:'none', label:{show:false}, lineStyle:{color:'#ffb020',type:'dashed'}, data:[{yAxis:50}]}}],
+  {legend:false, max:68, top:20, xFontSize:10, labelPos:'inside', labelColor:'#04122a', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(1)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return Number(v).toFixed(2)+'%';}});
+var _knTop = (KN.top||[]).filter(function(x){return x.badRate>0;});
+hbar('c2_knife_top', _knTop, 'short', 'badRate', '#a78bfa', '%', {right:50, splitNumber:2,
+  labelFmt:function(v){ return v==null?'-':Number(v).toFixed(1)+'%'; }, xFormatter:'{value}%',
+  tip:function(ps){ var x=_knTop[_knTop.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.site+'<br/>不合格率 <b>'+Number(x.badRate).toFixed(1)+'%</b><br/>不合格 '+x.bad+' / 已检 '+x.checked+' 人次'; }});
+
+/* ---- 6b. 月度考试（入门测试：大区通过率 / 站点未通过率 TOP10，剔 <20 人小样本） ---- */
+sub('examSub', '虚线=全司 ' + (EX.rate!=null?Number(EX.rate).toFixed(2):'-') + '%');
+vbar('c2_exam_region', (EX.byRegion||[]).map(function(x){return rShort(x.name);}),
+  [{name:'通过率', type:'bar', data:(EX.byRegion||[]).map(function(x){return x.rate;}), barMaxWidth:26,
+    itemStyle:{color:'#5b6bff', borderRadius:[3,3,0,0]},
+    markLine:{silent:true, symbol:'none', label:{show:false}, lineStyle:{color:'#ffb020',type:'dashed'}, data:[{yAxis:(EX.rate!=null?EX.rate:91.71)}]}}],
+  {legend:false, min:80, max:102, top:20, xFontSize:10, labelPos:'inside', labelColor:'#04122a', labelFontSize:10, labelFontWeight:700,
+   labelFmt:function(v){return Number(v).toFixed(1)+'%';}, yFormatter:'{value}%', valueFormatter:function(v){return Number(v).toFixed(2)+'%';}});
+var _exTop = (EX.top||[]).filter(function(x){return x.failRate>0;});
+hbar('c2_exam_top', _exTop, 'short', 'failRate', '#ff9500', '%', {right:50, splitNumber:2,
+  labelFmt:function(v){ return v==null?'-':Number(v).toFixed(1)+'%'; }, xFormatter:'{value}%',
+  tip:function(ps){ var x=_exTop[_exTop.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.site+'<br/>未通过率 <b>'+Number(x.failRate).toFixed(1)+'%</b><br/>未通过 '+x.fail+' / 已考 '+x.den+' 人'; }});
+
+/* ---- 8. 履约处罚（构成 5 类合计 = 总罚款；TOP10 只取站点明细行） ---- */
+sub('penSub', 'TOP10 合计占罚款 ' + (PN.totalFine ? ((PN.top||[]).reduce(function(s,x){return s+(x.fine||0);},0)/PN.totalFine*100).toFixed(1) : '-') + '%');
+hbar('c2_pen_type', PN.byType||[], 'name', 'value', '#ff6f5e', ' 元', {right:64, hideX:true, splitNumber:2,
+  labelFmt:function(v){ return '¥' + fmt(v); },
+  tip:function(ps){ var arr = PN.byType||[]; var x = arr[arr.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.name + '：<b>¥' + fmt(x.value) + '</b>（占 ' + (PN.totalFine ? (x.value/PN.totalFine*100).toFixed(1) : '-') + '%）'; }});
+var _penTop = (PN.top||[]).slice(0,10);
+hbar('c2_pen_top', _penTop, 'short', 'fine', '#ff5b5b', ' 元', {right:58, splitNumber:2,
+  tip:function(ps){ var x=_penTop[_penTop.length-1-ps[0].dataIndex]; if(!x) return '';
+    return x.site+'<br/>罚款 <b>¥'+fmt(x.fine)+'</b><br/>驳回 '+x.reject+' 次 ｜ '+x.region+' / '+x.subr; }});
+
 }
 
 applyTheme();
