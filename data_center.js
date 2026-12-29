@@ -1,5 +1,5 @@
 window.DATA_CENTER = {
-  "updated_at": "2026-12-29 15:24:17",
+  "updated_at": "2026-12-29 16:24:19",
   "action_summary": {
     "total": 22,
     "ok": 22,
@@ -17,21 +17,21 @@ window.DATA_CENTER = {
         ],
         "data_mtime": "2026-12-29 07:10:13",
         "all_synced": false,
-        "synced_count": 2,
+        "synced_count": 10,
         "missing_count": 3,
-        "unsynced_count": 8,
+        "unsynced_count": 0,
         "sources": [
           {
             "type": "站点-戴盔",
-            "latest": "戴盔_2026-12-28-2026-12-28(统计日期)_1798526200097.xlsx",
-            "mtime": "2026-12-29 14:36:45",
-            "synced": false
+            "latest": "戴盔_2026-12-28-2026-12-28(统计日期)_1798498615123.xlsx",
+            "mtime": "2026-12-29 06:57:03",
+            "synced": true
           },
           {
             "type": "站点-速度",
-            "latest": "速度_2026-12-28-2026-12-28(统计日期)_1798526323094.xlsx",
-            "mtime": "2026-12-29 14:38:49",
-            "synced": false
+            "latest": "速度_2026-12-28-2026-12-28(统计日期)_1798498647030.xlsx",
+            "mtime": "2026-12-29 06:57:33",
+            "synced": true
           },
           {
             "type": "站点-闯红灯",
@@ -47,27 +47,27 @@ window.DATA_CENTER = {
           },
           {
             "type": "骑手维度-戴盔",
-            "latest": "戴盔-骑手维度_2026-12-28-2026-12-28(统计日期)_1798526278015.xlsx",
-            "mtime": "2026-12-29 14:38:05",
-            "synced": false
+            "latest": "戴盔-骑手维度_2026-12-28-2026-12-28(统计日期)_1798498628693.xlsx",
+            "mtime": "2026-12-29 06:57:17",
+            "synced": true
           },
           {
             "type": "骑手维度-速度",
-            "latest": "速度-骑手维度_2026-12-28-2026-12-28(统计日期)_1798526355209.xlsx",
-            "mtime": "2026-12-29 14:39:23",
-            "synced": false
+            "latest": "速度-骑手维度_2026-12-28-2026-12-28(统计日期)_1798498657867.xlsx",
+            "mtime": "2026-12-29 06:57:45",
+            "synced": true
           },
           {
             "type": "骑手维度-闯红灯",
-            "latest": "安全剔除申诉考核监控Copy_闯红灯-骑手维度_2026-12-28-2026-12-28(统计日期)_1798526729433.xlsx",
-            "mtime": "2026-12-29 14:45:37",
-            "synced": false
+            "latest": "_闯红灯-骑手维度_2026-12-28-2026-12-28(统计日期)_1798498728587.xlsx",
+            "mtime": "2026-12-29 06:58:57",
+            "synced": true
           },
           {
             "type": "骑手维度-逆行",
-            "latest": "安全剔除申诉考核监控Copy_逆行-骑手维度_2026-12-28-2026-12-28(统计日期)_1798526541684.xlsx",
-            "mtime": "2026-12-29 14:42:40",
-            "synced": false
+            "latest": "_逆行-骑手维度_2026-12-28-2026-12-28(统计日期)_1798498700547.xlsx",
+            "mtime": "2026-12-29 06:58:27",
+            "synced": true
           },
           {
             "type": "安全指标监控(骑手)",
@@ -83,15 +83,15 @@ window.DATA_CENTER = {
           },
           {
             "type": "抽检不合格明细",
-            "latest": "服装标准化对商看板_抽检不合格的骑手明细_20261201-20261231(天)_1798525892399.xlsx",
-            "mtime": "2026-12-29 14:31:37",
-            "synced": false
+            "latest": "_抽检不合格的骑手明细_2026-12-26-2026-12-28(天)_1798495930427.xlsx",
+            "mtime": "2026-12-29 06:12:11",
+            "synced": true
           },
           {
             "type": "加盟商指标达成",
-            "latest": "服装标准化对商看板_加盟商指标达成情况_20261201-20261231(天)_1798525861821.xlsx",
-            "mtime": "2026-12-29 14:31:08",
-            "synced": false
+            "latest": "_加盟商指标达成情况_2026-12-26-2026-12-28(天)_1798495912675.xlsx",
+            "mtime": "2026-12-29 06:11:53",
+            "synced": true
           },
           {
             "type": "未剔除恶劣天气(单量)",
@@ -107,7 +107,7 @@ window.DATA_CENTER = {
             "latest": "update_log.txt",
             "mtime": "2026-12-29 07:11:06",
             "max_age_hours": 26,
-            "age_hours": 8.2,
+            "age_hours": 9.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -218,46 +218,46 @@ window.DATA_CENTER = {
           "履约项目\\充换电血压_data.js"
         ],
         "data_mtime": "2026-12-29 15:09:19",
-        "all_synced": false,
-        "synced_count": 5,
+        "all_synced": true,
+        "synced_count": 7,
         "missing_count": 0,
-        "unsynced_count": 2,
+        "unsynced_count": 0,
         "sources": [
           {
             "type": "报备和日常早会驳回清单",
-            "latest": "报备和日常早会驳回清单_报备和日常早会驳回清单_2026-12-22-2026-12-28(早会时间)_1798522858985.xlsx",
-            "mtime": "2026-12-29 13:41:13",
+            "latest": "_报备和日常早会驳回清单_2026-12-22-2026-12-28(早会时间)_1798495659684.xlsx",
+            "mtime": "2026-12-29 06:07:40",
             "synced": true
           },
           {
             "type": "巡检工单列表",
-            "latest": "巡检工单列表_1798528544289.xls",
-            "mtime": "2026-12-29 15:16:27",
-            "synced": false
+            "latest": "巡检工单列表_1798496236437.xls",
+            "mtime": "2026-12-29 06:18:00",
+            "synced": true
           },
           {
             "type": "巡检平台站点检核",
-            "latest": "站点_巡检平台_子项检核明细_【巡检平台站点检核】_子项检核明细查询_1798524700213.xlsx",
-            "mtime": "2026-12-29 14:11:47",
+            "latest": "_【巡检平台站点检核】_子项检核明细查询_1798495707547.xlsx",
+            "mtime": "2026-12-29 06:08:28",
             "synced": true
           },
           {
             "type": "考培-学习明细记录",
-            "latest": "_考培-学习明细记录_1798527697204.xlsx",
-            "mtime": "2026-12-29 15:01:52",
+            "latest": "_考培-学习明细记录_1798496432515.xlsx",
+            "mtime": "2026-12-29 06:21:05",
             "synced": true
           },
           {
             "type": "骑手排班明细数据",
-            "latest": "骑手排班明细数据_50383623_20261229_150443.xlsx",
-            "mtime": "2026-12-29 15:05:24",
+            "latest": "骑手排班明细数据_50383623_20261229_061622.xlsx",
+            "mtime": "2026-12-29 06:16:35",
             "synced": true
           },
           {
             "type": "表单列表",
-            "latest": "表单列表_50383623_20261229_151729.xlsx",
-            "mtime": "2026-12-29 15:18:07",
-            "synced": false
+            "latest": "表单列表_50383623_20261229_061754.xlsx",
+            "mtime": "2026-12-29 06:18:09",
+            "synced": true
           },
           {
             "type": "载具审核-骑手明细",
@@ -273,7 +273,7 @@ window.DATA_CENTER = {
             "latest": "充换电血压_data.js",
             "mtime": "2026-12-29 15:09:19",
             "max_age_hours": 18,
-            "age_hours": 0.2,
+            "age_hours": 1.3,
             "ok": true,
             "note": "每日 07:30/15:00 两次（15:10→次日07:28 最长间隔约16.3h，阈值须≥17h）",
             "fail_hits": [],
@@ -286,7 +286,7 @@ window.DATA_CENTER = {
             "latest": "knife_rider_data.js",
             "mtime": "2026-12-29 15:09:27",
             "max_age_hours": 18,
-            "age_hours": 0.2,
+            "age_hours": 1.2,
             "ok": true,
             "note": "每日 07:30/15:00 两次(随总控第2.5步)；最长间隔约16.3h，阈值须≥17h",
             "fail_hits": [],
@@ -299,7 +299,7 @@ window.DATA_CENTER = {
             "latest": "vehicle_audit_rider.json",
             "mtime": "2026-12-29 07:25:49",
             "max_age_hours": 30,
-            "age_hours": 8.0,
+            "age_hours": 9.0,
             "ok": true,
             "note": "早间自动化重建(暂停BI抓取，改从M盘_审核明细_*.xlsx)",
             "fail_hits": [],
@@ -310,9 +310,9 @@ window.DATA_CENTER = {
             "label": "每日刷新·抓取成败",
             "path": "daily_refresh_log.txt",
             "latest": "daily_refresh_log.txt",
-            "mtime": "2026-12-29 15:19:39",
+            "mtime": "2026-12-29 16:00:58",
             "max_age_hours": 13,
-            "age_hours": 0.1,
+            "age_hours": 0.4,
             "ok": true,
             "note": "解析最后一次刷新日志：抓取失败即告警（文件新≠数据新）",
             "fail_hits": [],
@@ -327,7 +327,7 @@ window.DATA_CENTER = {
           "total": 4,
           "all_ok": true
         },
-        "all_healthy": false
+        "all_healthy": true
       },
       "boards": [
         {
@@ -1775,7 +1775,7 @@ window.DATA_CENTER = {
             "latest": "update_log.txt",
             "mtime": "2026-12-29 07:13:11",
             "max_age_hours": 26,
-            "age_hours": 8.2,
+            "age_hours": 9.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1829,16 +1829,16 @@ window.DATA_CENTER = {
           "交通安全行为看板\\data.js"
         ],
         "data_mtime": "2026-12-29 07:10:13",
-        "all_synced": false,
-        "synced_count": 0,
+        "all_synced": true,
+        "synced_count": 1,
         "missing_count": 0,
-        "unsynced_count": 1,
+        "unsynced_count": 0,
         "sources": [
           {
             "type": "骑手排班明细数据",
-            "latest": "骑手排班明细数据_50383623_20261229_150443.xlsx",
-            "mtime": "2026-12-29 15:05:24",
-            "synced": false
+            "latest": "骑手排班明细数据_50383623_20261229_061622.xlsx",
+            "mtime": "2026-12-29 06:16:35",
+            "synced": true
           }
         ],
         "actions": [
@@ -1848,7 +1848,7 @@ window.DATA_CENTER = {
             "latest": "_crawl_service.log",
             "mtime": "2026-12-29 05:03:16",
             "max_age_hours": 26,
-            "age_hours": 10.4,
+            "age_hours": 11.4,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1863,7 +1863,7 @@ window.DATA_CENTER = {
           "total": 1,
           "all_ok": true
         },
-        "all_healthy": false
+        "all_healthy": true
       },
       "boards": [
         {
@@ -1925,7 +1925,7 @@ window.DATA_CENTER = {
             "latest": "latest.json",
             "mtime": "2026-12-29 13:46:46",
             "max_age_hours": 26,
-            "age_hours": 1.6,
+            "age_hours": 2.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1938,7 +1938,7 @@ window.DATA_CENTER = {
             "latest": "premium_latest.json",
             "mtime": "2026-12-29 09:50:48",
             "max_age_hours": 26,
-            "age_hours": 5.6,
+            "age_hours": 6.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1951,7 +1951,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-29 07:13:24",
             "max_age_hours": 26,
-            "age_hours": 8.2,
+            "age_hours": 9.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1964,7 +1964,7 @@ window.DATA_CENTER = {
             "latest": "insurance_data.js",
             "mtime": "2026-12-29 10:20:59",
             "max_age_hours": 72,
-            "age_hours": 5.1,
+            "age_hours": 6.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2020,7 +2020,7 @@ window.DATA_CENTER = {
         "data_files": [
           "110工单\\110_data.js"
         ],
-        "data_mtime": "2026-12-29 15:16:22",
+        "data_mtime": "2026-12-29 16:16:01",
         "all_synced": true,
         "synced_count": 1,
         "missing_count": 0,
@@ -2029,7 +2029,7 @@ window.DATA_CENTER = {
           {
             "type": "110工单数据（准实时）",
             "latest": "110_data.js",
-            "mtime": "2026-12-29 15:16:22",
+            "mtime": "2026-12-29 16:16:01",
             "synced": true
           }
         ],
@@ -2038,7 +2038,7 @@ window.DATA_CENTER = {
             "label": "110工单准实时同步（8795）",
             "path": "110工单\\110_data.js",
             "latest": "110_data.js",
-            "mtime": "2026-12-29 15:16:22",
+            "mtime": "2026-12-29 16:16:01",
             "max_age_hours": 10,
             "age_hours": 0.1,
             "ok": true,
@@ -2104,7 +2104,7 @@ window.DATA_CENTER = {
             "latest": "update_stations.log",
             "mtime": "2026-12-29 07:16:30",
             "max_age_hours": 26,
-            "age_hours": 8.1,
+            "age_hours": 9.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2140,7 +2140,7 @@ window.DATA_CENTER = {
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2026-12-29 15:16:45",
+        "data_mtime": "2026-12-29 16:16:52",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2151,7 +2151,7 @@ window.DATA_CENTER = {
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2026-12-29 15:16:45",
+            "mtime": "2026-12-29 16:16:52",
             "max_age_hours": 26,
             "age_hours": 0.1,
             "ok": true,
@@ -2219,7 +2219,7 @@ window.DATA_CENTER = {
             "latest": "monthly_summary.js",
             "mtime": "2026-12-29 07:13:23",
             "max_age_hours": 72,
-            "age_hours": 8.2,
+            "age_hours": 9.2,
             "ok": true,
             "note": "月度归档，可适当放宽",
             "fail_hits": [],
@@ -2267,7 +2267,7 @@ window.DATA_CENTER = {
           "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\accident.json",
           "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\equity_slim_data.js"
         ],
-        "data_mtime": "2026-12-29 15:22:22",
+        "data_mtime": "2026-12-29 16:22:22",
         "all_synced": true,
         "synced_count": 8,
         "missing_count": 0,
@@ -2288,13 +2288,13 @@ window.DATA_CENTER = {
           {
             "type": "履约数据(手工周更)",
             "latest": "compliance.json",
-            "mtime": "2026-12-29 15:22:22",
+            "mtime": "2026-12-29 16:22:22",
             "synced": true
           },
           {
             "type": "安全事故(手工周更)",
             "latest": "accident.json",
-            "mtime": "2026-12-29 15:22:21",
+            "mtime": "2026-12-29 16:22:22",
             "synced": true
           },
           {
@@ -2318,7 +2318,7 @@ window.DATA_CENTER = {
           {
             "type": "保险赔付率解读页(手工周更)",
             "latest": "insurance_rate_analysis.html",
-            "mtime": "2026-12-29 15:22:21",
+            "mtime": "2026-12-29 16:22:21",
             "synced": true
           }
         ],
@@ -2329,7 +2329,7 @@ window.DATA_CENTER = {
             "latest": "equity_slim_data.js",
             "mtime": "2026-12-29 07:17:27",
             "max_age_hours": 26,
-            "age_hours": 8.1,
+            "age_hours": 9.1,
             "ok": true,
             "note": "8421 按工作台源 mtime 自动重建",
             "fail_hits": [],
@@ -2342,7 +2342,7 @@ window.DATA_CENTER = {
             "latest": "v3_data.js",
             "mtime": "2026-12-29 07:13:24",
             "max_age_hours": 26,
-            "age_hours": 8.2,
+            "age_hours": 9.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2355,7 +2355,7 @@ window.DATA_CENTER = {
             "latest": "latest.json",
             "mtime": "2026-12-29 13:46:46",
             "max_age_hours": 26,
-            "age_hours": 1.6,
+            "age_hours": 2.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2368,7 +2368,7 @@ window.DATA_CENTER = {
             "latest": "premium_latest.json",
             "mtime": "2026-12-29 09:50:48",
             "max_age_hours": 26,
-            "age_hours": 5.6,
+            "age_hours": 6.6,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2379,7 +2379,7 @@ window.DATA_CENTER = {
             "label": "履约数据周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\compliance.json",
             "latest": "compliance.json",
-            "mtime": "2026-12-29 15:22:22",
+            "mtime": "2026-12-29 16:22:22",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
@@ -2392,7 +2392,7 @@ window.DATA_CENTER = {
             "label": "安全事故周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\accident.json",
             "latest": "accident.json",
-            "mtime": "2026-12-29 15:22:21",
+            "mtime": "2026-12-29 16:22:22",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
@@ -2405,7 +2405,7 @@ window.DATA_CENTER = {
             "label": "保险赔付率解读周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\insurance_rate_analysis.html",
             "latest": "insurance_rate_analysis.html",
-            "mtime": "2026-12-29 15:22:21",
+            "mtime": "2026-12-29 16:22:21",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
