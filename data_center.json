@@ -1,11 +1,12 @@
 {
-  "updated_at": "2027-01-01 14:29:23",
+  "updated_at": "2027-01-01 15:24:46",
   "action_summary": {
     "total": 22,
-    "ok": 19,
-    "alert": 3,
+    "ok": 18,
+    "alert": 4,
     "missing": 0,
     "alert_groups": [
+      "履约项目",
       "骑手管理",
       "保险",
       "安全周报"
@@ -111,7 +112,7 @@
             "latest": "update_log.txt",
             "mtime": "2027-01-01 07:55:53",
             "max_age_hours": 26,
-            "age_hours": 6.6,
+            "age_hours": 7.5,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -221,11 +222,11 @@
         "data_files": [
           "履约项目\\充换电血压_data.js"
         ],
-        "data_mtime": "2027-01-01 07:28:41",
-        "all_synced": false,
-        "synced_count": 6,
+        "data_mtime": "2027-01-01 15:09:39",
+        "all_synced": true,
+        "synced_count": 7,
         "missing_count": 0,
-        "unsynced_count": 1,
+        "unsynced_count": 0,
         "sources": [
           {
             "type": "报备和日常早会驳回清单",
@@ -243,7 +244,7 @@
             "type": "巡检平台站点检核",
             "latest": "站点_巡检平台_子项检核明细_【巡检平台站点检核】_子项检核明细查询_1798759816173.xlsx",
             "mtime": "2027-01-01 07:30:24",
-            "synced": false
+            "synced": true
           },
           {
             "type": "考培-学习明细记录",
@@ -275,9 +276,9 @@
             "label": "充换电血压数据构建",
             "path": "履约项目\\充换电血压_data.js",
             "latest": "充换电血压_data.js",
-            "mtime": "2027-01-01 07:28:41",
+            "mtime": "2027-01-01 15:09:39",
             "max_age_hours": 18,
-            "age_hours": 7.0,
+            "age_hours": 0.3,
             "ok": true,
             "note": "每日 07:30/15:00 两次（15:10→次日07:28 最长间隔约16.3h，阈值须≥17h）",
             "fail_hits": [],
@@ -288,9 +289,9 @@
             "label": "带刀巡检数据构建",
             "path": "履约项目\\knife_rider_data.js",
             "latest": "knife_rider_data.js",
-            "mtime": "2027-01-01 09:10:09",
+            "mtime": "2027-01-01 15:10:05",
             "max_age_hours": 18,
-            "age_hours": 5.3,
+            "age_hours": 0.2,
             "ok": true,
             "note": "每日 07:30/15:00 两次(随总控第2.5步)；最长间隔约16.3h，阈值须≥17h",
             "fail_hits": [],
@@ -303,7 +304,7 @@
             "latest": "vehicle_audit_rider.json",
             "mtime": "2027-01-01 07:26:07",
             "max_age_hours": 30,
-            "age_hours": 7.1,
+            "age_hours": 8.0,
             "ok": true,
             "note": "早间自动化重建(暂停BI抓取，改从M盘_审核明细_*.xlsx)",
             "fail_hits": [],
@@ -314,22 +315,26 @@
             "label": "每日刷新·抓取成败",
             "path": "daily_refresh_log.txt",
             "latest": "daily_refresh_log.txt",
-            "mtime": "2027-01-01 13:25:12",
+            "mtime": "2027-01-01 15:11:38",
             "max_age_hours": 13,
-            "age_hours": 1.1,
-            "ok": true,
+            "age_hours": 0.2,
+            "ok": false,
             "note": "解析最后一次刷新日志：抓取失败即告警（文件新≠数据新）",
-            "fail_hits": [],
-            "fail_lines": [],
-            "block_time": "2027-01-01 11:00:23"
+            "fail_hits": [
+              "失败(退出"
+            ],
+            "fail_lines": [
+              "第2.6步 餐箱消毒构建: 失败(退出码 1) · 站点175 名册12497"
+            ],
+            "block_time": "2027-01-01 15:11:38"
           }
         ],
         "action_stats": {
-          "ok_count": 4,
-          "alert_count": 0,
+          "ok_count": 3,
+          "alert_count": 1,
           "missing_count": 0,
           "total": 4,
-          "all_ok": true
+          "all_ok": false
         },
         "all_healthy": false
       },
@@ -1783,7 +1788,7 @@
             "latest": "update_log.txt",
             "mtime": "2027-01-01 07:19:37",
             "max_age_hours": 26,
-            "age_hours": 7.2,
+            "age_hours": 8.1,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1856,7 +1861,7 @@
             "latest": "_crawl_service.log",
             "mtime": "2026-12-29 05:03:16",
             "max_age_hours": 26,
-            "age_hours": 81.4,
+            "age_hours": 82.4,
             "ok": false,
             "note": "",
             "fail_hits": [],
@@ -1895,7 +1900,7 @@
           "bi_insurance\\premium_latest.json",
           "美团保险\\insurance_data.js"
         ],
-        "data_mtime": "2027-01-01 14:19:11",
+        "data_mtime": "2027-01-01 15:23:32",
         "all_synced": false,
         "synced_count": 3,
         "missing_count": 0,
@@ -1922,7 +1927,7 @@
           {
             "type": "美团保险数据",
             "latest": "insurance_data.js",
-            "mtime": "2027-01-01 14:19:11",
+            "mtime": "2027-01-01 15:23:32",
             "synced": true
           }
         ],
@@ -1933,7 +1938,7 @@
             "latest": "latest.json",
             "mtime": "2027-01-01 07:10:04",
             "max_age_hours": 26,
-            "age_hours": 7.3,
+            "age_hours": 8.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1946,7 +1951,7 @@
             "latest": "premium_latest.json",
             "mtime": "2026-12-31 09:02:38",
             "max_age_hours": 26,
-            "age_hours": 29.4,
+            "age_hours": 30.4,
             "ok": false,
             "note": "",
             "fail_hits": [],
@@ -1959,7 +1964,7 @@
             "latest": "v3_data.js",
             "mtime": "2027-01-01 07:55:30",
             "max_age_hours": 26,
-            "age_hours": 6.6,
+            "age_hours": 7.5,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -1970,9 +1975,9 @@
             "label": "美团保险理赔数据",
             "path": "美团保险\\insurance_data.js",
             "latest": "insurance_data.js",
-            "mtime": "2027-01-01 14:19:11",
+            "mtime": "2027-01-01 15:23:32",
             "max_age_hours": 72,
-            "age_hours": 0.2,
+            "age_hours": 0.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2044,7 +2049,7 @@
         "data_files": [
           "110工单\\110_data.js"
         ],
-        "data_mtime": "2027-01-01 14:21:20",
+        "data_mtime": "2027-01-01 15:21:00",
         "all_synced": true,
         "synced_count": 1,
         "missing_count": 0,
@@ -2053,7 +2058,7 @@
           {
             "type": "110工单数据（准实时）",
             "latest": "110_data.js",
-            "mtime": "2027-01-01 14:21:20",
+            "mtime": "2027-01-01 15:21:00",
             "synced": true
           }
         ],
@@ -2062,7 +2067,7 @@
             "label": "110工单准实时同步（8795）",
             "path": "110工单\\110_data.js",
             "latest": "110_data.js",
-            "mtime": "2027-01-01 14:21:20",
+            "mtime": "2027-01-01 15:21:00",
             "max_age_hours": 10,
             "age_hours": 0.1,
             "ok": true,
@@ -2128,7 +2133,7 @@
             "latest": "update_stations.log",
             "mtime": "2027-01-01 07:23:03",
             "max_age_hours": 26,
-            "age_hours": 7.1,
+            "age_hours": 8.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2164,7 +2169,7 @@
         "data_files": [
           "可视化大屏\\_大屏数据.js"
         ],
-        "data_mtime": "2027-01-01 14:22:13",
+        "data_mtime": "2027-01-01 15:24:13",
         "all_synced": true,
         "synced_count": 0,
         "missing_count": 0,
@@ -2175,9 +2180,9 @@
             "label": "可视化大屏数据刷新",
             "path": "可视化大屏\\_大屏数据.js",
             "latest": "_大屏数据.js",
-            "mtime": "2027-01-01 14:22:13",
+            "mtime": "2027-01-01 15:24:13",
             "max_age_hours": 26,
-            "age_hours": 0.1,
+            "age_hours": 0.0,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2243,7 +2248,7 @@
             "latest": "monthly_summary.js",
             "mtime": "2026-12-31 07:14:12",
             "max_age_hours": 72,
-            "age_hours": 31.3,
+            "age_hours": 32.2,
             "ok": true,
             "note": "月度归档，可适当放宽",
             "fail_hits": [],
@@ -2291,7 +2296,7 @@
           "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\accident.json",
           "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\equity_slim_data.js"
         ],
-        "data_mtime": "2027-01-01 14:27:22",
+        "data_mtime": "2027-01-01 15:22:21",
         "all_synced": false,
         "synced_count": 7,
         "missing_count": 0,
@@ -2312,13 +2317,13 @@
           {
             "type": "履约数据(手工周更)",
             "latest": "compliance.json",
-            "mtime": "2027-01-01 14:27:22",
+            "mtime": "2027-01-01 15:22:21",
             "synced": true
           },
           {
             "type": "安全事故(手工周更)",
             "latest": "accident.json",
-            "mtime": "2027-01-01 14:27:22",
+            "mtime": "2027-01-01 15:22:21",
             "synced": true
           },
           {
@@ -2342,7 +2347,7 @@
           {
             "type": "保险赔付率解读页(手工周更)",
             "latest": "insurance_rate_analysis.html",
-            "mtime": "2027-01-01 14:27:21",
+            "mtime": "2027-01-01 15:22:21",
             "synced": true
           }
         ],
@@ -2353,7 +2358,7 @@
             "latest": "equity_slim_data.js",
             "mtime": "2027-01-01 07:57:27",
             "max_age_hours": 26,
-            "age_hours": 6.5,
+            "age_hours": 7.5,
             "ok": true,
             "note": "8421 按工作台源 mtime 自动重建",
             "fail_hits": [],
@@ -2366,7 +2371,7 @@
             "latest": "v3_data.js",
             "mtime": "2027-01-01 07:55:30",
             "max_age_hours": 26,
-            "age_hours": 6.6,
+            "age_hours": 7.5,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2379,7 +2384,7 @@
             "latest": "latest.json",
             "mtime": "2027-01-01 07:10:04",
             "max_age_hours": 26,
-            "age_hours": 7.3,
+            "age_hours": 8.2,
             "ok": true,
             "note": "",
             "fail_hits": [],
@@ -2392,7 +2397,7 @@
             "latest": "premium_latest.json",
             "mtime": "2026-12-31 09:02:38",
             "max_age_hours": 26,
-            "age_hours": 29.4,
+            "age_hours": 30.4,
             "ok": false,
             "note": "",
             "fail_hits": [],
@@ -2403,7 +2408,7 @@
             "label": "履约数据周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\compliance.json",
             "latest": "compliance.json",
-            "mtime": "2027-01-01 14:27:22",
+            "mtime": "2027-01-01 15:22:21",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
@@ -2416,7 +2421,7 @@
             "label": "安全事故周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\data\\accident.json",
             "latest": "accident.json",
-            "mtime": "2027-01-01 14:27:22",
+            "mtime": "2027-01-01 15:22:21",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
@@ -2429,7 +2434,7 @@
             "label": "保险赔付率解读周更",
             "path": "C:\\Users\\牛艳朝\\WorkBuddy\\2026-09-04-04-42-17\\safety-weekly-dashboard\\insurance_rate_analysis.html",
             "latest": "insurance_rate_analysis.html",
-            "mtime": "2027-01-01 14:27:21",
+            "mtime": "2027-01-01 15:22:21",
             "max_age_hours": 216,
             "age_hours": 0.0,
             "ok": true,
