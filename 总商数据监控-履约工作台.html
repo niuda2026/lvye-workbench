@@ -941,8 +941,11 @@ function selectItem(gi, ii){
   /* 2026-10-08 提速：版本号跟随数据刷新周期（data_center.js 再生成时才变化），
      同一周期内重复打开同一看板命中浏览器缓存，不再每次 Date.now() 强制全量重读；
      文件本身变化时 file:// 按 mtime 仍会自动失效缓存，数据不会变旧 */
+  /* 2027-01-01：dcVer 周期内看板 HTML 更新后仍命中旧缓存（如 百万单事故看板 改版不生效），
+     追加「本次工作台加载」时间戳 pageVer：同一会话内重复点击仍走缓存，刷新/重开工作台必取最新 HTML */
+  if (!window.__XD_PAGE_VER) window.__XD_PAGE_VER = Date.now();
   var dcVer = (window.DATA_CENTER && window.DATA_CENTER.updated_at) ? String(window.DATA_CENTER.updated_at).replace(/[^0-9]/g, '') : '';
-  document.getElementById('mainFrame').src = file + sep + 't=' + (dcVer || Date.now());
+  document.getElementById('mainFrame').src = file + sep + 't=' + (dcVer ? dcVer + '-' + window.__XD_PAGE_VER : window.__XD_PAGE_VER);
 
   document.getElementById('bcGroup').innerHTML = '<a onclick="showWelcome();return false;">首页</a> <span class="sep">/</span> ' + escHtml(group.title) + ' <span class="sep">/</span> ' + escHtml(item.label);
 }
