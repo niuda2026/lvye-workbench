@@ -44,6 +44,11 @@
           "key": "ledger",
           "label": "安全台账",
           "file": "履约项目/ledger/安全台账看板.html"
+        },
+        {
+          "key": "hik_monitor",
+          "label": "海康云眸设备监控",
+          "file": "海康云眸/海康云眸设备监控看板.html"
         }
       ]
     },
